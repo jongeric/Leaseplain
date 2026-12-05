@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -123,6 +124,13 @@ export default function HowToBreakALeaseOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "You <strong>can't simply give notice</strong> to end a fixed-term lease early in Ontario.",
+                  "Cleanest exits: <strong>assign</strong> the tenancy (the landlord can't unreasonably refuse) or <strong>sublet</strong> until the term ends.",
+                  "You can also sign a <strong>mutual end agreement (Form N11)</strong> with the landlord.",
+                  "If you just leave, the landlord has a <strong>duty to mitigate</strong> — they must try to re-rent, which limits what you owe.",
+                  "A lease clause charging a flat <strong>penalty to break</strong> is generally not enforceable in Ontario.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

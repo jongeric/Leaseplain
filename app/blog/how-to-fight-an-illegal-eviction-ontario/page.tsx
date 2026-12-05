@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -151,6 +152,13 @@ export default function FightIllegalEvictionOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A landlord <strong>can't force you out without an LTB order</strong> — only the Sheriff can enforce one.",
+                  "Lockouts or removing your belongings are <strong>illegal evictions</strong> — file a <strong>T2</strong> application.",
+                  "A notice with <strong>material errors</strong> (wrong date, form, or reason) can be void — raise it at the LTB.",
+                  "You never have to move just because you received a notice (including an N12) — <strong>wait for an order</strong>.",
+                  "Free help: <strong>community legal clinics</strong> and Tenant Duty Counsel at the LTB (1-888-332-3234).",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

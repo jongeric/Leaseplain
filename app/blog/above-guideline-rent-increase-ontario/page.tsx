@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -187,6 +188,13 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A landlord can exceed the annual guideline only through an <strong>LTB application (Form L5)</strong> — never by a lease clause.",
+                  "Allowed reasons: eligible <strong>capital expenditures</strong>, added security services, or extraordinary municipal tax increases.",
+                  "Capital-work AGIs are capped at <strong>3% above guideline per year</strong>, phased over up to 3 years (about 9% total).",
+                  "Keep paying the <strong>lawful guideline portion</strong> while you dispute — the AGI amount waits for the order.",
+                  "You can <strong>dispute at the hearing</strong>: challenge the expenses, their useful life, and whether the work was elective.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

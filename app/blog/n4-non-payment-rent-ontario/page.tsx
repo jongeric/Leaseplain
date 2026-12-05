@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -133,6 +134,13 @@ export default function N4NonPaymentRentOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "An N4 is a <strong>notice, not an eviction</strong> — only an LTB order (enforced by the Sheriff) can remove you.",
+                  "You get <strong>14 days to pay</strong> (7 for weekly/daily tenancies); paying the full amount <strong>voids the N4</strong>.",
+                  "&ldquo;Pay and stay&rdquo;: you can usually stop the eviction by paying all rent owed plus costs <strong>up until the Sheriff enforces</strong>.",
+                  "An N4 with the <strong>wrong amount or dates</strong> can be found defective — bring your own payment records.",
+                  "At the hearing you can propose a <strong>repayment plan</strong> instead of eviction.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

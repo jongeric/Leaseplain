@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -166,6 +167,13 @@ export default function RenovictionCanadaTenantRightsPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "An Ontario <strong>N13</strong> (renovation/demolition) needs <strong>120 days' notice</strong>, a building permit, and genuine vacant possession.",
+                  "Ontario N13 compensation is <strong>3 months' rent</strong> — far more than the 1 month for an own-use N12.",
+                  "<strong>Right of first refusal:</strong> in Ontario you must tell the landlord <strong>in writing before you vacate</strong> to keep your right to return (s.53).",
+                  "BC uses a <strong>4-month notice (RTB-30)</strong> with 1 month compensation; apply in writing within 30 days to protect your return right.",
+                  "You never have to leave until the tribunal issues an <strong>order</strong> — cosmetic renovations can't justify eviction.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

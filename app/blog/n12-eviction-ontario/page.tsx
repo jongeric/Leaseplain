@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -157,6 +158,13 @@ export default function N12EvictionOntarioPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               {/* Main content */}
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "An N12 is an <strong>own-use</strong> eviction — for the landlord, their spouse/parent/child (s.48), or a purchaser (s.49).",
+                  "It needs at least <strong>60 days' notice</strong> ending on the last day of a rental period, on the official LTB form.",
+                  "You're owed <strong>one month's rent</strong> in compensation, paid on or before the termination date.",
+                  "You don't have to leave on an N12 alone — only an <strong>LTB order</strong> (enforced by the Sheriff) can evict you.",
+                  "If the person never moves in (bad faith), you can file a <strong>T5</strong> for up to 12 months' rent plus costs.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

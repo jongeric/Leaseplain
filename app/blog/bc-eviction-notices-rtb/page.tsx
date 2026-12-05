@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function BcEvictionNoticesRtbPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A landlord can't remove you without an <strong>order of possession</strong> from the RTB, enforced by a court bailiff.",
+                  "Lockouts or removing your belongings without an order are <strong>illegal</strong>.",
+                  "A <strong>10-day notice</strong> (unpaid rent/utilities) is cancelled by paying in full within <strong>5 days</strong>.",
+                  "Dispute deadlines are tight: 5 days to pay/dispute a 10-day notice, generally <strong>10 days</strong> for a one-month cause notice — miss it and the notice takes effect.",
+                  "Free help: <strong>TRAC</strong> (Tenant Resource &amp; Advisory Centre), legal aid, and RTB application fee waivers.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

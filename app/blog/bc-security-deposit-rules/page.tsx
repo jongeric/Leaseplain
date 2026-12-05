@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function BcSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A BC security deposit is capped at <strong>half a month's rent</strong>; a pet damage deposit can add another half (one month total max).",
+                  "The landlord must return it <strong>within 15 days</strong> of the tenancy ending or your written forwarding address — whichever is later.",
+                  "Miss that deadline without applying to the RTB and they generally owe you <strong>double the deposit</strong>.",
+                  "Deductions only for <strong>damage beyond reasonable wear and tear</strong>, unpaid rent, or what you agree to in writing.",
+                  "A proper <strong>move-out condition inspection</strong> (or an RTB order) is required to keep any of it; the deposit earns interest.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

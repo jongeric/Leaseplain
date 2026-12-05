@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function BcRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A BC landlord can raise rent only up to the province's <strong>annual maximum</strong>, and only <strong>once every 12 months</strong>.",
+                  "Increases need <strong>three full months' written notice</strong> on the government's approved form.",
+                  "No increase until you've been a tenant for <strong>at least a year</strong>; a second hike in the same 12 months isn't valid.",
+                  "A <strong>verbal or short-notice</strong> increase isn't enforceable.",
+                  "Above-cap increases are allowed only if the <strong>RTB approves</strong> them — otherwise don't pay more.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

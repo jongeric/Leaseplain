@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function BcNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Month-to-month tenants give at least <strong>one full month's written notice</strong>, received before the day rent is due.",
+                  "Landlord notice depends on the reason: <strong>3 months</strong> (own/purchaser use, + 1 month compensation), <strong>4 months</strong> (renovation/demolition), 1 month for cause, 10 days for unpaid rent.",
+                  "Own-use evictions need form <strong>RTB-32L</strong> and genuine intent to occupy for <strong>12 months</strong> — or you may be owed 12 months' rent.",
+                  "A 10-day unpaid-rent notice is <strong>cancelled by paying within 5 days</strong>.",
+                  "A fixed-term lease usually <strong>continues month-to-month</strong> after the end date — you can't be forced out just because the term ended.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

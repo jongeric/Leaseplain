@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function BcLandlordRepairsMaintenancePage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "BC landlords must keep the unit to <strong>health, safety, and housing standards</strong> — this can't be waived by a lease clause.",
+                  "<strong>Heat and hot water</strong> are vital services; cutting them off, even during a dispute, is a serious violation.",
+                  "DIY repairs are only for <strong>qualifying emergencies</strong>, after reasonable attempts to reach the landlord — keep receipts.",
+                  "For non-emergencies, <strong>apply to the RTB</strong> rather than withholding or deducting rent on your own.",
+                  "The RTB can order repairs <strong>plus a rent reduction</strong> for the time you went without.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

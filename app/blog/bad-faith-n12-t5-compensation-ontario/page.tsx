@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -134,6 +135,13 @@ export default function BadFaithN12T5OntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A <strong>bad-faith N12</strong> is where the stated own-use intention wasn't genuine — the unit is re-rented, sold, or left empty after.",
+                  "File a <strong>T5</strong> at the LTB — it can order compensation and an administrative fine on the landlord.",
+                  "Deadline: generally <strong>within one year</strong> of moving out because of the notice.",
+                  "The <strong>one-year occupancy rule</strong>: if the unit is re-rented or sold soon after, the LTB may presume bad faith.",
+                  "Remedies can include the <strong>rent difference</strong> (up to a year), moving/storage, and other costs — on top of the one month's N12 compensation.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

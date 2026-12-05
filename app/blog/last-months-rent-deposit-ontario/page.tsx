@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -134,6 +135,13 @@ export default function LastMonthsRentDepositOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Ontario allows only a <strong>last month's rent (LMR) deposit</strong> — damage, cleaning, and pet deposits are illegal.",
+                  "The LMR can only be applied to your <strong>final month's rent</strong> — never to damage, cleaning, or arrears.",
+                  "Your landlord must pay <strong>interest every 12 months</strong> at the rent-increase guideline rate (2.1% for 2026).",
+                  "You usually don't get it back as cash — it covers your last month; overpayments are recoverable with a <strong>T1</strong>.",
+                  "A landlord can ask you to <strong>top up</strong> the deposit after a lawful rent increase (often covered by the interest owed).",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

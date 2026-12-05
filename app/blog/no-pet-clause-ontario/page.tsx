@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -133,6 +134,13 @@ export default function NoPetClauseOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Under <strong>s.14 of the RTA, &ldquo;no pet&rdquo; clauses are void</strong> in Ontario — even if you signed the lease.",
+                  "A landlord can refuse a pet owner <strong>before you sign</strong>, but can't enforce a no-pet clause once you're a tenant.",
+                  "You can only be evicted if the pet causes a <strong>real problem</strong> — damage, danger, a serious allergy in a small building, or substantial interference.",
+                  "Pet <strong>deposits and &ldquo;pet rent&rdquo; are not allowed</strong> — Ontario permits only a last month's rent deposit.",
+                  "Narrow exception: a <strong>condo's own declaration</strong> can ban a type of animal.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

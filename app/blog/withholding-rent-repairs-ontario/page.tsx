@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -133,6 +134,13 @@ export default function WithholdingRentRepairsOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Ontario has <strong>no general rent-withholding or repair-and-deduct right</strong> — stopping rent can trigger an N4.",
+                  "Keep paying and file a <strong>T6</strong> (maintenance application) at the LTB instead.",
+                  "The LTB can order repairs <strong>plus a rent abatement</strong> (partial refund) for the time you went without.",
+                  "Paying for a repair and deducting it is <strong>risky</strong> — seek reimbursement through the LTB rather than deducting first.",
+                  "First steps: request <strong>in writing</strong>, document with dated photos, and call municipal property standards for safety issues.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -133,6 +134,13 @@ export default function NoticeToMoveOutOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A monthly tenancy needs <strong>60 days' written notice</strong> (28 days for weekly), on <strong>Form N9</strong>.",
+                  "Your termination date must be the <strong>last day of a rental period</strong>, at least 60 days out.",
+                  "You <strong>can't leave a fixed term early</strong> by notice alone — assign, sublet, or agree via Form N11.",
+                  "Do nothing at term end and the lease <strong>automatically becomes month-to-month</strong> on the same terms.",
+                  "Deliver the signed N9 and <strong>keep a copy</strong> for your records.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

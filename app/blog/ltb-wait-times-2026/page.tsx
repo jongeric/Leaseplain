@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -134,6 +135,13 @@ export default function LTBWaitTimes2026Page() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "LTB waits vary by application type — through the backlog, first hearings have run <strong>several months to nearly a year</strong>.",
+                  "The backlog came from a pandemic pause, a digital-first shift, adjudicator vacancies, and rising volumes.",
+                  "It hits tenants too: <strong>T2</strong> (interference) and <strong>T6</strong> (maintenance) applications sit in the same queue.",
+                  "You can't skip the line, but a <strong>complete, correct application with evidence</strong> avoids self-inflicted delays.",
+                  "File anyway — it preserves your rights, and many cases settle faster through <strong>LTB mediation</strong>. (Check Tribunals Ontario for current figures.)",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

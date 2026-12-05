@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -133,6 +134,13 @@ export default function SublettingAssignmentOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "You can sublet or assign, but need the landlord's consent — which they <strong>can't unreasonably withhold</strong>.",
+                  "<strong>Sublet</strong> = you return before the term ends (still responsible); <strong>assignment</strong> = you transfer the tenancy and leave for good.",
+                  "A landlord can only recover <strong>actual costs</strong> (e.g. a credit check) — no flat &ldquo;sublet fee&rdquo; or premium.",
+                  "If they refuse unreasonably or don't respond within <strong>7 days</strong>, apply to the LTB or end your tenancy on 30 days' notice.",
+                  "You <strong>can't charge a subtenant more</strong> than the lawful rent you pay.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

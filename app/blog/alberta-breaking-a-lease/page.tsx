@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function AlbertaBreakingALeasePage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "You <strong>can't end a fixed term by notice alone</strong> — assign or sublet (landlord can't unreasonably refuse) or agree in writing to end early.",
+                  "The landlord has a <strong>duty to re-rent</strong>; you owe rent only until a new tenant moves in (plus reasonable costs), not the whole term.",
+                  "You can end early to <strong>flee domestic violence</strong>, using a certificate confirming the circumstances.",
+                  "A flat multi-month <strong>penalty clause may not be enforceable</strong> — get advice.",
+                  "Assignment or sublet is usually the <strong>cleanest exit</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

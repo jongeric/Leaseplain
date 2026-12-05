@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function QuebecRepossessionEvictionPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "An individual landlord can <strong>repossess (reprise)</strong> only to house themselves or a close family member — 6 months' notice for a lease over 6 months.",
+                  "Eviction to subdivide, demolish, enlarge, or change use needs notice plus <strong>compensation</strong> — generally 3 months' rent + moving expenses, or more if the TAL orders.",
+                  "You can <strong>refuse</strong> — the landlord must then get the <strong>TAL's approval</strong>.",
+                  "The TAL checks the claim is <strong>genuine and in good faith</strong>; bad-faith repossession can mean damages and penalties.",
+                  "Certain tenants — e.g. long-term <strong>senior tenants with modest income</strong> — have added protection; get advice first.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

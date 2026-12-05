@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function QuebecRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Quebec has <strong>no fixed cap</strong> — the TAL publishes an annual estimate (~3.1% for 2026–2027), but the real limit is justified building costs.",
+                  "You can <strong>refuse an increase in writing within one month</strong> of the notice — and stay.",
+                  "Refuse and your <strong>tenancy continues</strong>; the landlord must apply to the TAL to fix the rent, often lower than requested.",
+                  "Notice for a 12-month-plus lease is <strong>3 to 6 months before it ends</strong>, in writing, stating the new rent.",
+                  "A new building (<strong>5 years or newer, &ldquo;F&rdquo; clause</strong>) can remove the right to contest — check your lease.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

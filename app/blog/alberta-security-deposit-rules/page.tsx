@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function AlbertaSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Alberta caps the security deposit at <strong>one month's rent</strong> — no separate pet deposit stacked on top.",
+                  "Deposits must sit in an <strong>interest-bearing trust account</strong> at the province's prescribed rate.",
+                  "After move-out the landlord has <strong>10 days</strong> to return it or give a statement of deductions, and a final statement within <strong>30 days</strong>.",
+                  "Deductions are only for <strong>unpaid rent and damage beyond normal wear and tear</strong>.",
+                  "Dispute an unfair hold through the <strong>RTDRS</strong> or Provincial Court — move-out photos and the inspection report are key.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

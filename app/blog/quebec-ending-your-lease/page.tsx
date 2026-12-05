@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function QuebecEndingYourLeasePage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Quebec leases <strong>renew automatically</strong> on the same terms — the onus is on the tenant to give notice to leave.",
+                  "Notice: <strong>3 to 6 months</strong> (lease of 12 months+), or 1 to 2 months (fixed term under 12 months, or month-to-month).",
+                  "You generally <strong>can't break a fixed term by notice alone</strong> — assign or sublet instead.",
+                  "Early termination is allowed in specific cases: <strong>subsidized housing, a seniors'/care residence, or violence/safety</strong>.",
+                  "<strong>Assignment (cession de bail)</strong> releases you from future obligations; the landlord can only refuse for a serious reason.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

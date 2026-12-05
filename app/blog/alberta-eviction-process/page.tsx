@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function AlbertaEvictionProcessPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A landlord can't remove you without an <strong>order</strong> from the RTDRS or Court, carried out by a <strong>civil enforcement bailiff</strong>; lockouts are illegal.",
+                  "The <strong>RTDRS</strong> is Alberta's faster, lower-cost alternative to court for most tenancy disputes.",
+                  "A <strong>14-day unpaid-rent notice</strong> can usually be cancelled by paying before the termination date — keep proof.",
+                  "Even if you can't pay, <strong>attend the hearing</strong> to explain your circumstances.",
+                  "Only after an order is granted can a bailiff schedule the <strong>actual removal</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

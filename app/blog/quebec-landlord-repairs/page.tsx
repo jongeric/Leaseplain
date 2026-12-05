@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function QuebecLandlordRepairsPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Under the Civil Code, the landlord must keep the dwelling <strong>habitable</strong> (structure, heat, plumbing) — not waivable by a lease clause.",
+                  "You can make <strong>urgent, necessary repairs</strong> yourself if you can't reach the landlord — keep receipts and notify them as soon as possible.",
+                  "If they won't act, apply to the <strong>TAL</strong> for a repair order, a rent reduction, and damages where appropriate.",
+                  "<strong>Don't simply withhold rent</strong> — it's risky; use the TAL instead.",
+                  "The TAL can <strong>reduce your rent</strong> for the period the unit wasn't up to standard.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

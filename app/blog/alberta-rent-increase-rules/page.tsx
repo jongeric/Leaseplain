@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function AlbertaRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Alberta has <strong>no rent control</strong> — there's no percentage cap on how much rent can rise.",
+                  "But rent can only increase <strong>once every 12 months</strong>, and never in the first year of the tenancy.",
+                  "Notice is <strong>3 full tenancy months</strong> (monthly) or 12 weeks (weekly), in writing.",
+                  "Rent is <strong>fixed during a fixed term</strong> — a new rent can only start when the lease renews or converts.",
+                  "An increase inside the 12-month window, or without proper notice, <strong>isn't valid</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

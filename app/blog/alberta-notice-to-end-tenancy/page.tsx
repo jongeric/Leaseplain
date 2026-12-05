@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function AlbertaNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Monthly tenants give <strong>one full tenancy month's</strong> written notice, before the first day of that month (one week for weekly).",
+                  "A <strong>fixed-term lease ends automatically</strong> on its last day — usually no notice needed, but check your agreement.",
+                  "Landlord reasons (own use, major renovation, sale to an occupying buyer) generally need <strong>90 days' notice</strong>.",
+                  "Unpaid rent or a substantial breach is a <strong>14-day notice</strong>; serious safety or damage cases as little as 24 hours.",
+                  "You can only be physically removed by an <strong>order and a civil enforcement bailiff</strong> — never by the landlord.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

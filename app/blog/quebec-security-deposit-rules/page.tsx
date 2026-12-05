@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function QuebecSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Quebec <strong>bans deposits</strong> — Art. 1904 CCQ allows only the first month's rent (no damage, last-month, pet, or key deposit).",
+                  "A landlord <strong>can't require post-dated cheques</strong> or any specific payment method as a condition of the lease.",
+                  "If you paid a deposit, you can <strong>demand it back</strong> and apply to the <strong>TAL</strong> if refused — the landlord may face penalties.",
+                  "Without a deposit, the landlord must <strong>prove damage</strong> and claim through the TAL — they can't withhold anything.",
+                  "Move-in and move-out <strong>photos</strong> are your best protection.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

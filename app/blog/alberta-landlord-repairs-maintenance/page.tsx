@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function AlbertaLandlordRepairsMaintenancePage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Alberta landlords must meet the <strong>Minimum Housing and Health Standards</strong> (structural, heat, plumbing, electrical) — not waivable by a lease.",
+                  "<strong>Heat and essential services</strong> must be maintained; cutting them off to pressure you is a serious violation.",
+                  "<strong>Don't just withhold rent</strong> — it risks breach and eviction.",
+                  "Report minimum-standards violations to <strong>Alberta Health Services</strong> (environmental public health) or your municipality.",
+                  "Pursue unresolved repairs through the <strong>RTDRS</strong> or Provincial Court.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

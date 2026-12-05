@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function QuebecLeaseAssignmentSubletPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Quebec tenants have a <strong>strong right to assign or sublet</strong> — notify the landlord with the proposed tenant's details.",
+                  "The landlord has <strong>15 days to respond</strong>; no response means deemed consent.",
+                  "They can only refuse for a <strong>serious reason</strong>, which the TAL can review.",
+                  "<strong>Assignment (cession de bail)</strong> releases you from future obligations; a sublet keeps you responsible.",
+                  "No fee allowed — only <strong>reasonable actual costs</strong> (e.g. a credit check), and no higher rent for consenting.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

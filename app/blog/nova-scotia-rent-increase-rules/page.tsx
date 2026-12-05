@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NovaScotiaRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Nova Scotia caps rent increases at <strong>5% a year</strong> — a temporary cap extended through <strong>December 31, 2027</strong>.",
+                  "Rent can rise only <strong>once every 12 months</strong>, with <strong>4 months' written notice</strong>.",
+                  "There's <strong>no vacancy control</strong> — a landlord can set any starting rent for a new tenant.",
+                  "An increase <strong>above 5% isn't valid</strong> while the cap holds — object in writing and keep paying your lawful rent.",
+                  "If the landlord insists, apply to the <strong>Residential Tenancies Program</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

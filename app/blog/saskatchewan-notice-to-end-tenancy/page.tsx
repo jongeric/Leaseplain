@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function SaskatchewanNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Monthly tenants give at least <strong>one full month's written notice</strong>, received before the last day of the preceding month.",
+                  "A fixed-term lease <strong>continues month-to-month</strong> after its end date; a landlord still needs a valid reason and proper notice.",
+                  "Landlord owner/family occupancy needs at least <strong>2 months' notice</strong>.",
+                  "Unpaid rent: a landlord can give notice once rent is <strong>15 days late</strong> (usually remediable by paying).",
+                  "Eviction notices are handled through the <strong>Office of Residential Tenancies (ORT)</strong> — only that process can force you out.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

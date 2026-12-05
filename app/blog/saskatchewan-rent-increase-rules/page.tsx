@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function SaskatchewanRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Saskatchewan has <strong>no rent control</strong> — there's no percentage cap on increases.",
+                  "Rent can rise only <strong>once every 12 months</strong>, and never during a fixed term.",
+                  "Notice is <strong>12 months</strong> for a periodic tenancy — or 6 months if the landlord belongs to a prescribed landlord association.",
+                  "Rent is <strong>fixed during a fixed term</strong>; a new rent can only start on renewal or in a periodic tenancy.",
+                  "An increase inside the 12-month window, or without proper notice, <strong>isn't valid</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

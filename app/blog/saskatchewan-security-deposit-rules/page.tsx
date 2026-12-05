@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function SaskatchewanSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Saskatchewan caps the deposit at <strong>one month's rent</strong> — no extra cleaning or key deposits.",
+                  "It can often be <strong>paid in instalments</strong> rather than all upfront — confirm the schedule in writing.",
+                  "After move-out the landlord has <strong>7 business days</strong> to return it or give a statement of deductions.",
+                  "Deductions only for <strong>unpaid rent/utilities and damage beyond normal wear</strong>.",
+                  "Dispute an unfair hold through the <strong>Office of Residential Tenancies (ORT)</strong> — an inspection report and photos help.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

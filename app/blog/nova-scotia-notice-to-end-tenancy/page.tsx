@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Monthly tenants give at least <strong>one month's written notice on Form C</strong>, received before the day rent is due.",
+                  "<strong>Year-to-year</strong> tenancies need about <strong>3 months' notice</strong> before the anniversary date.",
+                  "Form C is the <strong>Tenant's Notice to Quit</strong> — dated, in writing, ending on the correct date.",
+                  "You can end a fixed term early for <strong>domestic violence or care needs</strong>, using Form G or Form H with confirmation.",
+                  "A landlord's unpaid-rent notice is <strong>15 days (Form D)</strong> — paying within the window usually stops it.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function ManitobaSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Manitoba caps the deposit at <strong>half a month's rent</strong> — no extra cleaning, key, or pet deposits.",
+                  "It must be <strong>returned within 14 days</strong> of the tenancy ending if the landlord has no claim.",
+                  "To keep any of it, the landlord must <strong>make a claim</strong> — not just withhold it; deductions only for unpaid rent or damage.",
+                  "The deposit is <strong>held in trust and earns interest</strong> at the province's set rate.",
+                  "Dispute an unfair hold through the <strong>Residential Tenancies Branch (RTB)</strong> — photos and inspection notes are strong evidence.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

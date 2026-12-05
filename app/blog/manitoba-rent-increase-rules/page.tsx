@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function ManitobaRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Manitoba's <strong>2026 rent-increase guideline is 1.8%</strong> (effective January 1, 2026).",
+                  "Rent can rise only <strong>once every 12 months</strong>, with <strong>3 months' written notice</strong> (a Jan 1 increase needs notice by Sept 30).",
+                  "Some units are <strong>exempt</strong> from the guideline (certain newer buildings; units above set rent thresholds) — confirm with the RTB.",
+                  "Above-guideline increases need <strong>RTB approval</strong> based on documented costs, and you can object.",
+                  "Don't pay above the guideline unless the increase has been <strong>approved</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NovaScotiaEvictionProcessPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Ending a tenancy over your objection goes through the <strong>Residential Tenancies Program</strong> (appeals to Small Claims Court); lockouts are illegal.",
+                  "An unpaid-rent notice is <strong>15 days (Form D)</strong> — paying the full amount within it usually stops the eviction.",
+                  "<strong>Apply before the deadline</strong> and bring your lease and payment records.",
+                  "For unpaid rent, <strong>paying what's owed</strong> usually cancels the notice.",
+                  "Free help: <strong>Dalhousie Legal Aid Service</strong> and Nova Scotia Legal Aid for eligible tenants.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function ManitobaEvictionProcessPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Ending a tenancy over your objection goes through the <strong>Residential Tenancies Branch</strong> (appeals to the Residential Tenancies Commission); lockouts are illegal.",
+                  "An unpaid-rent notice is about <strong>5 days</strong> — paying the full amount within it usually stops the eviction.",
+                  "Contact the <strong>RTB as soon as you get a notice</strong> — don't move out or ignore it.",
+                  "Bring your <strong>lease and payment records</strong>; for unpaid rent, paying the arrears usually cancels the notice.",
+                  "Owner-occupation needs at least <strong>3 months' notice</strong> stating the reason — disputable if it isn't genuine.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

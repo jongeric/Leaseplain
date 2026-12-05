@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function ManitobaNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Monthly tenants give <strong>one full month's written notice</strong> ending on the last day of a rental period.",
+                  "A fixed-term lease <strong>continues month-to-month</strong> after its end date — you can't be evicted just because the term ended.",
+                  "Landlord owner-occupation needs at least <strong>3 months' notice</strong>; unpaid rent is a short notice of about 5 days.",
+                  "An unpaid-rent notice can usually be <strong>stopped by paying</strong> what you owe.",
+                  "Only the <strong>Residential Tenancies Branch</strong> process — not the landlord directly — can force you out.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

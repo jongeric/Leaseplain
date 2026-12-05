@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewfoundlandSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Newfoundland caps the deposit at <strong>three-quarters of one month's rent</strong> (about two weeks for week-to-week).",
+                  "It must be <strong>returned within about 10 days</strong> of moving out, with interest, unless there's a valid claim.",
+                  "Deductions are only for <strong>unpaid rent and damage beyond normal wear</strong> — not routine cleaning.",
+                  "Disputes are decided through <strong>Residential Tenancies (Service NL)</strong>.",
+                  "Dated move-in/move-out photos are your <strong>best protection</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

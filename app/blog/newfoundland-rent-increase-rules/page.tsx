@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewfoundlandRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Newfoundland has <strong>no rent control</strong> — there's no percentage cap on increases.",
+                  "Notice is at least <strong>8 weeks</strong> (month-to-month) or <strong>6 months</strong> (yearly tenancy).",
+                  "Rent can rise only <strong>once every 12 months</strong>, and never during a fixed term.",
+                  "A <strong>short-notice</strong> increase isn't valid.",
+                  "A new rent can only take effect on <strong>renewal or in a periodic tenancy</strong>, with proper notice.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

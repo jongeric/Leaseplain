@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewfoundlandNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Monthly tenants give at least <strong>one month's written notice</strong>; week-to-week, at least one week.",
+                  "A fixed-term lease <strong>continues month-to-month</strong> after its end date, with the same notice rules.",
+                  "A landlord's <strong>no-fault end</strong> of a periodic tenancy needs <strong>3 months' notice</strong>.",
+                  "Unpaid rent: a <strong>10-day notice to vacate</strong> once rent is about 5 days late.",
+                  "Disputes are decided through <strong>Residential Tenancies (Service NL)</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

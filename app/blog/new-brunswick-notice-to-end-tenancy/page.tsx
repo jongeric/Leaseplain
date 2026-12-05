@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewBrunswickNoticeToEndTenancyPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Monthly tenants give at least <strong>one month's written notice</strong> ending at the end of a rental period.",
+                  "A fixed-term lease <strong>continues month-to-month</strong> after its end date; a landlord still needs a valid reason and proper notice.",
+                  "Unpaid rent: a <strong>Notice to Vacate of at least 15 days</strong>, usually cancellable by paying within 7 days of service.",
+                  "Disputes are decided by the <strong>Residential Tenancies Tribunal (Service NB)</strong>.",
+                  "A landlord <strong>can't force you out</strong> without the proper process.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

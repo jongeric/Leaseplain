@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewBrunswickRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "New Brunswick has <strong>no fixed percentage cap</strong>, but rent can rise only once every 12 months with proper notice.",
+                  "Rent can't increase <strong>during a fixed term</strong>; a second increase in the window isn't valid.",
+                  "You can challenge an <strong>unreasonable increase at the Residential Tenancies Tribunal</strong>, which can adjust or phase it in.",
+                  "Act within the time limits and <strong>keep paying your lawful rent</strong> meanwhile.",
+                  "A new rent can only take effect on <strong>renewal or in a periodic tenancy</strong>, with proper notice.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

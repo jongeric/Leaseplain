@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function PeiEvictionProcessPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Removing you over your objection goes through the <strong>Residential Tenancy Office (IRAC)</strong>; lockouts are illegal.",
+                  "<strong>Form 4A</strong> is the non-payment eviction notice: 10 days, voidable by paying, with 10 days to dispute.",
+                  "Paying the overdue rent <strong>usually stops</strong> the eviction.",
+                  "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence; appeals go to IRAC.",
+                  "Residential tenancies are run by the <strong>Residential Tenancy Office (IRAC)</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

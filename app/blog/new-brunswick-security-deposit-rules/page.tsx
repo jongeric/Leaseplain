@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewBrunswickSecurityDepositRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "New Brunswick caps the deposit at <strong>one month's rent</strong> (one week for weekly tenancies) — no stacked extras.",
+                  "The landlord must send it to the <strong>Tenant and Landlord Relations Office (Service NB) within 15 days</strong> — they can't hold it themselves.",
+                  "It <strong>earns interest</strong> while held by the office.",
+                  "To get it back, apply to Service NB; the landlord then has about <strong>7 days to file a claim</strong> or it's returned with interest.",
+                  "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — the Tribunal decides disputes.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

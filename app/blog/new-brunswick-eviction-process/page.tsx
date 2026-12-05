@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewBrunswickEvictionProcessPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Removing you over your objection goes through the <strong>Residential Tenancies Tribunal</strong>; lockouts and removing belongings are illegal.",
+                  "An unpaid-rent <strong>Notice to Vacate is at least 15 days</strong>, usually cancellable by paying within 7 days of service.",
+                  "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
+                  "Paying the overdue rent <strong>within the window cancels</strong> the notice.",
+                  "The Tribunal (Service NB) also <strong>holds deposits</strong> and resolves disputes.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

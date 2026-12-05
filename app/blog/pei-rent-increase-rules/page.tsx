@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function PeiRentIncreaseRulesPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "PEI's <strong>2026 allowable increase is 2%</strong> (set by IRAC); by law the annual allowable can't exceed 3%.",
+                  "Rent can rise only <strong>once every 12 months</strong>, with at least <strong>3 months' written notice</strong>.",
+                  "A landlord can charge more than the allowable amount <strong>only if IRAC approves</strong> it.",
+                  "Don't pay above the allowable increase <strong>until there's an order</strong>.",
+                  "Rules are set by the <strong>Residential Tenancy Office (IRAC)</strong>, which also decides disputes.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

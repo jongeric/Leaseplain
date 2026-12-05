@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NewfoundlandEvictionProcessPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Removing you over your objection goes through <strong>Residential Tenancies (Service NL)</strong>; lockouts are illegal.",
+                  "Unpaid rent: once rent is about <strong>5 days late</strong>, the landlord can serve a <strong>10-day notice to vacate</strong>.",
+                  "Paying what you owe <strong>usually stops</strong> the eviction.",
+                  "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
+                  "Residential tenancies are administered through <strong>Service NL</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

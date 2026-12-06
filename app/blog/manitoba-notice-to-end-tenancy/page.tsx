@@ -24,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Manitoba, explained.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/manitoba-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["how much notice to move out manitoba", "notice to end tenancy manitoba", "one month notice manitoba", "landlord notice manitoba", "ending tenancy manitoba"],
 });
@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice does my landlord have to give in Manitoba?",
-    a: "For owner-occupation, at least three months. For unpaid rent, a short notice of about five days (which you can usually stop by paying). Other reasons have their own set notice periods, and the notice must state the reason.",
+    a: "For owner-occupation, 3 to 5 months, depending on the local rental vacancy rate (3 months where it is 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%), under the Residential Tenancies Regulation. For unpaid rent, a short notice of about five days (which you can usually stop by paying). Other reasons have their own set notice periods, and the notice must state the reason.",
   },
   {
     q: "Do I have to move out when my fixed-term lease ends in Manitoba?",
@@ -56,7 +56,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
         description={"How much notice you must give to move out of a Manitoba rental, and how much notice your landlord must give you. Monthly tenancy notice, owner-occupation, fixed terms, and what makes a notice valid."}
         url="https://leaseplain.com/blog/manitoba-notice-to-end-tenancy"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["how much notice to move out manitoba", "notice to end tenancy manitoba", "one month notice manitoba"]}
       />
       <BreadcrumbSchema items={[
@@ -118,7 +118,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
                 <KeyTakeaways items={[
                   "Monthly tenants give <strong>one full month's written notice</strong> ending on the last day of a rental period.",
                   "A fixed-term lease <strong>continues month-to-month</strong> after its end date — you can't be evicted just because the term ended.",
-                  "Landlord owner-occupation needs at least <strong>3 months' notice</strong>; unpaid rent is a short notice of about 5 days.",
+                  "Landlord owner-occupation needs <strong>3 to 5 months' notice</strong>, depending on the local vacancy rate; unpaid rent is a short notice of about 5 days.",
                   "An unpaid-rent notice can usually be <strong>stopped by paying</strong> what you owe.",
                   "Only the <strong>Residential Tenancies Branch</strong> process — not the landlord directly — can force you out.",
                 ]} />
@@ -140,7 +140,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">When the Landlord Ends a Tenancy</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">A landlord needs a valid reason and the right notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Landlord or family owner-occupation:</strong> at least <strong>three months&apos; notice</strong>.</li>
+                    <li><strong>Landlord or family owner-occupation:</strong> <strong>3 to 5 months&apos; notice</strong>, depending on the local vacancy rate (3 months at 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%; Residential Tenancies Regulation, s. 13).</li>
                     <li><strong>Major renovations or other permitted reasons:</strong> set notice periods apply.</li>
                     <li>The notice must be in writing, signed and dated, state the reason, and give the correct end date.</li>
                   </ul>

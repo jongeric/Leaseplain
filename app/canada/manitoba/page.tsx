@@ -146,7 +146,7 @@ export default function ManitobaPage() {
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Landlords who wish to increase rent must give at least <strong>three months' written notice</strong>{" "}
-                  before the increase takes effect, and may only increase rent once in any 12-month period.
+                  before the increase takes effect, and may only increase rent once in any 12-month period (Residential Tenancies Act, ss. 25(1) and 118(1)).
                   A landlord who wants to raise rent above the guideline must apply to the RTB and demonstrate
                   extraordinary circumstances such as significant capital improvements or unusually high operating
                   cost increases. Tenants who receive an above-guideline increase notice have the right to

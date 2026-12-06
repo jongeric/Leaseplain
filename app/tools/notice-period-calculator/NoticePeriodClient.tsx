@@ -176,8 +176,8 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "Insufficient notice may make the tenant liable for rent for the notice period.",
     },
     "landlord-personal": {
-      period: "3 months",
-      legalBasis: "Residential Tenancies Act (Manitoba), s. 95 — 3 months notice for personal or immediate family use.",
+      period: "3 to 5 months (depends on local vacancy rate)",
+      legalBasis: "Residential Tenancies Act (Manitoba), s. 98, and Residential Tenancies Regulation, M.R. 71/2010, s. 13 — 3 months if the local vacancy rate is 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%.",
       nonComplianceNote: "If the landlord does not actually use the unit, the tenant may seek compensation through the RTB.",
     },
     "eviction-nonpayment": {

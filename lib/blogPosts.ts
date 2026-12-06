@@ -310,7 +310,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/manitoba-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Manitoba?",
     excerpt:
-      "One month if you're leaving; three months for owner-occupation; about five days for unpaid rent. Tenant and landlord notice periods and what makes a notice valid in Manitoba.",
+      "One month if you're leaving; 3 to 5 months for owner-occupation, depending on the vacancy rate; about five days for unpaid rent. Tenant and landlord notice periods and what makes a notice valid in Manitoba.",
     date: "September 13, 2026",
     category: "Manitoba",
   },

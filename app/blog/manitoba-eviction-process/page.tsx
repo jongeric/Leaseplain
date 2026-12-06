@@ -25,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Manitoba eviction notice types, the RTB and Commission process, and how to dispute a notice.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/manitoba-eviction-process/opengraph-image.png",
   keywords: ["manitoba eviction process", "eviction notice manitoba", "how to fight eviction manitoba", "residential tenancies branch manitoba", "5 day notice manitoba"],
 });
@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "How much notice for owner-occupation in Manitoba?",
-    a: "At least three months' written notice, stating the reason. You can dispute it through the Residential Tenancies Branch if you believe it isn't genuine.",
+    a: "Written notice stating the reason, with a notice period of 3 to 5 months, depending on the local rental vacancy rate (3 months where it is 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%). You can dispute it through the Residential Tenancies Branch if you believe it isn't genuine.",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function ManitobaEvictionProcessPage() {
         description={"An eviction notice in Manitoba isn't an automatic removal. The notice types, how to dispute one through the Residential Tenancies Branch, and why only the proper process — not the landlord — can force you out."}
         url="https://leaseplain.com/blog/manitoba-eviction-process"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["manitoba eviction process", "eviction notice manitoba", "how to fight eviction manitoba"]}
       />
       <BreadcrumbSchema items={[
@@ -121,7 +121,7 @@ export default function ManitobaEvictionProcessPage() {
                   "An unpaid-rent notice is about <strong>5 days</strong> — paying the full amount within it usually stops the eviction.",
                   "Contact the <strong>RTB as soon as you get a notice</strong> — don't move out or ignore it.",
                   "Bring your <strong>lease and payment records</strong>; for unpaid rent, paying the arrears usually cancels the notice.",
-                  "Owner-occupation needs at least <strong>3 months' notice</strong> stating the reason — disputable if it isn't genuine.",
+                  "Owner-occupation needs <strong>3 to 5 months' notice</strong> (based on the local vacancy rate) stating the reason — disputable if it isn't genuine.",
                 ]} />
                 <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_eviction_process_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
@@ -138,7 +138,7 @@ export default function ManitobaEvictionProcessPage() {
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
                     <li><strong>Unpaid rent:</strong> a short notice (about <strong>5 days</strong>) — you can usually stop it by paying what you owe.</li>
                     <li><strong>Breach of the tenancy agreement:</strong> at least one rental payment period of notice.</li>
-                    <li><strong>Owner-occupation:</strong> at least three months&apos; notice.</li>
+                    <li><strong>Owner-occupation:</strong> 3 to 5 months&apos; notice, depending on the local vacancy rate (3 months at 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%; Residential Tenancies Regulation, s. 13).</li>
                     <li><strong>Serious cases</strong> (safety, major damage) can move faster.</li>
                   </ul>
                 </div>

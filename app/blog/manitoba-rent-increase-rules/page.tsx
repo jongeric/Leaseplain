@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -141,7 +142,7 @@ export default function ManitobaRentIncreaseRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Once a Year, With Three Months&apos; Notice</h2>
-                  <p className="text-slate-700 leading-relaxed">Rent can only be increased <strong>once every 12 months</strong>, and the landlord must give <strong>at least three months&apos; written notice</strong>. For a January 1 increase, for example, you must receive notice on or before September 30.</p>
+                  <p className="text-slate-700 leading-relaxed">Rent can only be increased <strong>once every 12 months</strong>, and the landlord must give <strong>at least three months&apos; written notice</strong>. For a January 1 increase, for example, you must receive notice on or before September 30 (Residential Tenancies Act, ss. 25(1) and 118(1)).</p>
                 </div>
 
                 <div>
@@ -200,6 +201,7 @@ export default function ManitobaRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/manitoba-rent-increase-rules" />
         </main>
 
         <Footer />

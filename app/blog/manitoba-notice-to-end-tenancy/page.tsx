@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice does my landlord have to give in Manitoba?",
-    a: "For owner-occupation, 3 to 5 months, depending on the local rental vacancy rate (3 months where it is 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%), under the Residential Tenancies Regulation. For unpaid rent, a short notice of about five days (which you can usually stop by paying). Other reasons have their own set notice periods, and the notice must state the reason.",
+    a: "For owner-occupation, 3 to 5 months, depending on the local rental vacancy rate (3 months where it is 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%), under the Residential Tenancies Regulation. For unpaid rent, once rent is three days overdue, a notice with a move-out date that you can stop by paying the full amount in the notice by that date (s. 95.1). Other reasons have their own set notice periods, and the notice must state the reason.",
   },
   {
     q: "Do I have to move out when my fixed-term lease ends in Manitoba?",

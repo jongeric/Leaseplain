@@ -224,7 +224,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/security-deposit-limits-canada": "2026-09-14T00:00:00+00:00",
   "/rent-increase-rules-canada": "2026-09-14T00:00:00+00:00",
   "/eviction-notice-periods-canada": "2026-09-14T00:00:00+00:00",
-  "/average-rent-by-city-canada": "2026-09-14T00:00:00+00:00",
+  "/average-rent-by-city-canada": "2026-12-05T00:00:00+00:00",
   "/landlord-entry-rules-canada": "2026-10-03T00:00:00+00:00",
   "/breaking-a-lease-canada": "2026-10-03T00:00:00+00:00",
   "/pet-rules-by-province-canada": "2026-10-03T00:00:00+00:00",

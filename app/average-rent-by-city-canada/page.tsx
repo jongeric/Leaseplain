@@ -10,14 +10,19 @@ import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-// Snapshot date — update the figures and this label together when refreshing.
-const SNAPSHOT = "August 2026";
-const NATIONAL_1BR = 1770;
-const NATIONAL_2BR = 2159;
+// Monthly refresh: copy the latest Rentals.ca National Rent Report figures
+// (all property types), then update SNAPSHOT (the data month the report covers),
+// UPDATED (the month this page was refreshed, shown in the title),
+// TEMPORAL_COVERAGE, the sitemap lastmod, and every number below together.
+const SNAPSHOT = "October 2026";
+const UPDATED = "December 2026";
+const TEMPORAL_COVERAGE = "2026-10";
+const NATIONAL_1BR = 1755;
+const NATIONAL_2BR = 2138;
 
 export const metadata: Metadata = buildMetadata({
-  title: `Average Rent by City in Canada (${SNAPSHOT}) | LeasePlain`,
-  description: "Approximate average one-bedroom rent in Canada's major cities — Vancouver, Toronto, Halifax, Ottawa, Montreal, Calgary, Edmonton, and Winnipeg — as of August 2026, with how each compares to the national average.",
+  title: `Average Rent in Canada by City (Updated ${UPDATED}) | LeasePlain`,
+  description: `Average one-bedroom asking rent in Canada was about $${NATIONAL_1BR.toLocaleString("en-CA")} in ${SNAPSHOT}. Compare Vancouver, Toronto, Halifax, Ottawa, Montreal, Calgary and more.`,
   path: "/average-rent-by-city-canada",
   ogDescription: "Approximate average one-bedroom rent across major Canadian cities, and how each compares to the national average.",
   type: "article",
@@ -31,18 +36,20 @@ export const metadata: Metadata = buildMetadata({
   ],
 });
 
-// Approximate average ASKING rent for a one-bedroom, rounded to the nearest $10.
-// Sources: Rentals.ca National Rent Report + Statistics Canada (Aug 2026).
+// Approximate average ASKING rent for a one-bedroom (all property types),
+// rounded to the nearest $10, listed from most to least expensive.
+// Source: Rentals.ca National Rent Report, November 2026 edition (October 2026
+// data, published 2026-11-05): https://rentals.ca/national-rent-report
 // Figures are a point-in-time snapshot and change monthly.
 const CITIES: Array<{ city: string; prov: string; href?: string; oneBed: number }> = [
-  { city: "Vancouver", prov: "BC", href: "/canada/british-columbia/vancouver", oneBed: 2650 },
-  { city: "Toronto", prov: "ON", href: "/canada/ontario/toronto", oneBed: 2480 },
-  { city: "Halifax", prov: "NS", oneBed: 2350 },
-  { city: "Ottawa", prov: "ON", href: "/canada/ontario/ottawa", oneBed: 2010 },
-  { city: "Montreal", prov: "QC", href: "/canada/quebec/montreal", oneBed: 1880 },
-  { city: "Calgary", prov: "AB", href: "/canada/alberta/calgary", oneBed: 1640 },
-  { city: "Edmonton", prov: "AB", href: "/canada/alberta/edmonton", oneBed: 1580 },
-  { city: "Winnipeg", prov: "MB", oneBed: 1200 },
+  { city: "Vancouver", prov: "BC", href: "/canada/british-columbia/vancouver", oneBed: 2380 },
+  { city: "Toronto", prov: "ON", href: "/canada/ontario/toronto", oneBed: 2230 },
+  { city: "Halifax", prov: "NS", oneBed: 2060 },
+  { city: "Ottawa", prov: "ON", href: "/canada/ontario/ottawa", oneBed: 1960 },
+  { city: "Montreal", prov: "QC", href: "/canada/quebec/montreal", oneBed: 1720 },
+  { city: "Calgary", prov: "AB", href: "/canada/alberta/calgary", oneBed: 1500 },
+  { city: "Winnipeg", prov: "MB", oneBed: 1420 },
+  { city: "Edmonton", prov: "AB", href: "/canada/alberta/edmonton", oneBed: 1270 },
 ];
 
 function delta(v: number) {
@@ -76,7 +83,7 @@ export default function AverageRentByCityCanadaPage() {
     name: "Average One-Bedroom Rent by City in Canada",
     description: `Approximate average one-bedroom asking rent for major Canadian cities as of ${SNAPSHOT}.`,
     url: "https://leaseplain.com/average-rent-by-city-canada",
-    temporalCoverage: "2026-08",
+    temporalCoverage: TEMPORAL_COVERAGE,
     creator: { "@type": "Organization", name: "LeasePlain", url: "https://leaseplain.com" },
     keywords: ["average rent", "Canada", "by city", "one bedroom"],
   };
@@ -104,14 +111,14 @@ export default function AverageRentByCityCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-4xl mx-auto space-y-10">
-              <ReviewedByline updated={SNAPSHOT} />
+              <ReviewedByline updated={UPDATED} />
 
               <div className="rounded-xl bg-amber-50 border border-amber-200 p-5 flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <p className="text-sm text-amber-800">
                   <strong>Snapshot, not a live feed.</strong> These are approximate average <em>asking</em>{" "}
-                  rents rounded to the nearest $10, captured in {SNAPSHOT} from the Rentals.ca National Rent
-                  Report and Statistics Canada. Rents change monthly and vary widely by neighbourhood and
+                  rents rounded to the nearest $10, for {SNAPSHOT} from the Rentals.ca National Rent
+                  Report. Rents change monthly and vary widely by neighbourhood and
                   unit — check current listings for today&apos;s prices.
                 </p>
               </div>
@@ -148,8 +155,8 @@ export default function AverageRentByCityCanadaPage() {
                   <strong>${NATIONAL_1BR.toLocaleString()}</strong>, and a two-bedroom about{" "}
                   <strong>${NATIONAL_2BR.toLocaleString()}</strong>. After years of steep increases, national
                   rents have been easing year-over-year — but the gap between the priciest cities
-                  (Vancouver, Toronto, Halifax) and the most affordable (Winnipeg, Edmonton) is as wide as
-                  it&apos;s been in a decade.
+                  (Vancouver, Toronto, Halifax) and the most affordable (Winnipeg, Edmonton) remains
+                  wide.
                 </p>
                 <h2 className="text-2xl font-bold text-slate-900">Remember: your rent has legal protection</h2>
                 <p className="text-slate-700 leading-relaxed">
@@ -159,8 +166,8 @@ export default function AverageRentByCityCanadaPage() {
                   Staying put often protects a below-market rent.
                 </p>
                 <p className="text-sm text-slate-400">
-                  Snapshot: {SNAPSHOT}. Sources: Rentals.ca National Rent Report, Statistics Canada. Figures
-                  are approximate and change monthly.
+                  Data: {SNAPSHOT} (Rentals.ca National Rent Report, all property types). Page updated{" "}
+                  {UPDATED}. Figures are approximate and change monthly.
                 </p>
               </div>
 

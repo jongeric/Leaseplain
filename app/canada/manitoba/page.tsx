@@ -11,8 +11,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Manitoba Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-  description: "Understand your rights as a Manitoba renter under The Residential Tenancies Act. Learn about RTB hearings, annual rent increase guidelines, security deposit rules, and lease protections in Winnipeg and across Manitoba.",
+  title: "Manitoba Tenant Rights 2026: Rent Guideline, Deposits, RTB | LeasePlain",
+  description: "Manitoba caps security deposits at half a month's rent and limits most rent increases to an annual guideline. How the RTB handles notice and disputes.",
   path: "/canada/manitoba",
 });
 

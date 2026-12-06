@@ -11,8 +11,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Newfoundland and Labrador Tenant Rights: Lease Help for NL Renters | LeasePlain",
-  description: "Understand your rights as a Newfoundland and Labrador renter under the Residential Tenancies Act. Learn about Service NL, the 75% deposit cap, 8-week notice rules, and lease protections in St. John's and across NL.",
+  title: "Newfoundland Tenant Rights 2026: Deposits, Notice, Rent | LeasePlain",
+  description: "In Newfoundland and Labrador, a deposit can't exceed 3/4 of a month's rent. Your rights on notice, rent increases, repairs and disputes under the Act.",
   path: "/canada/newfoundland-and-labrador",
 });
 

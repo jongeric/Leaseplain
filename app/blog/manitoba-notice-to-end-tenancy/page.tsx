@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Notice to End a Tenancy in Manitoba? | LeasePlain",
-  description: "How much notice you must give to move out of a Manitoba rental, and how much notice your landlord must give you. Monthly tenancy notice, owner-occupation, fixed terms, and what makes a notice valid.",
+  title: "Manitoba Notice to End Tenancy: How Much Notice? (2026) | LeasePlain",
+  description: "Manitoba tenants must give one full rental period's written notice, ending on the last day of a period. Landlord notice periods and fixed terms explained.",
   path: "/blog/manitoba-notice-to-end-tenancy",
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Manitoba, explained.",
   type: "article",

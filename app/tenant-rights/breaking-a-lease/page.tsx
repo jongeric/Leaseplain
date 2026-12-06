@@ -11,8 +11,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Breaking a Lease in Ontario – Your Rights & Options | LeasePlain",
-  description: "Can you break a lease early in Ontario? Learn your options: subletting, assignment, N9 notice, domestic violence provisions, and what the landlord can legally charge.",
+  title: "How to Break a Lease in Ontario 2026: N9, Assignment, Costs | LeasePlain",
+  description: "To leave an Ontario lease early, assign it, sign an N11 with your landlord, or give an N15 for violence. N9 notice rules, subletting and what you may owe.",
   path: "/tenant-rights/breaking-a-lease",
   keywords: ["breaking a lease Ontario", "early lease termination", "subletting Ontario", "N9 notice", "how to break a lease Canada"],
 });

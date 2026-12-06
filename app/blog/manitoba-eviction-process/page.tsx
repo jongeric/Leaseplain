@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "The Manitoba Eviction Process: Notices & Your Rights | LeasePlain",
-  description: "An eviction notice in Manitoba isn't an automatic removal. The notice types, how to dispute one through the Residential Tenancies Branch, and why only the proper process — not the landlord — can force you out.",
+  title: "Manitoba Eviction Process 2026: Notices & How to Dispute | LeasePlain",
+  description: "A Manitoba eviction notice isn't a removal order: only the Residential Tenancies Branch process can force you out. Notice types and how to dispute one.",
   path: "/blog/manitoba-eviction-process",
   ogDescription: "Manitoba eviction notice types, the RTB and Commission process, and how to dispute a notice.",
   type: "article",

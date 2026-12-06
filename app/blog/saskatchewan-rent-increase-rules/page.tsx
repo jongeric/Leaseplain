@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Saskatchewan Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-  description: "Saskatchewan has no rent control, so there's no percentage cap — but rent can rise only once a year and only with proper written notice. How the timing and notice rules protect you.",
+  title: "Saskatchewan Rent Increase Rules 2026: Notice & Limits | LeasePlain",
+  description: "Saskatchewan has no cap on rent increases, but rent can rise only at set intervals and with proper written notice. How the timing and notice rules work.",
   path: "/blog/saskatchewan-rent-increase-rules",
   ogDescription: "Saskatchewan has no rent cap, but strict once-a-year timing and notice rules still apply.",
   type: "article",

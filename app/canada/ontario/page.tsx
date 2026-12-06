@@ -11,7 +11,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
+  title: "Ontario Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
   description: "Understand your rights as an Ontario renter under the Residential Tenancies Act (RTA). Learn about LTB hearings, rent increase guidelines, Form N12, and lease protections.",
   path: "/canada/ontario",
   image: "/canada/ontario/opengraph-image.png",

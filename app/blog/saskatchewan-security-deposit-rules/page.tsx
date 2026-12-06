@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Saskatchewan Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-  description: "In Saskatchewan a security (damage) deposit can't exceed one month's rent, can be paid in instalments, and must be returned within 7 business days of move-out. Deductions and how to get it back.",
+  title: "Saskatchewan Damage Deposit: 1-Month Cap & 7 Business Days | LeasePlain",
+  description: "A Saskatchewan damage deposit can't exceed one month's rent. Within 7 business days of move-out, the landlord must return it or claim it through the ORT.",
   path: "/blog/saskatchewan-security-deposit-rules",
   ogDescription: "Deposit cap, instalments, and the 7-business-day return rule in Saskatchewan.",
   type: "article",

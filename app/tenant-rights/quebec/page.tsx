@@ -11,8 +11,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quebec Tenant Rights: Civil Code, TAL, Rent Increases, and Deposits | LeasePlain",
-  description: "A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules.",
+  title: "Quebec Tenant Rights 2026: Rent Increases, TAL, No Deposits | LeasePlain",
+  description: "Quebec landlords can't demand a security deposit, and the TAL settles rent increase and lease disputes. Your Civil Code rights on renewals and repairs.",
   path: "/tenant-rights/quebec",
   keywords: ["Quebec tenant rights", "TAL tribunal logement", "Quebec bail lease", "Quebec rent increase", "renter rights Quebec Canada", "Civil Code Quebec lease", "security deposit Quebec prohibited"],
 });

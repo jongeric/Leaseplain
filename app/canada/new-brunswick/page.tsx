@@ -11,7 +11,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "New Brunswick Tenant Rights: Lease Help & Renter Protections | LeasePlain",
+  title: "New Brunswick Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
   description: "Understand your rights as a New Brunswick renter under the Residential Tenancies Act. Learn about the Residential Tenancies Tribunal (RTT), rent control cap, deposit rules, and lease protections in Moncton, Fredericton, and Saint John.",
   path: "/canada/new-brunswick",
 });

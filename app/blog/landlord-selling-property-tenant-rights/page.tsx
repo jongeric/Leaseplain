@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Landlord Selling? Canadian Tenant Rights Explained | LeasePlain",
-  description: "Your landlord just told you they're selling. Do you have to leave? In most cases, no. Your lease survives the sale. Here's exactly what your rights are in Ontario, BC, and Alberta.",
+  title: "Landlord Selling the House? Do You Have to Move Out? (2026) | LeasePlain",
+  description: "Usually not: a sale doesn't end your lease, and the new owner takes over on the same terms. Learn when a buyer can evict (Ontario N12) and your rights.",
   path: "/blog/landlord-selling-property-tenant-rights",
   image: "/blog/landlord-selling-property-tenant-rights/opengraph-image.png",
   type: "article",

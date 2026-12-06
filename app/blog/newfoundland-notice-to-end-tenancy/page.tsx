@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Notice to End a Tenancy in Newfoundland? | LeasePlain",
-  description: "How much notice you must give to move out of a Newfoundland and Labrador rental, and how much your landlord must give you. Month-to-month notice, fixed terms, and what makes a notice valid.",
+  title: "Newfoundland Notice to Move Out: Tenant & Landlord Rules | LeasePlain",
+  description: "Newfoundland tenants must give one month's written notice to end a monthly tenancy; landlords need three months for a no-fault end. Fixed terms explained.",
   path: "/blog/newfoundland-notice-to-end-tenancy",
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Newfoundland & Labrador, explained.",
   type: "article",

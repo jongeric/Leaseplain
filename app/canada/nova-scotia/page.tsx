@@ -11,7 +11,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Nova Scotia Tenant Rights: Lease Help & Renter Protections | LeasePlain",
+  title: "Nova Scotia Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
   description: "Understand your rights as a Nova Scotia renter under the Residential Tenancies Act. Learn about the rent increase cap, government-held security deposits, Director of Residential Tenancies hearings, and lease protections in Halifax and across Nova Scotia.",
   path: "/canada/nova-scotia",
 });

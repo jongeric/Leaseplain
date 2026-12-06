@@ -11,7 +11,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quebec Tenant Rights: Lease Help Under the Civil Code & Housing Tribunal | LeasePlain",
+  title: "Quebec Tenant Rights 2026: Rent, Leases & Eviction | LeasePlain",
   description: "Understand your rights as a Quebec renter under the Civil Code, the Act Respecting Lessor and Lessee, and the Tribunal administratif du logement (TAL). Learn about the standard bail and rent increase rules.",
   path: "/canada/quebec",
   image: "/canada/quebec/opengraph-image.png",

@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Notice to End a Tenancy in Alberta? | LeasePlain",
-  description: "How much notice you must give to move out of an Alberta rental, and how much your landlord must give you. Periodic tenancy notice, landlord reasons, fixed-term rules, and what makes a notice valid.",
+  title: "Alberta Notice to End Tenancy 2026: Tenant & Landlord Rules | LeasePlain",
+  description: "Alberta tenants must give one full tenancy month's written notice to end a monthly tenancy. Landlord notice periods, fixed-term rules and valid notices.",
   path: "/blog/alberta-notice-to-end-tenancy",
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Alberta, explained simply.",
   type: "article",

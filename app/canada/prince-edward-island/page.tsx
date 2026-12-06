@@ -10,7 +10,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "PEI Tenant Rights: Lease Help & Rental Laws in Prince Edward Island | LeasePlain",
+  title: "PEI Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
   description: "Understand your rights as a PEI renter. Learn about the Island Regulatory and Appeals Commission, rent caps, deposits, and lease protections in Prince Edward Island.",
   path: "/canada/prince-edward-island",
 });

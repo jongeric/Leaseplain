@@ -11,7 +11,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "BC Tenant Rights: Lease Help Under the Residential Tenancy Act | LeasePlain",
+  title: "BC Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
   description: "Understand your rights as a BC renter under the Residential Tenancy Act. Learn about the RTB dispute process, security deposit rules, rent increase limits, and BC-specific lease protections.",
   path: "/canada/british-columbia",
   image: "/canada/british-columbia/opengraph-image.png",

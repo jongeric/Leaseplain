@@ -12,7 +12,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Saskatchewan Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
+  title: "Saskatchewan Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
   description: "Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan.",
   path: "/canada/saskatchewan",
 });

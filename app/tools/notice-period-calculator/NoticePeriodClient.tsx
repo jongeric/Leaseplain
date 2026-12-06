@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import Footer from "@/components/Footer";
 import { Clock, Info } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -390,6 +391,11 @@ export default function NoticePeriodClient() {
       <Navbar />
       <main className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
+          <BreadcrumbNav
+            className="mb-6 justify-center"
+            withSchema={false}
+            items={[{ label: "Home", href: "/" }, { label: "Tools", href: "/tools" }, { label: "Notice Period Calculator" }]}
+          />
           <div className="text-center mb-10">
             <div className="inline-flex items-center justify-center w-12 h-12 bg-blue-50 rounded-xl mb-4">
               <Clock className="w-6 h-6 text-blue-600" />

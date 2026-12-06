@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import Footer from "@/components/Footer";
 import { HelpCircle, ChevronLeft, CheckCircle, XCircle, AlertCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -329,6 +330,11 @@ export default function LandlordQuizClient() {
       <Navbar />
       <main className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-3xl mx-auto">
+          <BreadcrumbNav
+            className="mb-6 justify-center"
+            withSchema={false}
+            items={[{ label: "Home", href: "/" }, { label: "Tools", href: "/tools" }, { label: "Landlord Quiz" }]}
+          />
           {/* Header */}
           <div className="text-center mb-10">
             <div className="inline-flex items-center justify-center w-12 h-12 bg-indigo-50 rounded-xl mb-4">

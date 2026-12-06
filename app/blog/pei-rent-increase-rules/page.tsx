@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ToolsHubCard from "@/components/ToolsHubCard";
 
 export const dynamic = "force-static";
 
@@ -179,6 +180,7 @@ export default function PeiRentIncreaseRulesPage() {
                     ))}
                   </ul>
                 </div>
+                <ToolsHubCard />
               </aside>
             </div>
           </section>

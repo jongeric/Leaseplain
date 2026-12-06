@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import Footer from "@/components/Footer";
 import { AlertTriangle, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -211,6 +212,11 @@ export default function ClauseCheckerClient() {
       <Navbar />
       <main className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
+          <BreadcrumbNav
+            className="mb-6 justify-center"
+            withSchema={false}
+            items={[{ label: "Home", href: "/" }, { label: "Tools", href: "/tools" }, { label: "Clause Red Flag Scanner" }]}
+          />
           {/* Header */}
           <div className="text-center mb-10">
             <div className="inline-flex items-center justify-center w-12 h-12 bg-red-50 rounded-xl mb-4">

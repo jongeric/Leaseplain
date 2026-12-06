@@ -197,6 +197,12 @@ export default function UploadClient() {
               Paste your lease text or upload a PDF — we&apos;ll translate it
               into plain English.
             </p>
+            <p className="mt-2 text-sm text-slate-500">
+              Not sure what you&apos;ll get?{" "}
+              <Link href="/example-report" className="font-medium text-indigo-600 hover:text-indigo-700 underline underline-offset-2">
+                See a sample report
+              </Link>
+            </p>
           </div>
 
           {/* The input is the first thing on the page; the disclaimer sits below the card. */}

@@ -8,9 +8,11 @@ interface BreadcrumbItem {
 interface BreadcrumbNavProps {
   items: BreadcrumbItem[];
   className?: string;
+  /** Set false when the page already emits BreadcrumbList JSON-LD (e.g. via BreadcrumbSchema). */
+  withSchema?: boolean;
 }
 
-export default function BreadcrumbNav({ items, className = "" }: BreadcrumbNavProps) {
+export default function BreadcrumbNav({ items, className = "", withSchema = true }: BreadcrumbNavProps) {
   const schemaItems = items.map((item, index) => ({
     "@type": "ListItem",
     position: index + 1,
@@ -26,10 +28,12 @@ export default function BreadcrumbNav({ items, className = "" }: BreadcrumbNavPr
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-      />
+      {withSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      )}
       <nav
         aria-label="Breadcrumb"
         className={`text-sm text-slate-500 flex items-center gap-1.5 flex-wrap ${className}`}

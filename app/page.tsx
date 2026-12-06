@@ -255,6 +255,13 @@ export default function HomePage() {
                 </Link>
               </div>
 
+              <p className="mt-4 text-sm" style={{ color: "color-mix(in srgb, var(--brand-fg) 75%, transparent)" }}>
+                New to LeasePlain?{" "}
+                <Link href="/how-it-works" className="font-semibold underline underline-offset-2 hover:text-accent transition-colors">
+                  See how it works
+                </Link>
+              </p>
+
               <div className="mt-8 flex flex-wrap gap-3 sm:gap-6 items-center justify-center lg:justify-start text-xs" style={{ color: "color-mix(in srgb, var(--brand-fg) 68%, transparent)" }}>
                 <span className="flex items-center gap-1.5"><Lock className="w-3.5 h-3.5" /> Private &amp; never stored</span>
                 <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5" /> Built for renters in Canada &amp; the U.S.</span>

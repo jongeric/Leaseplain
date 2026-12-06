@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { DoorClosed, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Breaking a Lease in Canada: Rules by Province | LeasePlain",
-  description:
-    "How to break a fixed-term lease early in every Canadian province — the legal route (assign, sublet, mutual agreement), what you actually owe, and the landlord's duty to re-rent. Ontario, BC, Alberta, Quebec, and more in one table.",
-  alternates: { canonical: "https://leaseplain.com/breaking-a-lease-canada" },
-  openGraph: {
-    title: "Breaking a Lease in Canada: Rules by Province | LeasePlain",
-    description:
-      "The legal route to end a fixed-term lease early and what you owe, for every Canadian province in one table.",
-    url: "https://leaseplain.com/breaking-a-lease-canada",
-    type: "article",
-  },
+  description: "How to break a fixed-term lease early in every Canadian province — the legal route (assign, sublet, mutual agreement), what you actually owe, and the landlord's duty to re-rent. Ontario, BC, Alberta, Quebec, and more in one table.",
+  path: "/breaking-a-lease-canada",
+  ogDescription: "The legal route to end a fixed-term lease early and what you owe, for every Canadian province in one table.",
+  type: "article",
+  image: "/breaking-a-lease-canada/opengraph-image.png",
   keywords: [
     "breaking a lease canada",
     "how to break a lease early",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "early termination lease canada",
     "can i break my lease",
   ],
-};
+});
 
 // Verified against provincial residential-tenancy authorities (Oct 2026).
 // No province charges an automatic flat penalty; liability is driven by the

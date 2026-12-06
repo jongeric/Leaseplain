@@ -7,21 +7,15 @@ import {
   DollarSign, Lightbulb, ShieldCheck, Eye, ChevronRight,
 } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How LeasePlain Works – AI Lease Analysis in 3 Steps",
-  description:
-    "Learn how LeasePlain analyzes your residential lease. Upload a PDF, our AI reads every clause, and you get a plain-English report in seconds.",
-  alternates: { canonical: "https://leaseplain.com/how-it-works" },
-  openGraph: {
-    title: "How LeasePlain Works – AI Lease Analysis in 3 Steps",
-    description: "Learn how LeasePlain analyzes your residential lease. Upload a PDF, our AI reads every clause, and you get a plain-English report in seconds.",
-    url: "https://leaseplain.com/how-it-works",
-    type: "website",
-  },
-};
+  description: "Learn how LeasePlain analyzes your residential lease. Upload a PDF, our AI reads every clause, and you get a plain-English report in seconds.",
+  path: "/how-it-works",
+});
 
 const steps = [
   {

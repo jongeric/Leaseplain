@@ -5,22 +5,16 @@ import Footer from "@/components/Footer";
 import PartnerForm from "@/components/PartnerForm";
 import { ChevronRight, Handshake, Code2, BookOpen, Users, Scale } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Partner With LeasePlain | Free Tenant Tools for Your Organization",
-  description:
-    "Legal-aid clinics, universities, property managers, and tenant advocates: embed LeasePlain's free, always-current rent and lease tools on your site, or partner with us. Get in touch.",
-  alternates: { canonical: "https://leaseplain.com/partners" },
-  openGraph: {
-    title: "Partner With LeasePlain | Free Tenant Tools for Your Organization",
-    description:
-      "Embed our free, always-current rent and lease tools on your site, or partner with us on tenant-education content.",
-    url: "https://leaseplain.com/partners",
-    type: "website",
-  },
-};
+  description: "Legal-aid clinics, universities, property managers, and tenant advocates: embed LeasePlain's free, always-current rent and lease tools on your site, or partner with us. Get in touch.",
+  path: "/partners",
+  ogDescription: "Embed our free, always-current rent and lease tools on your site, or partner with us on tenant-education content.",
+});
 
 const audiences = [
   { icon: BookOpen, title: "Legal-aid & tenant advocates", desc: "Give the renters you serve instant, accurate answers on rent increases and deposits." },

@@ -6,21 +6,15 @@ import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Miami Tenant Rights & Lease Review | Florida Landlord-Tenant Law | LeasePlain",
-  description:
-    "Understand your rights as a Miami renter under Florida's Residential Landlord and Tenant Act. Security deposit rules, Miami-Dade tenant protections, eviction notices, and lease red flags explained.",
-  alternates: { canonical: "https://leaseplain.com/united-states/florida/miami" },
-  openGraph: {
-    title: "Miami Tenant Rights & Lease Review | Florida Landlord-Tenant Law | LeasePlain",
-    description: "Understand your rights as a Miami renter under Florida's Residential Landlord and Tenant Act. Security deposit rules, Miami-Dade tenant protections, eviction notices, and lease red flags explained.",
-    url: "https://leaseplain.com/united-states/florida/miami",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a Miami renter under Florida's Residential Landlord and Tenant Act. Security deposit rules, Miami-Dade tenant protections, eviction notices, and lease red flags explained.",
+  path: "/united-states/florida/miami",
+});
 
 const faqItems = [
                   {

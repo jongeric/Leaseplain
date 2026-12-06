@@ -6,22 +6,16 @@ import { CheckSquare, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "20 Questions to Ask Before Signing a Lease | LeasePlain",
-  description:
-    "The questions every renter should ask before signing a lease in Ontario — about the unit, lease terms, the landlord, and fees.",
-  alternates: { canonical: "https://leaseplain.com/resources/questions-before-signing" },
-  openGraph: {
-    title: "20 Questions to Ask Before Signing a Lease | LeasePlain",
-    description: "The questions every renter should ask before signing a lease in Ontario — about the unit, lease terms, the landlord, and fees.",
-    url: "https://leaseplain.com/resources/questions-before-signing",
-    type: "website",
-  },
+  description: "The questions every renter should ask before signing a lease in Ontario — about the unit, lease terms, the landlord, and fees.",
+  path: "/resources/questions-before-signing",
   keywords: ["questions to ask before signing a lease", "lease signing checklist", "what to ask landlord", "renter questions Ontario", "before you sign a lease"],
-};
+});
 
 export default function QuestionsBeforeSigningPage() {
   return (

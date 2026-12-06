@@ -6,21 +6,15 @@ import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "NYC Tenant Rights: Rent Stabilization, DHCR & Lease Help | LeasePlain",
-  description:
-    "Know your rights as a New York City renter: rent stabilization, DHCR complaints, Good Cause Eviction law, 1-month security deposit cap, and free right to counsel in Housing Court.",
-  alternates: { canonical: "https://leaseplain.com/united-states/new-york/new-york-city" },
-  openGraph: {
-    title: "NYC Tenant Rights: Rent Stabilization, DHCR & Lease Help | LeasePlain",
-    description: "Know your rights as a New York City renter: rent stabilization, DHCR complaints, Good Cause Eviction law, 1-month security deposit cap, and free right to counsel in Housing Court.",
-    url: "https://leaseplain.com/united-states/new-york/new-york-city",
-    type: "website",
-  },
-};
+  description: "Know your rights as a New York City renter: rent stabilization, DHCR complaints, Good Cause Eviction law, 1-month security deposit cap, and free right to counsel in Housing Court.",
+  path: "/united-states/new-york/new-york-city",
+});
 
 const faqItems = [
                   {

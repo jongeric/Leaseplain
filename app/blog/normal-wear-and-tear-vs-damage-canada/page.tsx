@@ -10,23 +10,20 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Normal Wear and Tear vs. Damage in Canadian Rentals: What Tenants Need to Know | LeasePlain",
-  description:
-    "Landlords cannot charge tenants for normal wear and tear in Canada. Learn exactly which marks, scuffs, and deterioration count as wear and tear vs. damage in Ontario, BC, Alberta, and Quebec.",
-  alternates: { canonical: "https://leaseplain.com/blog/normal-wear-and-tear-vs-damage-canada" },
-  openGraph: {
-    title: "Normal Wear and Tear vs. Damage in Canadian Rentals | LeasePlain",
-    description:
-      "Landlords cannot charge tenants for normal wear and tear. Learn exactly what counts as wear and tear vs. tenant damage in Ontario, BC, Alberta, and Quebec.",
-    url: "https://leaseplain.com/blog/normal-wear-and-tear-vs-damage-canada",
-    type: "article",
-    publishedTime: "2026-07-07T00:00:00Z",
-    modifiedTime: "2026-07-07T00:00:00Z",
-  },
+  description: "Landlords cannot charge tenants for normal wear and tear in Canada. Learn exactly which marks, scuffs, and deterioration count as wear and tear vs. damage in Ontario, BC, Alberta, and Quebec.",
+  path: "/blog/normal-wear-and-tear-vs-damage-canada",
+  ogTitle: "Normal Wear and Tear vs. Damage in Canadian Rentals | LeasePlain",
+  ogDescription: "Landlords cannot charge tenants for normal wear and tear. Learn exactly what counts as wear and tear vs. tenant damage in Ontario, BC, Alberta, and Quebec.",
+  type: "article",
+  publishedTime: "2026-07-07T00:00:00Z",
+  modifiedTime: "2026-07-07T00:00:00Z",
+  image: "/blog/normal-wear-and-tear-vs-damage-canada/opengraph-image.png",
   keywords: [
     "normal wear and tear Canada rental",
     "wear and tear vs damage Ontario",
@@ -34,7 +31,7 @@ export const metadata: Metadata = {
     "tenant damage vs wear and tear",
     "what is normal wear and tear in rental Canada",
   ],
-};
+});
 
 const faqItems = [
   {

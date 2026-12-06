@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Co-signers & Guarantors on a Lease: Your Rights in Canada | LeasePlain",
-  description:
-    "What a guarantor (co-signer) is actually on the hook for, how long the obligation lasts, the difference between a guarantor and a co-tenant, and how to limit your risk before you sign.",
-  alternates: { canonical: "https://leaseplain.com/blog/cosigner-guarantor-lease-rights-canada" },
-  openGraph: {
-    title: "Co-signers & Guarantors on a Lease: Your Rights in Canada | LeasePlain",
-    description:
-      "What a guarantor is liable for, how long it lasts, and how to limit your risk before co-signing a lease.",
-    url: "https://leaseplain.com/blog/cosigner-guarantor-lease-rights-canada",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "What a guarantor (co-signer) is actually on the hook for, how long the obligation lasts, the difference between a guarantor and a co-tenant, and how to limit your risk before you sign.",
+  path: "/blog/cosigner-guarantor-lease-rights-canada",
+  ogDescription: "What a guarantor is liable for, how long it lasts, and how to limit your risk before co-signing a lease.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/cosigner-guarantor-lease-rights-canada/opengraph-image.png",
   keywords: ["lease guarantor canada", "co-signer lease", "guarantor vs co-tenant", "guarantor rights", "co-signing an apartment"],
-};
+});
 
 const faqItems = [
   {

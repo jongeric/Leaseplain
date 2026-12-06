@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Saskatchewan Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-  description:
-    "Saskatchewan has no rent control, so there's no percentage cap — but rent can rise only once a year and only with proper written notice. How the timing and notice rules protect you.",
-  alternates: { canonical: "https://leaseplain.com/blog/saskatchewan-rent-increase-rules" },
-  openGraph: {
-    title: "Saskatchewan Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-    description:
-      "Saskatchewan has no rent cap, but strict once-a-year timing and notice rules still apply.",
-    url: "https://leaseplain.com/blog/saskatchewan-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Saskatchewan has no rent control, so there's no percentage cap — but rent can rise only once a year and only with proper written notice. How the timing and notice rules protect you.",
+  path: "/blog/saskatchewan-rent-increase-rules",
+  ogDescription: "Saskatchewan has no rent cap, but strict once-a-year timing and notice rules still apply.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/saskatchewan-rent-increase-rules/opengraph-image.png",
   keywords: ["saskatchewan rent increase rules", "is there rent control in saskatchewan", "how much can landlord raise rent saskatchewan", "rent increase notice saskatchewan", "sk rent increase"],
-};
+});
 
 const faqItems = [
   {

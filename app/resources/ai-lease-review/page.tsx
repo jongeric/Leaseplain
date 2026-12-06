@@ -6,22 +6,16 @@ import { Cpu, CheckCircle, AlertTriangle, ChevronRight, Upload, Clock, BookOpen 
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "AI Lease Review: Benefits, Limitations & How It Works | LeasePlain",
-  description:
-    "What can AI actually do when reviewing a lease? Understand the real benefits, the honest limitations, and why AI lease review is a smart first step — not a replacement for a lawyer.",
-  alternates: { canonical: "https://leaseplain.com/resources/ai-lease-review" },
-  openGraph: {
-    title: "AI Lease Review: Benefits, Limitations & How It Works | LeasePlain",
-    description: "What can AI actually do when reviewing a lease? Understand the real benefits, the honest limitations, and why AI lease review is a smart first step — not a replacement for a lawyer.",
-    url: "https://leaseplain.com/resources/ai-lease-review",
-    type: "website",
-  },
+  description: "What can AI actually do when reviewing a lease? Understand the real benefits, the honest limitations, and why AI lease review is a smart first step — not a replacement for a lawyer.",
+  path: "/resources/ai-lease-review",
   keywords: ["AI lease review", "lease analysis AI", "AI lease analyzer", "tenant AI tools", "lease review benefits"],
-};
+});
 
 const canDo = [
   "Read and summarize every clause in plain English, regardless of length.",

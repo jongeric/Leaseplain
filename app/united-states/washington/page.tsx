@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Washington Tenant Rights 2026: Rent Cap, Deposits & Eviction | LeasePlain",
-  description:
-    "Washington's new statewide rent cap (HB 1217), just-cause eviction, security-deposit rules, and landlord entry notice. A plain-English guide to Washington tenant rights.",
-  alternates: { canonical: "https://leaseplain.com/united-states/washington" },
-  openGraph: {
-    title: "Washington Tenant Rights 2026: Rent Cap, Deposits & Eviction | LeasePlain",
-    description: "Washington's HB 1217 rent cap, just-cause eviction, deposits, and entry notice.",
-    url: "https://leaseplain.com/united-states/washington",
-    type: "website",
-  },
-};
+  description: "Washington's new statewide rent cap (HB 1217), just-cause eviction, security-deposit rules, and landlord entry notice. A plain-English guide to Washington tenant rights.",
+  path: "/united-states/washington",
+  ogDescription: "Washington's HB 1217 rent cap, just-cause eviction, deposits, and entry notice.",
+});
 
 const protections = [
   "Statewide rent cap: under HB 1217 (effective May 7, 2025), most rent increases are limited to the lesser of 7% plus CPI or 10% per 12-month period — 9.683% for 2026. No increase is allowed in the first 12 months of a tenancy.",

@@ -10,23 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "N12 Eviction Ontario 2026: Your Rights When a Landlord Wants Their Unit Back | LeasePlain",
-  description:
-    "Received an N12 notice in Ontario? Learn your rights — including one month's compensation, the right to dispute at the LTB, and how to spot bad-faith evictions.",
-  alternates: { canonical: "https://leaseplain.com/blog/n12-eviction-ontario" },
-  openGraph: {
-    title: "N12 Eviction Ontario 2026: Your Rights When a Landlord Wants Their Unit Back | LeasePlain",
-    description:
-      "Received an N12 notice in Ontario? Learn your rights — including one month's compensation, the right to dispute at the LTB, and how to spot bad-faith evictions.",
-    url: "https://leaseplain.com/blog/n12-eviction-ontario",
-    type: "article",
-    publishedTime: "2026-04-15T00:00:00Z",
-    modifiedTime: "2026-06-01T00:00:00Z",
-  },
+  description: "Received an N12 notice in Ontario? Learn your rights — including one month's compensation, the right to dispute at the LTB, and how to spot bad-faith evictions.",
+  path: "/blog/n12-eviction-ontario",
+  image: "/blog/n12-eviction-ontario/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-04-15T00:00:00Z",
+  modifiedTime: "2026-06-01T00:00:00Z",
   keywords: [
     "n12 eviction Ontario",
     "landlord personal use eviction",
@@ -34,7 +29,7 @@ export const metadata: Metadata = {
     "fight N12 eviction",
     "bad faith eviction Ontario",
   ],
-};
+});
 
 const faqItems = [
   {

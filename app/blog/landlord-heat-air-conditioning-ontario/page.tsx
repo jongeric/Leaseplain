@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Is Your Landlord Required to Provide Heat and Air Conditioning in Ontario? | LeasePlain",
-  description:
-    "Heat is a vital service your Ontario landlord must provide — and can never shut off. Air conditioning is different. Learn the minimum-temperature rules, your right to install a unit, and what to do if the heat goes out.",
-  alternates: { canonical: "https://leaseplain.com/blog/landlord-heat-air-conditioning-ontario" },
-  openGraph: {
-    title: "Is Your Landlord Required to Provide Heat and Air Conditioning in Ontario? | LeasePlain",
-    description:
-      "Heat is a vital service in Ontario; AC is treated differently. Minimum-temperature rules, your rights, and what to do if the heat fails.",
-    url: "https://leaseplain.com/blog/landlord-heat-air-conditioning-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "Heat is a vital service your Ontario landlord must provide — and can never shut off. Air conditioning is different. Learn the minimum-temperature rules, your right to install a unit, and what to do if the heat goes out.",
+  path: "/blog/landlord-heat-air-conditioning-ontario",
+  ogDescription: "Heat is a vital service in Ontario; AC is treated differently. Minimum-temperature rules, your rights, and what to do if the heat fails.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/landlord-heat-air-conditioning-ontario/opengraph-image.png",
   keywords: [
     "landlord heat ontario",
     "minimum temperature rental ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "vital services ontario",
     "no heat apartment ontario",
   ],
-};
+});
 
 const faqItems = [
   {

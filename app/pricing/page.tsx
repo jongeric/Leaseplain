@@ -4,22 +4,16 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { Check, Heart, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Pricing | LeasePlain Is 100% Free",
-  description:
-    "LeasePlain is completely free. Analyze your lease, use every tool, generate letters, and read every guide — no account required, no paywall, no catch.",
-  alternates: { canonical: "https://leaseplain.com/pricing" },
-  openGraph: {
-    title: "Pricing | LeasePlain Is 100% Free",
-    description:
-      "Everything on LeasePlain is free — lease analysis, tools, letters, and guides. No paywall, no catch.",
-    url: "https://leaseplain.com/pricing",
-    type: "website",
-  },
-};
+  description: "LeasePlain is completely free. Analyze your lease, use every tool, generate letters, and read every guide — no account required, no paywall, no catch.",
+  path: "/pricing",
+  ogDescription: "Everything on LeasePlain is free — lease analysis, tools, letters, and guides. No paywall, no catch.",
+});
 
 const included = [
   "Full AI lease analysis — every section, no locked content",

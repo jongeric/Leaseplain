@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Breaking a Lease in Alberta: How to End a Fixed Term Early | LeasePlain",
-  description:
-    "You generally can't just give notice to leave a fixed-term lease early in Alberta — but you have options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the situations that end a tenancy early.",
-  alternates: { canonical: "https://leaseplain.com/blog/alberta-breaking-a-lease" },
-  openGraph: {
-    title: "Breaking a Lease in Alberta: How to End a Fixed Term Early | LeasePlain",
-    description:
-      "Assignment, subletting, mutual agreement, and duty to mitigate — the legal ways to break a lease early in Alberta.",
-    url: "https://leaseplain.com/blog/alberta-breaking-a-lease",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "You generally can't just give notice to leave a fixed-term lease early in Alberta — but you have options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the situations that end a tenancy early.",
+  path: "/blog/alberta-breaking-a-lease",
+  ogDescription: "Assignment, subletting, mutual agreement, and duty to mitigate — the legal ways to break a lease early in Alberta.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/alberta-breaking-a-lease/opengraph-image.png",
   keywords: ["breaking a lease alberta", "end fixed term lease early alberta", "get out of a lease alberta", "sublet assign lease alberta", "duty to mitigate alberta"],
-};
+});
 
 const faqItems = [
   {

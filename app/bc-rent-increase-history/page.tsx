@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { TrendingUp, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Rent Increase History (2019–2026) | LeasePlain",
-  description:
-    "Every British Columbia maximum allowable rent increase from 2019 to 2026 in one table — including the 2021 rent freeze. A citable reference for tenants, journalists, and researchers.",
-  alternates: { canonical: "https://leaseplain.com/bc-rent-increase-history" },
-  openGraph: {
-    title: "BC Rent Increase History (2019–2026) | LeasePlain",
-    description:
-      "Every BC maximum allowable rent increase from 2019 to 2026, with context on the freeze and the switch to a CPI-based cap.",
-    url: "https://leaseplain.com/bc-rent-increase-history",
-    type: "article",
-  },
+  description: "Every British Columbia maximum allowable rent increase from 2019 to 2026 in one table — including the 2021 rent freeze. A citable reference for tenants, journalists, and researchers.",
+  path: "/bc-rent-increase-history",
+  ogDescription: "Every BC maximum allowable rent increase from 2019 to 2026, with context on the freeze and the switch to a CPI-based cap.",
+  type: "article",
+  image: "/bc-rent-increase-history/opengraph-image.png",
   keywords: [
     "bc rent increase history",
     "bc rent increase by year",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "bc rent freeze 2021",
     "bc rent increase 2019 2020 2021 2022 2023 2024 2025 2026",
   ],
-};
+});
 
 // BC's annual maximum allowable rent increase. Since 2018 the cap has been tied
 // to inflation (CPI); the older CPI + 2% formula was abolished. 2021 was a

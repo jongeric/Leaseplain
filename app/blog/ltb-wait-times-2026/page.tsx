@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Long Does the LTB Take in 2026? The Backlog, Explained for Tenants | LeasePlain",
-  description:
-    "Ontario's Landlord and Tenant Board has faced a major backlog. Learn what wait times look like in 2026, how the delay affects tenant applications like the T2 and T6, and how to keep your case moving.",
-  alternates: { canonical: "https://leaseplain.com/blog/ltb-wait-times-2026" },
-  openGraph: {
-    title: "How Long Does the LTB Take in 2026? The Backlog, Explained for Tenants | LeasePlain",
-    description:
-      "What Ontario's LTB backlog means for tenants in 2026 — wait times, tenant applications, and how to keep your case moving.",
-    url: "https://leaseplain.com/blog/ltb-wait-times-2026",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "Ontario's Landlord and Tenant Board has faced a major backlog. Learn what wait times look like in 2026, how the delay affects tenant applications like the T2 and T6, and how to keep your case moving.",
+  path: "/blog/ltb-wait-times-2026",
+  ogDescription: "What Ontario's LTB backlog means for tenants in 2026 — wait times, tenant applications, and how to keep your case moving.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/ltb-wait-times-2026/opengraph-image.png",
   keywords: [
     "LTB wait times 2026",
     "landlord and tenant board backlog",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "LTB hearing delay",
     "T2 application ontario",
   ],
-};
+});
 
 const faqItems = [
   {

@@ -10,27 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
-  title:
-    "First Apartment Checklist: 25 Things to Do Before and After Signing Your Lease in Canada | LeasePlain",
-  description:
-    "Moving into your first apartment? This complete Canadian checklist covers everything: what to check before signing, what to document at move-in, what to keep on file, and your key rights as a new tenant.",
-  alternates: {
-    canonical: "https://leaseplain.com/blog/first-apartment-checklist-canada",
-  },
-  openGraph: {
-    title:
-      "First Apartment Checklist: 25 Things to Do Before and After Signing Your Lease in Canada | LeasePlain",
-    description:
-      "Moving into your first apartment? This complete Canadian checklist covers everything: what to check before signing, what to document at move-in, what to keep on file, and your key rights as a new tenant.",
-    url: "https://leaseplain.com/blog/first-apartment-checklist-canada",
-    type: "article",
-    publishedTime: "2026-05-20T00:00:00Z",
-    modifiedTime: "2026-06-01T00:00:00Z",
-  },
+export const metadata: Metadata = buildMetadata({
+  title: "First Apartment Checklist: 25 Things to Do Before and After Signing Your Lease in Canada | LeasePlain",
+  description: "Moving into your first apartment? This complete Canadian checklist covers everything: what to check before signing, what to document at move-in, what to keep on file, and your key rights as a new tenant.",
+  path: "/blog/first-apartment-checklist-canada",
+  type: "article",
+  publishedTime: "2026-05-20T00:00:00Z",
+  modifiedTime: "2026-06-01T00:00:00Z",
+  image: "/blog/first-apartment-checklist-canada/opengraph-image.png",
   keywords: [
     "first apartment checklist Canada",
     "moving into first apartment checklist",
@@ -38,7 +29,7 @@ export const metadata: Metadata = {
     "tenant checklist Canada",
     "first time renter checklist",
   ],
-};
+});
 
 const faqItems = [
   {

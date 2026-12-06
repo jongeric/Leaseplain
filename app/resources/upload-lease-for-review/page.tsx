@@ -6,22 +6,16 @@ import { Zap, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Upload Your Lease for AI Review: How It Works | LeasePlain",
-  description:
-    "Step-by-step guide to uploading your lease on LeasePlain. Learn what formats are supported, how your data is kept secure, and what the AI report shows.",
-  alternates: { canonical: "https://leaseplain.com/resources/upload-lease-for-review" },
-  openGraph: {
-    title: "Upload Your Lease for AI Review: How It Works | LeasePlain",
-    description: "Step-by-step guide to uploading your lease on LeasePlain. Learn what formats are supported, how your data is kept secure, and what the AI report shows.",
-    url: "https://leaseplain.com/resources/upload-lease-for-review",
-    type: "website",
-  },
+  description: "Step-by-step guide to uploading your lease on LeasePlain. Learn what formats are supported, how your data is kept secure, and what the AI report shows.",
+  path: "/resources/upload-lease-for-review",
   keywords: ["upload lease for review", "AI lease review how it works", "lease PDF upload", "lease analysis tool", "LeasePlain how to use"],
-};
+});
 
 const faqItems = [
   { q: "What file formats can I upload to LeasePlain?", a: "LeasePlain accepts PDF files up to 10MB. You can also paste lease text directly into the text field if you don't have a PDF. Most lease PDFs from landlords or property management companies work without any conversion." },

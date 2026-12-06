@@ -10,23 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Above-Guideline Rent Increases (AGI) in Ontario | LeasePlain",
-  description:
-    "Ontario landlords can apply for rent increases above the annual guideline — but only for specific reasons. Here's how AGIs work, what grounds are allowed, and how tenants can dispute them.",
-  alternates: { canonical: "https://leaseplain.com/blog/above-guideline-rent-increase-ontario" },
-  openGraph: {
-    title: "Above-Guideline Rent Increases (AGI) in Ontario | LeasePlain",
-    description:
-      "Ontario landlords can apply for rent increases above the annual guideline — but only for specific reasons. Here's how AGIs work, what grounds are allowed, and how tenants can dispute them.",
-    url: "https://leaseplain.com/blog/above-guideline-rent-increase-ontario",
-    type: "article",
-    publishedTime: "2026-05-10T00:00:00Z",
-    modifiedTime: "2026-06-01T00:00:00Z",
-  },
+  description: "Ontario landlords can apply for rent increases above the annual guideline — but only for specific reasons. Here's how AGIs work, what grounds are allowed, and how tenants can dispute them.",
+  path: "/blog/above-guideline-rent-increase-ontario",
+  image: "/blog/above-guideline-rent-increase-ontario/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-05-10T00:00:00Z",
+  modifiedTime: "2026-06-01T00:00:00Z",
   keywords: [
     "above guideline rent increase Ontario",
     "AGI rent increase",
@@ -34,7 +29,7 @@ export const metadata: Metadata = {
     "LTB rent increase application",
     "extraordinary capital expenditure Ontario",
   ],
-};
+});
 
 const guidelineHistory = [
   { year: "2020", guideline: "2.2%", notes: "Pre-COVID" },

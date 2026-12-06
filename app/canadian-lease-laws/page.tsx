@@ -3,21 +3,15 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle, BookOpen, Scale } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Canadian Lease Laws by Province: A Plain Guide | LeasePlain",
-  description:
-    "A complete guide to Canadian residential lease laws by province. Understand how Ontario, BC, Alberta, Quebec, and other provinces regulate rent increases, deposits, evictions, and tenant rights.",
-  alternates: { canonical: "https://leaseplain.com/canadian-lease-laws" },
-  openGraph: {
-    title: "Canadian Lease Laws by Province: A Plain Guide | LeasePlain",
-    description: "A complete guide to Canadian residential lease laws by province. Understand how Ontario, BC, Alberta, Quebec, and other provinces regulate rent increases, deposits, evictions, and tenant rights.",
-    url: "https://leaseplain.com/canadian-lease-laws",
-    type: "website",
-  },
-};
+  description: "A complete guide to Canadian residential lease laws by province. Understand how Ontario, BC, Alberta, Quebec, and other provinces regulate rent increases, deposits, evictions, and tenant rights.",
+  path: "/canadian-lease-laws",
+});
 
 const provinceData = [
   { province: "Ontario", law: "Residential Tenancies Act", body: "LTB", rentControl: "Yes (guideline)", deposit: "1 month (last month's rent)", href: "/canada/ontario" },

@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Florida Tenant Rights 2026: Deposits, Eviction & Notice | LeasePlain",
-  description:
-    "Florida tenant rights under Chapter 83: security-deposit return deadlines, the 3-day eviction notice, 12-hour landlord entry rule, and why Florida has no rent control. A plain-English guide.",
-  alternates: { canonical: "https://leaseplain.com/united-states/florida" },
-  openGraph: {
-    title: "Florida Tenant Rights 2026: Deposits, Eviction & Notice | LeasePlain",
-    description: "Florida tenant rights: deposits, eviction notice, landlord entry, and rent-control preemption.",
-    url: "https://leaseplain.com/united-states/florida",
-    type: "website",
-  },
-};
+  description: "Florida tenant rights under Chapter 83: security-deposit return deadlines, the 3-day eviction notice, 12-hour landlord entry rule, and why Florida has no rent control. A plain-English guide.",
+  path: "/united-states/florida",
+  ogDescription: "Florida tenant rights: deposits, eviction notice, landlord entry, and rent-control preemption.",
+});
 
 const protections = [
   "No statutory cap on security deposits. A landlord must hold the deposit in a separate account (or post a surety bond) and return it within 15 days if making no claim.",

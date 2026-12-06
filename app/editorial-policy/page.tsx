@@ -4,21 +4,15 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import CTASection from "@/components/CTASection";
 import { CheckCircle, RefreshCw, Users, Scale, BookOpen, AlertTriangle } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Editorial Policy | LeasePlain Content Standards",
-  description:
-    "LeasePlain's editorial policy covers our content review standards, accuracy process, update procedures, AI and human oversight framework, and our commitment to educational — not legal — content.",
-  alternates: { canonical: "https://leaseplain.com/editorial-policy" },
-  openGraph: {
-    title: "Editorial Policy | LeasePlain Content Standards",
-    description: "LeasePlain's editorial policy covers our content review standards, accuracy process, update procedures, AI and human oversight framework, and our commitment to educational — not legal — content.",
-    url: "https://leaseplain.com/editorial-policy",
-    type: "website",
-  },
-};
+  description: "LeasePlain's editorial policy covers our content review standards, accuracy process, update procedures, AI and human oversight framework, and our commitment to educational — not legal — content.",
+  path: "/editorial-policy",
+});
 
 const schema = {
   "@context": "https://schema.org",

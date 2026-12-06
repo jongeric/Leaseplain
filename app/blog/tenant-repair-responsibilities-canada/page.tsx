@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "What Repairs Are Tenants Responsible For in Canada? | LeasePlain",
-  description:
-    "Canadian tenants are legally required to repair damage they cause — but not normal wear and tear. Here is exactly what you are responsible for in Ontario, BC, Alberta, and Quebec, and what your landlord must fix.",
-  alternates: { canonical: "https://leaseplain.com/blog/tenant-repair-responsibilities-canada" },
-  openGraph: {
-    title: "What Repairs Are Tenants Responsible For in Canada? | LeasePlain",
-    description:
-      "Canadian tenants are legally required to repair damage they cause — but not normal wear and tear. Here is exactly what you are responsible for in Ontario, BC, Alberta, and Quebec.",
-    url: "https://leaseplain.com/blog/tenant-repair-responsibilities-canada",
-    type: "article",
-    publishedTime: "2026-07-07T00:00:00Z",
-    modifiedTime: "2026-07-07T00:00:00Z",
-  },
+  description: "Canadian tenants are legally required to repair damage they cause — but not normal wear and tear. Here is exactly what you are responsible for in Ontario, BC, Alberta, and Quebec, and what your landlord must fix.",
+  path: "/blog/tenant-repair-responsibilities-canada",
+  ogDescription: "Canadian tenants are legally required to repair damage they cause — but not normal wear and tear. Here is exactly what you are responsible for in Ontario, BC, Alberta, and Quebec.",
+  type: "article",
+  publishedTime: "2026-07-07T00:00:00Z",
+  modifiedTime: "2026-07-07T00:00:00Z",
+  image: "/blog/tenant-repair-responsibilities-canada/opengraph-image.png",
   keywords: [
     "what repairs are tenants responsible for Canada",
     "tenant repair responsibilities Ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "what does tenant have to fix in rental",
     "tenant maintenance obligations Canada",
   ],
-};
+});
 
 const faqItems = [
   {

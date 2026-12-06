@@ -7,23 +7,20 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { DoorOpen, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Entry Rules by State (US) | LeasePlain",
-  description:
-    "How much notice a landlord must give before entering your rental — California, New York, Texas, Florida, and Illinois. Some states set a strict hours rule; others rely on your lease.",
-  alternates: { canonical: "https://leaseplain.com/united-states/landlord-entry-rules-by-state" },
-  openGraph: {
-    title: "Landlord Entry Rules by State (US) | LeasePlain",
-    description: "Notice required before a landlord can enter, for key US states in one table.",
-    url: "https://leaseplain.com/united-states/landlord-entry-rules-by-state",
-    type: "article",
-  },
+  description: "How much notice a landlord must give before entering your rental — California, New York, Texas, Florida, and Illinois. Some states set a strict hours rule; others rely on your lease.",
+  path: "/united-states/landlord-entry-rules-by-state",
+  ogDescription: "Notice required before a landlord can enter, for key US states in one table.",
+  type: "article",
+  image: "/united-states/landlord-entry-rules-by-state/opengraph-image.png",
   keywords: ["landlord entry notice by state", "can my landlord enter without notice", "24 hour notice to enter", "landlord right of entry", "tenant privacy rights"],
-};
+});
 
 // Verified against state statutes (Oct 2026). Pending licensed US legal review.
 const ROWS: Array<{ state: string; href?: string; notice: string; hours: string; law: string; note: string }> = [

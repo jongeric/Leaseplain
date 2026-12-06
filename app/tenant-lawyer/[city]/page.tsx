@@ -10,6 +10,7 @@ import LawyerCard from "@/components/LawyerCard";
 import LeadRequestForm from "@/components/LeadRequestForm";
 import { ChevronRight, Scale, Phone, Info, Star, Users } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS_BY_PROVINCE, PROVINCE_META, getCity, getListingsByCity } from "@/lib/legalHelp";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -30,18 +31,12 @@ export async function generateMetadata({
     ? `Tenant Lawyers & Paralegals in ${c.name} | LeasePlain`
     : `Tenant Lawyers & Legal Help in ${c.name} | LeasePlain`;
   const description = `How to get tenant legal help in ${c.name}, ${p.name} — free legal clinics, advocates, and lawyers who can help you with a rent increase, eviction, or repair dispute at the ${p.tribunalFull} (${p.tribunal}).`;
-  return {
+  return buildMetadata({
     title,
     description,
-    alternates: { canonical: `https://leaseplain.com/tenant-lawyer/${c.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: `https://leaseplain.com/tenant-lawyer/${c.slug}`,
-      type: "website",
-      images: [{ url: "https://leaseplain.com/og/tenant-lawyer.png", width: 1200, height: 630 }],
-    },
-  };
+    path: `/tenant-lawyer/${c.slug}`,
+    image: { url: "https://leaseplain.com/og/tenant-lawyer.png", width: 1200, height: 630 },
+  });
 }
 
 function cityFaqs(name: string, province: "ON" | "BC" | "AB" | "QC" | "MB" | "NS" | "SK" | "NB" | "PE" | "NL") {

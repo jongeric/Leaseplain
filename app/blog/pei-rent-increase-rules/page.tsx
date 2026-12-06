@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "PEI Rent Increase Rules: The IRAC Allowable Increase | LeasePlain",
-  description:
-    "PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond.",
-  alternates: { canonical: "https://leaseplain.com/blog/pei-rent-increase-rules" },
-  openGraph: {
-    title: "PEI Rent Increase Rules: The IRAC Allowable Increase | LeasePlain",
-    description:
-      "PEI's 2026 allowable rent increase (2%), the once-a-year rule, and the 3-month notice.",
-    url: "https://leaseplain.com/blog/pei-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond.",
+  path: "/blog/pei-rent-increase-rules",
+  ogDescription: "PEI's 2026 allowable rent increase (2%), the once-a-year rule, and the 3-month notice.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/pei-rent-increase-rules/opengraph-image.png",
   keywords: ["pei rent increase 2026", "irac allowable rent increase", "how much can landlord raise rent pei", "rent increase notice pei", "pei rent control"],
-};
+});
 
 const faqItems = [
   {

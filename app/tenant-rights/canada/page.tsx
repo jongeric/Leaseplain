@@ -6,20 +6,14 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { Shield, ChevronRight, Upload, MapPin, CheckCircle, AlertTriangle } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights in Canada: A Province-by-Province Guide | LeasePlain",
-  description:
-    "Tenancy law in Canada is provincially regulated. Explore tenant rights in Ontario, BC, Alberta, Quebec, Manitoba, and more — security deposits, rent control, eviction rules, dispute tribunals, and more.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/canada" },
-  openGraph: {
-    type: "website",
-    title: "Tenant Rights in Canada: A Province-by-Province Guide | LeasePlain",
-    description: "Tenancy law in Canada is provincially regulated. Explore tenant rights in Ontario, BC, Alberta, Quebec, Manitoba, and more — security deposits, rent control, eviction rules, dispute tribunals, and more.",
-    url: "https://leaseplain.com/tenant-rights/canada",
-  },
+  description: "Tenancy law in Canada is provincially regulated. Explore tenant rights in Ontario, BC, Alberta, Quebec, Manitoba, and more — security deposits, rent control, eviction rules, dispute tribunals, and more.",
+  path: "/tenant-rights/canada",
   keywords: [
     "tenant rights Canada",
     "Canadian tenant law",
@@ -30,7 +24,7 @@ export const metadata: Metadata = {
     "landlord tenant board Canada",
     "dispute landlord Canada",
   ],
-};
+});
 
 const provinces = [
   {

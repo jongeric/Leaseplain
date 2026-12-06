@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Subletting and Assigning Your Lease in Ontario: A Tenant's Guide | LeasePlain",
-  description:
-    "Can you sublet your apartment in Ontario? Learn the difference between a sublet and an assignment, when a landlord can and can't refuse consent, and why they cannot charge you a fee to say yes.",
-  alternates: { canonical: "https://leaseplain.com/blog/subletting-assignment-ontario" },
-  openGraph: {
-    title: "Subletting and Assigning Your Lease in Ontario: A Tenant's Guide | LeasePlain",
-    description:
-      "Sublet vs. assignment in Ontario, when a landlord can refuse consent, and why they can't charge a fee to approve it.",
-    url: "https://leaseplain.com/blog/subletting-assignment-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "Can you sublet your apartment in Ontario? Learn the difference between a sublet and an assignment, when a landlord can and can't refuse consent, and why they cannot charge you a fee to say yes.",
+  path: "/blog/subletting-assignment-ontario",
+  ogDescription: "Sublet vs. assignment in Ontario, when a landlord can refuse consent, and why they can't charge a fee to approve it.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/subletting-assignment-ontario/opengraph-image.png",
   keywords: [
     "subletting ontario",
     "assign lease ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "landlord refuse sublet ontario",
     "RTA sublet assignment",
   ],
-};
+});
 
 const faqItems = [
   {

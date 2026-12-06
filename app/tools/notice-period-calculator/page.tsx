@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import NoticePeriodClient from "./NoticePeriodClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Notice Period Calculator Canada | LeasePlain",
-  description:
-    "Find out how much notice is legally required for rent increases, landlord entry, tenant move-out, and evictions in every Canadian province.",
-  alternates: { canonical: "https://leaseplain.com/tools/notice-period-calculator" },
-  openGraph: {
-    title: "Notice Period Calculator Canada | LeasePlain",
-    description:
-      "Instantly look up required notice periods for any tenancy situation in Ontario, BC, Alberta, Quebec, and all Canadian provinces.",
-    url: "https://leaseplain.com/tools/notice-period-calculator",
-  },
-};
+  description: "Find out how much notice is legally required for rent increases, landlord entry, tenant move-out, and evictions in every Canadian province.",
+  path: "/tools/notice-period-calculator",
+  ogDescription: "Instantly look up required notice periods for any tenancy situation in Ontario, BC, Alberta, Quebec, and all Canadian provinces.",
+});
 
 const schema = {
   "@context": "https://schema.org",

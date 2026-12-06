@@ -7,23 +7,20 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { Scale, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Eviction Notice Periods by State (US) | LeasePlain",
-  description:
-    "How much notice a landlord must give before eviction — for non-payment and for ending a month-to-month tenancy — in California, New York, Texas, Florida, and Illinois, plus whether 'just cause' is required.",
-  alternates: { canonical: "https://leaseplain.com/united-states/eviction-notice-periods-by-state" },
-  openGraph: {
-    title: "Eviction Notice Periods by State (US) | LeasePlain",
-    description: "Non-payment notice, month-to-month termination notice, and just-cause rules for key US states.",
-    url: "https://leaseplain.com/united-states/eviction-notice-periods-by-state",
-    type: "article",
-  },
+  description: "How much notice a landlord must give before eviction — for non-payment and for ending a month-to-month tenancy — in California, New York, Texas, Florida, and Illinois, plus whether 'just cause' is required.",
+  path: "/united-states/eviction-notice-periods-by-state",
+  ogDescription: "Non-payment notice, month-to-month termination notice, and just-cause rules for key US states.",
+  type: "article",
+  image: "/united-states/eviction-notice-periods-by-state/opengraph-image.png",
   keywords: ["eviction notice period by state", "how much notice to evict", "pay or quit notice days", "month to month termination notice", "just cause eviction states"],
-};
+});
 
 // Verified against state statutes (Oct 2026). Pending licensed US legal review.
 const ROWS: Array<{ state: string; href?: string; nonpay: string; termination: string; justCause: string; note: string }> = [

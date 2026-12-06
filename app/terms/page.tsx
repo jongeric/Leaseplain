@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -14,17 +15,11 @@ const schema = {
   "url": "https://leaseplain.com/terms",
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Terms of Use | LeasePlain",
   description: "LeasePlain terms of use — the rules governing your use of the LeasePlain service.",
-  alternates: { canonical: "https://leaseplain.com/terms" },
-  openGraph: {
-    title: "Terms of Use | LeasePlain",
-    description: "LeasePlain terms of use — the rules governing your use of the LeasePlain service.",
-    url: "https://leaseplain.com/terms",
-    type: "website",
-  },
-};
+  path: "/terms",
+});
 
 const lastUpdated = "May 6, 2026";
 

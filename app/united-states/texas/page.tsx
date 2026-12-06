@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Texas Tenant Rights & Lease Help | Coming Soon | LeasePlain",
-  description:
-    "Texas tenant rights under the Property Code: security deposits, the repair-and-remedy process, notice to vacate, and why Texas has no rent control. A plain-English guide.",
-  alternates: { canonical: "https://leaseplain.com/united-states/texas" },
-  openGraph: {
-    title: "Texas Tenant Rights & Lease Help | Coming Soon | LeasePlain",
-    description: "Texas tenant rights under the Property Code: deposits, repairs, notice to vacate, and rent-control preemption.",
-    url: "https://leaseplain.com/united-states/texas",
-    type: "website",
-  },
-};
+  description: "Texas tenant rights under the Property Code: security deposits, the repair-and-remedy process, notice to vacate, and why Texas has no rent control. A plain-English guide.",
+  path: "/united-states/texas",
+  ogDescription: "Texas tenant rights under the Property Code: deposits, repairs, notice to vacate, and rent-control preemption.",
+});
 
 const protections = [
   "No statutory cap on security deposits, but the landlord must refund the deposit within 30 days of surrender (Tex. Prop. Code § 92.103).",

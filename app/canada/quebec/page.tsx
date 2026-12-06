@@ -5,21 +5,16 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Quebec Tenant Rights: Lease Help Under the Civil Code & Housing Tribunal | LeasePlain",
-  description:
-    "Understand your rights as a Quebec renter under the Civil Code, the Act Respecting Lessor and Lessee, and the Tribunal administratif du logement (TAL). Learn about the standard bail and rent increase rules.",
-  alternates: { canonical: "https://leaseplain.com/canada/quebec" },
-  openGraph: {
-    title: "Quebec Tenant Rights: Lease Help Under the Civil Code & Housing Tribunal | LeasePlain",
-    description: "Understand your rights as a Quebec renter under the Civil Code, the Act Respecting Lessor and Lessee, and the Tribunal administratif du logement (TAL). Learn about the standard bail and rent increase rules.",
-    url: "https://leaseplain.com/canada/quebec",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a Quebec renter under the Civil Code, the Act Respecting Lessor and Lessee, and the Tribunal administratif du logement (TAL). Learn about the standard bail and rent increase rules.",
+  path: "/canada/quebec",
+  image: "/canada/quebec/opengraph-image.png",
+});
 
 const quebecProtections = [
   "Landlords must use the standard lease form (bail) provided by the Tribunal administratif du logement (TAL) for most residential tenancies.",

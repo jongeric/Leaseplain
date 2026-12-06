@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import RentIncreaseDateClient from "./RentIncreaseDateClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "When Can My Landlord Raise My Rent? Date Calculator | LeasePlain",
-  description:
-    "Find the earliest date your landlord can legally raise your rent in Canada — and the deadline for their notice — based on your move-in date and province. Free tool for Ontario, BC, Alberta, Quebec, and more.",
-  alternates: { canonical: "https://leaseplain.com/tools/rent-increase-date-calculator" },
-  openGraph: {
-    title: "When Can My Landlord Raise My Rent? Date Calculator | LeasePlain",
-    description:
-      "The earliest legal rent-increase date and notice deadline, by province, from your move-in or last increase.",
-    url: "https://leaseplain.com/tools/rent-increase-date-calculator",
-  },
-};
+  description: "Find the earliest date your landlord can legally raise your rent in Canada — and the deadline for their notice — based on your move-in date and province. Free tool for Ontario, BC, Alberta, Quebec, and more.",
+  path: "/tools/rent-increase-date-calculator",
+  ogDescription: "The earliest legal rent-increase date and notice deadline, by province, from your move-in or last increase.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The Alberta Eviction Process: Notices, RTDRS & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in Alberta isn't an automatic removal. The notice types, how to respond, the RTDRS and court process, and why only a bailiff — never the landlord — can actually remove you.",
-  alternates: { canonical: "https://leaseplain.com/blog/alberta-eviction-process" },
-  openGraph: {
-    title: "The Alberta Eviction Process: Notices, RTDRS & Your Rights | LeasePlain",
-    description:
-      "Alberta eviction notice types, the RTDRS and court process, and how eviction actually works.",
-    url: "https://leaseplain.com/blog/alberta-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in Alberta isn't an automatic removal. The notice types, how to respond, the RTDRS and court process, and why only a bailiff — never the landlord — can actually remove you.",
+  path: "/blog/alberta-eviction-process",
+  ogDescription: "Alberta eviction notice types, the RTDRS and court process, and how eviction actually works.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/alberta-eviction-process/opengraph-image.png",
   keywords: ["alberta eviction process", "eviction notice alberta", "rtdrs alberta", "14 day eviction notice alberta", "how to fight eviction alberta"],
-};
+});
 
 const faqItems = [
   {

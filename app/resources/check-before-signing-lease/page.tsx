@@ -7,22 +7,16 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import EmailCapture from "@/components/EmailCapture";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "What to Check Before Signing a Lease – Full Checklist | LeasePlain",
-  description:
-    "A practical checklist of everything to verify before signing a residential lease — the unit, the landlord, the terms, and your rights.",
-  alternates: { canonical: "https://leaseplain.com/resources/check-before-signing-lease" },
-  openGraph: {
-    title: "What to Check Before Signing a Lease – Full Checklist | LeasePlain",
-    description: "A practical checklist of everything to verify before signing a residential lease — the unit, the landlord, the terms, and your rights.",
-    url: "https://leaseplain.com/resources/check-before-signing-lease",
-    type: "website",
-  },
+  description: "A practical checklist of everything to verify before signing a residential lease — the unit, the landlord, the terms, and your rights.",
+  path: "/resources/check-before-signing-lease",
   keywords: ["lease checklist", "before signing a lease", "what to check in a lease", "tenant checklist", "lease review tips"],
-};
+});
 
 const checklist = [
   {

@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "What Is \"Right to Rent\"? UK Checks vs Canadian Rules | LeasePlain",
-  description:
-    "\"Right to rent\" means opposite things in the UK and Canada. In England, landlords must check immigration status by law. In Canada, demanding immigration documents is illegal discrimination. Here is the full comparison.",
-  alternates: { canonical: "https://leaseplain.com/blog/right-to-rent-uk-vs-canada" },
-  openGraph: {
-    title: "What Is \"Right to Rent\"? UK Checks vs Canadian Rules | LeasePlain",
-    description:
-      "In England, landlords must check immigration status by law. In Canada, demanding immigration documents is illegal discrimination. The full comparison.",
-    url: "https://leaseplain.com/blog/right-to-rent-uk-vs-canada",
-    type: "article",
-    publishedTime: "2026-07-14T00:00:00Z",
-    modifiedTime: "2026-07-14T00:00:00Z",
-  },
+  description: "\"Right to rent\" means opposite things in the UK and Canada. In England, landlords must check immigration status by law. In Canada, demanding immigration documents is illegal discrimination. Here is the full comparison.",
+  path: "/blog/right-to-rent-uk-vs-canada",
+  image: "/blog/right-to-rent-uk-vs-canada/opengraph-image.png",
+  ogDescription: "In England, landlords must check immigration status by law. In Canada, demanding immigration documents is illegal discrimination. The full comparison.",
+  type: "article",
+  publishedTime: "2026-07-14T00:00:00Z",
+  modifiedTime: "2026-07-14T00:00:00Z",
   keywords: [
     "what is right to rent",
     "right to rent check Canada",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "right to rent UK explained",
     "landlord immigration check Canada",
   ],
-};
+});
 
 const faqItems = [
   {

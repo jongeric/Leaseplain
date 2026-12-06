@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Long Does a Landlord Have to Return Your Deposit? (By U.S. State) | LeasePlain",
-  description:
-    "Security deposit return deadlines range from 14 to 60 days by state — California 21 days, New York 14, Texas 30, Florida up to 30, Illinois 30–45. Deadlines, itemization rules, and penalties for late returns.",
-  alternates: { canonical: "https://leaseplain.com/blog/security-deposit-return-timeline-by-us-state" },
-  openGraph: {
-    title: "How Long Does a Landlord Have to Return Your Deposit? (By U.S. State) | LeasePlain",
-    description:
-      "Deposit return deadlines by state — 14 to 60 days — plus itemization rules and the penalties landlords face for returning it late.",
-    url: "https://leaseplain.com/blog/security-deposit-return-timeline-by-us-state",
-    type: "article",
-    publishedTime: "2026-11-13T00:00:00Z",
-    modifiedTime: "2026-11-13T00:00:00Z",
-  },
+  description: "Security deposit return deadlines range from 14 to 60 days by state — California 21 days, New York 14, Texas 30, Florida up to 30, Illinois 30–45. Deadlines, itemization rules, and penalties for late returns.",
+  path: "/blog/security-deposit-return-timeline-by-us-state",
+  ogDescription: "Deposit return deadlines by state — 14 to 60 days — plus itemization rules and the penalties landlords face for returning it late.",
+  type: "article",
+  publishedTime: "2026-11-13T00:00:00Z",
+  modifiedTime: "2026-11-13T00:00:00Z",
+  image: "/blog/security-deposit-return-timeline-by-us-state/opengraph-image.png",
   keywords: ["how long does a landlord have to return deposit", "security deposit return time by state", "deposit return deadline", "security deposit law by state", "landlord didn't return deposit"],
-};
+});
 
 const faqItems = [
   {

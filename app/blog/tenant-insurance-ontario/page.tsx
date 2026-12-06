@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Is Tenant Insurance Mandatory in Ontario? | LeasePlain",
-  description:
-    "Ontario law doesn't require tenant insurance — but your landlord can require it in the lease, and often does. What it covers, whether the clause is enforceable, and why it's usually worth it anyway.",
-  alternates: { canonical: "https://leaseplain.com/blog/tenant-insurance-ontario" },
-  openGraph: {
-    title: "Is Tenant Insurance Mandatory in Ontario? | LeasePlain",
-    description:
-      "The law doesn't require it, but your lease can. What tenant insurance covers in Ontario and whether the clause holds.",
-    url: "https://leaseplain.com/blog/tenant-insurance-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "Ontario law doesn't require tenant insurance — but your landlord can require it in the lease, and often does. What it covers, whether the clause is enforceable, and why it's usually worth it anyway.",
+  path: "/blog/tenant-insurance-ontario",
+  ogDescription: "The law doesn't require it, but your lease can. What tenant insurance covers in Ontario and whether the clause holds.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/tenant-insurance-ontario/opengraph-image.png",
   keywords: [
     "is tenant insurance mandatory ontario",
     "does landlord require tenant insurance ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "tenant insurance clause enforceable ontario",
     "what does tenant insurance cover",
   ],
-};
+});
 
 const faqItems = [
   {

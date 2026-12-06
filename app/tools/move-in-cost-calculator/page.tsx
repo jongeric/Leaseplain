@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import MoveInCostClient from "./MoveInCostClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Move-In Cost Calculator Canada | LeasePlain",
-  description:
-    "Calculate your total upfront move-in costs by province — first month, last month's rent, security deposit, and pet deposit. Know exactly what your landlord can legally charge.",
-  alternates: { canonical: "https://leaseplain.com/tools/move-in-cost-calculator" },
-  openGraph: {
-    title: "Move-In Cost Calculator Canada | LeasePlain",
-    description:
-      "Find out the maximum legal move-in costs in Ontario, BC, Alberta, Quebec, and all Canadian provinces. Includes security deposit caps and pet deposit rules.",
-    url: "https://leaseplain.com/tools/move-in-cost-calculator",
-  },
-};
+  description: "Calculate your total upfront move-in costs by province — first month, last month's rent, security deposit, and pet deposit. Know exactly what your landlord can legally charge.",
+  path: "/tools/move-in-cost-calculator",
+  ogDescription: "Find out the maximum legal move-in costs in Ontario, BC, Alberta, Quebec, and all Canadian provinces. Includes security deposit caps and pet deposit rules.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

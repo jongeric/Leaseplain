@@ -6,23 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import GetListedForm from "@/components/GetListedForm";
 import { ChevronRight, Scale, MapPin, Phone, Info } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS } from "@/lib/legalHelp";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Find a Tenant Lawyer, Paralegal or Advocate in Canada | LeasePlain",
-  description:
-    "How to get tenant legal help across Ontario, BC, and Alberta — community legal clinics, duty counsel, paralegals, advocates, and lawyers. Find help by city, and see who can represent you at the LTB, RTB, or RTDRS.",
-  alternates: { canonical: "https://leaseplain.com/tenant-lawyer" },
-  openGraph: {
-    title: "Find a Tenant Lawyer, Paralegal or Advocate in Canada | LeasePlain",
-    description:
-      "Clinics, advocates, paralegals, and lawyers — how to get tenant legal help in Ontario, BC, and Alberta, by city.",
-    url: "https://leaseplain.com/tenant-lawyer",
-    type: "website",
-    images: [{ url: "https://leaseplain.com/og/tenant-lawyer.png", width: 1200, height: 630 }],
-  },
-};
+  description: "How to get tenant legal help across Ontario, BC, and Alberta — community legal clinics, duty counsel, paralegals, advocates, and lawyers. Find help by city, and see who can represent you at the LTB, RTB, or RTDRS.",
+  path: "/tenant-lawyer",
+  ogDescription: "Clinics, advocates, paralegals, and lawyers — how to get tenant legal help in Ontario, BC, and Alberta, by city.",
+  image: { url: "https://leaseplain.com/og/tenant-lawyer.png", width: 1200, height: 630 },
+});
 
 export default function TenantLawyerHubPage() {
   const itemListSchema = {

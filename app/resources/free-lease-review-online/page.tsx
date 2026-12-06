@@ -7,13 +7,13 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import CTASection from "@/components/CTASection";
 import { CheckCircle, XCircle, ChevronRight, Upload, AlertTriangle } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Free Lease Review Online: Your Options in 2026 | LeasePlain",
-  description:
-    "Compare your options for getting a lease reviewed for free online — AI tools, legal clinics, tenant helplines, and what each can and can't do.",
+  description: "Compare your options for getting a lease reviewed for free online — AI tools, legal clinics, tenant helplines, and what each can and can't do.",
   keywords: [
     "free lease review online",
     "lease review free Canada",
@@ -21,15 +21,8 @@ export const metadata: Metadata = {
     "AI lease review",
     "provincial tenant helpline",
   ],
-  alternates: { canonical: "https://leaseplain.com/resources/free-lease-review-online" },
-  openGraph: {
-    title: "Free Lease Review Online: Your Options in 2026 | LeasePlain",
-    description:
-      "Compare your options for getting a lease reviewed for free online — AI tools, legal clinics, tenant helplines, and what each can and can't do.",
-    url: "https://leaseplain.com/resources/free-lease-review-online",
-    type: "website",
-  },
-};
+  path: "/resources/free-lease-review-online",
+});
 
 const options = [
   {

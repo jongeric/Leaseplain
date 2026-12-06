@@ -8,20 +8,17 @@ import {
   HelpCircle, BookOpen, Search, ChevronRight, Percent, Scale,
   CalendarClock, CalendarCheck,
 } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Free Tenant Tools for Canadian Renters | LeasePlain",
-  description:
-    "Free interactive tools for Canadian renters — rent increase calculator, notice period calculator, lease break estimator, eviction checker, deposit calculator, and more.",
-  alternates: { canonical: "https://leaseplain.com/tools" },
-  openGraph: {
-    title: "Free Tenant Tools for Canadian Renters | LeasePlain",
-    description: "9 free calculators and tools for Canadian tenants — know your rights in seconds.",
-    url: "https://leaseplain.com/tools",
-  },
-};
+  description: "Free interactive tools for Canadian renters — rent increase calculator, notice period calculator, lease break estimator, eviction checker, deposit calculator, and more.",
+  path: "/tools",
+  ogDescription: "9 free calculators and tools for Canadian tenants — know your rights in seconds.",
+  image: "/tools/opengraph-image.png",
+});
 
 const tools = [
   {

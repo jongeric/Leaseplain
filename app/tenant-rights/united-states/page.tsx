@@ -5,22 +5,16 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, Globe, Shield, AlertTriangle, CheckCircle } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "US Tenant Rights by State: California, New York, Florida | LeasePlain",
-  description:
-    "Comprehensive guide to US tenant rights by state — federal protections, California AB 1482, New York rent stabilization, Florida landlord-tenant law, and where to file complaints.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/united-states" },
-  openGraph: {
-    type: "website",
-    title: "US Tenant Rights by State: California, New York, Florida | LeasePlain",
-    description: "Comprehensive guide to US tenant rights by state — federal protections, California AB 1482, New York rent stabilization, Florida landlord-tenant law, and where to file complaints.",
-    url: "https://leaseplain.com/tenant-rights/united-states",
-  },
+  description: "Comprehensive guide to US tenant rights by state — federal protections, California AB 1482, New York rent stabilization, Florida landlord-tenant law, and where to file complaints.",
+  path: "/tenant-rights/united-states",
   keywords: ["US tenant rights by state", "American renter rights", "tenant protection United States", "California tenant rights", "New York tenant rights", "Florida tenant rights", "Fair Housing Act", "rent control USA"],
-};
+});
 
 const faqItems = [
   {

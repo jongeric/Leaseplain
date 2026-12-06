@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Manitoba Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-  description:
-    "Understand your rights as a Manitoba renter under The Residential Tenancies Act. Learn about RTB hearings, annual rent increase guidelines, security deposit rules, and lease protections in Winnipeg and across Manitoba.",
-  alternates: { canonical: "https://leaseplain.com/canada/manitoba" },
-  openGraph: {
-    title: "Manitoba Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-    description: "Understand your rights as a Manitoba renter under The Residential Tenancies Act. Learn about RTB hearings, annual rent increase guidelines, security deposit rules, and lease protections in Winnipeg and across Manitoba.",
-    url: "https://leaseplain.com/canada/manitoba",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a Manitoba renter under The Residential Tenancies Act. Learn about RTB hearings, annual rent increase guidelines, security deposit rules, and lease protections in Winnipeg and across Manitoba.",
+  path: "/canada/manitoba",
+});
 
 const tenantProtections = [
   "Rent increases are limited to an annual guideline set by the provincial government, calculated using the Consumer Price Index (CPI).",

@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Renting an Illegal Basement Apartment in Ontario: Your Rights | LeasePlain",
-  description:
-    "Even if your basement apartment isn't legally registered, you're still a tenant with full rights under the Residential Tenancies Act. What 'illegal' really means, why you can't be evicted for it, and the real risks.",
-  alternates: { canonical: "https://leaseplain.com/blog/illegal-basement-apartment-ontario" },
-  openGraph: {
-    title: "Renting an Illegal Basement Apartment in Ontario: Your Rights | LeasePlain",
-    description:
-      "An unregistered basement unit doesn't strip you of tenant rights in Ontario. Here's what actually matters.",
-    url: "https://leaseplain.com/blog/illegal-basement-apartment-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "Even if your basement apartment isn't legally registered, you're still a tenant with full rights under the Residential Tenancies Act. What 'illegal' really means, why you can't be evicted for it, and the real risks.",
+  path: "/blog/illegal-basement-apartment-ontario",
+  ogDescription: "An unregistered basement unit doesn't strip you of tenant rights in Ontario. Here's what actually matters.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/illegal-basement-apartment-ontario/opengraph-image.png",
   keywords: [
     "illegal basement apartment ontario tenant rights",
     "unregistered basement unit ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "second unit rules ontario",
     "basement apartment eviction ontario",
   ],
-};
+});
 
 const faqItems = [
   {

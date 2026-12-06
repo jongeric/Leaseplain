@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Manitoba Rent Increase Rules: The Guideline & Your Rights | LeasePlain",
-  description:
-    "Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object.",
-  alternates: { canonical: "https://leaseplain.com/blog/manitoba-rent-increase-rules" },
-  openGraph: {
-    title: "Manitoba Rent Increase Rules: The Guideline & Your Rights | LeasePlain",
-    description:
-      "Manitoba's 2026 rent guideline is 1.8%. How the cap, notice, exemptions, and objections work.",
-    url: "https://leaseplain.com/blog/manitoba-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object.",
+  path: "/blog/manitoba-rent-increase-rules",
+  ogDescription: "Manitoba's 2026 rent guideline is 1.8%. How the cap, notice, exemptions, and objections work.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/manitoba-rent-increase-rules/opengraph-image.png",
   keywords: ["manitoba rent increase guideline 2026", "how much can landlord raise rent manitoba", "rent increase notice manitoba", "manitoba rent control", "rent increase manitoba"],
-};
+});
 
 const faqItems = [
   {

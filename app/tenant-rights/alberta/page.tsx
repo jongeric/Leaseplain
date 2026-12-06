@@ -5,22 +5,16 @@ import Footer from "@/components/Footer";
 import { Shield, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent | LeasePlain",
-  description:
-    "Complete guide to Alberta tenant rights — the Residential Tenancies Act (RSA 2000), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/alberta" },
-  openGraph: {
-    type: "website",
-    title: "Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent | LeasePlain",
-    description: "Complete guide to Alberta tenant rights — the Residential Tenancies Act (RSA 2000), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
-    url: "https://leaseplain.com/tenant-rights/alberta",
-  },
+  description: "Complete guide to Alberta tenant rights — the Residential Tenancies Act (RSA 2000), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
+  path: "/tenant-rights/alberta",
   keywords: ["Alberta tenant rights", "Residential Tenancies Act Alberta", "RTDRS Alberta", "Alberta rent increase rules", "Alberta security deposit", "Alberta eviction notice", "rent control Alberta"],
-};
+});
 
 const depositRules = [
   "Maximum: one month's rent at the time the deposit is collected (RTA s.43) — this cap cannot be exceeded even if a landlord labels additional amounts as 'pet fees' or 'admin fees'",

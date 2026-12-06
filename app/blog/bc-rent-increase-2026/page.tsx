@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Rent Increase 2026: How Much Can a Landlord Raise Rent? | LeasePlain",
-  description:
-    "BC's 2026 rent increase cap is 2.3%, based on BC CPI only. Learn the notice requirements, how the Residential Tenancy Branch enforces limits, and what to do if your landlord charges more.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-rent-increase-2026" },
-  openGraph: {
-    title: "BC Rent Increase 2026: How Much Can a Landlord Raise Rent? | LeasePlain",
-    description:
-      "BC's 2026 rent increase cap is 2.3%, based on BC CPI only. Learn the notice requirements and what to do if your landlord charges more.",
-    url: "https://leaseplain.com/blog/bc-rent-increase-2026",
-    type: "article",
-    publishedTime: "2026-02-01T00:00:00Z",
-    modifiedTime: "2026-07-08T00:00:00Z",
-  },
+  description: "BC's 2026 rent increase cap is 2.3%, based on BC CPI only. Learn the notice requirements, how the Residential Tenancy Branch enforces limits, and what to do if your landlord charges more.",
+  path: "/blog/bc-rent-increase-2026",
+  ogDescription: "BC's 2026 rent increase cap is 2.3%, based on BC CPI only. Learn the notice requirements and what to do if your landlord charges more.",
+  type: "article",
+  publishedTime: "2026-02-01T00:00:00Z",
+  modifiedTime: "2026-07-08T00:00:00Z",
+  image: "/blog/bc-rent-increase-2026/opengraph-image.png",
   keywords: [
     "bc rent increase 2026",
     "british columbia rent cap 2026",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "RTB rent increase",
     "bc tenant rights rent",
   ],
-};
+});
 
 const faqItems = [
   {

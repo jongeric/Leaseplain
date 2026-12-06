@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Manitoba Security Deposit Rules: Half a Month & Getting It Back | LeasePlain",
-  description:
-    "In Manitoba a security deposit can't exceed half a month's rent, must earn interest, and has to be returned within 14 days of the tenancy ending. The rules on deductions and how to get your deposit back.",
-  alternates: { canonical: "https://leaseplain.com/blog/manitoba-security-deposit-rules" },
-  openGraph: {
-    title: "Manitoba Security Deposit Rules: Half a Month & Getting It Back | LeasePlain",
-    description:
-      "Deposit cap, interest, and the 14-day return rule in Manitoba — plus what a landlord can deduct.",
-    url: "https://leaseplain.com/blog/manitoba-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Manitoba a security deposit can't exceed half a month's rent, must earn interest, and has to be returned within 14 days of the tenancy ending. The rules on deductions and how to get your deposit back.",
+  path: "/blog/manitoba-security-deposit-rules",
+  ogDescription: "Deposit cap, interest, and the 14-day return rule in Manitoba — plus what a landlord can deduct.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/manitoba-security-deposit-rules/opengraph-image.png",
   keywords: ["manitoba security deposit", "damage deposit manitoba", "getting deposit back manitoba", "how much deposit manitoba", "security deposit interest manitoba"],
-};
+});
 
 const faqItems = [
   {

@@ -6,22 +6,16 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { Wrench, ChevronRight, Upload, AlertTriangle, CheckCircle, Clock, Bug, Droplets } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights for Repairs and Maintenance in Ontario | LeasePlain",
-  description:
-    "Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/repairs-maintenance" },
-  openGraph: {
-    type: "website",
-    title: "Tenant Rights for Repairs and Maintenance in Ontario | LeasePlain",
-    description: "Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues.",
-    url: "https://leaseplain.com/tenant-rights/repairs-maintenance",
-  },
+  description: "Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues.",
+  path: "/tenant-rights/repairs-maintenance",
   keywords: ["tenant repair rights Ontario", "landlord repair obligations", "rent abatement Ontario", "T6 application LTB", "maintenance rights renter Canada"],
-};
+});
 
 const landlordDuties = [
   "Maintain the unit in a good state of repair — this includes the structure, roof, walls, floors, windows, and doors",

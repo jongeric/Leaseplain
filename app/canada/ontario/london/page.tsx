@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in London, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "London, Ontario renters: understand your rights under the Ontario RTA. Learn about student housing near Western University and Fanshawe College, joint tenancies, and LTB hearings.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/london" },
-  openGraph: {
-    title: "Lease Help in London, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "London, Ontario renters: understand your rights under the Ontario RTA. Learn about student housing near Western University and Fanshawe College, joint tenancies, and LTB hearings.",
-    url: "https://leaseplain.com/canada/ontario/london",
-    type: "website",
-  },
-};
+  description: "London, Ontario renters: understand your rights under the Ontario RTA. Learn about student housing near Western University and Fanshawe College, joint tenancies, and LTB hearings.",
+  path: "/canada/ontario/london",
+});
 
 const londonRights = [
   "The Ontario RTA applies to all residential rentals in London, including student housing near Western University and Fanshawe College.",

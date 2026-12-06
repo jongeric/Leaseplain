@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back | LeasePlain",
-  description:
-    "In Ontario your landlord can only collect a last month's rent (LMR) deposit — not a damage or cleaning deposit. Learn what it can be used for, the interest you are owed each year, and how to get it back.",
-  alternates: { canonical: "https://leaseplain.com/blog/last-months-rent-deposit-ontario" },
-  openGraph: {
-    title: "Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back | LeasePlain",
-    description:
-      "Your Ontario landlord can only hold a last month's rent deposit — not a damage deposit. Here is what it covers, the interest you are owed, and how to get it back.",
-    url: "https://leaseplain.com/blog/last-months-rent-deposit-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "In Ontario your landlord can only collect a last month's rent (LMR) deposit — not a damage or cleaning deposit. Learn what it can be used for, the interest you are owed each year, and how to get it back.",
+  path: "/blog/last-months-rent-deposit-ontario",
+  ogDescription: "Your Ontario landlord can only hold a last month's rent deposit — not a damage deposit. Here is what it covers, the interest you are owed, and how to get it back.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/last-months-rent-deposit-ontario/opengraph-image.png",
   keywords: [
     "last month's rent deposit ontario",
     "LMR deposit ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "damage deposit ontario illegal",
     "getting deposit back ontario",
   ],
-};
+});
 
 const faqItems = [
   {

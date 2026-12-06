@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Repairs & Maintenance in Alberta: Your Rights | LeasePlain",
-  description:
-    "Your Alberta landlord must meet minimum housing, health, and safety standards — including heat and essential services. What they must maintain, how minimum housing standards work, and how to get repairs done.",
-  alternates: { canonical: "https://leaseplain.com/blog/alberta-landlord-repairs-maintenance" },
-  openGraph: {
-    title: "Landlord Repairs & Maintenance in Alberta: Your Rights | LeasePlain",
-    description:
-      "Repairs, heat, minimum housing standards, and enforcement in Alberta — your landlord's obligations.",
-    url: "https://leaseplain.com/blog/alberta-landlord-repairs-maintenance",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Your Alberta landlord must meet minimum housing, health, and safety standards — including heat and essential services. What they must maintain, how minimum housing standards work, and how to get repairs done.",
+  path: "/blog/alberta-landlord-repairs-maintenance",
+  ogDescription: "Repairs, heat, minimum housing standards, and enforcement in Alberta — your landlord's obligations.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/alberta-landlord-repairs-maintenance/opengraph-image.png",
   keywords: ["landlord repairs alberta", "minimum housing standards alberta", "no heat rental alberta", "landlord maintenance obligations alberta", "rental repairs alberta"],
-};
+});
 
 const faqItems = [
   {

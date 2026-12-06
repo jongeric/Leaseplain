@@ -6,6 +6,7 @@ import { Zap, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide-re
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Utilities Clause in a Lease: Who Pays for What? | LeasePlain",
-  description:
-    "Understand what a utilities clause covers in an Ontario rental lease — hydro, gas, water, heat, and internet — and your rights when utilities are included in rent.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/utilities" },
+  description: "Understand what a utilities clause covers in an Ontario rental lease — hydro, gas, water, heat, and internet — and your rights when utilities are included in rent.",
+  path: "/lease-clause/utilities",
   keywords: ["utilities clause lease Ontario", "who pays utilities rental Canada", "hydro included rent Ontario", "vital services landlord RTA", "utilities rental agreement"],
-  openGraph: {
-    title: "Utilities Clause in a Lease: Who Pays for What? | LeasePlain",
-    description: "Understand what a utilities clause covers in an Ontario rental lease — hydro, gas, water, heat, and internet — and your rights when utilities are included in rent.",
-    url: "https://leaseplain.com/lease-clause/utilities",
-    type: "website",
-  },
-};
+});
 
 const vitalServices = [
   "Heat (most Ontario municipal property standards bylaws require a minimum of 20°C from September 1 to June 15; Toronto's bylaw requires 21°C from October 1 to May 15)",

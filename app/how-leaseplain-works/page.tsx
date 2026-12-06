@@ -15,21 +15,15 @@ import {
   Scale,
   Clock,
 } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How LeasePlain Works | AI Lease Analysis Explained",
-  description:
-    "Understand exactly how LeasePlain analyzes your lease: OCR text extraction, AI clause detection, plain-English interpretation, risk scoring, and what the tool can and cannot do.",
-  alternates: { canonical: "https://leaseplain.com/how-it-works" },
-  openGraph: {
-    title: "How LeasePlain Works | AI Lease Analysis Explained",
-    description: "Understand exactly how LeasePlain analyzes your lease: OCR text extraction, AI clause detection, plain-English interpretation, risk scoring, and what the tool can and cannot do.",
-    url: "https://leaseplain.com/how-it-works",
-    type: "website",
-  },
-};
+  description: "Understand exactly how LeasePlain analyzes your lease: OCR text extraction, AI clause detection, plain-English interpretation, risk scoring, and what the tool can and cannot do.",
+  path: "/how-it-works",
+});
 
 const steps = [
   {

@@ -86,9 +86,27 @@ const posts = [
   ["newfoundland-rent-increase-rules", "Newfoundland Rent Increase Rules"],
   ["newfoundland-notice-to-end-tenancy", "How Much Notice to End a Tenancy in Newfoundland?"],
   ["newfoundland-eviction-process", "The Newfoundland Eviction Process"],
+  ["above-guideline-rent-increase-ontario", "Above-Guideline Rent Increases (AGI) in Ontario"],
+  ["how-to-fight-an-illegal-eviction-ontario", "How to Fight an Illegal Eviction in Ontario"],
+  ["landlord-entry-notice-canada", "Can a Landlord Enter Without Notice in Canada?"],
+  ["landlord-repair-obligations-canada", "How to Get Your Landlord to Fix Something"],
+  ["landlord-selling-property-tenant-rights", "Landlord Selling? Your Rights as a Tenant"],
+  ["lease-red-flags-to-watch-for", "7 Lease Red Flags Every Canadian Renter Should Know"],
+  ["month-to-month-vs-fixed-term-lease", "Month-to-Month vs Fixed-Term Lease in Canada"],
+  ["n12-eviction-ontario", "Got an N12? Your Rights When a Landlord Wants the Unit Back"],
+  ["ontario-standard-lease-explained", "The Ontario Standard Lease, Explained"],
+  ["renoviction-canada-tenant-rights", "Renoviction in Canada: How to Fight Back"],
+  ["renting-without-credit-history-canada", "Renting in Canada With No Credit History"],
+  ["right-to-rent-canada", "When Can a Landlord Refuse to Rent to You?"],
+  ["right-to-rent-uk-vs-canada", "“Right to Rent”: UK Checks vs Canadian Rules"],
 ];
 
+// Optional: pass slugs to regenerate only those cards, e.g.
+//   node scripts/gen-blog-og.mjs n12-eviction-ontario
+const only = new Set(process.argv.slice(2));
+
 for (const [slug, title, category] of posts) {
+  if (only.size && !only.has(slug)) continue;
   const res = new ImageResponse(card(title, category ?? "Canada"), { ...SIZE });
   const buf = Buffer.from(await res.arrayBuffer());
   const dir = `app/blog/${slug}`;

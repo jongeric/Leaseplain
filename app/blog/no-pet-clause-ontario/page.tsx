@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can Your Landlord Say \"No Pets\" in Ontario? What the Law Actually Says | LeasePlain",
-  description:
-    "In Ontario, \"no pet\" clauses in a lease are void under the Residential Tenancies Act. Learn when a landlord can still refuse or evict over a pet, and what your rights are as a tenant with an animal.",
-  alternates: { canonical: "https://leaseplain.com/blog/no-pet-clause-ontario" },
-  openGraph: {
-    title: "Can Your Landlord Say \"No Pets\" in Ontario? What the Law Actually Says | LeasePlain",
-    description:
-      "\"No pet\" lease clauses are void in Ontario. Here is when a landlord can still refuse or evict over a pet — and when they cannot.",
-    url: "https://leaseplain.com/blog/no-pet-clause-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "In Ontario, \"no pet\" clauses in a lease are void under the Residential Tenancies Act. Learn when a landlord can still refuse or evict over a pet, and what your rights are as a tenant with an animal.",
+  path: "/blog/no-pet-clause-ontario",
+  ogDescription: "\"No pet\" lease clauses are void in Ontario. Here is when a landlord can still refuse or evict over a pet — and when they cannot.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/no-pet-clause-ontario/opengraph-image.png",
   keywords: [
     "no pet clause ontario",
     "can landlord say no pets ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "RTA section 14 pets",
     "evicted for having a pet ontario",
   ],
-};
+});
 
 const faqItems = [
   {

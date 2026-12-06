@@ -5,22 +5,16 @@ import Footer from "@/components/Footer";
 import { Shield, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Quebec Tenant Rights: Civil Code, TAL, Rent Increases, and Deposits | LeasePlain",
-  description:
-    "A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/quebec" },
-  openGraph: {
-    type: "website",
-    title: "Quebec Tenant Rights: Civil Code, TAL, Rent Increases, and Deposits | LeasePlain",
-    description: "A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules.",
-    url: "https://leaseplain.com/tenant-rights/quebec",
-  },
+  description: "A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules.",
+  path: "/tenant-rights/quebec",
   keywords: ["Quebec tenant rights", "TAL tribunal logement", "Quebec bail lease", "Quebec rent increase", "renter rights Quebec Canada", "Civil Code Quebec lease", "security deposit Quebec prohibited"],
-};
+});
 
 const leaseFormSections = [
   "Section A — Identification of the dwelling and parties",

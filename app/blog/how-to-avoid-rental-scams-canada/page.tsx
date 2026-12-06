@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How to Spot and Avoid Rental Scams in Canada (2026) | LeasePlain",
-  description:
-    "Fake listings, 'send a deposit to hold it,' and landlords who won't show the unit — rental scams are everywhere. The red flags, how to verify a listing is real, and what to do if you've been scammed.",
-  alternates: { canonical: "https://leaseplain.com/blog/how-to-avoid-rental-scams-canada" },
-  openGraph: {
-    title: "How to Spot and Avoid Rental Scams in Canada (2026) | LeasePlain",
-    description:
-      "The red flags of a rental scam, how to verify a listing, and what to do if you've already sent money.",
-    url: "https://leaseplain.com/blog/how-to-avoid-rental-scams-canada",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "Fake listings, 'send a deposit to hold it,' and landlords who won't show the unit — rental scams are everywhere. The red flags, how to verify a listing is real, and what to do if you've been scammed.",
+  path: "/blog/how-to-avoid-rental-scams-canada",
+  ogDescription: "The red flags of a rental scam, how to verify a listing, and what to do if you've already sent money.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/how-to-avoid-rental-scams-canada/opengraph-image.png",
   keywords: ["rental scams canada", "fake rental listing", "apartment scam", "rental deposit scam", "how to avoid rental scams"],
-};
+});
 
 const faqItems = [
   {

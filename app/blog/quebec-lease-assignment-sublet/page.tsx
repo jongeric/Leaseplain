@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Assigning or Subletting Your Lease in Quebec | LeasePlain",
-  description:
-    "Quebec gives tenants a strong right to assign or sublet — and a landlord can only refuse for a serious reason. How cession de bail differs from subletting, the 15-day rule, and why assignment is often the cleanest exit.",
-  alternates: { canonical: "https://leaseplain.com/blog/quebec-lease-assignment-sublet" },
-  openGraph: {
-    title: "Assigning or Subletting Your Lease in Quebec | LeasePlain",
-    description:
-      "Cession de bail vs subletting in Quebec: your rights, the 15-day landlord-response rule, and which to choose.",
-    url: "https://leaseplain.com/blog/quebec-lease-assignment-sublet",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Quebec gives tenants a strong right to assign or sublet — and a landlord can only refuse for a serious reason. How cession de bail differs from subletting, the 15-day rule, and why assignment is often the cleanest exit.",
+  path: "/blog/quebec-lease-assignment-sublet",
+  ogDescription: "Cession de bail vs subletting in Quebec: your rights, the 15-day landlord-response rule, and which to choose.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/quebec-lease-assignment-sublet/opengraph-image.png",
   keywords: ["cession de bail", "assign lease quebec", "sublet quebec", "lease assignment quebec rights", "subletting quebec rules"],
-};
+});
 
 const faqItems = [
   {

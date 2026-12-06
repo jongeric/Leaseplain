@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Bed Bugs and Pests in a Rental: Who Pays in Ontario? | LeasePlain",
-  description:
-    "In Ontario, dealing with bed bugs, cockroaches, mice, and other pests is almost always the landlord's responsibility — even if you don't know how they got in. Your rights, how to report, and what to do if the landlord ignores it.",
-  alternates: { canonical: "https://leaseplain.com/blog/bed-bugs-pests-landlord-ontario" },
-  openGraph: {
-    title: "Bed Bugs and Pests in a Rental: Who Pays in Ontario? | LeasePlain",
-    description:
-      "Pest control is almost always the landlord's job in Ontario. Your rights and how to force action.",
-    url: "https://leaseplain.com/blog/bed-bugs-pests-landlord-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "In Ontario, dealing with bed bugs, cockroaches, mice, and other pests is almost always the landlord's responsibility — even if you don't know how they got in. Your rights, how to report, and what to do if the landlord ignores it.",
+  path: "/blog/bed-bugs-pests-landlord-ontario",
+  ogDescription: "Pest control is almost always the landlord's job in Ontario. Your rights and how to force action.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/bed-bugs-pests-landlord-ontario/opengraph-image.png",
   keywords: [
     "bed bugs rental ontario who pays",
     "landlord responsibility pests ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "mice apartment landlord ontario",
     "pest control tenant rights ontario",
   ],
-};
+});
 
 const faqItems = [
   {

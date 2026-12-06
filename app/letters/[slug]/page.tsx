@@ -8,6 +8,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import LetterGenerator from "@/components/LetterGenerator";
 import { ChevronRight, Info } from "lucide-react";
 import { LETTERS, getLetter } from "@/lib/letters";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -23,19 +24,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const l = getLetter(slug);
   if (!l) return { title: "Template Not Found | LeasePlain" };
-  return {
+  return buildMetadata({
     title: `${l.title} | LeasePlain`,
     description: l.metaDescription,
-    alternates: { canonical: `https://leaseplain.com/letters/${l.slug}` },
-    openGraph: {
-      title: `${l.title} | LeasePlain`,
-      description: l.metaDescription,
-      url: `https://leaseplain.com/letters/${l.slug}`,
-      type: "website",
-      images: [{ url: "https://leaseplain.com/og/letters.png", width: 1200, height: 630 }],
-    },
+    path: `/letters/${l.slug}`,
+    image: { url: "https://leaseplain.com/og/letters.png", width: 1200, height: 630 },
     keywords: l.keywords,
-  };
+  });
 }
 
 export default async function LetterPage({

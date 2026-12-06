@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can My Landlord Evict Me to Move In a Family Member? (By Province) | LeasePlain",
-  description:
-    "Landlords can end a tenancy for their own use or a close family member's — but the notice, compensation, and 'good faith' rules differ by province. Ontario N12, BC's 3-month notice, Quebec repossession, and more, plus your rights if it's bad faith.",
-  alternates: { canonical: "https://leaseplain.com/blog/n12-own-use-eviction-family-member-canada" },
-  openGraph: {
-    title: "Can My Landlord Evict Me to Move In a Family Member? (By Province) | LeasePlain",
-    description:
-      "Own-use eviction rules by province — notice, compensation, and what to do if your landlord is acting in bad faith.",
-    url: "https://leaseplain.com/blog/n12-own-use-eviction-family-member-canada",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "Landlords can end a tenancy for their own use or a close family member's — but the notice, compensation, and 'good faith' rules differ by province. Ontario N12, BC's 3-month notice, Quebec repossession, and more, plus your rights if it's bad faith.",
+  path: "/blog/n12-own-use-eviction-family-member-canada",
+  ogDescription: "Own-use eviction rules by province — notice, compensation, and what to do if your landlord is acting in bad faith.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/n12-own-use-eviction-family-member-canada/opengraph-image.png",
   keywords: ["landlord own use eviction", "n12 eviction family member", "evict tenant to move in", "landlord use eviction canada", "own use eviction by province"],
-};
+});
 
 const ROWS: Array<{ prov: string; notice: string; comp: string }> = [
   { prov: "Ontario (N12)", notice: "60 days (to end of a rental period)", comp: "1 month's rent" },

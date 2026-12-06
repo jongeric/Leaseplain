@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How to Fight an Illegal Eviction in Ontario | LeasePlain",
-  description:
-    "Learn what makes an eviction notice invalid in Ontario, what N4/N12/N13 notices mean, how to file a T2 application at the LTB, and what bad-faith eviction means for tenants.",
-  alternates: { canonical: "https://leaseplain.com/blog/how-to-fight-an-illegal-eviction-ontario" },
-  openGraph: {
-    title: "How to Fight an Illegal Eviction in Ontario | LeasePlain",
-    description:
-      "Learn what makes an Ontario eviction notice invalid, how to file a T2 at the LTB, and what bad-faith eviction means for tenants.",
-    url: "https://leaseplain.com/blog/how-to-fight-an-illegal-eviction-ontario",
-    type: "article",
-    publishedTime: "2026-02-15T00:00:00Z",
-    modifiedTime: "2026-02-15T00:00:00Z",
-  },
+  description: "Learn what makes an eviction notice invalid in Ontario, what N4/N12/N13 notices mean, how to file a T2 application at the LTB, and what bad-faith eviction means for tenants.",
+  path: "/blog/how-to-fight-an-illegal-eviction-ontario",
+  image: "/blog/how-to-fight-an-illegal-eviction-ontario/opengraph-image.png",
+  ogDescription: "Learn what makes an Ontario eviction notice invalid, how to file a T2 at the LTB, and what bad-faith eviction means for tenants.",
+  type: "article",
+  publishedTime: "2026-02-15T00:00:00Z",
+  modifiedTime: "2026-02-15T00:00:00Z",
   keywords: [
     "illegal eviction ontario",
     "fight eviction ontario",
@@ -35,7 +31,7 @@ export const metadata: Metadata = {
     "eviction notice invalid ontario",
     "N12 notice ontario",
   ],
-};
+});
 
 const faqItems = [
   {

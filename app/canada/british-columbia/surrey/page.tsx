@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Surrey, BC | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Surrey renters: understand your rights under BC's Residential Tenancy Act. Learn about renovictions, illegal fees, and RTB dispute resolution in Surrey.",
-  alternates: { canonical: "https://leaseplain.com/canada/british-columbia/surrey" },
-  openGraph: {
-    title: "Lease Help in Surrey, BC | Tenant Rights & Lease Review | LeasePlain",
-    description: "Surrey renters: understand your rights under BC's Residential Tenancy Act. Learn about renovictions, illegal fees, and RTB dispute resolution in Surrey.",
-    url: "https://leaseplain.com/canada/british-columbia/surrey",
-    type: "website",
-  },
-};
+  description: "Surrey renters: understand your rights under BC's Residential Tenancy Act. Learn about renovictions, illegal fees, and RTB dispute resolution in Surrey.",
+  path: "/canada/british-columbia/surrey",
+});
 
 const surreyRights = [
   "BC's Residential Tenancy Act applies in full to all private residential rentals in Surrey, including basement suites, townhouses, and condominiums.",

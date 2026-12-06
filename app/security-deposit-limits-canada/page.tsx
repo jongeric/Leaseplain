@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { PiggyBank, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Security Deposit Limits by Province in Canada (2026) | LeasePlain",
-  description:
-    "How much deposit a landlord can charge in every Canadian province, the return deadline, and whether interest is owed — Ontario, BC, Alberta, Quebec, Manitoba, Saskatchewan, Nova Scotia, New Brunswick, PEI, and Newfoundland — in one citable table.",
-  alternates: { canonical: "https://leaseplain.com/security-deposit-limits-canada" },
-  openGraph: {
-    title: "Security Deposit Limits by Province in Canada (2026) | LeasePlain",
-    description:
-      "Maximum deposit, return deadline, and interest rules for every Canadian province in one comparison table.",
-    url: "https://leaseplain.com/security-deposit-limits-canada",
-    type: "article",
-  },
+  description: "How much deposit a landlord can charge in every Canadian province, the return deadline, and whether interest is owed — Ontario, BC, Alberta, Quebec, Manitoba, Saskatchewan, Nova Scotia, New Brunswick, PEI, and Newfoundland — in one citable table.",
+  path: "/security-deposit-limits-canada",
+  ogDescription: "Maximum deposit, return deadline, and interest rules for every Canadian province in one comparison table.",
+  type: "article",
+  image: "/security-deposit-limits-canada/opengraph-image.png",
   keywords: [
     "security deposit limits canada",
     "how much deposit can a landlord charge",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "security deposit return deadline canada",
     "deposit rules by province",
   ],
-};
+});
 
 // Verified against provincial residential-tenancy authorities (Sept 2026).
 // Deposit rules differ sharply by province — some ban deposits entirely.

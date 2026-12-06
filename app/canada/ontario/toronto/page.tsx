@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Toronto, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Toronto renters: understand your rights under the Ontario Residential Tenancies Act. Learn about condo leases, above-guideline rent increases, and LTB hearings in Toronto.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/toronto" },
-  openGraph: {
-    title: "Lease Help in Toronto, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "Toronto renters: understand your rights under the Ontario Residential Tenancies Act. Learn about condo leases, above-guideline rent increases, and LTB hearings in Toronto.",
-    url: "https://leaseplain.com/canada/ontario/toronto",
-    type: "website",
-  },
-};
+  description: "Toronto renters: understand your rights under the Ontario Residential Tenancies Act. Learn about condo leases, above-guideline rent increases, and LTB hearings in Toronto.",
+  path: "/canada/ontario/toronto",
+});
 
 const torontoRights = [
   "The Ontario RTA applies in full to all private residential rentals in Toronto, including condominiums.",

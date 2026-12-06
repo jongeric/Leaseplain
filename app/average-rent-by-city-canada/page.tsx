@@ -6,6 +6,7 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { Building2, ChevronRight, AlertTriangle } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -14,18 +15,13 @@ const SNAPSHOT = "August 2026";
 const NATIONAL_1BR = 1770;
 const NATIONAL_2BR = 2159;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: `Average Rent by City in Canada (${SNAPSHOT}) | LeasePlain`,
-  description:
-    "Approximate average one-bedroom rent in Canada's major cities — Vancouver, Toronto, Halifax, Ottawa, Montreal, Calgary, Edmonton, and Winnipeg — as of August 2026, with how each compares to the national average.",
-  alternates: { canonical: "https://leaseplain.com/average-rent-by-city-canada" },
-  openGraph: {
-    title: `Average Rent by City in Canada (${SNAPSHOT}) | LeasePlain`,
-    description:
-      "Approximate average one-bedroom rent across major Canadian cities, and how each compares to the national average.",
-    url: "https://leaseplain.com/average-rent-by-city-canada",
-    type: "article",
-  },
+  description: "Approximate average one-bedroom rent in Canada's major cities — Vancouver, Toronto, Halifax, Ottawa, Montreal, Calgary, Edmonton, and Winnipeg — as of August 2026, with how each compares to the national average.",
+  path: "/average-rent-by-city-canada",
+  ogDescription: "Approximate average one-bedroom rent across major Canadian cities, and how each compares to the national average.",
+  type: "article",
+  image: "/average-rent-by-city-canada/opengraph-image.png",
   keywords: [
     "average rent by city canada",
     "average rent toronto vancouver montreal",
@@ -33,7 +29,7 @@ export const metadata: Metadata = {
     "cost of rent canada by city",
     "average rent canada 2026",
   ],
-};
+});
 
 // Approximate average ASKING rent for a one-bedroom, rounded to the nearest $10.
 // Sources: Rentals.ca National Rent Report + Statistics Canada (Aug 2026).

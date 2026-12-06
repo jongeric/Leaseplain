@@ -7,21 +7,15 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "New York Tenant Rights 2026: Rent Stabilization, Deposits & Eviction | LeasePlain",
-  description:
-    "Learn about New York tenant rights under the Housing Stability & Tenant Protection Act, rent stabilization, and DHCR oversight. LeasePlain's AI lease analysis for New York is coming soon.",
-  alternates: { canonical: "https://leaseplain.com/united-states/new-york" },
-  openGraph: {
-    title: "New York Tenant Rights 2026: Rent Stabilization, Deposits & Eviction | LeasePlain",
-    description: "Learn about New York tenant rights under the Housing Stability & Tenant Protection Act, rent stabilization, and DHCR oversight. LeasePlain's AI lease analysis for New York is coming soon.",
-    url: "https://leaseplain.com/united-states/new-york",
-    type: "website",
-  },
-};
+  description: "Learn about New York tenant rights under the Housing Stability & Tenant Protection Act, rent stabilization, and DHCR oversight. LeasePlain's AI lease analysis for New York is coming soon.",
+  path: "/united-states/new-york",
+});
 
 const nyProtections = [
   "The Housing Stability and Tenant Protection Act of 2019 (HSTPA) strengthened rent stabilization protections for over one million New York City apartments.",

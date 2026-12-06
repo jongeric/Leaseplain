@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The Nova Scotia Eviction Process: Notices & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in Nova Scotia isn't an automatic removal. The notice types, the 15-day pay-and-stay window for unpaid rent, and how to dispute through the Residential Tenancies Program.",
-  alternates: { canonical: "https://leaseplain.com/blog/nova-scotia-eviction-process" },
-  openGraph: {
-    title: "The Nova Scotia Eviction Process: Notices & Your Rights | LeasePlain",
-    description:
-      "Nova Scotia eviction notice types, the Form D 15-day window, and the Residential Tenancies Program process.",
-    url: "https://leaseplain.com/blog/nova-scotia-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in Nova Scotia isn't an automatic removal. The notice types, the 15-day pay-and-stay window for unpaid rent, and how to dispute through the Residential Tenancies Program.",
+  path: "/blog/nova-scotia-eviction-process",
+  ogDescription: "Nova Scotia eviction notice types, the Form D 15-day window, and the Residential Tenancies Program process.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/nova-scotia-eviction-process/opengraph-image.png",
   keywords: ["nova scotia eviction process", "form d nova scotia", "how to fight eviction nova scotia", "residential tenancies program nova scotia", "eviction notice ns"],
-};
+});
 
 const faqItems = [
   {

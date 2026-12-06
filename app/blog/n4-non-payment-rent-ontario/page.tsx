@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Got an N4 in Ontario? Eviction for Non-Payment of Rent, Explained | LeasePlain",
-  description:
-    "An N4 notice is not an eviction. Learn how the 14-day period works, how to void the notice by paying, your right to 'pay and stay' up to the last minute, and what happens at the LTB.",
-  alternates: { canonical: "https://leaseplain.com/blog/n4-non-payment-rent-ontario" },
-  openGraph: {
-    title: "Got an N4 in Ontario? Eviction for Non-Payment of Rent, Explained | LeasePlain",
-    description:
-      "An N4 is not an eviction. How the 14-day period works, how to void it, and your 'pay and stay' rights in Ontario.",
-    url: "https://leaseplain.com/blog/n4-non-payment-rent-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "An N4 notice is not an eviction. Learn how the 14-day period works, how to void the notice by paying, your right to 'pay and stay' up to the last minute, and what happens at the LTB.",
+  path: "/blog/n4-non-payment-rent-ontario",
+  ogDescription: "An N4 is not an eviction. How the 14-day period works, how to void it, and your 'pay and stay' rights in Ontario.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/n4-non-payment-rent-ontario/opengraph-image.png",
   keywords: [
     "N4 ontario",
     "eviction non payment rent ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "pay and stay ontario",
     "behind on rent ontario",
   ],
-};
+});
 
 const faqItems = [
   {

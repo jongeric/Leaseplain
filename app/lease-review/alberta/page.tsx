@@ -6,22 +6,16 @@ import { MapPin, ChevronRight, Upload, CheckCircle, ShieldCheck, Gauge, FileSear
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Alberta Lease Review: Check Your Lease for Risks Before You Sign | LeasePlain",
-  description:
-    "Get your Alberta lease reviewed in minutes. LeasePlain checks your lease against the Residential Tenancies Act, flags illegal clauses, hidden fees, and landlord red flags.",
-  alternates: { canonical: "https://leaseplain.com/lease-review/alberta" },
+  description: "Get your Alberta lease reviewed in minutes. LeasePlain checks your lease against the Residential Tenancies Act, flags illegal clauses, hidden fees, and landlord red flags.",
+  path: "/lease-review/alberta",
   keywords: ["Alberta lease review", "review my lease Alberta", "is my lease legal Alberta", "RTA lease check Alberta", "Alberta tenancy agreement review"],
-  openGraph: {
-    title: "Alberta Lease Review: Check Your Lease for Risks Before You Sign | LeasePlain",
-    description: "Get your Alberta lease reviewed in minutes. LeasePlain checks your lease against the Residential Tenancies Act, flags illegal clauses, hidden fees, and landlord red flags.",
-    url: "https://leaseplain.com/lease-review/alberta",
-    type: "website",
-  },
-};
+});
 
 const checks = [
   { icon: ShieldCheck, title: "RTA Compliance", desc: "Every clause is checked against the Residential Tenancies Act (RSA 2000, c. R-17.1) — Alberta's binding tenancy law." },

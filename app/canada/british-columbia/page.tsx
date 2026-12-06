@@ -5,21 +5,16 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Tenant Rights: Lease Help Under the Residential Tenancy Act | LeasePlain",
-  description:
-    "Understand your rights as a BC renter under the Residential Tenancy Act. Learn about the RTB dispute process, security deposit rules, rent increase limits, and BC-specific lease protections.",
-  alternates: { canonical: "https://leaseplain.com/canada/british-columbia" },
-  openGraph: {
-    title: "BC Tenant Rights: Lease Help Under the Residential Tenancy Act | LeasePlain",
-    description: "Understand your rights as a BC renter under the Residential Tenancy Act. Learn about the RTB dispute process, security deposit rules, rent increase limits, and BC-specific lease protections.",
-    url: "https://leaseplain.com/canada/british-columbia",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a BC renter under the Residential Tenancy Act. Learn about the RTB dispute process, security deposit rules, rent increase limits, and BC-specific lease protections.",
+  path: "/canada/british-columbia",
+  image: "/canada/british-columbia/opengraph-image.png",
+});
 
 const bcProtections = [
   "Security deposits are capped at one-half (0.5x) of one month's rent.",

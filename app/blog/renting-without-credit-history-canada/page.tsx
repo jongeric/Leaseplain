@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Renting in Canada With No Credit History: Newcomer & Student Guide | LeasePlain",
-  description:
-    "No Canadian credit history? Landlords cannot treat that as bad credit. Here is how newcomers and students can prove they are reliable tenants — and which landlord demands are illegal.",
-  alternates: { canonical: "https://leaseplain.com/blog/renting-without-credit-history-canada" },
-  openGraph: {
-    title: "Renting in Canada With No Credit History: Newcomer & Student Guide | LeasePlain",
-    description:
-      "No Canadian credit history? Landlords cannot treat that as bad credit. How newcomers and students can prove reliability — and which landlord demands are illegal.",
-    url: "https://leaseplain.com/blog/renting-without-credit-history-canada",
-    type: "article",
-    publishedTime: "2026-07-14T00:00:00Z",
-    modifiedTime: "2026-07-14T00:00:00Z",
-  },
+  description: "No Canadian credit history? Landlords cannot treat that as bad credit. Here is how newcomers and students can prove they are reliable tenants — and which landlord demands are illegal.",
+  path: "/blog/renting-without-credit-history-canada",
+  image: "/blog/renting-without-credit-history-canada/opengraph-image.png",
+  ogDescription: "No Canadian credit history? Landlords cannot treat that as bad credit. How newcomers and students can prove reliability — and which landlord demands are illegal.",
+  type: "article",
+  publishedTime: "2026-07-14T00:00:00Z",
+  modifiedTime: "2026-07-14T00:00:00Z",
   keywords: [
     "renting in Canada no credit history",
     "newcomer renting Canada",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "guarantor rental Canada",
     "landlord asking for 12 months rent upfront",
   ],
-};
+});
 
 const faqItems = [
   {

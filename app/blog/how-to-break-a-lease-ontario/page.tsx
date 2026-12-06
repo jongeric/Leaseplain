@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How to Break a Lease in Ontario (Legally) | LeasePlain",
-  description:
-    "You generally can't end a fixed-term lease early just by giving notice in Ontario. Here are the legal ways to break a lease — assignment, subletting, an N11 agreement, and the landlord's duty to mitigate.",
-  alternates: { canonical: "https://leaseplain.com/blog/how-to-break-a-lease-ontario" },
-  openGraph: {
-    title: "How to Break a Lease in Ontario (Legally) | LeasePlain",
-    description:
-      "The legal ways to get out of a fixed-term lease early in Ontario — assignment, sublet, N11, and the duty to mitigate.",
-    url: "https://leaseplain.com/blog/how-to-break-a-lease-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "You generally can't end a fixed-term lease early just by giving notice in Ontario. Here are the legal ways to break a lease — assignment, subletting, an N11 agreement, and the landlord's duty to mitigate.",
+  path: "/blog/how-to-break-a-lease-ontario",
+  ogDescription: "The legal ways to get out of a fixed-term lease early in Ontario — assignment, sublet, N11, and the duty to mitigate.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/how-to-break-a-lease-ontario/opengraph-image.png",
   keywords: [
     "how to break a lease ontario",
     "breaking a lease early ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "end fixed term lease early ontario",
     "duty to mitigate ontario",
   ],
-};
+});
 
 const faqItems = [
   {

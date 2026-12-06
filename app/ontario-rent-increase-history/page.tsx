@@ -6,29 +6,24 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { TrendingUp, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Rent Increase Guideline History (2020–2027) | LeasePlain",
-  description:
-    "Every Ontario rent increase guideline from 2020 to 2027 in one table — including the 2021 rent freeze and the 2.5% legal cap. A citable reference for tenants, journalists, and researchers.",
-  alternates: { canonical: "https://leaseplain.com/ontario-rent-increase-history" },
-  openGraph: {
-    title: "Ontario Rent Increase Guideline History (2020–2027) | LeasePlain",
-    description:
-      "Every Ontario rent increase guideline from 2020 to 2027, with context on the freeze and the 2.5% cap.",
-    url: "https://leaseplain.com/ontario-rent-increase-history",
-    type: "article",
-    images: [{ url: "https://leaseplain.com/diagrams/ontario-rent-increase-2026.png", width: 1200, height: 630 }],
-  },
+  description: "Every Ontario rent increase guideline from 2020 to 2027 in one table — including the 2021 rent freeze and the 2.5% legal cap. A citable reference for tenants, journalists, and researchers.",
+  path: "/ontario-rent-increase-history",
+  ogDescription: "Every Ontario rent increase guideline from 2020 to 2027, with context on the freeze and the 2.5% cap.",
+  type: "article",
+  image: { url: "https://leaseplain.com/diagrams/ontario-rent-increase-2026.png", width: 1200, height: 630 },
   keywords: [
     "ontario rent increase guideline history",
     "ontario rent increase by year",
     "ontario rent guideline 2020 2021 2022 2023 2024 2025 2026 2027",
     "ontario rent freeze 2021",
   ],
-};
+});
 
 // Ontario's annual rent increase guideline. The guideline is capped at 2.5% by
 // law; 2021 was a legislated freeze. Figures match LeasePlain's published

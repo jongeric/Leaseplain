@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can I Withhold Rent if My Landlord Won't Make Repairs in Ontario? | LeasePlain",
-  description:
-    "It's one of the most common — and most dangerous — misconceptions in Ontario renting. Withholding rent over repairs can get you evicted. Here's what to do instead: the T6 application, rent abatement, and building your case.",
-  alternates: { canonical: "https://leaseplain.com/blog/withholding-rent-repairs-ontario" },
-  openGraph: {
-    title: "Can I Withhold Rent if My Landlord Won't Make Repairs in Ontario? | LeasePlain",
-    description:
-      "Withholding rent over repairs can get you evicted in Ontario. Here's the safe, effective route: the T6 application and rent abatement.",
-    url: "https://leaseplain.com/blog/withholding-rent-repairs-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "It's one of the most common — and most dangerous — misconceptions in Ontario renting. Withholding rent over repairs can get you evicted. Here's what to do instead: the T6 application, rent abatement, and building your case.",
+  path: "/blog/withholding-rent-repairs-ontario",
+  ogDescription: "Withholding rent over repairs can get you evicted in Ontario. Here's the safe, effective route: the T6 application and rent abatement.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/withholding-rent-repairs-ontario/opengraph-image.png",
   keywords: [
     "withhold rent ontario",
     "can i stop paying rent repairs ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "rent abatement ontario",
     "landlord won't repair ontario",
   ],
-};
+});
 
 const faqItems = [
   {

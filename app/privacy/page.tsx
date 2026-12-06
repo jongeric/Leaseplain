@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -13,17 +14,11 @@ const schema = {
   "url": "https://leaseplain.com/privacy",
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Privacy Policy | LeasePlain",
   description: "LeasePlain's privacy policy — how we handle your data, your lease documents, and your personal information.",
-  alternates: { canonical: "https://leaseplain.com/privacy" },
-  openGraph: {
-    title: "Privacy Policy | LeasePlain",
-    description: "LeasePlain's privacy policy — how we handle your data, your lease documents, and your personal information.",
-    url: "https://leaseplain.com/privacy",
-    type: "website",
-  },
-};
+  path: "/privacy",
+});
 
 const lastUpdated = "May 6, 2026";
 

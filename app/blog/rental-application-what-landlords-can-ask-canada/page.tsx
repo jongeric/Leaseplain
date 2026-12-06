@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "What Can a Landlord Legally Ask For on a Rental Application in Canada? | LeasePlain",
-  description:
-    "Can a landlord ask for your SIN, a credit check, bank statements, or a deposit before you sign? What's legal, what you can refuse, and your privacy rights as a rental applicant in Canada.",
-  alternates: { canonical: "https://leaseplain.com/blog/rental-application-what-landlords-can-ask-canada" },
-  openGraph: {
-    title: "What Can a Landlord Legally Ask For on a Rental Application in Canada? | LeasePlain",
-    description:
-      "SIN, credit checks, bank statements, deposits — what a landlord can and can't ask for on a rental application, and your privacy rights.",
-    url: "https://leaseplain.com/blog/rental-application-what-landlords-can-ask-canada",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "Can a landlord ask for your SIN, a credit check, bank statements, or a deposit before you sign? What's legal, what you can refuse, and your privacy rights as a rental applicant in Canada.",
+  path: "/blog/rental-application-what-landlords-can-ask-canada",
+  ogDescription: "SIN, credit checks, bank statements, deposits — what a landlord can and can't ask for on a rental application, and your privacy rights.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/rental-application-what-landlords-can-ask-canada/opengraph-image.png",
   keywords: ["rental application canada", "can a landlord ask for sin", "credit check rental application", "what can a landlord ask for", "rental application rights canada"],
-};
+});
 
 const faqItems = [
   {

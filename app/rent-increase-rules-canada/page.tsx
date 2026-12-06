@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { TrendingUp, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Rent Increase Rules by Province in Canada (2026) | LeasePlain",
-  description:
-    "Which provinces have rent control, the 2026 maximum rent increase, and the notice a landlord must give — Ontario 2.1%, BC 2.3%, Manitoba 1.8%, PEI 2%, Nova Scotia 5%, and the provinces with no cap — in one citable table.",
-  alternates: { canonical: "https://leaseplain.com/rent-increase-rules-canada" },
-  openGraph: {
-    title: "Rent Increase Rules by Province in Canada (2026) | LeasePlain",
-    description:
-      "Rent control status, 2026 maximum increase, and notice required for every Canadian province in one table.",
-    url: "https://leaseplain.com/rent-increase-rules-canada",
-    type: "article",
-  },
+  description: "Which provinces have rent control, the 2026 maximum rent increase, and the notice a landlord must give — Ontario 2.1%, BC 2.3%, Manitoba 1.8%, PEI 2%, Nova Scotia 5%, and the provinces with no cap — in one citable table.",
+  path: "/rent-increase-rules-canada",
+  ogDescription: "Rent control status, 2026 maximum increase, and notice required for every Canadian province in one table.",
+  type: "article",
+  image: "/rent-increase-rules-canada/opengraph-image.png",
   keywords: [
     "rent increase rules by province canada",
     "how much can landlord raise rent 2026",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "rent increase cap 2026",
     "rent increase notice by province",
   ],
-};
+});
 
 // Verified against provincial authorities (Sept 2026). Figures are the 2026
 // maximum allowable increase for existing tenancies where a cap exists.

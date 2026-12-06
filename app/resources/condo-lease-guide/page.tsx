@@ -6,22 +6,16 @@ import { Home, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-r
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Condo Lease Guide: What's Different About Renting a Condo | LeasePlain",
-  description:
-    "Renting a condo is different from renting in a purpose-built building. Learn about condo rules, investor landlords, your rights if the unit is sold, and what to watch for in a condo lease.",
-  alternates: { canonical: "https://leaseplain.com/resources/condo-lease-guide" },
-  openGraph: {
-    title: "Condo Lease Guide: What's Different About Renting a Condo | LeasePlain",
-    description: "Renting a condo is different from renting in a purpose-built building. Learn about condo rules, investor landlords, your rights if the unit is sold, and what to watch for in a condo lease.",
-    url: "https://leaseplain.com/resources/condo-lease-guide",
-    type: "website",
-  },
+  description: "Renting a condo is different from renting in a purpose-built building. Learn about condo rules, investor landlords, your rights if the unit is sold, and what to watch for in a condo lease.",
+  path: "/resources/condo-lease-guide",
   keywords: ["condo lease guide", "renting a condo", "condo tenant rights", "investor landlord lease", "condo corporation rules"],
-};
+});
 
 export default function CondoLeaseGuidePage() {
   return (

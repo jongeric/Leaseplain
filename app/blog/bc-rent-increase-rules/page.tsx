@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Rent Increase Rules: Limits, Notice & Disputes | LeasePlain",
-  description:
-    "In BC your landlord can raise rent only once a year, up to the annual limit set by the province, with three full months' written notice. How the cap works, what's exempt, and how to challenge an illegal increase.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-rent-increase-rules" },
-  openGraph: {
-    title: "BC Rent Increase Rules: Limits, Notice & Disputes | LeasePlain",
-    description:
-      "How much and how often rent can rise in British Columbia, the notice required, and how to dispute an illegal increase.",
-    url: "https://leaseplain.com/blog/bc-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In BC your landlord can raise rent only once a year, up to the annual limit set by the province, with three full months' written notice. How the cap works, what's exempt, and how to challenge an illegal increase.",
+  path: "/blog/bc-rent-increase-rules",
+  ogDescription: "How much and how often rent can rise in British Columbia, the notice required, and how to dispute an illegal increase.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/bc-rent-increase-rules/opengraph-image.png",
   keywords: ["bc rent increase rules", "how much can landlord raise rent bc", "rent increase notice bc", "bc rent increase limit", "illegal rent increase bc"],
-};
+});
 
 const faqItems = [
   {

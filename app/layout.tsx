@@ -3,6 +3,7 @@ import { Inter, Fraunces } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import OrganizationSchema from "@/components/OrganizationSchema";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -39,12 +40,12 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: "LeasePlain",
     type: "website",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "LeasePlain – Understand Your Lease in Plain English" }],
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     site: "@leaseplain",
-    images: ["/opengraph-image"],
+    images: [DEFAULT_OG_IMAGE.url],
   },
 };
 

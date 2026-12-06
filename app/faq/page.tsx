@@ -3,21 +3,15 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { HelpCircle, ChevronRight, Upload } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "FAQ – Frequently Asked Questions | LeasePlain",
-  description:
-    "Answers to the most common questions about LeasePlain, lease analysis, tenant rights, and what our AI can and can't do.",
-  alternates: { canonical: "https://leaseplain.com/faq" },
-  openGraph: {
-    title: "FAQ – Frequently Asked Questions | LeasePlain",
-    description: "Answers to the most common questions about LeasePlain, lease analysis, tenant rights, and what our AI can and can't do.",
-    url: "https://leaseplain.com/faq",
-    type: "website",
-  },
-};
+  description: "Answers to the most common questions about LeasePlain, lease analysis, tenant rights, and what our AI can and can't do.",
+  path: "/faq",
+});
 
 const faqs = [
   {

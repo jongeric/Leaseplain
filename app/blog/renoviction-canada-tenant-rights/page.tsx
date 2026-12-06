@@ -10,27 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
-  title:
-    "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations | LeasePlain",
-  description:
-    "Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
-  alternates: {
-    canonical: "https://leaseplain.com/blog/renoviction-canada-tenant-rights",
-  },
-  openGraph: {
-    title:
-      "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations | LeasePlain",
-    description:
-      "Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
-    url: "https://leaseplain.com/blog/renoviction-canada-tenant-rights",
-    type: "article",
-    publishedTime: "2026-04-20T00:00:00Z",
-    modifiedTime: "2026-06-01T00:00:00Z",
-  },
+export const metadata: Metadata = buildMetadata({
+  title: "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations | LeasePlain",
+  description: "Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
+  path: "/blog/renoviction-canada-tenant-rights",
+  image: "/blog/renoviction-canada-tenant-rights/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-04-20T00:00:00Z",
+  modifiedTime: "2026-06-01T00:00:00Z",
   keywords: [
     "renoviction Canada",
     "N13 notice Ontario",
@@ -38,7 +29,7 @@ export const metadata: Metadata = {
     "right of first refusal renovation",
     "fight renoviction",
   ],
-};
+});
 
 const faqItems = [
   {

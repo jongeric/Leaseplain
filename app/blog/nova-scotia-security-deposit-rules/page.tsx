@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Nova Scotia Security Deposit Rules: Half a Month & Refunds | LeasePlain",
-  description:
-    "In Nova Scotia a security deposit can't exceed half a month's rent, must earn interest, and has to be returned within 10 days of the tenancy ending. The rules on deductions and how to get it back.",
-  alternates: { canonical: "https://leaseplain.com/blog/nova-scotia-security-deposit-rules" },
-  openGraph: {
-    title: "Nova Scotia Security Deposit Rules: Half a Month & Refunds | LeasePlain",
-    description:
-      "Deposit cap, interest, and the 10-day return rule in Nova Scotia, plus what a landlord can deduct.",
-    url: "https://leaseplain.com/blog/nova-scotia-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Nova Scotia a security deposit can't exceed half a month's rent, must earn interest, and has to be returned within 10 days of the tenancy ending. The rules on deductions and how to get it back.",
+  path: "/blog/nova-scotia-security-deposit-rules",
+  ogDescription: "Deposit cap, interest, and the 10-day return rule in Nova Scotia, plus what a landlord can deduct.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/nova-scotia-security-deposit-rules/opengraph-image.png",
   keywords: ["nova scotia security deposit", "damage deposit nova scotia", "getting deposit back nova scotia", "how much deposit nova scotia", "security deposit rules ns"],
-};
+});
 
 const faqItems = [
   {

@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Repairs & Maintenance in BC: Your Rights | LeasePlain",
-  description:
-    "Your BC landlord must keep the unit repaired, safe, and meeting health and safety standards — including heat and pest control. What counts as their responsibility, how to demand repairs, and how to get a rent reduction if they don't act.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-landlord-repairs-maintenance" },
-  openGraph: {
-    title: "Landlord Repairs & Maintenance in BC: Your Rights | LeasePlain",
-    description:
-      "Repairs, heat, pests, and emergency repairs in BC — your landlord's obligations and how to enforce them.",
-    url: "https://leaseplain.com/blog/bc-landlord-repairs-maintenance",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Your BC landlord must keep the unit repaired, safe, and meeting health and safety standards — including heat and pest control. What counts as their responsibility, how to demand repairs, and how to get a rent reduction if they don't act.",
+  path: "/blog/bc-landlord-repairs-maintenance",
+  ogDescription: "Repairs, heat, pests, and emergency repairs in BC — your landlord's obligations and how to enforce them.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/bc-landlord-repairs-maintenance/opengraph-image.png",
   keywords: ["landlord repairs bc", "landlord maintenance obligations bc", "emergency repairs bc", "no heat rental bc", "rent reduction repairs bc"],
-};
+});
 
 const faqItems = [
   {

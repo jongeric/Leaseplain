@@ -7,13 +7,13 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import CTASection from "@/components/CTASection";
 import { CheckCircle, XCircle, AlertTriangle, ChevronRight, Upload } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can ChatGPT Review a Lease? What Canadian Renters Should Know | LeasePlain",
-  description:
-    "ChatGPT can explain lease language, but it doesn't know Canadian provincial tenancy law. Here's what it can and can't do — and what to use instead.",
+  description: "ChatGPT can explain lease language, but it doesn't know Canadian provincial tenancy law. Here's what it can and can't do — and what to use instead.",
   keywords: [
     "can chatgpt review a lease",
     "chatgpt lease review Canada",
@@ -21,15 +21,8 @@ export const metadata: Metadata = {
     "chatgpt vs leaseplain",
     "chatgpt Canadian tenancy law",
   ],
-  alternates: { canonical: "https://leaseplain.com/resources/can-chatgpt-review-a-lease" },
-  openGraph: {
-    title: "Can ChatGPT Review a Lease? What Canadian Renters Should Know | LeasePlain",
-    description:
-      "ChatGPT can explain lease language, but it doesn't know Canadian provincial tenancy law. Here's what it can and can't do — and what to use instead.",
-    url: "https://leaseplain.com/resources/can-chatgpt-review-a-lease",
-    type: "website",
-  },
-};
+  path: "/resources/can-chatgpt-review-a-lease",
+});
 
 const strengths = [
   {

@@ -10,27 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
-  title:
-    "How to Get Your Landlord to Fix Something: Repair Rights Across Canada | LeasePlain",
-  description:
-    "Learn your repair rights as a tenant in Canada. Ontario T6 applications, BC RTB disputes, Alberta RTDRS, and Quebec TAL — plus what you cannot do if your landlord ignores repairs.",
-  alternates: {
-    canonical: "https://leaseplain.com/blog/landlord-repair-obligations-canada",
-  },
-  openGraph: {
-    title:
-      "How to Get Your Landlord to Fix Something: Repair Rights Across Canada | LeasePlain",
-    description:
-      "Learn your repair rights as a tenant in Canada. Ontario T6 applications, BC RTB disputes, Alberta RTDRS, and Quebec TAL — plus what you cannot do if your landlord ignores repairs.",
-    url: "https://leaseplain.com/blog/landlord-repair-obligations-canada",
-    type: "article",
-    publishedTime: "2026-06-05T00:00:00Z",
-    modifiedTime: "2026-06-05T00:00:00Z",
-  },
+export const metadata: Metadata = buildMetadata({
+  title: "How to Get Your Landlord to Fix Something: Repair Rights Across Canada | LeasePlain",
+  description: "Learn your repair rights as a tenant in Canada. Ontario T6 applications, BC RTB disputes, Alberta RTDRS, and Quebec TAL — plus what you cannot do if your landlord ignores repairs.",
+  path: "/blog/landlord-repair-obligations-canada",
+  image: "/blog/landlord-repair-obligations-canada/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-06-05T00:00:00Z",
+  modifiedTime: "2026-06-05T00:00:00Z",
   keywords: [
     "landlord repair obligations Canada",
     "how to get landlord to fix something",
@@ -38,7 +29,7 @@ export const metadata: Metadata = {
     "rent abatement Ontario",
     "tenant repair rights Canada",
   ],
-};
+});
 
 const faqItems = [
   {

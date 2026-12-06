@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { PawPrint, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can a Landlord Say No Pets? Rules by Province | LeasePlain",
-  description:
-    "Whether a landlord can refuse pets or enforce a 'no-pet' clause in every Canadian province — Ontario is the one province where no-pet clauses are void. Pet deposits, service animals, and the rules in one citable table.",
-  alternates: { canonical: "https://leaseplain.com/pet-rules-by-province-canada" },
-  openGraph: {
-    title: "Can a Landlord Say No Pets? Rules by Province | LeasePlain",
-    description:
-      "Can a landlord refuse pets? No-pet clauses, pet deposits, and service-animal rules for every Canadian province in one table.",
-    url: "https://leaseplain.com/pet-rules-by-province-canada",
-    type: "article",
-  },
+  description: "Whether a landlord can refuse pets or enforce a 'no-pet' clause in every Canadian province — Ontario is the one province where no-pet clauses are void. Pet deposits, service animals, and the rules in one citable table.",
+  path: "/pet-rules-by-province-canada",
+  ogDescription: "Can a landlord refuse pets? No-pet clauses, pet deposits, and service-animal rules for every Canadian province in one table.",
+  type: "article",
+  image: "/pet-rules-by-province-canada/opengraph-image.png",
   keywords: [
     "can a landlord say no pets canada",
     "no pet clause by province",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "are no-pet clauses legal",
     "renting with pets canada",
   ],
-};
+});
 
 // Verified against provincial residential-tenancy authorities (Oct 2026).
 // Ontario is the notable outlier: no-pet clauses are void once a lease is signed.

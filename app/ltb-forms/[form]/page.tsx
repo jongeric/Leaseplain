@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import FAQAccordion from "@/components/FAQAccordion";
 import { ChevronRight, Check, Info } from "lucide-react";
 import { LTB_FORMS, GROUP_LABEL, getForm } from "@/lib/ltbForms";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -25,19 +26,14 @@ export async function generateMetadata({
   if (!f) return { title: "Form Not Found | LeasePlain" };
   const title = `LTB Form ${f.code}: ${f.name} (Ontario) | LeasePlain`;
   const description = `${f.purpose} A plain-English guide to the Ontario LTB ${f.code} form — what it means and what to do.`;
-  return {
+  return buildMetadata({
     title,
     description,
-    alternates: { canonical: `https://leaseplain.com/ltb-forms/${f.slug}` },
-    openGraph: {
-      title,
-      description,
-      url: `https://leaseplain.com/ltb-forms/${f.slug}`,
-      type: "article",
-      images: [{ url: "https://leaseplain.com/og/ltb-forms.png", width: 1200, height: 630 }],
-    },
+    path: `/ltb-forms/${f.slug}`,
+    type: "article",
+    image: { url: "https://leaseplain.com/og/ltb-forms.png", width: 1200, height: 630 },
     keywords: f.keywords,
-  };
+  });
 }
 
 function formFaqs(code: string, name: string, isTenantFiled: boolean) {

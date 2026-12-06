@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Security Deposit Rules by Province: What Can Your Landlord Charge? | LeasePlain",
-  description:
-    "Deposit rules vary dramatically across Canada — from no deposits at all in Quebec to one month's rent in Alberta. Here's a province-by-province breakdown with return deadlines.",
-  alternates: { canonical: "https://leaseplain.com/blog/security-deposit-rules-canada" },
-  openGraph: {
-    title: "Security Deposit Rules by Province: What Can Your Landlord Charge? | LeasePlain",
-    description:
-      "Quebec bans deposits entirely. Ontario only allows last month's rent. Alberta allows one month. Here's exactly what landlords can charge in every Canadian province.",
-    url: "https://leaseplain.com/blog/security-deposit-rules-canada",
-    type: "article",
-    publishedTime: "2026-03-01T00:00:00Z",
-    modifiedTime: "2026-03-01T00:00:00Z",
-  },
+  description: "Deposit rules vary dramatically across Canada — from no deposits at all in Quebec to one month's rent in Alberta. Here's a province-by-province breakdown with return deadlines.",
+  path: "/blog/security-deposit-rules-canada",
+  ogDescription: "Quebec bans deposits entirely. Ontario only allows last month's rent. Alberta allows one month. Here's exactly what landlords can charge in every Canadian province.",
+  type: "article",
+  publishedTime: "2026-03-01T00:00:00Z",
+  modifiedTime: "2026-03-01T00:00:00Z",
+  image: "/blog/security-deposit-rules-canada/opengraph-image.png",
   keywords: [
     "security deposit Canada",
     "security deposit rules by province",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "deposit return Ontario",
     "Quebec no security deposit",
   ],
-};
+});
 
 const provinceRules = [
   { province: "Ontario", max: "Last month's rent only (no damage deposit)", petDeposit: "Not permitted", returnDeadline: "Applied to final month's rent — no separate return step", interest: "Yes — based on rent increase guideline rate" },

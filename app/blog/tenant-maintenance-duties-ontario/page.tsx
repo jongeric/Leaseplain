@@ -10,23 +10,20 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Maintenance Duties in Ontario: What You Are Legally Required to Upkeep | LeasePlain",
-  description:
-    "Ontario's RTA s.33 and s.34 impose specific maintenance duties on tenants — ordinary cleanliness, no undue damage, and responsibility for guests. Here is exactly what Ontario law requires and what happens if you do not comply.",
-  alternates: { canonical: "https://leaseplain.com/blog/tenant-maintenance-duties-ontario" },
-  openGraph: {
-    title: "Tenant Maintenance Duties in Ontario: What You Must Upkeep | LeasePlain",
-    description:
-      "Ontario's RTA s.33 and s.34 require tenants to keep the unit ordinarily clean and pay for damage they cause. Here is exactly what Ontario law requires.",
-    url: "https://leaseplain.com/blog/tenant-maintenance-duties-ontario",
-    type: "article",
-    publishedTime: "2026-07-07T00:00:00Z",
-    modifiedTime: "2026-07-07T00:00:00Z",
-  },
+  description: "Ontario's RTA s.33 and s.34 impose specific maintenance duties on tenants — ordinary cleanliness, no undue damage, and responsibility for guests. Here is exactly what Ontario law requires and what happens if you do not comply.",
+  path: "/blog/tenant-maintenance-duties-ontario",
+  ogTitle: "Tenant Maintenance Duties in Ontario: What You Must Upkeep | LeasePlain",
+  ogDescription: "Ontario's RTA s.33 and s.34 require tenants to keep the unit ordinarily clean and pay for damage they cause. Here is exactly what Ontario law requires.",
+  type: "article",
+  publishedTime: "2026-07-07T00:00:00Z",
+  modifiedTime: "2026-07-07T00:00:00Z",
+  image: "/blog/tenant-maintenance-duties-ontario/opengraph-image.png",
   keywords: [
     "tenant maintenance duties Ontario",
     "Ontario RTA section 33 34 tenant obligations",
@@ -34,7 +31,7 @@ export const metadata: Metadata = {
     "tenant responsible for repairs Ontario",
     "Ontario RTA tenant damage liability",
   ],
-};
+});
 
 const faqItems = [
   {

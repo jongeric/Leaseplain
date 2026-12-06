@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Breaking a Lease in BC: How to End a Fixed Term Early | LeasePlain",
-  description:
-    "You generally can't just give notice to leave a fixed-term lease early in BC — but you have real options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the special exits the law allows.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-breaking-a-lease" },
-  openGraph: {
-    title: "Breaking a Lease in BC: How to End a Fixed Term Early | LeasePlain",
-    description:
-      "Assignment, subletting, mutual agreement, and duty to mitigate — the legal ways to break a lease early in BC.",
-    url: "https://leaseplain.com/blog/bc-breaking-a-lease",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "You generally can't just give notice to leave a fixed-term lease early in BC — but you have real options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the special exits the law allows.",
+  path: "/blog/bc-breaking-a-lease",
+  ogDescription: "Assignment, subletting, mutual agreement, and duty to mitigate — the legal ways to break a lease early in BC.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/bc-breaking-a-lease/opengraph-image.png",
   keywords: ["breaking a lease bc", "end fixed term lease early bc", "get out of a lease bc", "assign sublet lease bc", "duty to mitigate bc"],
-};
+});
 
 const faqItems = [
   {

@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import AgiCheckerClient from "./AgiCheckerClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Above-Guideline Rent Increase (AGI) Checker — Ontario | LeasePlain",
-  description:
-    "Is your Ontario rent increase legal or above the guideline? Enter your current and proposed rent to find out if it's within the limit, an above-guideline increase needing LTB approval, or exempt.",
-  alternates: { canonical: "https://leaseplain.com/tools/agi-checker" },
-  openGraph: {
-    title: "Above-Guideline Rent Increase (AGI) Checker — Ontario | LeasePlain",
-    description:
-      "Check whether an Ontario rent increase is within the guideline or an above-guideline increase that needs LTB approval.",
-    url: "https://leaseplain.com/tools/agi-checker",
-  },
-};
+  description: "Is your Ontario rent increase legal or above the guideline? Enter your current and proposed rent to find out if it's within the limit, an above-guideline increase needing LTB approval, or exempt.",
+  path: "/tools/agi-checker",
+  ogDescription: "Check whether an Ontario rent increase is within the guideline or an above-guideline increase that needs LTB approval.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

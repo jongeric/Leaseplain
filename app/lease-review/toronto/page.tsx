@@ -6,22 +6,16 @@ import { MapPin, ChevronRight, Upload, CheckCircle, ShieldCheck, Gauge, FileSear
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Toronto Lease Review: Check Your Lease for Risks Before You Sign | LeasePlain",
-  description:
-    "Get your Toronto lease reviewed in minutes. LeasePlain checks your lease against Ontario's Residential Tenancies Act and flags condo fee bundling, illegal deposits, and other Toronto-specific lease risks.",
-  alternates: { canonical: "https://leaseplain.com/lease-review/toronto" },
+  description: "Get your Toronto lease reviewed in minutes. LeasePlain checks your lease against Ontario's Residential Tenancies Act and flags condo fee bundling, illegal deposits, and other Toronto-specific lease risks.",
+  path: "/lease-review/toronto",
   keywords: ["Toronto lease review", "review my lease Toronto", "is my lease legal Toronto", "Toronto condo lease check", "Toronto tenancy agreement review"],
-  openGraph: {
-    title: "Toronto Lease Review: Check Your Lease for Risks Before You Sign | LeasePlain",
-    description: "Get your Toronto lease reviewed in minutes. LeasePlain checks your lease against Ontario's Residential Tenancies Act and flags condo fee bundling, illegal deposits, and other Toronto-specific lease risks.",
-    url: "https://leaseplain.com/lease-review/toronto",
-    type: "website",
-  },
-};
+});
 
 const checks = [
   { icon: ShieldCheck, title: "RTA Compliance", desc: "Every clause is checked against Ontario's Residential Tenancies Act, 2006 — the law that governs all Toronto rentals, including condos." },

@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Subletting Without the Landlord's Permission: Your Rights | LeasePlain",
-  description:
-    "Can you sublet without your landlord's permission? What happens if you do, your rights as a subtenant with no written agreement, and how consent actually works — a plain-English guide for Canadian renters.",
-  alternates: { canonical: "https://leaseplain.com/blog/subletting-without-permission-canada" },
-  openGraph: {
-    title: "Subletting Without the Landlord's Permission: Your Rights | LeasePlain",
-    description:
-      "Can you sublet without permission, what happens if you do, and subtenant rights with no written agreement.",
-    url: "https://leaseplain.com/blog/subletting-without-permission-canada",
-    type: "article",
-    publishedTime: "2026-10-16T00:00:00Z",
-    modifiedTime: "2026-10-16T00:00:00Z",
-  },
+  description: "Can you sublet without your landlord's permission? What happens if you do, your rights as a subtenant with no written agreement, and how consent actually works — a plain-English guide for Canadian renters.",
+  path: "/blog/subletting-without-permission-canada",
+  ogDescription: "Can you sublet without permission, what happens if you do, and subtenant rights with no written agreement.",
+  type: "article",
+  publishedTime: "2026-10-16T00:00:00Z",
+  modifiedTime: "2026-10-16T00:00:00Z",
+  image: "/blog/subletting-without-permission-canada/opengraph-image.png",
   keywords: ["subletting without landlord permission", "subletting tenant rights", "sublease tenant rights", "subtenant rights without a written agreement", "can i sublet without permission"],
-};
+});
 
 const faqItems = [
   {

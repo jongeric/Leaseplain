@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "New Brunswick Tenant Rights: Lease Help & Renter Protections | LeasePlain",
-  description:
-    "Understand your rights as a New Brunswick renter under the Residential Tenancies Act. Learn about the Residential Tenancies Tribunal (RTT), rent control cap, deposit rules, and lease protections in Moncton, Fredericton, and Saint John.",
-  alternates: { canonical: "https://leaseplain.com/canada/new-brunswick" },
-  openGraph: {
-    title: "New Brunswick Tenant Rights: Lease Help & Renter Protections | LeasePlain",
-    description: "Understand your rights as a New Brunswick renter under the Residential Tenancies Act. Learn about the Residential Tenancies Tribunal (RTT), rent control cap, deposit rules, and lease protections in Moncton, Fredericton, and Saint John.",
-    url: "https://leaseplain.com/canada/new-brunswick",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a New Brunswick renter under the Residential Tenancies Act. Learn about the Residential Tenancies Tribunal (RTT), rent control cap, deposit rules, and lease protections in Moncton, Fredericton, and Saint John.",
+  path: "/canada/new-brunswick",
+});
 
 const tenantProtections = [
   "Security deposits are capped at one month's rent and must be remitted by the landlord to the Residential Tenancies Tribunal (RTT) within 15 days of collection — landlords do not hold deposits themselves.",

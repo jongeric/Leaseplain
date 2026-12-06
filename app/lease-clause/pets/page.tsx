@@ -6,6 +6,7 @@ import { Heart, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide-
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Pet Clause in a Lease: Can a Landlord Refuse Pets in Ontario? | LeasePlain",
-  description:
-    "Ontario law makes 'no pets' clauses void. Learn what landlords can and cannot require around pets in a lease, and what red flags to watch for in pet clauses.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/pets" },
+  description: "Ontario law makes 'no pets' clauses void. Learn what landlords can and cannot require around pets in a lease, and what red flags to watch for in pet clauses.",
+  path: "/lease-clause/pets",
   keywords: ["pet clause lease Ontario", "no pets clause void RTA", "landlord refuse pets Canada", "pet deposit illegal Ontario", "tenant pet rights Ontario"],
-  openGraph: {
-    title: "Pet Clause in a Lease: Can a Landlord Refuse Pets in Ontario? | LeasePlain",
-    description: "Ontario law makes 'no pets' clauses void. Learn what landlords can and cannot require around pets in a lease, and what red flags to watch for in pet clauses.",
-    url: "https://leaseplain.com/lease-clause/pets",
-    type: "website",
-  },
-};
+});
 
 const allowedRequirements = [
   { item: "Professional cleaning at move-out (carpets, upholstery) attributable to the pet" },

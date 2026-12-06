@@ -6,22 +6,16 @@ import { Zap, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "AI Lease Review vs. a Lawyer: Which Do You Need? | LeasePlain",
-  description:
-    "Compare AI lease review and hiring a lawyer — speed, cost, and when each is appropriate. Make the right choice before signing your lease.",
-  alternates: { canonical: "https://leaseplain.com/resources/ai-lease-review-vs-lawyer" },
-  openGraph: {
-    title: "AI Lease Review vs. a Lawyer: Which Do You Need? | LeasePlain",
-    description: "Compare AI lease review and hiring a lawyer — speed, cost, and when each is appropriate. Make the right choice before signing your lease.",
-    url: "https://leaseplain.com/resources/ai-lease-review-vs-lawyer",
-    type: "website",
-  },
+  description: "Compare AI lease review and hiring a lawyer — speed, cost, and when each is appropriate. Make the right choice before signing your lease.",
+  path: "/resources/ai-lease-review-vs-lawyer",
   keywords: ["AI lease review vs lawyer", "lease review cost", "tenant legal advice", "AI vs lawyer lease"],
-};
+});
 
 const faqItems = [
   { q: "When should I use AI lease review vs. a lawyer?", a: "Use AI review for a quick check before signing a standard residential lease. Use a lawyer when you face eviction, have a complex multi-year commercial lease, need advice on a specific legal situation, or require someone who can represent you." },

@@ -15,7 +15,7 @@ export default function ArticleSchema({
   datePublished = "2025-01-01",
   dateModified = "2026-05-15",
   keywords = [],
-  imageUrl = "https://leaseplain.com/opengraph-image",
+  imageUrl = "https://leaseplain.com/opengraph-image.png",
 }: ArticleSchemaProps) {
   const schema = {
     "@context": "https://schema.org",
@@ -39,7 +39,7 @@ export default function ArticleSchema({
       "@type": "Organization",
       name: "LeasePlain",
       url: "https://leaseplain.com",
-      logo: { "@type": "ImageObject", url: "https://leaseplain.com/opengraph-image" },
+      logo: { "@type": "ImageObject", url: "https://leaseplain.com/logo.png", width: 400, height: 120 },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     isPartOf: { "@type": "WebSite", name: "LeasePlain", url: "https://leaseplain.com" },

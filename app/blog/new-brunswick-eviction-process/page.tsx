@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The New Brunswick Eviction Process: Notices & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in New Brunswick isn't an automatic removal. The notice types, the 15-day/7-day pay window for unpaid rent, and how the Residential Tenancies Tribunal decides disputes.",
-  alternates: { canonical: "https://leaseplain.com/blog/new-brunswick-eviction-process" },
-  openGraph: {
-    title: "The New Brunswick Eviction Process: Notices & Your Rights | LeasePlain",
-    description:
-      "New Brunswick eviction notice types, pay windows, and the Residential Tenancies Tribunal process.",
-    url: "https://leaseplain.com/blog/new-brunswick-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in New Brunswick isn't an automatic removal. The notice types, the 15-day/7-day pay window for unpaid rent, and how the Residential Tenancies Tribunal decides disputes.",
+  path: "/blog/new-brunswick-eviction-process",
+  ogDescription: "New Brunswick eviction notice types, pay windows, and the Residential Tenancies Tribunal process.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/new-brunswick-eviction-process/opengraph-image.png",
   keywords: ["new brunswick eviction process", "notice to vacate new brunswick", "how to fight eviction new brunswick", "residential tenancies tribunal nb", "eviction nb"],
-};
+});
 
 const faqItems = [
   {

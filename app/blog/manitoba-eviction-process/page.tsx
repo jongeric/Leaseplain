@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The Manitoba Eviction Process: Notices & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in Manitoba isn't an automatic removal. The notice types, how to dispute one through the Residential Tenancies Branch, and why only the proper process — not the landlord — can force you out.",
-  alternates: { canonical: "https://leaseplain.com/blog/manitoba-eviction-process" },
-  openGraph: {
-    title: "The Manitoba Eviction Process: Notices & Your Rights | LeasePlain",
-    description:
-      "Manitoba eviction notice types, the RTB and Commission process, and how to dispute a notice.",
-    url: "https://leaseplain.com/blog/manitoba-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in Manitoba isn't an automatic removal. The notice types, how to dispute one through the Residential Tenancies Branch, and why only the proper process — not the landlord — can force you out.",
+  path: "/blog/manitoba-eviction-process",
+  ogDescription: "Manitoba eviction notice types, the RTB and Commission process, and how to dispute a notice.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/manitoba-eviction-process/opengraph-image.png",
   keywords: ["manitoba eviction process", "eviction notice manitoba", "how to fight eviction manitoba", "residential tenancies branch manitoba", "5 day notice manitoba"],
-};
+});
 
 const faqItems = [
   {

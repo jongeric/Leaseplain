@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice to End a Tenancy in Manitoba? | LeasePlain",
-  description:
-    "How much notice you must give to move out of a Manitoba rental, and how much notice your landlord must give you. Monthly tenancy notice, owner-occupation, fixed terms, and what makes a notice valid.",
-  alternates: { canonical: "https://leaseplain.com/blog/manitoba-notice-to-end-tenancy" },
-  openGraph: {
-    title: "How Much Notice to End a Tenancy in Manitoba? | LeasePlain",
-    description:
-      "Tenant and landlord notice periods to end a tenancy in Manitoba, explained.",
-    url: "https://leaseplain.com/blog/manitoba-notice-to-end-tenancy",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "How much notice you must give to move out of a Manitoba rental, and how much notice your landlord must give you. Monthly tenancy notice, owner-occupation, fixed terms, and what makes a notice valid.",
+  path: "/blog/manitoba-notice-to-end-tenancy",
+  ogDescription: "Tenant and landlord notice periods to end a tenancy in Manitoba, explained.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/manitoba-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["how much notice to move out manitoba", "notice to end tenancy manitoba", "one month notice manitoba", "landlord notice manitoba", "ending tenancy manitoba"],
-};
+});
 
 const faqItems = [
   {

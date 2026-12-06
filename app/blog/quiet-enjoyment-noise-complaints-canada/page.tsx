@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Quiet Enjoyment & Noise Complaints: Tenant Rights in Canada | LeasePlain",
-  description:
-    "Your right to 'quiet enjoyment' means more than silence. What it covers, what to do about noisy neighbours or a disruptive landlord, how to document it, and when a breach can reduce your rent or end your lease.",
-  alternates: { canonical: "https://leaseplain.com/blog/quiet-enjoyment-noise-complaints-canada" },
-  openGraph: {
-    title: "Quiet Enjoyment & Noise Complaints: Tenant Rights in Canada | LeasePlain",
-    description:
-      "What 'quiet enjoyment' really means, how to handle noisy neighbours, and when a breach can reduce your rent.",
-    url: "https://leaseplain.com/blog/quiet-enjoyment-noise-complaints-canada",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "Your right to 'quiet enjoyment' means more than silence. What it covers, what to do about noisy neighbours or a disruptive landlord, how to document it, and when a breach can reduce your rent or end your lease.",
+  path: "/blog/quiet-enjoyment-noise-complaints-canada",
+  ogDescription: "What 'quiet enjoyment' really means, how to handle noisy neighbours, and when a breach can reduce your rent.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/quiet-enjoyment-noise-complaints-canada/opengraph-image.png",
   keywords: ["quiet enjoyment tenant", "noise complaint rental", "noisy neighbours tenant rights", "right to quiet enjoyment canada", "landlord disturbance"],
-};
+});
 
 const faqItems = [
   {

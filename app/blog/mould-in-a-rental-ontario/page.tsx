@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Mould in a Rental in Ontario: Whose Problem Is It? | LeasePlain",
-  description:
-    "Mould in your Ontario rental is almost always the landlord's responsibility to fix — especially when it comes from a leak or poor ventilation. How to report it, escalate to the city, and claim a rent abatement.",
-  alternates: { canonical: "https://leaseplain.com/blog/mould-in-a-rental-ontario" },
-  openGraph: {
-    title: "Mould in a Rental in Ontario: Whose Problem Is It? | LeasePlain",
-    description:
-      "Who's responsible for mould in an Ontario rental, how to report it, and how to force a fix.",
-    url: "https://leaseplain.com/blog/mould-in-a-rental-ontario",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Mould in your Ontario rental is almost always the landlord's responsibility to fix — especially when it comes from a leak or poor ventilation. How to report it, escalate to the city, and claim a rent abatement.",
+  path: "/blog/mould-in-a-rental-ontario",
+  ogDescription: "Who's responsible for mould in an Ontario rental, how to report it, and how to force a fix.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/mould-in-a-rental-ontario/opengraph-image.png",
   keywords: ["mould in rental ontario", "black mold apartment ontario landlord", "mould tenant rights ontario", "landlord won't fix mould ontario", "is landlord responsible for mold ontario"],
-};
+});
 
 const faqItems = [
   {

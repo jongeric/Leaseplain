@@ -10,23 +10,18 @@ import {
   Scale, BadgeCheck, TrendingUp, Users, Star, MapPin, Check, ChevronRight, Handshake, Search,
   BookOpen, FileText, HelpCircle,
 } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "For Tenant-Rights Lawyers & Paralegals | Grow Your Practice With LeasePlain",
-  description:
-    "LeasePlain connects tenant-rights lawyers and licensed paralegals with renters who need help. Get listed in our directory, reach high-intent clients, and build your reputation defending renters' rights.",
-  alternates: { canonical: "https://leaseplain.com/for-lawyers" },
-  openGraph: {
-    title: "For Tenant-Rights Lawyers & Paralegals | LeasePlain",
-    description:
-      "Reach renters who need representation, get listed in our directory, and grow your tenant-rights practice.",
-    url: "https://leaseplain.com/for-lawyers",
-    type: "website",
-    images: [{ url: "https://leaseplain.com/og/for-lawyers.png", width: 1200, height: 630 }],
-  },
-};
+  description: "LeasePlain connects tenant-rights lawyers and licensed paralegals with renters who need help. Get listed in our directory, reach high-intent clients, and build your reputation defending renters' rights.",
+  path: "/for-lawyers",
+  ogTitle: "For Tenant-Rights Lawyers & Paralegals | LeasePlain",
+  ogDescription: "Reach renters who need representation, get listed in our directory, and grow your tenant-rights practice.",
+  image: { url: "https://leaseplain.com/og/for-lawyers.png", width: 1200, height: 630 },
+});
 
 const benefits = [
   { icon: Users, title: "High-intent clients", desc: "Renters find you at the exact moment they're facing an eviction, a bad-faith N12, or a landlord who won't repair — not cold traffic." },

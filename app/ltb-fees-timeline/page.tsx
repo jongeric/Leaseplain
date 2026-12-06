@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { Scale, ChevronRight, Clock } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "LTB Application Fees and Wait Times (Ontario) | LeasePlain",
-  description:
-    "What it costs to file with Ontario's Landlord and Tenant Board and how long each application takes. Current filing fees for T1, T2, T6, L1, L2 and more, plus realistic 2026 timelines and fee-waiver info.",
-  alternates: { canonical: "https://leaseplain.com/ltb-fees-timeline" },
-  openGraph: {
-    title: "LTB Application Fees and Wait Times (Ontario) | LeasePlain",
-    description:
-      "Current Ontario LTB filing fees and realistic wait times for tenant and landlord applications, plus fee-waiver info.",
-    url: "https://leaseplain.com/ltb-fees-timeline",
-    type: "article",
-  },
+  description: "What it costs to file with Ontario's Landlord and Tenant Board and how long each application takes. Current filing fees for T1, T2, T6, L1, L2 and more, plus realistic 2026 timelines and fee-waiver info.",
+  path: "/ltb-fees-timeline",
+  ogDescription: "Current Ontario LTB filing fees and realistic wait times for tenant and landlord applications, plus fee-waiver info.",
+  type: "article",
+  image: "/ltb-fees-timeline/opengraph-image.png",
   keywords: [
     "ltb application fee ontario",
     "how much does it cost to file with the ltb",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "t2 application fee ontario",
     "ltb fee waiver",
   ],
-};
+});
 
 // Ontario LTB filing fees. Fees are set by regulation and can change; these
 // reflect the standard tenant and landlord application fees. Always confirm the

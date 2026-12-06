@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import MoveOutNoticeClient from "./MoveOutNoticeClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Move-Out Notice Date Calculator (Canada) | LeasePlain",
-  description:
-    "Find the last day you can give proper written notice to move out of a month-to-month rental, based on your target move-out date and province. Free tool for Ontario, BC, Alberta, and every province.",
-  alternates: { canonical: "https://leaseplain.com/tools/move-out-notice-calculator" },
-  openGraph: {
-    title: "Move-Out Notice Date Calculator (Canada) | LeasePlain",
-    description:
-      "The last day to give notice to end a month-to-month tenancy, by province, from your target move-out date.",
-    url: "https://leaseplain.com/tools/move-out-notice-calculator",
-  },
-};
+  description: "Find the last day you can give proper written notice to move out of a month-to-month rental, based on your target move-out date and province. Free tool for Ontario, BC, Alberta, and every province.",
+  path: "/tools/move-out-notice-calculator",
+  ogDescription: "The last day to give notice to end a month-to-month tenancy, by province, from your target move-out date.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

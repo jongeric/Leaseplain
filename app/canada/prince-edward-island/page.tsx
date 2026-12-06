@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "PEI Tenant Rights: Lease Help & Rental Laws in Prince Edward Island | LeasePlain",
-  description:
-    "Understand your rights as a PEI renter. Learn about the Island Regulatory and Appeals Commission, rent caps, deposits, and lease protections in Prince Edward Island.",
-  alternates: { canonical: "https://leaseplain.com/canada/prince-edward-island" },
-  openGraph: {
-    title: "PEI Tenant Rights: Lease Help & Rental Laws in Prince Edward Island | LeasePlain",
-    description: "Understand your rights as a PEI renter. Learn about the Island Regulatory and Appeals Commission, rent caps, deposits, and lease protections in Prince Edward Island.",
-    url: "https://leaseplain.com/canada/prince-edward-island",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a PEI renter. Learn about the Island Regulatory and Appeals Commission, rent caps, deposits, and lease protections in Prince Edward Island.",
+  path: "/canada/prince-edward-island",
+});
 
 const tenantProtections = [
   "Rent increases are capped annually by the Director of Residential Tenancy under the Residential Tenancy Act (proclaimed April 2023) — providing meaningful rent control.",

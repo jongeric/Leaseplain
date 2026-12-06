@@ -6,22 +6,16 @@ import { BookOpen, ChevronRight, Upload, Clock, FileText } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Agreement Explained: Every Section Decoded | LeasePlain",
-  description:
-    "A plain-English explanation of every standard section in a residential lease agreement — what each clause means, and what to watch for.",
-  alternates: { canonical: "https://leaseplain.com/resources/lease-agreement-explained" },
-  openGraph: {
-    title: "Lease Agreement Explained: Every Section Decoded | LeasePlain",
-    description: "A plain-English explanation of every standard section in a residential lease agreement — what each clause means, and what to watch for.",
-    url: "https://leaseplain.com/resources/lease-agreement-explained",
-    type: "website",
-  },
+  description: "A plain-English explanation of every standard section in a residential lease agreement — what each clause means, and what to watch for.",
+  path: "/resources/lease-agreement-explained",
   keywords: ["lease agreement explained", "lease sections decoded", "residential lease clauses", "lease terms plain English", "understanding a lease"],
-};
+});
 
 const sections = [
   {

@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "No Written Lease in Ontario? You Still Have Full Rights | LeasePlain",
-  description:
-    "A handshake or verbal rental deal in Ontario is a real tenancy with full protection under the Residential Tenancies Act. Your rights without a written lease, the Standard Lease rule, and the one-month-rent remedy.",
-  alternates: { canonical: "https://leaseplain.com/blog/no-written-lease-tenant-rights-ontario" },
-  openGraph: {
-    title: "No Written Lease in Ontario? You Still Have Full Rights | LeasePlain",
-    description:
-      "Verbal tenancies are fully covered by the RTA. Your rights without a written lease in Ontario.",
-    url: "https://leaseplain.com/blog/no-written-lease-tenant-rights-ontario",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "A handshake or verbal rental deal in Ontario is a real tenancy with full protection under the Residential Tenancies Act. Your rights without a written lease, the Standard Lease rule, and the one-month-rent remedy.",
+  path: "/blog/no-written-lease-tenant-rights-ontario",
+  ogDescription: "Verbal tenancies are fully covered by the RTA. Your rights without a written lease in Ontario.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/no-written-lease-tenant-rights-ontario/opengraph-image.png",
   keywords: ["no written lease ontario", "verbal lease ontario tenant rights", "no lease agreement rights ontario", "ontario standard lease not provided", "month to month no lease ontario"],
-};
+});
 
 const faqItems = [
   {

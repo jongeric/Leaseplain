@@ -6,22 +6,16 @@ import { Shield, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FAQAccordion from "@/components/FAQAccordion";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Tenant Rights: Guide to the Residential Tenancy Act | LeasePlain",
-  description:
-    "A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/british-columbia" },
-  openGraph: {
-    type: "website",
-    title: "BC Tenant Rights: Guide to the Residential Tenancy Act | LeasePlain",
-    description: "A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution.",
-    url: "https://leaseplain.com/tenant-rights/british-columbia",
-  },
+  description: "A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution.",
+  path: "/tenant-rights/british-columbia",
   keywords: ["BC tenant rights", "Residential Tenancy Act BC", "British Columbia renter rights", "BC rent increase rules", "RTB British Columbia"],
-};
+});
 
 const depositRules = [
   "Security deposit: maximum one-half of one month's rent",

@@ -3,23 +3,18 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Mail, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 const CONTACT_EMAIL = "jf@directroutedesign.com";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Contact LeasePlain | LeasePlain",
-  description:
-    "Get in touch with LeasePlain. Questions or concerns about your analysis, your account, or the product — email us and we'll respond within one business day.",
-  alternates: { canonical: "https://leaseplain.com/contact" },
-  openGraph: {
-    title: "Contact LeasePlain | LeasePlain",
-    description: "Get in touch with LeasePlain. Questions or concerns about your analysis, your account, or the product — we're here to help.",
-    url: "https://leaseplain.com/contact",
-    type: "website",
-  },
-};
+  description: "Get in touch with LeasePlain. Questions or concerns about your analysis, your account, or the product — email us and we'll respond within one business day.",
+  path: "/contact",
+  ogDescription: "Get in touch with LeasePlain. Questions or concerns about your analysis, your account, or the product — we're here to help.",
+});
 
 const contactSchema = {
   "@context": "https://schema.org",

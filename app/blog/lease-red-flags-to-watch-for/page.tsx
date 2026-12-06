@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "7 Lease Red Flags Every Canadian Renter Should Know | LeasePlain",
-  description:
-    "Some lease clauses look official but are actually unenforceable — or even illegal under Canadian provincial law. Here are 7 red flags to spot before you sign.",
-  alternates: { canonical: "https://leaseplain.com/blog/lease-red-flags-to-watch-for" },
-  openGraph: {
-    title: "7 Lease Red Flags Every Canadian Renter Should Know | LeasePlain",
-    description:
-      "Clauses waiving LTB rights, unlimited rent increases, and illegal fees all appear in real Canadian leases. Know what to look for before you sign.",
-    url: "https://leaseplain.com/blog/lease-red-flags-to-watch-for",
-    type: "article",
-    publishedTime: "2026-03-15T00:00:00Z",
-    modifiedTime: "2026-03-15T00:00:00Z",
-  },
+  description: "Some lease clauses look official but are actually unenforceable — or even illegal under Canadian provincial law. Here are 7 red flags to spot before you sign.",
+  path: "/blog/lease-red-flags-to-watch-for",
+  image: "/blog/lease-red-flags-to-watch-for/opengraph-image.png",
+  ogDescription: "Clauses waiving LTB rights, unlimited rent increases, and illegal fees all appear in real Canadian leases. Know what to look for before you sign.",
+  type: "article",
+  publishedTime: "2026-03-15T00:00:00Z",
+  modifiedTime: "2026-03-15T00:00:00Z",
   keywords: [
     "lease red flags Canada",
     "illegal lease clauses Ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "unenforceable lease clause",
     "lease before signing checklist",
   ],
-};
+});
 
 const redFlags = [
   {

@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Harassment in Ontario: What Counts and How to Stop It | LeasePlain",
-  description:
-    "Repeated unannounced visits, shut-off services, threats, or pressure to leave can all be landlord harassment. What the law counts as harassment in Ontario, how to document it, and how to file a T2 for compensation.",
-  alternates: { canonical: "https://leaseplain.com/blog/landlord-harassment-ontario" },
-  openGraph: {
-    title: "Landlord Harassment in Ontario: What Counts and How to Stop It | LeasePlain",
-    description:
-      "What counts as landlord harassment in Ontario, how to document it, and how to file a T2 application.",
-    url: "https://leaseplain.com/blog/landlord-harassment-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "Repeated unannounced visits, shut-off services, threats, or pressure to leave can all be landlord harassment. What the law counts as harassment in Ontario, how to document it, and how to file a T2 for compensation.",
+  path: "/blog/landlord-harassment-ontario",
+  ogDescription: "What counts as landlord harassment in Ontario, how to document it, and how to file a T2 application.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/landlord-harassment-ontario/opengraph-image.png",
   keywords: [
     "landlord harassment ontario",
     "what counts as landlord harassment ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "landlord shut off utilities ontario",
     "landlord pressuring me to leave ontario",
   ],
-};
+});
 
 const faqItems = [
   {

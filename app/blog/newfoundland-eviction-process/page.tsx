@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The Newfoundland Eviction Process: Notices & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes.",
-  alternates: { canonical: "https://leaseplain.com/blog/newfoundland-eviction-process" },
-  openGraph: {
-    title: "The Newfoundland Eviction Process: Notices & Your Rights | LeasePlain",
-    description:
-      "Newfoundland eviction notice types, pay windows, and the Residential Tenancies process.",
-    url: "https://leaseplain.com/blog/newfoundland-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes.",
+  path: "/blog/newfoundland-eviction-process",
+  ogDescription: "Newfoundland eviction notice types, pay windows, and the Residential Tenancies process.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/newfoundland-eviction-process/opengraph-image.png",
   keywords: ["newfoundland eviction process", "eviction notice newfoundland", "how to fight eviction newfoundland", "residential tenancies newfoundland", "eviction nl"],
-};
+});
 
 const faqItems = [
   {

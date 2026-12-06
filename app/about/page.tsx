@@ -20,22 +20,15 @@ import {
   MessageSquare,
   TrendingUp,
 } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "About LeasePlain – AI Lease Analysis for Every Renter | LeasePlain",
-  description:
-    "LeasePlain was built on a simple belief: every renter deserves to understand what they're signing. Learn our mission, who we help, what we analyze, and our AI limitations.",
-  alternates: { canonical: "https://leaseplain.com/about" },
-  openGraph: {
-    title: "About LeasePlain – AI Lease Analysis for Every Renter | LeasePlain",
-    description:
-      "LeasePlain was built on a simple belief: every renter deserves to understand what they're signing. Learn our mission, who we help, what we analyze, and our AI limitations.",
-    url: "https://leaseplain.com/about",
-    type: "website",
-  },
-};
+  description: "LeasePlain was built on a simple belief: every renter deserves to understand what they're signing. Learn our mission, who we help, what we analyze, and our AI limitations.",
+  path: "/about",
+});
 
 const schema = {
   "@context": "https://schema.org",

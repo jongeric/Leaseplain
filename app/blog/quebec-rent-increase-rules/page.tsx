@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Quebec Rent Increase Rules: How to Refuse and Stay | LeasePlain",
-  description:
-    "Quebec has no fixed rent cap, but tenants have a powerful right: you can refuse a rent increase and stay in your home. How notice works, the one-month window to refuse, and how the TAL fixes the rent.",
-  alternates: { canonical: "https://leaseplain.com/blog/quebec-rent-increase-rules" },
-  openGraph: {
-    title: "Quebec Rent Increase Rules: How to Refuse and Stay | LeasePlain",
-    description:
-      "In Quebec you can refuse a rent increase and stay. How the notice, the refusal window, and the TAL process work.",
-    url: "https://leaseplain.com/blog/quebec-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Quebec has no fixed rent cap, but tenants have a powerful right: you can refuse a rent increase and stay in your home. How notice works, the one-month window to refuse, and how the TAL fixes the rent.",
+  path: "/blog/quebec-rent-increase-rules",
+  ogDescription: "In Quebec you can refuse a rent increase and stay. How the notice, the refusal window, and the TAL process work.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/quebec-rent-increase-rules/opengraph-image.png",
   keywords: ["quebec rent increase rules", "refuse rent increase quebec", "tal rent increase", "how much can landlord raise rent quebec", "rent increase notice quebec"],
-};
+});
 
 const faqItems = [
   {

@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Moving Out in Ontario: Tenant Checklist for Getting Your Deposit Back | LeasePlain",
-  description:
-    "Moving out in Ontario requires 60 days proper notice, unit documentation, and knowing the LMR deposit rules. Follow this checklist to protect yourself and get your money back.",
-  alternates: { canonical: "https://leaseplain.com/blog/moving-out-ontario-checklist" },
-  openGraph: {
-    title: "Moving Out in Ontario: Tenant Checklist for Getting Your Deposit Back | LeasePlain",
-    description:
-      "Serve notice correctly, document the unit, and know your rights around last month's rent. A step-by-step Ontario move-out checklist.",
-    url: "https://leaseplain.com/blog/moving-out-ontario-checklist",
-    type: "article",
-    publishedTime: "2026-04-01T00:00:00Z",
-    modifiedTime: "2026-04-01T00:00:00Z",
-  },
+  description: "Moving out in Ontario requires 60 days proper notice, unit documentation, and knowing the LMR deposit rules. Follow this checklist to protect yourself and get your money back.",
+  path: "/blog/moving-out-ontario-checklist",
+  ogDescription: "Serve notice correctly, document the unit, and know your rights around last month's rent. A step-by-step Ontario move-out checklist.",
+  type: "article",
+  publishedTime: "2026-04-01T00:00:00Z",
+  modifiedTime: "2026-04-01T00:00:00Z",
+  image: "/blog/moving-out-ontario-checklist/opengraph-image.png",
   keywords: [
     "moving out Ontario tenant checklist",
     "Ontario tenant notice to vacate",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "getting deposit back Ontario",
     "N9 form Ontario",
   ],
-};
+});
 
 const checklistItems = [
   {

@@ -5,22 +5,16 @@ import Footer from "@/components/Footer";
 import { Shield, ChevronRight, Upload, AlertTriangle, CheckCircle, Clock, FileText } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Eviction Notices in Ontario: What Landlords Can and Cannot Do | LeasePlain",
-  description:
-    "Learn about N4, N5, N12, and other eviction notices in Ontario. A notice alone does NOT evict you — understand your rights, the LTB process, and illegal eviction tactics.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/eviction-notices" },
-  openGraph: {
-    type: "website",
-    title: "Eviction Notices in Ontario: What Landlords Can and Cannot Do | LeasePlain",
-    description: "Learn about N4, N5, N12, and other eviction notices in Ontario. A notice alone does NOT evict you — understand your rights, the LTB process, and illegal eviction tactics.",
-    url: "https://leaseplain.com/tenant-rights/eviction-notices",
-  },
+  description: "Learn about N4, N5, N12, and other eviction notices in Ontario. A notice alone does NOT evict you — understand your rights, the LTB process, and illegal eviction tactics.",
+  path: "/tenant-rights/eviction-notices",
   keywords: ["eviction notices Ontario", "N4 notice Ontario", "N12 notice Ontario", "LTB eviction process", "tenant eviction rights Canada"],
-};
+});
 
 // ─── Notice detail data ────────────────────────────────────────────────────
 

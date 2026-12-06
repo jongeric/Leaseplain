@@ -6,22 +6,16 @@ import { Users, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Renter Guides: Lease Help for Every Situation | LeasePlain",
-  description:
-    "Lease guides for every type of renter — first-time renters, students, condo tenants, and apartment dwellers. Plain-English help for Ontario renters.",
-  alternates: { canonical: "https://leaseplain.com/resources/tenant-guides" },
-  openGraph: {
-    title: "Renter Guides: Lease Help for Every Situation | LeasePlain",
-    description: "Lease guides for every type of renter — first-time renters, students, condo tenants, and apartment dwellers. Plain-English help for Ontario renters.",
-    url: "https://leaseplain.com/resources/tenant-guides",
-    type: "website",
-  },
+  description: "Lease guides for every type of renter — first-time renters, students, condo tenants, and apartment dwellers. Plain-English help for Ontario renters.",
+  path: "/resources/tenant-guides",
   keywords: ["renter guides", "tenant lease help", "Ontario renter resources", "lease guide for tenants", "tenant rights Canada"],
-};
+});
 
 const articles = [
   {

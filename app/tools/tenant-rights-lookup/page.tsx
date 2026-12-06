@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import TenantRightsLookupClient from "./TenantRightsLookupClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights Lookup by Province | LeasePlain",
-  description:
-    "Look up your tenant rights by province — deposits, rent control, notice periods, eviction rules, and more. Free instant reference for all 10 Canadian provinces.",
-  alternates: { canonical: "https://leaseplain.com/tools/tenant-rights-lookup" },
-  openGraph: {
-    title: "Tenant Rights Lookup by Province | LeasePlain",
-    description:
-      "Select your province for an instant summary of tenant rights: deposit limits, rent control, entry notice, eviction rules, and tribunal contact. All 10 Canadian provinces covered.",
-    url: "https://leaseplain.com/tools/tenant-rights-lookup",
-  },
-};
+  description: "Look up your tenant rights by province — deposits, rent control, notice periods, eviction rules, and more. Free instant reference for all 10 Canadian provinces.",
+  path: "/tools/tenant-rights-lookup",
+  ogDescription: "Select your province for an instant summary of tenant rights: deposit limits, rent control, entry notice, eviction rules, and tribunal contact. All 10 Canadian provinces covered.",
+});
 
 const speakableSchema = {
   "@context": "https://schema.org",

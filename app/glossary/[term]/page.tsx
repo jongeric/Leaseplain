@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import CTASection from "@/components/CTASection";
 import RelatedLinks from "@/components/RelatedLinks";
 import { AlertTriangle, CheckCircle, TrendingDown } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -913,17 +914,11 @@ export async function generateMetadata({
   const { term } = await params;
   const entry = GLOSSARY_DATA[term];
   if (!entry) return { title: "Term Not Found | LeasePlain" };
-  return {
+  return buildMetadata({
     title: `${entry.term} | Lease Glossary | LeasePlain`,
     description: `${entry.definition} Plain-English explanation, examples, common mistakes, and what it means for you as a tenant.`,
-    alternates: { canonical: `https://leaseplain.com/glossary/${entry.slug}` },
-    openGraph: {
-      title: `${entry.term} | Lease Glossary | LeasePlain`,
-      description: `${entry.definition} Plain-English explanation, examples, common mistakes, and what it means for you as a tenant.`,
-      url: `https://leaseplain.com/glossary/${entry.slug}`,
-      type: "website",
-    },
-  };
+    path: `/glossary/${entry.slug}`,
+  });
 }
 
 export default async function GlossaryTermPage({

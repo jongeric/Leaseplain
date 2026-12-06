@@ -6,21 +6,15 @@ import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Saskatchewan Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-  description:
-    "Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan.",
-  alternates: { canonical: "https://leaseplain.com/canada/saskatchewan" },
-  openGraph: {
-    title: "Saskatchewan Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-    description: "Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan.",
-    url: "https://leaseplain.com/canada/saskatchewan",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan.",
+  path: "/canada/saskatchewan",
+});
 
 const tenantProtections = [
   "Security deposits are capped at one month's rent and must be held in trust by the landlord — the deposit cannot be commingled with the landlord's personal funds.",

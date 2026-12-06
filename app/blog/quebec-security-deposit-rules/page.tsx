@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can a Landlord Ask for a Deposit in Quebec? (No) | LeasePlain",
-  description:
-    "In Quebec, security deposits are illegal. A landlord cannot demand a damage deposit, last month's rent, a pet deposit, or post-dated cheques — only the first month's rent in advance. Your rights under article 1904 of the Civil Code.",
-  alternates: { canonical: "https://leaseplain.com/blog/quebec-security-deposit-rules" },
-  openGraph: {
-    title: "Can a Landlord Ask for a Deposit in Quebec? (No) | LeasePlain",
-    description:
-      "Quebec bans security deposits. What a landlord can and can't ask for, and how to get an illegal deposit back.",
-    url: "https://leaseplain.com/blog/quebec-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Quebec, security deposits are illegal. A landlord cannot demand a damage deposit, last month's rent, a pet deposit, or post-dated cheques — only the first month's rent in advance. Your rights under article 1904 of the Civil Code.",
+  path: "/blog/quebec-security-deposit-rules",
+  ogDescription: "Quebec bans security deposits. What a landlord can and can't ask for, and how to get an illegal deposit back.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/quebec-security-deposit-rules/opengraph-image.png",
   keywords: ["quebec security deposit", "deposit illegal quebec", "damage deposit quebec", "last month rent quebec", "can landlord ask deposit quebec"],
-};
+});
 
 const faqItems = [
   {

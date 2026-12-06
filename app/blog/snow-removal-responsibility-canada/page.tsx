@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Snow Removal: Is It the Landlord's or Tenant's Job? | LeasePlain",
-  description:
-    "Who shovels — you or your landlord? For apartments, the landlord clears common areas. For a rented house, the lease can shift it to you. What's enforceable, and what municipal bylaws require.",
-  alternates: { canonical: "https://leaseplain.com/blog/snow-removal-responsibility-canada" },
-  openGraph: {
-    title: "Snow Removal: Is It the Landlord's or Tenant's Job? | LeasePlain",
-    description:
-      "Who shovels — you or your landlord? Apartments vs. rented houses, what a lease can and can't shift to you, and the municipal bylaws that override your lease.",
-    url: "https://leaseplain.com/blog/snow-removal-responsibility-canada",
-    type: "article",
-    publishedTime: "2026-11-20T00:00:00Z",
-    modifiedTime: "2026-11-20T00:00:00Z",
-  },
+  description: "Who shovels — you or your landlord? For apartments, the landlord clears common areas. For a rented house, the lease can shift it to you. What's enforceable, and what municipal bylaws require.",
+  path: "/blog/snow-removal-responsibility-canada",
+  ogDescription: "Who shovels — you or your landlord? Apartments vs. rented houses, what a lease can and can't shift to you, and the municipal bylaws that override your lease.",
+  type: "article",
+  publishedTime: "2026-11-20T00:00:00Z",
+  modifiedTime: "2026-11-20T00:00:00Z",
+  image: "/blog/snow-removal-responsibility-canada/opengraph-image.png",
   keywords: ["snow removal landlord or tenant", "who is responsible for snow removal rental", "tenant snow shoveling responsibility canada", "landlord snow removal obligations"],
-};
+});
 
 const faqItems = [
   {

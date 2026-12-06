@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import EmailCapture from "@/components/EmailCapture";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "15 Lease Red Flags Every Tenant Should Know | LeasePlain",
-  description:
-    "The most common lease red flags in residential leases — what each means, whether it's enforceable, and what to do if you see it.",
-  alternates: { canonical: "https://leaseplain.com/resources/lease-red-flags" },
-  openGraph: {
-    title: "15 Lease Red Flags Every Tenant Should Know | LeasePlain",
-    description: "The most common lease red flags in residential leases — what each means, whether it's enforceable, and what to do.",
-    url: "https://leaseplain.com/resources/lease-red-flags",
-    type: "website",
-  },
+  description: "The most common lease red flags in residential leases — what each means, whether it's enforceable, and what to do if you see it.",
+  path: "/resources/lease-red-flags",
+  ogDescription: "The most common lease red flags in residential leases — what each means, whether it's enforceable, and what to do.",
   keywords: ["lease red flags", "bad lease clauses", "lease warning signs", "tenant lease risks", "lease agreement problems"],
-};
+});
 
 const redFlags = [
   {

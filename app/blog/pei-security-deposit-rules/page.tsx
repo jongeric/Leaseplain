@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "PEI Security Deposit Rules: Limits, Interest & Refunds | LeasePlain",
-  description:
-    "In Prince Edward Island a security deposit can't exceed one month's rent, earns interest, and must be returned within 15 days of the tenancy ending. Deductions and how to get it back through IRAC.",
-  alternates: { canonical: "https://leaseplain.com/blog/pei-security-deposit-rules" },
-  openGraph: {
-    title: "PEI Security Deposit Rules: Limits, Interest & Refunds | LeasePlain",
-    description:
-      "Deposit cap, interest, and the 15-day return rule in PEI, plus what a landlord can deduct.",
-    url: "https://leaseplain.com/blog/pei-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Prince Edward Island a security deposit can't exceed one month's rent, earns interest, and must be returned within 15 days of the tenancy ending. Deductions and how to get it back through IRAC.",
+  path: "/blog/pei-security-deposit-rules",
+  ogDescription: "Deposit cap, interest, and the 15-day return rule in PEI, plus what a landlord can deduct.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/pei-security-deposit-rules/opengraph-image.png",
   keywords: ["pei security deposit", "damage deposit pei", "getting deposit back pei", "how much deposit pei", "security deposit rules prince edward island"],
-};
+});
 
 const faqItems = [
   {

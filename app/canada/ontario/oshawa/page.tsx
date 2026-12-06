@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Oshawa, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Oshawa renters: understand your rights under the Ontario RTA in the Durham Region. Basement apartments, Ontario Tech students, aging housing stock, and LTB access explained.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/oshawa" },
-  openGraph: {
-    title: "Lease Help in Oshawa, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "Oshawa renters: understand your rights under the Ontario RTA in the Durham Region. Basement apartments, Ontario Tech students, aging housing stock, and LTB access explained.",
-    url: "https://leaseplain.com/canada/ontario/oshawa",
-    type: "website",
-  },
-};
+  description: "Oshawa renters: understand your rights under the Ontario RTA in the Durham Region. Basement apartments, Ontario Tech students, aging housing stock, and LTB access explained.",
+  path: "/canada/ontario/oshawa",
+});
 
 const cityRights = [
   "Ontario RTA applies fully in Oshawa and the Durham Region.",

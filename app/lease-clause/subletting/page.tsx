@@ -6,6 +6,7 @@ import { Users, AlertTriangle, CheckCircle, ChevronRight, Upload } from "lucide-
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Subletting Clause Explained – Your Rights to Sublet in Ontario | LeasePlain",
-  description:
-    "Understand subletting and assignment clauses in your lease. Learn when your landlord can and cannot refuse a sublet request in Ontario.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/subletting" },
+  description: "Understand subletting and assignment clauses in your lease. Learn when your landlord can and cannot refuse a sublet request in Ontario.",
+  path: "/lease-clause/subletting",
   keywords: ["subletting clause Ontario", "tenant right to sublet Canada", "lease assignment Ontario", "landlord refuse sublet RTA", "sublease agreement Ontario"],
-  openGraph: {
-    title: "Subletting Clause Explained – Your Rights to Sublet in Ontario | LeasePlain",
-    description: "Understand subletting and assignment clauses in your lease. Learn when your landlord can and cannot refuse a sublet request in Ontario.",
-    url: "https://leaseplain.com/lease-clause/subletting",
-    type: "website",
-  },
-};
+});
 
 const subletRights = [
   "You have the right to sublet or assign your lease — a blanket prohibition is not enforceable in Ontario.",

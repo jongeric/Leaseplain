@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Cash for Keys in Ontario: Should You Take the Deal? | LeasePlain",
-  description:
-    "Your landlord is offering you money to move out. 'Cash for keys' is legal in Ontario and can be worth it — but only on your terms. How much to ask for, what to get in writing, and when to say no.",
-  alternates: { canonical: "https://leaseplain.com/blog/cash-for-keys-ontario" },
-  openGraph: {
-    title: "Cash for Keys in Ontario: Should You Take the Deal? | LeasePlain",
-    description:
-      "How 'cash for keys' works in Ontario, how much to ask for, and what to get in writing before you agree.",
-    url: "https://leaseplain.com/blog/cash-for-keys-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "Your landlord is offering you money to move out. 'Cash for keys' is legal in Ontario and can be worth it — but only on your terms. How much to ask for, what to get in writing, and when to say no.",
+  path: "/blog/cash-for-keys-ontario",
+  ogDescription: "How 'cash for keys' works in Ontario, how much to ask for, and what to get in writing before you agree.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/cash-for-keys-ontario/opengraph-image.png",
   keywords: [
     "cash for keys ontario",
     "landlord offering money to move out ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "n11 cash for keys",
     "should i take cash for keys",
   ],
-};
+});
 
 const faqItems = [
   {

@@ -6,6 +6,7 @@ import { Wrench, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Repairs Clause in a Lease: Landlord vs. Tenant Responsibilities | LeasePlain",
-  description:
-    "Who is responsible for repairs in a rental unit in Ontario? Learn what the RTA says about your landlord's duty to repair and what red flags to watch for in repair clauses.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/repairs" },
+  description: "Who is responsible for repairs in a rental unit in Ontario? Learn what the RTA says about your landlord's duty to repair and what red flags to watch for in repair clauses.",
+  path: "/lease-clause/repairs",
   keywords: ["repairs clause lease Ontario", "landlord duty to repair Canada", "tenant repair rights RTA", "who pays repairs rental", "T6 application LTB repairs"],
-  openGraph: {
-    title: "Repairs Clause in a Lease: Landlord vs. Tenant Responsibilities | LeasePlain",
-    description: "Who is responsible for repairs in a rental unit in Ontario? Learn what the RTA says about your landlord's duty to repair and what red flags to watch for in repair clauses.",
-    url: "https://leaseplain.com/lease-clause/repairs",
-    type: "website",
-  },
-};
+});
 
 const tenantRepairDuties = [
   "Keep the unit in an ordinary state of cleanliness",

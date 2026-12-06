@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Laval, Quebec | Tenant Rights & Bail in Laval | LeasePlain",
-  description:
-    "Laval renters: understand your rights under Quebec's lease law. Learn about the TAL, rent rules, lease renewals, and how to understand your bail in Laval, Quebec.",
-  alternates: { canonical: "https://leaseplain.com/canada/quebec/laval" },
-  openGraph: {
-    title: "Lease Help in Laval, Quebec | Tenant Rights & Bail in Laval | LeasePlain",
-    description: "Laval renters: understand your rights under Quebec's lease law. Learn about the TAL, rent rules, lease renewals, and how to understand your bail in Laval, Quebec.",
-    url: "https://leaseplain.com/canada/quebec/laval",
-    type: "website",
-  },
-};
+  description: "Laval renters: understand your rights under Quebec's lease law. Learn about the TAL, rent rules, lease renewals, and how to understand your bail in Laval, Quebec.",
+  path: "/canada/quebec/laval",
+});
 
 const lavalRights = [
   "Quebec's Civil Code and Act Respecting the Rental of Immovables apply to all Laval residential rentals.",

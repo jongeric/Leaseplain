@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Kingston, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Kingston, Ontario renters: understand your rights under the Ontario RTA. Student housing near Queen's University and St. Lawrence College, joint leases, and cleaning disputes explained.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/kingston" },
-  openGraph: {
-    title: "Lease Help in Kingston, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "Kingston, Ontario renters: understand your rights under the Ontario RTA. Student housing near Queen's University and St. Lawrence College, joint leases, and cleaning disputes explained.",
-    url: "https://leaseplain.com/canada/ontario/kingston",
-    type: "website",
-  },
-};
+  description: "Kingston, Ontario renters: understand your rights under the Ontario RTA. Student housing near Queen's University and St. Lawrence College, joint leases, and cleaning disputes explained.",
+  path: "/canada/ontario/kingston",
+});
 
 const cityRights = [
   "Ontario RTA applies fully in Kingston, including all student rentals near Queen's University and St. Lawrence College.",

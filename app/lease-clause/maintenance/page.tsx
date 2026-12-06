@@ -6,6 +6,7 @@ import { Wrench, AlertTriangle, CheckCircle, ChevronRight, Upload } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Maintenance Responsibilities Clause Explained | LeasePlain",
-  description:
-    "Understand who is responsible for repairs and maintenance in your lease. Learn what your landlord must fix, what you're responsible for, and your rights when repairs are ignored.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/maintenance" },
+  description: "Understand who is responsible for repairs and maintenance in your lease. Learn what your landlord must fix, what you're responsible for, and your rights when repairs are ignored.",
+  path: "/lease-clause/maintenance",
   keywords: ["maintenance clause lease", "landlord maintenance obligations Ontario", "tenant repair responsibilities Canada", "who fixes repairs rental unit", "RTA maintenance duties"],
-  openGraph: {
-    title: "Maintenance Responsibilities Clause Explained | LeasePlain",
-    description: "Understand who is responsible for repairs and maintenance in your lease. Learn what your landlord must fix, what you're responsible for, and your rights when repairs are ignored.",
-    url: "https://leaseplain.com/lease-clause/maintenance",
-    type: "website",
-  },
-};
+});
 
 const landlordDuties = [
   "Maintain the unit in a good state of repair, fit for habitation, at all times.",

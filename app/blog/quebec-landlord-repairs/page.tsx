@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Repairs & Maintenance in Quebec: Your Rights | LeasePlain",
-  description:
-    "Your Quebec landlord must deliver and maintain a dwelling in good, habitable condition. What they must repair, your right to make urgent repairs, and how to force action through the TAL.",
-  alternates: { canonical: "https://leaseplain.com/blog/quebec-landlord-repairs" },
-  openGraph: {
-    title: "Landlord Repairs & Maintenance in Quebec: Your Rights | LeasePlain",
-    description:
-      "Repairs, habitability, urgent repairs, and the TAL — your Quebec landlord's maintenance obligations.",
-    url: "https://leaseplain.com/blog/quebec-landlord-repairs",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Your Quebec landlord must deliver and maintain a dwelling in good, habitable condition. What they must repair, your right to make urgent repairs, and how to force action through the TAL.",
+  path: "/blog/quebec-landlord-repairs",
+  ogDescription: "Repairs, habitability, urgent repairs, and the TAL — your Quebec landlord's maintenance obligations.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/quebec-landlord-repairs/opengraph-image.png",
   keywords: ["landlord repairs quebec", "quebec habitability", "urgent repairs quebec", "landlord won't repair quebec", "tal repairs"],
-};
+});
 
 const faqItems = [
   {

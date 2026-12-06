@@ -5,23 +5,17 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { FileText, ChevronRight, Mail } from "lucide-react";
 import { LETTERS } from "@/lib/letters";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Free Tenant Letter Templates & Generators (Ontario) | LeasePlain",
-  description:
-    "Free fill-in-the-blank letter generators for Ontario tenants — repair requests, rent increase disputes, deposit interest requests, and notice to end tenancy. Copy, print, or save as PDF.",
-  alternates: { canonical: "https://leaseplain.com/letters" },
-  openGraph: {
-    title: "Free Tenant Letter Templates & Generators (Ontario) | LeasePlain",
-    description:
-      "Repair requests, rent-increase disputes, deposit-interest requests, and move-out notices — fill in the blanks and generate a ready letter.",
-    url: "https://leaseplain.com/letters",
-    type: "website",
-    images: [{ url: "https://leaseplain.com/og/letters.png", width: 1200, height: 630 }],
-  },
-};
+  description: "Free fill-in-the-blank letter generators for Ontario tenants — repair requests, rent increase disputes, deposit interest requests, and notice to end tenancy. Copy, print, or save as PDF.",
+  path: "/letters",
+  ogDescription: "Repair requests, rent-increase disputes, deposit-interest requests, and move-out notices — fill in the blanks and generate a ready letter.",
+  image: { url: "https://leaseplain.com/og/letters.png", width: 1200, height: 630 },
+});
 
 export default function LettersHubPage() {
   const itemListSchema = {

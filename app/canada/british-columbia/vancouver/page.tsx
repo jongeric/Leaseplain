@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Vancouver, BC | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Vancouver renters: understand your rights under BC's Residential Tenancy Act. Learn about Vancouver's high-rent market, vacancy control debates, RTB disputes, and common lease issues.",
-  alternates: { canonical: "https://leaseplain.com/canada/british-columbia/vancouver" },
-  openGraph: {
-    title: "Lease Help in Vancouver, BC | Tenant Rights & Lease Review | LeasePlain",
-    description: "Vancouver renters: understand your rights under BC's Residential Tenancy Act. Learn about Vancouver's high-rent market, vacancy control debates, RTB disputes, and common lease issues.",
-    url: "https://leaseplain.com/canada/british-columbia/vancouver",
-    type: "website",
-  },
-};
+  description: "Vancouver renters: understand your rights under BC's Residential Tenancy Act. Learn about Vancouver's high-rent market, vacancy control debates, RTB disputes, and common lease issues.",
+  path: "/canada/british-columbia/vancouver",
+});
 
 const vancouverRights = [
   "The BC Residential Tenancy Act applies to all private residential rentals in Vancouver, including condominiums and basement suites.",

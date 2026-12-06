@@ -6,6 +6,7 @@ import { TrendingUp, AlertTriangle, CheckCircle, ChevronRight, Upload } from "lu
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Rent Increase Clause Explained – Rules, Notice & Your Rights | LeasePlain",
-  description:
-    "Learn how rent increase clauses work in Ontario. Understand the annual guideline, how much notice is required, and when a rent increase is illegal.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/rent-increase" },
+  description: "Learn how rent increase clauses work in Ontario. Understand the annual guideline, how much notice is required, and when a rent increase is illegal.",
+  path: "/lease-clause/rent-increase",
   keywords: ["rent increase clause Ontario", "rent increase guideline Canada", "how much notice rent increase", "above guideline increase LTB", "illegal rent increase Ontario"],
-  openGraph: {
-    title: "Rent Increase Clause Explained – Rules, Notice & Your Rights | LeasePlain",
-    description: "Learn how rent increase clauses work in Ontario. Understand the annual guideline, how much notice is required, and when a rent increase is illegal.",
-    url: "https://leaseplain.com/lease-clause/rent-increase",
-    type: "website",
-  },
-};
+});
 
 const rights = [
   "Your landlord must give you at least 90 days written notice before any rent increase takes effect.",

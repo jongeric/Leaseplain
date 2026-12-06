@@ -6,6 +6,7 @@ import { ShieldCheck, AlertTriangle, CheckCircle, ChevronRight, Upload } from "l
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Security Deposit Clause Explained – What Tenants Need to Know | LeasePlain",
-  description:
-    "Understand what a security deposit clause means, how much your landlord can legally charge, and when you're entitled to get it back — with interest.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/security-deposit" },
+  description: "Understand what a security deposit clause means, how much your landlord can legally charge, and when you're entitled to get it back — with interest.",
+  path: "/lease-clause/security-deposit",
   keywords: ["security deposit clause", "rental deposit rules Ontario", "last month rent Ontario", "deposit return Canada", "damage deposit illegal Ontario"],
-  openGraph: {
-    title: "Security Deposit Clause Explained – What Tenants Need to Know | LeasePlain",
-    description: "Understand what a security deposit clause means, how much your landlord can legally charge, and when you're entitled to get it back — with interest.",
-    url: "https://leaseplain.com/lease-clause/security-deposit",
-    type: "website",
-  },
-};
+});
 
 const rights = [
   "The maximum security deposit in Ontario is one month's rent — no more.",

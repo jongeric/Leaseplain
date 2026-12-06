@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Rent Increase Guideline 2027: 1.9% Explained | LeasePlain",
-  description:
-    "Ontario's 2027 rent increase guideline is 1.9% — the lowest since the 2021 freeze. What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal.",
-  alternates: { canonical: "https://leaseplain.com/blog/ontario-rent-increase-2027-guideline" },
-  openGraph: {
-    title: "Ontario Rent Increase Guideline 2027: 1.9% Explained | LeasePlain",
-    description:
-      "The 2027 Ontario rent increase guideline is 1.9%. Who it applies to, who's exempt, and how to check your increase.",
-    url: "https://leaseplain.com/blog/ontario-rent-increase-2027-guideline",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "Ontario's 2027 rent increase guideline is 1.9% — the lowest since the 2021 freeze. What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal.",
+  path: "/blog/ontario-rent-increase-2027-guideline",
+  ogDescription: "The 2027 Ontario rent increase guideline is 1.9%. Who it applies to, who's exempt, and how to check your increase.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/ontario-rent-increase-2027-guideline/opengraph-image.png",
   keywords: ["ontario rent increase 2027", "2027 rent increase guideline", "ontario rent increase 1.9", "how much can rent go up 2027 ontario", "rent increase guideline ontario"],
-};
+});
 
 const faqItems = [
   {

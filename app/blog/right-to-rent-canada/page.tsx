@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Your Right to Rent in Canada: When Can a Landlord Refuse You? | LeasePlain",
-  description:
-    "Canadian landlords cannot refuse you housing based on race, citizenship, family status, disability, or receiving public assistance. Here is exactly what is illegal in tenant screening — and what to do if you are turned away.",
-  alternates: { canonical: "https://leaseplain.com/blog/right-to-rent-canada" },
-  openGraph: {
-    title: "Your Right to Rent in Canada: When Can a Landlord Refuse You? | LeasePlain",
-    description:
-      "Canadian landlords cannot refuse you housing based on race, citizenship, family status, disability, or receiving public assistance. Here is what is illegal in tenant screening.",
-    url: "https://leaseplain.com/blog/right-to-rent-canada",
-    type: "article",
-    publishedTime: "2026-07-14T00:00:00Z",
-    modifiedTime: "2026-07-14T00:00:00Z",
-  },
+  description: "Canadian landlords cannot refuse you housing based on race, citizenship, family status, disability, or receiving public assistance. Here is exactly what is illegal in tenant screening — and what to do if you are turned away.",
+  path: "/blog/right-to-rent-canada",
+  image: "/blog/right-to-rent-canada/opengraph-image.png",
+  ogDescription: "Canadian landlords cannot refuse you housing based on race, citizenship, family status, disability, or receiving public assistance. Here is what is illegal in tenant screening.",
+  type: "article",
+  publishedTime: "2026-07-14T00:00:00Z",
+  modifiedTime: "2026-07-14T00:00:00Z",
   keywords: [
     "right to rent Canada",
     "can a landlord refuse to rent to me",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "rental application rejected discrimination",
     "Ontario Human Rights Code housing",
   ],
-};
+});
 
 const faqItems = [
   {

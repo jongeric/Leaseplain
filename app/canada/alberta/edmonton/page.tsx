@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Edmonton, Alberta | Tenant Rights | LeasePlain",
-  description:
-    "Edmonton renters: understand your rights under Alberta's Residential Tenancies Act. Learn about Edmonton's government and university rental market, no rent control, and the RTDRS process.",
-  alternates: { canonical: "https://leaseplain.com/canada/alberta/edmonton" },
-  openGraph: {
-    title: "Lease Help in Edmonton, Alberta | Tenant Rights | LeasePlain",
-    description: "Edmonton renters: understand your rights under Alberta's Residential Tenancies Act. Learn about Edmonton's government and university rental market, no rent control, and the RTDRS process.",
-    url: "https://leaseplain.com/canada/alberta/edmonton",
-    type: "website",
-  },
-};
+  description: "Edmonton renters: understand your rights under Alberta's Residential Tenancies Act. Learn about Edmonton's government and university rental market, no rent control, and the RTDRS process.",
+  path: "/canada/alberta/edmonton",
+});
 
 const edmontonRights = [
   "Alberta's Residential Tenancies Act (RTA) applies fully to all private residential rentals in Edmonton.",

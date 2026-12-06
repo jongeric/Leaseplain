@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can You Be Evicted in Winter in Canada? | LeasePlain",
-  description:
-    "Is there a winter eviction ban in Canada? For most provinces, no — evictions can proceed year-round. Here's what actually protects you in the cold months, and how to buy time.",
-  alternates: { canonical: "https://leaseplain.com/blog/can-you-be-evicted-in-winter-canada" },
-  openGraph: {
-    title: "Can You Be Evicted in Winter in Canada? | LeasePlain",
-    description:
-      "There's no general winter eviction ban in most of Canada — but proper process still applies. What protects you in the cold months, and how to buy time.",
-    url: "https://leaseplain.com/blog/can-you-be-evicted-in-winter-canada",
-    type: "article",
-    publishedTime: "2026-11-26T00:00:00Z",
-    modifiedTime: "2026-11-26T00:00:00Z",
-  },
+  description: "Is there a winter eviction ban in Canada? For most provinces, no — evictions can proceed year-round. Here's what actually protects you in the cold months, and how to buy time.",
+  path: "/blog/can-you-be-evicted-in-winter-canada",
+  ogDescription: "There's no general winter eviction ban in most of Canada — but proper process still applies. What protects you in the cold months, and how to buy time.",
+  type: "article",
+  publishedTime: "2026-11-26T00:00:00Z",
+  modifiedTime: "2026-11-26T00:00:00Z",
+  image: "/blog/can-you-be-evicted-in-winter-canada/opengraph-image.png",
   keywords: ["can you be evicted in winter canada", "winter eviction ban canada", "eviction in winter", "can a landlord evict you in the winter", "cold weather eviction rules"],
-};
+});
 
 const faqItems = [
   {

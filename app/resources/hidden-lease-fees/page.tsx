@@ -6,22 +6,16 @@ import { CheckSquare, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How to Spot Hidden Fees in Your Lease Agreement | LeasePlain",
-  description:
-    "Learn which hidden fees landlords add to leases, which are illegal in Ontario, and how to negotiate their removal.",
-  alternates: { canonical: "https://leaseplain.com/resources/hidden-lease-fees" },
-  openGraph: {
-    title: "How to Spot Hidden Fees in Your Lease Agreement | LeasePlain",
-    description: "Learn which hidden fees landlords add to leases, which are illegal in Ontario, and how to negotiate their removal.",
-    url: "https://leaseplain.com/resources/hidden-lease-fees",
-    type: "website",
-  },
+  description: "Learn which hidden fees landlords add to leases, which are illegal in Ontario, and how to negotiate their removal.",
+  path: "/resources/hidden-lease-fees",
   keywords: ["hidden lease fees", "illegal lease fees Ontario", "lease fee negotiation", "rental hidden costs", "landlord fees"],
-};
+});
 
 export default function HiddenLeaseFeesPage() {
   return (

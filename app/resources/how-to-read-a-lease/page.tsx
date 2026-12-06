@@ -6,22 +6,16 @@ import { BookOpen, CheckCircle, ChevronRight, Upload, Clock } from "lucide-react
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How to Read a Lease Agreement – Step-by-Step Guide | LeasePlain",
-  description:
-    "Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing.",
-  alternates: { canonical: "https://leaseplain.com/resources/how-to-read-a-lease" },
-  openGraph: {
-    title: "How to Read a Lease Agreement – Step-by-Step Guide | LeasePlain",
-    description: "Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing.",
-    url: "https://leaseplain.com/resources/how-to-read-a-lease",
-    type: "website",
-  },
+  description: "Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing.",
+  path: "/resources/how-to-read-a-lease",
   keywords: ["how to read a lease", "lease agreement guide", "understanding lease clauses", "lease review steps", "residential lease explained"],
-};
+});
 
 const steps = [
   {

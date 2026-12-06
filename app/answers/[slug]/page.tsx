@@ -7,6 +7,7 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import ReviewedByline from "@/components/ReviewedByline";
 import { ChevronRight } from "lucide-react";
 import { ANSWERS, getAnswer } from "@/lib/answers";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const a = getAnswer(slug);
   if (!a) return { title: "Question Not Found | LeasePlain" };
-  return {
+  return buildMetadata({
     title: `${a.question} | LeasePlain`,
     description: a.shortAnswer,
-    alternates: { canonical: `https://leaseplain.com/answers/${a.slug}` },
-    openGraph: {
-      title: `${a.question} | LeasePlain`,
-      description: a.shortAnswer,
-      url: `https://leaseplain.com/answers/${a.slug}`,
-      type: "article",
-      images: [{ url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 }],
-    },
+    path: `/answers/${a.slug}`,
+    type: "article",
+    image: { url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 },
     keywords: a.keywords,
-  };
+  });
 }
 
 export default async function AnswerPage({

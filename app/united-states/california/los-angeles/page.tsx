@@ -6,21 +6,15 @@ import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Los Angeles Tenant Rights & Lease Review | LA Rent Control Explained | LeasePlain",
-  description:
-    "Understand your rights as an LA renter: LA Rent Stabilization Ordinance (RSO), AB 1482 statewide rent cap, just cause eviction, security deposit limits, and HCIDLA resources.",
-  alternates: { canonical: "https://leaseplain.com/united-states/california/los-angeles" },
-  openGraph: {
-    title: "Los Angeles Tenant Rights & Lease Review | LA Rent Control Explained | LeasePlain",
-    description: "Understand your rights as an LA renter: LA Rent Stabilization Ordinance (RSO), AB 1482 statewide rent cap, just cause eviction, security deposit limits, and HCIDLA resources.",
-    url: "https://leaseplain.com/united-states/california/los-angeles",
-    type: "website",
-  },
-};
+  description: "Understand your rights as an LA renter: LA Rent Stabilization Ordinance (RSO), AB 1482 statewide rent cap, just cause eviction, security deposit limits, and HCIDLA resources.",
+  path: "/united-states/california/los-angeles",
+});
 
 const faqItems = [
                   {

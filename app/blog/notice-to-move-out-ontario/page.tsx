@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice Do You Have to Give to Move Out in Ontario? | LeasePlain",
-  description:
-    "Moving out of an Ontario rental? Learn how much notice you must give (Form N9), why it's 60 days, the fixed-term trap that catches tenants, and how to time your termination date correctly.",
-  alternates: { canonical: "https://leaseplain.com/blog/notice-to-move-out-ontario" },
-  openGraph: {
-    title: "How Much Notice Do You Have to Give to Move Out in Ontario? | LeasePlain",
-    description:
-      "The 60-day rule, Form N9, and the fixed-term trap — how to give proper notice to end your Ontario tenancy.",
-    url: "https://leaseplain.com/blog/notice-to-move-out-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "Moving out of an Ontario rental? Learn how much notice you must give (Form N9), why it's 60 days, the fixed-term trap that catches tenants, and how to time your termination date correctly.",
+  path: "/blog/notice-to-move-out-ontario",
+  ogDescription: "The 60-day rule, Form N9, and the fixed-term trap — how to give proper notice to end your Ontario tenancy.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/notice-to-move-out-ontario/opengraph-image.png",
   keywords: [
     "notice to move out ontario",
     "form N9 ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "how much notice to give landlord ontario",
     "ending tenancy ontario",
   ],
-};
+});
 
 const faqItems = [
   {

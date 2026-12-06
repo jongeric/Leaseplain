@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Ottawa, Ontario | Tenant Rights for Renters | LeasePlain",
-  description:
-    "Ottawa renters: understand your rights under the Ontario Residential Tenancies Act. Learn about common lease issues for government workers and students near uOttawa and Carleton.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/ottawa" },
-  openGraph: {
-    title: "Lease Help in Ottawa, Ontario | Tenant Rights for Renters | LeasePlain",
-    description: "Ottawa renters: understand your rights under the Ontario Residential Tenancies Act. Learn about common lease issues for government workers and students near uOttawa and Carleton.",
-    url: "https://leaseplain.com/canada/ontario/ottawa",
-    type: "website",
-  },
-};
+  description: "Ottawa renters: understand your rights under the Ontario Residential Tenancies Act. Learn about common lease issues for government workers and students near uOttawa and Carleton.",
+  path: "/canada/ontario/ottawa",
+});
 
 const ottawaRights = [
   "The Ontario Residential Tenancies Act (RTA) applies in full to all private residential rentals in Ottawa.",

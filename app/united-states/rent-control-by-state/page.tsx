@@ -7,23 +7,20 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { TrendingUp, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Rent Control by State (US) | LeasePlain",
-  description:
-    "Which US states allow rent control, which ban it, and the annual cap where one exists — California, New York, Texas, Florida, and Illinois — with the governing law for each.",
-  alternates: { canonical: "https://leaseplain.com/united-states/rent-control-by-state" },
-  openGraph: {
-    title: "Rent Control by State (US) | LeasePlain",
-    description: "Rent-control status, annual cap, and governing law for key US states in one table.",
-    url: "https://leaseplain.com/united-states/rent-control-by-state",
-    type: "article",
-  },
+  description: "Which US states allow rent control, which ban it, and the annual cap where one exists — California, New York, Texas, Florida, and Illinois — with the governing law for each.",
+  path: "/united-states/rent-control-by-state",
+  ogDescription: "Rent-control status, annual cap, and governing law for key US states in one table.",
+  type: "article",
+  image: "/united-states/rent-control-by-state/opengraph-image.png",
   keywords: ["rent control by state", "which states have rent control", "rent increase cap by state", "california rent cap", "states that ban rent control"],
-};
+});
 
 // Verified against state law (Oct 2026). Pending licensed US legal review.
 const ROWS: Array<{ state: string; href?: string; control: string; cap: string; law: string; note: string }> = [

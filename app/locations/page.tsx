@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { Globe, ChevronRight, Upload, MapPin } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -21,18 +22,12 @@ const schema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help by Location: Canada & United States | LeasePlain",
-  description:
-    "Find tenant rights guides, lease help, and local rental law information for provinces across Canada and states in the United States. Each jurisdiction has its own rules.",
-  alternates: { canonical: "https://leaseplain.com/locations" },
-  openGraph: {
-    title: "Lease Help by Location: Canada & United States | LeasePlain",
-    description: "Find tenant rights guides, lease help, and local rental law information for provinces across Canada and states in the United States. Each jurisdiction has its own rules.",
-    url: "https://leaseplain.com/locations",
-    type: "website",
-  },
-};
+  description: "Find tenant rights guides, lease help, and local rental law information for provinces across Canada and states in the United States. Each jurisdiction has its own rules.",
+  path: "/locations",
+  image: "/locations/opengraph-image.png",
+});
 
 const canadaProvinces = [
   {

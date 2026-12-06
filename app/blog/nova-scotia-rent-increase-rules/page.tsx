@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Nova Scotia Rent Increase Rules: The 5% Cap Explained | LeasePlain",
-  description:
-    "Nova Scotia caps annual rent increases at 5% through the end of 2027, with increases allowed only once a year and four months' written notice. How the cap works and how to respond.",
-  alternates: { canonical: "https://leaseplain.com/blog/nova-scotia-rent-increase-rules" },
-  openGraph: {
-    title: "Nova Scotia Rent Increase Rules: The 5% Cap Explained | LeasePlain",
-    description:
-      "Nova Scotia's 5% rent cap (extended to end of 2027), the once-a-year rule, and the 4-month notice.",
-    url: "https://leaseplain.com/blog/nova-scotia-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Nova Scotia caps annual rent increases at 5% through the end of 2027, with increases allowed only once a year and four months' written notice. How the cap works and how to respond.",
+  path: "/blog/nova-scotia-rent-increase-rules",
+  ogDescription: "Nova Scotia's 5% rent cap (extended to end of 2027), the once-a-year rule, and the 4-month notice.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/nova-scotia-rent-increase-rules/opengraph-image.png",
   keywords: ["nova scotia rent increase 2026", "nova scotia rent cap 5 percent", "how much can landlord raise rent nova scotia", "rent increase notice nova scotia", "ns rent control"],
-};
+});
 
 const faqItems = [
   {

@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Why Isn't My Rent Capped? The Post-November 2018 Rent Control Exemption in Ontario | LeasePlain",
-  description:
-    "If your Ontario unit was first occupied after November 15, 2018, it's exempt from the annual rent increase guideline — your landlord can raise rent by any amount. Here's how the exemption works and what protections you still have.",
-  alternates: { canonical: "https://leaseplain.com/blog/post-2018-rent-control-exemption-ontario" },
-  openGraph: {
-    title: "Why Isn't My Rent Capped? The Post-November 2018 Rent Control Exemption in Ontario | LeasePlain",
-    description:
-      "Units first occupied after Nov 15, 2018 are exempt from Ontario's rent increase guideline. How the exemption works and what still protects you.",
-    url: "https://leaseplain.com/blog/post-2018-rent-control-exemption-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "If your Ontario unit was first occupied after November 15, 2018, it's exempt from the annual rent increase guideline — your landlord can raise rent by any amount. Here's how the exemption works and what protections you still have.",
+  path: "/blog/post-2018-rent-control-exemption-ontario",
+  ogDescription: "Units first occupied after Nov 15, 2018 are exempt from Ontario's rent increase guideline. How the exemption works and what still protects you.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/post-2018-rent-control-exemption-ontario/opengraph-image.png",
   keywords: [
     "post 2018 rent control ontario",
     "november 15 2018 rent control",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "is my unit rent controlled ontario",
     "unlimited rent increase ontario",
   ],
-};
+});
 
 const faqItems = [
   {

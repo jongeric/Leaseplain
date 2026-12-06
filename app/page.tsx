@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import EmailCapture from "@/components/EmailCapture";
+import { buildMetadata } from "@/lib/seo";
 import HeroClauseScanner from "@/components/HeroClauseScanner";
 import Reveal from "@/components/Reveal";
 import {
@@ -14,28 +15,24 @@ import {
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+const homeMetadata = buildMetadata({
   title: "Free Lease Review & Tenant Rights Help in Canada & the U.S. | LeasePlain",
   description:
     "Upload your lease and discover hidden risks, questionable clauses, landlord red flags, and tenant rights issues in minutes — before you sign. Covering every Canadian province and major U.S. states.",
+  path: "/",
   keywords: [
     "lease risk score", "hidden lease fees", "illegal lease clause Canada", "tenant protection tool",
     "is my lease legal", "landlord red flags", "tenant rights Ontario", "rental agreement review Canada",
     "tenant rights by state", "US lease review", "security deposit limits by state",
   ],
-  openGraph: {
-    title: "Free Lease Review & Tenant Rights Help in Canada & the U.S. | LeasePlain",
-    description:
-      "Upload your lease and discover hidden risks, questionable clauses, landlord red flags, and tenant rights issues in minutes — before you sign. Covering every Canadian province and major U.S. states.",
-    type: "website",
-    url: "https://leaseplain.com",
-  },
+});
+
+export const metadata: Metadata = {
+  ...homeMetadata,
   twitter: {
-    card: "summary_large_image",
-    title: "Free Lease Review & Tenant Rights Help in Canada & the U.S. | LeasePlain",
+    ...homeMetadata.twitter,
     description: "Upload your lease and discover hidden risks, questionable clauses, landlord red flags, and tenant rights issues in minutes — before you sign. Covering Canada and major U.S. states.",
   },
-  alternates: { canonical: "https://leaseplain.com" },
 };
 
 const faqs = [

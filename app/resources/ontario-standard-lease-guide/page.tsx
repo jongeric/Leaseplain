@@ -6,21 +6,15 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, XCircle, AlertTriangle } from "lucide-react";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Standard Lease Guide: What Every Tenant Needs to Know | LeasePlain",
-  description:
-    "Ontario's mandatory standard lease form (Form 2229E) explained section by section — what each part means and what landlords cannot add or change.",
-  alternates: { canonical: "https://leaseplain.com/resources/ontario-standard-lease-guide" },
-  openGraph: {
-    title: "Ontario Standard Lease Guide: What Every Tenant Needs to Know | LeasePlain",
-    description: "Ontario's mandatory standard lease form (Form 2229E) explained section by section — what each part means and what landlords cannot add or change.",
-    url: "https://leaseplain.com/resources/ontario-standard-lease-guide",
-    type: "website",
-  },
-};
+  description: "Ontario's mandatory standard lease form (Form 2229E) explained section by section — what each part means and what landlords cannot add or change.",
+  path: "/resources/ontario-standard-lease-guide",
+});
 
 const sections = [
   {

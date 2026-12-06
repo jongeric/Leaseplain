@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Waterloo, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Waterloo, Ontario renters: understand your rights under the Ontario RTA. Student housing, co-op sublets, joint leases, and no-sublet clauses explained for UWaterloo and WLU students.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/waterloo" },
-  openGraph: {
-    title: "Lease Help in Waterloo, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "Waterloo, Ontario renters: understand your rights under the Ontario RTA. Student housing, co-op sublets, joint leases, and no-sublet clauses explained for UWaterloo and WLU students.",
-    url: "https://leaseplain.com/canada/ontario/waterloo",
-    type: "website",
-  },
-};
+  description: "Waterloo, Ontario renters: understand your rights under the Ontario RTA. Student housing, co-op sublets, joint leases, and no-sublet clauses explained for UWaterloo and WLU students.",
+  path: "/canada/ontario/waterloo",
+});
 
 const cityRights = [
   "Ontario RTA applies fully in Waterloo — student tenants have the same legal rights as all other renters.",

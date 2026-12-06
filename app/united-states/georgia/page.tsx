@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Georgia Tenant Rights 2026: Deposits, Eviction & the Safe at Home Act | LeasePlain",
-  description:
-    "Georgia tenant rights: the 2024 Safe at Home Act's two-month deposit cap and habitability duty, the dispossessory eviction process, and why Georgia has no rent control.",
-  alternates: { canonical: "https://leaseplain.com/united-states/georgia" },
-  openGraph: {
-    title: "Georgia Tenant Rights 2026: Deposits, Eviction & the Safe at Home Act | LeasePlain",
-    description: "Georgia tenant rights: Safe at Home Act deposit cap, dispossessory process, and rent-control preemption.",
-    url: "https://leaseplain.com/united-states/georgia",
-    type: "website",
-  },
-};
+  description: "Georgia tenant rights: the 2024 Safe at Home Act's two-month deposit cap and habitability duty, the dispossessory eviction process, and why Georgia has no rent control.",
+  path: "/united-states/georgia",
+  ogDescription: "Georgia tenant rights: Safe at Home Act deposit cap, dispossessory process, and rent-control preemption.",
+});
 
 const protections = [
   "The 2024 Safe at Home Act (HB 404) caps security deposits at two months' rent, effective July 1, 2024 — Georgia's first statutory deposit limit.",

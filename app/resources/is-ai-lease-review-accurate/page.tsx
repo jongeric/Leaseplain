@@ -7,13 +7,13 @@ import CTASection from "@/components/CTASection";
 import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, XCircle, AlertTriangle, TrendingUp } from "lucide-react";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Is AI Lease Review Accurate? What AI Can and Can't Catch | LeasePlain",
-  description:
-    "How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment.",
+  description: "How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment.",
   keywords: [
     "is ai lease review accurate",
     "ai lease analysis accuracy",
@@ -21,14 +21,8 @@ export const metadata: Metadata = {
     "how accurate is leaseplain",
     "ai lease review limitations",
   ],
-  alternates: { canonical: "https://leaseplain.com/resources/is-ai-lease-review-accurate" },
-  openGraph: {
-    title: "Is AI Lease Review Accurate? What AI Can and Can't Catch | LeasePlain",
-    description: "How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment.",
-    url: "https://leaseplain.com/resources/is-ai-lease-review-accurate",
-    type: "website",
-  },
-};
+  path: "/resources/is-ai-lease-review-accurate",
+});
 
 const aiStrengths = [
   {

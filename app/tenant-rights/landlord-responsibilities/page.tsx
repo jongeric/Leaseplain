@@ -6,22 +6,16 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { ShieldCheck, CheckCircle, AlertTriangle, ChevronRight, Upload, Clock, Thermometer, FileText } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Responsibilities in Ontario – What They Must Do by Law | LeasePlain",
-  description:
-    "A complete guide to landlord responsibilities in Ontario. Maintenance, entry notice, heat, pests, harassment, and what to do if your landlord fails their duties.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/landlord-responsibilities" },
-  openGraph: {
-    type: "website",
-    title: "Landlord Responsibilities in Ontario – What They Must Do by Law | LeasePlain",
-    description: "A complete guide to landlord responsibilities in Ontario. Maintenance, entry notice, heat, pests, harassment, and what to do if your landlord fails their duties.",
-    url: "https://leaseplain.com/tenant-rights/landlord-responsibilities",
-  },
+  description: "A complete guide to landlord responsibilities in Ontario. Maintenance, entry notice, heat, pests, harassment, and what to do if your landlord fails their duties.",
+  path: "/tenant-rights/landlord-responsibilities",
   keywords: ["landlord responsibilities Ontario", "landlord obligations Canada", "landlord maintenance duty", "landlord entry notice Ontario", "landlord RTA requirements"],
-};
+});
 
 const whatToDoIfLandlordFails = [
   { step: "Document everything", detail: "Take photos, save text messages and emails, and keep a written record of issues with dates." },

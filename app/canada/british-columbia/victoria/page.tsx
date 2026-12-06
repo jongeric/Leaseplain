@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Victoria, BC | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Victoria renters: understand your rights under BC's Residential Tenancy Act. Learn about UVic and Camosun housing, rental market conditions, and the RTB in Victoria.",
-  alternates: { canonical: "https://leaseplain.com/canada/british-columbia/victoria" },
-  openGraph: {
-    title: "Lease Help in Victoria, BC | Tenant Rights & Lease Review | LeasePlain",
-    description: "Victoria renters: understand your rights under BC's Residential Tenancy Act. Learn about UVic and Camosun housing, rental market conditions, and the RTB in Victoria.",
-    url: "https://leaseplain.com/canada/british-columbia/victoria",
-    type: "website",
-  },
-};
+  description: "Victoria renters: understand your rights under BC's Residential Tenancy Act. Learn about UVic and Camosun housing, rental market conditions, and the RTB in Victoria.",
+  path: "/canada/british-columbia/victoria",
+});
 
 const victoriaRights = [
   "BC's Residential Tenancy Act applies fully in Victoria, including all suites and older converted homes.",

@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Is My Landlord Required to Provide Heat? Minimum Temperatures in Canada | LeasePlain",
-  description:
-    "Heat is a vital service your landlord must maintain. The minimum indoor temperatures and heating-season dates for major Canadian cities — Toronto 21°C, Ottawa 20°C, Vancouver 22°C — and what to do if it's too cold.",
-  alternates: { canonical: "https://leaseplain.com/blog/landlord-must-provide-heat-canada" },
-  openGraph: {
-    title: "Is My Landlord Required to Provide Heat? Minimum Temperatures in Canada | LeasePlain",
-    description:
-      "Minimum indoor temperatures and heating-season dates by city, and what to do if your landlord won't provide heat.",
-    url: "https://leaseplain.com/blog/landlord-must-provide-heat-canada",
-    type: "article",
-    publishedTime: "2026-10-03T00:00:00Z",
-    modifiedTime: "2026-10-03T00:00:00Z",
-  },
+  description: "Heat is a vital service your landlord must maintain. The minimum indoor temperatures and heating-season dates for major Canadian cities — Toronto 21°C, Ottawa 20°C, Vancouver 22°C — and what to do if it's too cold.",
+  path: "/blog/landlord-must-provide-heat-canada",
+  ogDescription: "Minimum indoor temperatures and heating-season dates by city, and what to do if your landlord won't provide heat.",
+  type: "article",
+  publishedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-10-03T00:00:00Z",
+  image: "/blog/landlord-must-provide-heat-canada/opengraph-image.png",
   keywords: ["landlord required to provide heat", "minimum temperature rental", "no heat in apartment", "heat bylaw toronto", "vital services tenant canada"],
-};
+});
 
 // Minimum-temperature bylaws verified against municipal sources (Oct 2026).
 // Heat is set by municipal bylaw, so the exact figure varies by city.

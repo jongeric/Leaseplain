@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Brampton, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Brampton renters: understand your rights under the Ontario Residential Tenancies Act. Learn about basement apartments, newcomer tenant rights, and LTB hearings in Brampton.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/brampton" },
-  openGraph: {
-    title: "Lease Help in Brampton, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "Brampton renters: understand your rights under the Ontario Residential Tenancies Act. Learn about basement apartments, newcomer tenant rights, and LTB hearings in Brampton.",
-    url: "https://leaseplain.com/canada/ontario/brampton",
-    type: "website",
-  },
-};
+  description: "Brampton renters: understand your rights under the Ontario Residential Tenancies Act. Learn about basement apartments, newcomer tenant rights, and LTB hearings in Brampton.",
+  path: "/canada/ontario/brampton",
+});
 
 const bramptonRights = [
   "The Ontario RTA applies in full to all private residential rentals in Brampton, including basement apartments and new condominiums.",

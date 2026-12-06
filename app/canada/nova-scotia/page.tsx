@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Nova Scotia Tenant Rights: Lease Help & Renter Protections | LeasePlain",
-  description:
-    "Understand your rights as a Nova Scotia renter under the Residential Tenancies Act. Learn about the rent increase cap, government-held security deposits, Director of Residential Tenancies hearings, and lease protections in Halifax and across Nova Scotia.",
-  alternates: { canonical: "https://leaseplain.com/canada/nova-scotia" },
-  openGraph: {
-    title: "Nova Scotia Tenant Rights: Lease Help & Renter Protections | LeasePlain",
-    description: "Understand your rights as a Nova Scotia renter under the Residential Tenancies Act. Learn about the rent increase cap, government-held security deposits, Director of Residential Tenancies hearings, and lease protections in Halifax and across Nova Scotia.",
-    url: "https://leaseplain.com/canada/nova-scotia",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a Nova Scotia renter under the Residential Tenancies Act. Learn about the rent increase cap, government-held security deposits, Director of Residential Tenancies hearings, and lease protections in Halifax and across Nova Scotia.",
+  path: "/canada/nova-scotia",
+});
 
 const tenantProtections = [
   "Annual rent increases are capped — Nova Scotia has a fixed 5% annual rent increase cap, legislated under the Interim Residential Rental Increase Cap Act and extended through the end of 2027.",

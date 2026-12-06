@@ -5,24 +5,18 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { FileText, ChevronRight, Info, Scale } from "lucide-react";
 import { LTB_FORMS, GROUP_ORDER, GROUP_LABEL } from "@/lib/ltbForms";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario LTB Forms Explained (N4, N12, T2 & More) | LeasePlain",
-  description:
-    "A plain-English guide to every Ontario Landlord and Tenant Board form — N1, N4, N5, N12, N13, T1, T2, T5, T6, N9, and more. What each form means, and what to do if you receive one.",
-  alternates: { canonical: "https://leaseplain.com/ltb-forms" },
-  openGraph: {
-    title: "Ontario LTB Forms Explained (N4, N12, T2 & More) | LeasePlain",
-    description:
-      "What every Ontario LTB form means — the notices you receive and the applications you can file — in plain English.",
-    url: "https://leaseplain.com/ltb-forms",
-    type: "website",
-    images: [{ url: "https://leaseplain.com/og/ltb-forms.png", width: 1200, height: 630 }],
-  },
+  description: "A plain-English guide to every Ontario Landlord and Tenant Board form — N1, N4, N5, N12, N13, T1, T2, T5, T6, N9, and more. What each form means, and what to do if you receive one.",
+  path: "/ltb-forms",
+  ogDescription: "What every Ontario LTB form means — the notices you receive and the applications you can file — in plain English.",
+  image: { url: "https://leaseplain.com/og/ltb-forms.png", width: 1200, height: 630 },
   keywords: ["ltb forms", "ontario ltb forms", "N12 form", "T2 application", "landlord and tenant board forms"],
-};
+});
 
 export default function LTBFormsHubPage() {
   const itemListSchema = {

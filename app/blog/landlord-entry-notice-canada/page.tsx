@@ -10,23 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can a Landlord Enter Without Notice in Canada? | LeasePlain",
-  description:
-    "Every province requires 24 hours written notice before a landlord can enter your rental unit. Learn your rights in Ontario, BC, Alberta, Quebec, and more — and what to do if your landlord enters illegally.",
-  alternates: { canonical: "https://leaseplain.com/blog/landlord-entry-notice-canada" },
-  openGraph: {
-    title: "Can a Landlord Enter Without Notice in Canada? | LeasePlain",
-    description:
-      "Every province requires 24 hours written notice before a landlord can enter your rental unit. Learn your rights in Ontario, BC, Alberta, Quebec, and more — and what to do if your landlord enters illegally.",
-    url: "https://leaseplain.com/blog/landlord-entry-notice-canada",
-    type: "article",
-    publishedTime: "2026-06-05T00:00:00Z",
-    modifiedTime: "2026-06-05T00:00:00Z",
-  },
+  description: "Every province requires 24 hours written notice before a landlord can enter your rental unit. Learn your rights in Ontario, BC, Alberta, Quebec, and more — and what to do if your landlord enters illegally.",
+  path: "/blog/landlord-entry-notice-canada",
+  image: "/blog/landlord-entry-notice-canada/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-06-05T00:00:00Z",
+  modifiedTime: "2026-06-05T00:00:00Z",
   keywords: [
     "landlord entry without notice Canada",
     "24 hours notice landlord Ontario",
@@ -36,7 +31,7 @@ export const metadata: Metadata = {
     "quiet enjoyment tenant rights",
     "Ontario RTA section 27",
   ],
-};
+});
 
 const faqItems = [
   {

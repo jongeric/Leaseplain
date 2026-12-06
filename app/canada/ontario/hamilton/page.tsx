@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Hamilton, Ontario | Tenant Rights | LeasePlain",
-  description:
-    "Hamilton renters: understand your rights under the Ontario Residential Tenancies Act. Learn about Hamilton's fast-growing rental market and GTA-spillover pressures on local tenants.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/hamilton" },
-  openGraph: {
-    title: "Lease Help in Hamilton, Ontario | Tenant Rights | LeasePlain",
-    description: "Hamilton renters: understand your rights under the Ontario Residential Tenancies Act. Learn about Hamilton's fast-growing rental market and GTA-spillover pressures on local tenants.",
-    url: "https://leaseplain.com/canada/ontario/hamilton",
-    type: "website",
-  },
-};
+  description: "Hamilton renters: understand your rights under the Ontario Residential Tenancies Act. Learn about Hamilton's fast-growing rental market and GTA-spillover pressures on local tenants.",
+  path: "/canada/ontario/hamilton",
+});
 
 const hamiltonRights = [
   "The Ontario Residential Tenancies Act (RTA) applies fully to all private residential rentals in Hamilton.",

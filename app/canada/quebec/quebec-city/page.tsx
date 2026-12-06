@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Quebec City | Tenant Rights & Bail in Quebec City | LeasePlain",
-  description:
-    "Quebec City renters: understand your rights under Quebec's lease law (bail). Learn about the TAL, rent increases, lease renewal rights, and how to understand your Quebec bail in plain English.",
-  alternates: { canonical: "https://leaseplain.com/canada/quebec/quebec-city" },
-  openGraph: {
-    title: "Lease Help in Quebec City | Tenant Rights & Bail in Quebec City | LeasePlain",
-    description: "Quebec City renters: understand your rights under Quebec's lease law (bail). Learn about the TAL, rent increases, lease renewal rights, and how to understand your Quebec bail in plain English.",
-    url: "https://leaseplain.com/canada/quebec/quebec-city",
-    type: "website",
-  },
-};
+  description: "Quebec City renters: understand your rights under Quebec's lease law (bail). Learn about the TAL, rent increases, lease renewal rights, and how to understand your Quebec bail in plain English.",
+  path: "/canada/quebec/quebec-city",
+});
 
 const quebecCityRights = [
   "All residential rentals in Quebec City are governed by the Civil Code of Quebec and the Act Respecting the Rental of Immovables — not the Ontario RTA.",

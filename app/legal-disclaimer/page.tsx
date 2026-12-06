@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { Scale, AlertTriangle, Globe, Users, Brain, ShieldCheck } from "lucide-react";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -16,18 +17,11 @@ const schema = {
   "url": "https://leaseplain.com/disclaimer",
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Legal Disclaimer | LeasePlain",
-  description:
-    "LeasePlain is not a law firm. Our analysis is for informational and educational purposes only — not legal advice. Read our full legal disclaimer here.",
-  alternates: { canonical: "https://leaseplain.com/disclaimer" },
-  openGraph: {
-    title: "Legal Disclaimer | LeasePlain",
-    description: "LeasePlain is not a law firm. Our analysis is for informational and educational purposes only — not legal advice. Read our full legal disclaimer here.",
-    url: "https://leaseplain.com/legal-disclaimer",
-    type: "website",
-  },
-};
+  description: "LeasePlain is not a law firm. Our analysis is for informational and educational purposes only — not legal advice. Read our full legal disclaimer here.",
+  path: "/disclaimer",
+});
 
 export default function LegalDisclaimerPage() {
   return (

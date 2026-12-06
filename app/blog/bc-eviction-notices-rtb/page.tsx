@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Eviction Notices & the RTB Process, Explained | LeasePlain",
-  description:
-    "Getting an eviction notice in BC doesn't mean you have to leave. The types of notice, how to dispute one at the Residential Tenancy Branch, the deadlines that matter, and how the process really ends.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-eviction-notices-rtb" },
-  openGraph: {
-    title: "BC Eviction Notices & the RTB Process, Explained | LeasePlain",
-    description:
-      "BC eviction notice types, RTB dispute deadlines, and how the eviction process actually works.",
-    url: "https://leaseplain.com/blog/bc-eviction-notices-rtb",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Getting an eviction notice in BC doesn't mean you have to leave. The types of notice, how to dispute one at the Residential Tenancy Branch, the deadlines that matter, and how the process really ends.",
+  path: "/blog/bc-eviction-notices-rtb",
+  ogDescription: "BC eviction notice types, RTB dispute deadlines, and how the eviction process actually works.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/bc-eviction-notices-rtb/opengraph-image.png",
   keywords: ["eviction notice bc", "how to fight eviction bc", "rtb dispute resolution", "10 day notice bc", "one month notice to end tenancy bc"],
-};
+});
 
 const faqItems = [
   {

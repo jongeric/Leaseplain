@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Alberta Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-  description:
-    "In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections.",
-  alternates: { canonical: "https://leaseplain.com/blog/alberta-security-deposit-rules" },
-  openGraph: {
-    title: "Alberta Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-    description:
-      "Deposit caps, interest, inspection reports, and the 10-day refund rule in Alberta.",
-    url: "https://leaseplain.com/blog/alberta-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections.",
+  path: "/blog/alberta-security-deposit-rules",
+  ogDescription: "Deposit caps, interest, inspection reports, and the 10-day refund rule in Alberta.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/alberta-security-deposit-rules/opengraph-image.png",
   keywords: ["alberta security deposit rules", "damage deposit alberta", "getting damage deposit back alberta", "how much deposit can a landlord charge alberta", "security deposit interest alberta"],
-};
+});
 
 const faqItems = [
   {

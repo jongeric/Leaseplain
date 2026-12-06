@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice to End a Tenancy in New Brunswick? | LeasePlain",
-  description:
-    "How much notice you must give to move out of a New Brunswick rental, and how much your landlord must give you. Month-to-month notice, fixed terms, and what makes a notice valid.",
-  alternates: { canonical: "https://leaseplain.com/blog/new-brunswick-notice-to-end-tenancy" },
-  openGraph: {
-    title: "How Much Notice to End a Tenancy in New Brunswick? | LeasePlain",
-    description:
-      "Tenant and landlord notice periods to end a tenancy in New Brunswick, explained.",
-    url: "https://leaseplain.com/blog/new-brunswick-notice-to-end-tenancy",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "How much notice you must give to move out of a New Brunswick rental, and how much your landlord must give you. Month-to-month notice, fixed terms, and what makes a notice valid.",
+  path: "/blog/new-brunswick-notice-to-end-tenancy",
+  ogDescription: "Tenant and landlord notice periods to end a tenancy in New Brunswick, explained.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/new-brunswick-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["notice to end tenancy new brunswick", "how much notice to move out new brunswick", "notice to quit nb", "ending tenancy new brunswick", "one month notice nb"],
-};
+});
 
 const faqItems = [
   {

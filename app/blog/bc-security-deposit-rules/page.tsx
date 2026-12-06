@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC Security Deposit Rules: Damage Deposits & Getting It Back | LeasePlain",
-  description:
-    "In British Columbia your landlord can charge a security deposit of up to half a month's rent, plus a separate pet damage deposit. The rules on deposits, deductions, and the 15-day return deadline — with the double-your-money penalty.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-security-deposit-rules" },
-  openGraph: {
-    title: "BC Security Deposit Rules: Damage Deposits & Getting It Back | LeasePlain",
-    description:
-      "Deposit caps, deductions, and the 15-day return rule in BC — plus when the landlord owes you double.",
-    url: "https://leaseplain.com/blog/bc-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In British Columbia your landlord can charge a security deposit of up to half a month's rent, plus a separate pet damage deposit. The rules on deposits, deductions, and the 15-day return deadline — with the double-your-money penalty.",
+  path: "/blog/bc-security-deposit-rules",
+  ogDescription: "Deposit caps, deductions, and the 15-day return rule in BC — plus when the landlord owes you double.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/bc-security-deposit-rules/opengraph-image.png",
   keywords: ["bc security deposit rules", "damage deposit bc", "pet damage deposit bc", "getting security deposit back bc", "how much deposit can a landlord charge bc"],
-};
+});
 
 const faqItems = [
   {

@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle, BookOpen } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Renting in Canada: Complete Guide for New Renters | LeasePlain",
-  description:
-    "Everything you need to know about renting in Canada — how leases work, tenant rights by province, what to watch for, and how to protect yourself before signing.",
-  alternates: { canonical: "https://leaseplain.com/renting-in-canada" },
-  openGraph: {
-    title: "Renting in Canada: Complete Guide for New Renters | LeasePlain",
-    description: "Everything you need to know about renting in Canada — how leases work, tenant rights by province, what to watch for, and how to protect yourself before signing.",
-    url: "https://leaseplain.com/renting-in-canada",
-    type: "website",
-  },
-};
+  description: "Everything you need to know about renting in Canada — how leases work, tenant rights by province, what to watch for, and how to protect yourself before signing.",
+  path: "/renting-in-canada",
+});
 
 const leaseSections = [
   "Parties — identifies the landlord and tenant(s) by full legal name",

@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import ClauseCheckerClient from "./ClauseCheckerClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Clause Red Flag Scanner | LeasePlain",
-  description:
-    "Paste a lease clause to instantly scan for common red flags. Identifies high-risk clauses like illegal entry, unlimited rent increases, and waived rights — free and instant.",
-  alternates: { canonical: "https://leaseplain.com/tools/clause-checker" },
-  openGraph: {
-    title: "Lease Clause Red Flag Scanner | LeasePlain",
-    description:
-      "Paste any lease clause and instantly check it for common red flags. Covers illegal entry clauses, rent increase violations, waived rights, and more.",
-    url: "https://leaseplain.com/tools/clause-checker",
-  },
-};
+  description: "Paste a lease clause to instantly scan for common red flags. Identifies high-risk clauses like illegal entry, unlimited rent increases, and waived rights — free and instant.",
+  path: "/tools/clause-checker",
+  ogDescription: "Paste any lease clause and instantly check it for common red flags. Covers illegal entry clauses, rent increase violations, waived rights, and more.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

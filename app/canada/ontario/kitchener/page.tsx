@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Kitchener, Ontario | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Kitchener renters: understand your rights under the Ontario RTA in the Waterloo Region tech corridor. Learn about rent control, AGI applications, and LTB hearings in Kitchener.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/kitchener" },
-  openGraph: {
-    title: "Lease Help in Kitchener, Ontario | Tenant Rights & Lease Review | LeasePlain",
-    description: "Kitchener renters: understand your rights under the Ontario RTA in the Waterloo Region tech corridor. Learn about rent control, AGI applications, and LTB hearings in Kitchener.",
-    url: "https://leaseplain.com/canada/ontario/kitchener",
-    type: "website",
-  },
-};
+  description: "Kitchener renters: understand your rights under the Ontario RTA in the Waterloo Region tech corridor. Learn about rent control, AGI applications, and LTB hearings in Kitchener.",
+  path: "/canada/ontario/kitchener",
+});
 
 const kitchenerRights = [
   "The Ontario RTA applies in full to all private residential rentals in Kitchener.",

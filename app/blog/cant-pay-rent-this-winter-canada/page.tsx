@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can't Pay Rent This Winter? Your Options Before Eviction | LeasePlain",
-  description:
-    "Falling behind on rent over winter? Rent banks, emergency assistance, repayment agreements, and the deadlines that let you stop an eviction by paying what you owe. Act early — here's how.",
-  alternates: { canonical: "https://leaseplain.com/blog/cant-pay-rent-this-winter-canada" },
-  openGraph: {
-    title: "Can't Pay Rent This Winter? Your Options Before Eviction | LeasePlain",
-    description:
-      "Rent banks, emergency help, repayment deals, and the deadline to pay and stop an eviction. Your options when winter rent is tight — act early.",
-    url: "https://leaseplain.com/blog/cant-pay-rent-this-winter-canada",
-    type: "article",
-    publishedTime: "2026-11-13T00:00:00Z",
-    modifiedTime: "2026-11-13T00:00:00Z",
-  },
+  description: "Falling behind on rent over winter? Rent banks, emergency assistance, repayment agreements, and the deadlines that let you stop an eviction by paying what you owe. Act early — here's how.",
+  path: "/blog/cant-pay-rent-this-winter-canada",
+  ogDescription: "Rent banks, emergency help, repayment deals, and the deadline to pay and stop an eviction. Your options when winter rent is tight — act early.",
+  type: "article",
+  publishedTime: "2026-11-13T00:00:00Z",
+  modifiedTime: "2026-11-13T00:00:00Z",
+  image: "/blog/cant-pay-rent-this-winter-canada/opengraph-image.png",
   keywords: ["can't pay rent", "behind on rent canada", "rent bank", "rent arrears help", "stop eviction non payment"],
-};
+});
 
 const faqItems = [
   {

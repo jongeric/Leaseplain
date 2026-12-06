@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Mississauga, Ontario | Tenant Rights | LeasePlain",
-  description:
-    "Mississauga renters: understand your rights under the Ontario Residential Tenancies Act. Learn about Mississauga's condo-heavy rental market and common lease issues in the GTA.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario/mississauga" },
-  openGraph: {
-    title: "Lease Help in Mississauga, Ontario | Tenant Rights | LeasePlain",
-    description: "Mississauga renters: understand your rights under the Ontario Residential Tenancies Act. Learn about Mississauga's condo-heavy rental market and common lease issues in the GTA.",
-    url: "https://leaseplain.com/canada/ontario/mississauga",
-    type: "website",
-  },
-};
+  description: "Mississauga renters: understand your rights under the Ontario Residential Tenancies Act. Learn about Mississauga's condo-heavy rental market and common lease issues in the GTA.",
+  path: "/canada/ontario/mississauga",
+});
 
 const mississaugaRights = [
   "The Ontario Residential Tenancies Act (RTA) applies fully to all private residential rentals in Mississauga.",

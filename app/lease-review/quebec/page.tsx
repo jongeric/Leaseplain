@@ -6,22 +6,16 @@ import { MapPin, ChevronRight, Upload, CheckCircle, ShieldCheck, Gauge, FileSear
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Quebec Lease Review: Check Your Bail for Risks Before You Sign | LeasePlain",
-  description:
-    "Get your Quebec lease (bail) reviewed in minutes. LeasePlain checks your lease against the Civil Code of Quebec, flags illegal clauses, hidden fees, and landlord red flags.",
-  alternates: { canonical: "https://leaseplain.com/lease-review/quebec" },
+  description: "Get your Quebec lease (bail) reviewed in minutes. LeasePlain checks your lease against the Civil Code of Quebec, flags illegal clauses, hidden fees, and landlord red flags.",
+  path: "/lease-review/quebec",
   keywords: ["Quebec lease review", "review my bail Quebec", "is my lease legal Quebec", "TAL lease check", "Quebec tenancy agreement review"],
-  openGraph: {
-    title: "Quebec Lease Review: Check Your Bail for Risks Before You Sign | LeasePlain",
-    description: "Get your Quebec lease (bail) reviewed in minutes. LeasePlain checks your lease against the Civil Code of Quebec, flags illegal clauses, hidden fees, and landlord red flags.",
-    url: "https://leaseplain.com/lease-review/quebec",
-    type: "website",
-  },
-};
+});
 
 const checks = [
   { icon: ShieldCheck, title: "Civil Code Compliance", desc: "Every clause is checked against the Civil Code of Quebec and the rules enforced by the Tribunal administratif du logement (TAL)." },

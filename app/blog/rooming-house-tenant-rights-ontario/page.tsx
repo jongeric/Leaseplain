@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Rooming House & Shared Housing Tenant Rights in Ontario | LeasePlain",
-  description:
-    "Renting a room in a rooming or boarding house in Ontario? You usually have full Residential Tenancies Act rights — with one key exception for sharing a kitchen or bathroom with the owner. Your rights explained.",
-  alternates: { canonical: "https://leaseplain.com/blog/rooming-house-tenant-rights-ontario" },
-  openGraph: {
-    title: "Rooming House & Shared Housing Tenant Rights in Ontario | LeasePlain",
-    description:
-      "When rooming-house and shared-housing renters are covered by the RTA in Ontario — and the owner-sharing exception.",
-    url: "https://leaseplain.com/blog/rooming-house-tenant-rights-ontario",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Renting a room in a rooming or boarding house in Ontario? You usually have full Residential Tenancies Act rights — with one key exception for sharing a kitchen or bathroom with the owner. Your rights explained.",
+  path: "/blog/rooming-house-tenant-rights-ontario",
+  ogDescription: "When rooming-house and shared-housing renters are covered by the RTA in Ontario — and the owner-sharing exception.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/rooming-house-tenant-rights-ontario/opengraph-image.png",
   keywords: ["rooming house tenant rights ontario", "renting a room ontario rights", "boarding house rights ontario", "shared kitchen bathroom landlord ontario", "single room occupancy ontario"],
-};
+});
 
 const faqItems = [
   {

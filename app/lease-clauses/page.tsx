@@ -5,21 +5,16 @@ import Footer from "@/components/Footer";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { FileText, ChevronRight, Upload, Shield, TrendingUp, DoorOpen, Wrench, Share2, DollarSign, Zap, Heart, Users, Hammer } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Clauses Explained: Common Rental Terms | LeasePlain",
-  description:
-    "Understand every clause in your residential lease. Plain-English explanations of security deposits, rent increases, pets, utilities, subletting, and more — with Ontario law context.",
-  alternates: { canonical: "https://leaseplain.com/lease-clauses" },
-  openGraph: {
-    title: "Lease Clauses Explained: Common Rental Terms | LeasePlain",
-    description: "Understand every clause in your residential lease. Plain-English explanations of security deposits, rent increases, pets, utilities, subletting, and more — with Ontario law context.",
-    url: "https://leaseplain.com/lease-clauses",
-    type: "website",
-  },
-};
+  description: "Understand every clause in your residential lease. Plain-English explanations of security deposits, rent increases, pets, utilities, subletting, and more — with Ontario law context.",
+  path: "/lease-clauses",
+  image: "/lease-clauses/opengraph-image.png",
+});
 
 const clauses = [
   {

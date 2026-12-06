@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "New Brunswick Rent Increase Rules: Notice & How to Dispute | LeasePlain",
-  description:
-    "New Brunswick has no fixed rent cap, but rent can rise only once a year with proper notice — and unreasonable increases can be challenged at the Residential Tenancies Tribunal. How the rules work.",
-  alternates: { canonical: "https://leaseplain.com/blog/new-brunswick-rent-increase-rules" },
-  openGraph: {
-    title: "New Brunswick Rent Increase Rules: Notice & How to Dispute | LeasePlain",
-    description:
-      "New Brunswick's rent-increase notice rules and how to dispute an unreasonable increase.",
-    url: "https://leaseplain.com/blog/new-brunswick-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "New Brunswick has no fixed rent cap, but rent can rise only once a year with proper notice — and unreasonable increases can be challenged at the Residential Tenancies Tribunal. How the rules work.",
+  path: "/blog/new-brunswick-rent-increase-rules",
+  ogDescription: "New Brunswick's rent-increase notice rules and how to dispute an unreasonable increase.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/new-brunswick-rent-increase-rules/opengraph-image.png",
   keywords: ["new brunswick rent increase", "how much can landlord raise rent new brunswick", "rent increase notice new brunswick", "dispute rent increase nb", "nb rent control"],
-};
+});
 
 const faqItems = [
   {

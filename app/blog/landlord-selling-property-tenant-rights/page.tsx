@@ -10,32 +10,25 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Selling? Canadian Tenant Rights Explained | LeasePlain",
-  description:
-    "Your landlord just told you they're selling. Do you have to leave? In most cases, no. Your lease survives the sale. Here's exactly what your rights are in Ontario, BC, and Alberta.",
-  alternates: {
-    canonical: "https://leaseplain.com/blog/landlord-selling-property-tenant-rights",
-  },
-  openGraph: {
-    title: "Landlord Selling? Canadian Tenant Rights Explained | LeasePlain",
-    description:
-      "Your landlord just told you they're selling. Do you have to leave? In most cases, no. Your lease survives the sale. Here's exactly what your rights are in Ontario, BC, and Alberta.",
-    url: "https://leaseplain.com/blog/landlord-selling-property-tenant-rights",
-    type: "article",
-    publishedTime: "2026-05-01T00:00:00Z",
-    modifiedTime: "2026-06-01T00:00:00Z",
-  },
+  description: "Your landlord just told you they're selling. Do you have to leave? In most cases, no. Your lease survives the sale. Here's exactly what your rights are in Ontario, BC, and Alberta.",
+  path: "/blog/landlord-selling-property-tenant-rights",
+  image: "/blog/landlord-selling-property-tenant-rights/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-05-01T00:00:00Z",
+  modifiedTime: "2026-06-01T00:00:00Z",
   keywords: [
     "landlord selling property tenant rights",
     "does lease survive sale Ontario",
     "N12 purchaser Ontario",
     "can landlord sell and evict tenant Canada",
   ],
-};
+});
 
 const faqItems = [
   {

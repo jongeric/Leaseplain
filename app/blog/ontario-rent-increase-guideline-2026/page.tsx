@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Rent Increase Guideline 2026: What Tenants Need to Know | LeasePlain",
-  description:
-    "Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, what Form N1 means, and what to do if your landlord exceeds the guideline.",
-  alternates: { canonical: "https://leaseplain.com/blog/ontario-rent-increase-guideline-2026" },
-  openGraph: {
-    title: "Ontario Rent Increase Guideline 2026: What Tenants Need to Know | LeasePlain",
-    description:
-      "Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, and what to do if your landlord goes over.",
-    url: "https://leaseplain.com/blog/ontario-rent-increase-guideline-2026",
-    type: "article",
-    publishedTime: "2026-01-15T00:00:00Z",
-    modifiedTime: "2026-01-15T00:00:00Z",
-  },
+  description: "Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, what Form N1 means, and what to do if your landlord exceeds the guideline.",
+  path: "/blog/ontario-rent-increase-guideline-2026",
+  ogDescription: "Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, and what to do if your landlord goes over.",
+  type: "article",
+  publishedTime: "2026-01-15T00:00:00Z",
+  modifiedTime: "2026-01-15T00:00:00Z",
+  image: "/blog/ontario-rent-increase-guideline-2026/opengraph-image.png",
   keywords: [
     "ontario rent increase 2026",
     "ontario rent guideline 2026",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "N1 form ontario",
     "LTB rent increase",
   ],
-};
+});
 
 const faqItems = [
   {

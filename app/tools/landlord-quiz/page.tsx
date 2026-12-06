@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import LandlordQuizClient from "./LandlordQuizClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Is My Landlord Allowed To Do This? | LeasePlain",
-  description:
-    "Find out instantly whether your landlord is legally allowed to do something. Select your scenario and province to get a clear Yes, No, or Depends answer with an explanation.",
-  alternates: { canonical: "https://leaseplain.com/tools/landlord-quiz" },
-  openGraph: {
-    title: "Is My Landlord Allowed To Do This? | LeasePlain",
-    description:
-      "Quick reference quiz covering 12 common landlord actions across all Canadian provinces — with clear Yes / No / Depends answers and what to do next.",
-    url: "https://leaseplain.com/tools/landlord-quiz",
-  },
-};
+  description: "Find out instantly whether your landlord is legally allowed to do something. Select your scenario and province to get a clear Yes, No, or Depends answer with an explanation.",
+  path: "/tools/landlord-quiz",
+  ogDescription: "Quick reference quiz covering 12 common landlord actions across all Canadian provinces — with clear Yes / No / Depends answers and what to do next.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

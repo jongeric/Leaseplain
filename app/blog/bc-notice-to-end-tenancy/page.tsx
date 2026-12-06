@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice to End a Tenancy in BC? | LeasePlain",
-  description:
-    "How much notice must you give to move out of a BC rental — and how much notice must your landlord give you? Tenant notice, landlord's use of property, the four-month notice, and what makes a notice invalid.",
-  alternates: { canonical: "https://leaseplain.com/blog/bc-notice-to-end-tenancy" },
-  openGraph: {
-    title: "How Much Notice to End a Tenancy in BC? | LeasePlain",
-    description:
-      "Tenant and landlord notice periods to end a tenancy in British Columbia, explained.",
-    url: "https://leaseplain.com/blog/bc-notice-to-end-tenancy",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "How much notice must you give to move out of a BC rental — and how much notice must your landlord give you? Tenant notice, landlord's use of property, the four-month notice, and what makes a notice invalid.",
+  path: "/blog/bc-notice-to-end-tenancy",
+  ogDescription: "Tenant and landlord notice periods to end a tenancy in British Columbia, explained.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/bc-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["how much notice to move out bc", "notice to end tenancy bc", "one month notice bc", "landlord notice to end tenancy bc", "four month notice bc"],
-};
+});
 
 const faqItems = [
   {

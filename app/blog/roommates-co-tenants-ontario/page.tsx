@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Roommates and Co-Tenants in Ontario: Who's Liable for What? | LeasePlain",
-  description:
-    "If your roommate stops paying rent or moves out, are you on the hook? It depends on whether you're co-tenants on one lease or a tenant with a roommate. How liability, deposits, and leaving work in Ontario.",
-  alternates: { canonical: "https://leaseplain.com/blog/roommates-co-tenants-ontario" },
-  openGraph: {
-    title: "Roommates and Co-Tenants in Ontario: Who's Liable for What? | LeasePlain",
-    description:
-      "Co-tenant vs roommate, joint liability for rent, and what happens when someone leaves — explained for Ontario.",
-    url: "https://leaseplain.com/blog/roommates-co-tenants-ontario",
-    type: "article",
-    publishedTime: "2026-09-07T00:00:00Z",
-    modifiedTime: "2026-09-07T00:00:00Z",
-  },
+  description: "If your roommate stops paying rent or moves out, are you on the hook? It depends on whether you're co-tenants on one lease or a tenant with a roommate. How liability, deposits, and leaving work in Ontario.",
+  path: "/blog/roommates-co-tenants-ontario",
+  ogDescription: "Co-tenant vs roommate, joint liability for rent, and what happens when someone leaves — explained for Ontario.",
+  type: "article",
+  publishedTime: "2026-09-07T00:00:00Z",
+  modifiedTime: "2026-09-07T00:00:00Z",
+  image: "/blog/roommates-co-tenants-ontario/opengraph-image.png",
   keywords: [
     "roommate stopped paying rent ontario",
     "co-tenant liability ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "roommate moving out lease ontario",
     "roommate rights ontario",
   ],
-};
+});
 
 const faqItems = [
   {

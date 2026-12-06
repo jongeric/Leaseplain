@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Saskatchewan Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-  description:
-    "In Saskatchewan a security (damage) deposit can't exceed one month's rent, can be paid in instalments, and must be returned within 7 business days of move-out. Deductions and how to get it back.",
-  alternates: { canonical: "https://leaseplain.com/blog/saskatchewan-security-deposit-rules" },
-  openGraph: {
-    title: "Saskatchewan Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-    description:
-      "Deposit cap, instalments, and the 7-business-day return rule in Saskatchewan.",
-    url: "https://leaseplain.com/blog/saskatchewan-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Saskatchewan a security (damage) deposit can't exceed one month's rent, can be paid in instalments, and must be returned within 7 business days of move-out. Deductions and how to get it back.",
+  path: "/blog/saskatchewan-security-deposit-rules",
+  ogDescription: "Deposit cap, instalments, and the 7-business-day return rule in Saskatchewan.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/saskatchewan-security-deposit-rules/opengraph-image.png",
   keywords: ["saskatchewan security deposit", "damage deposit saskatchewan", "getting deposit back saskatchewan", "how much deposit saskatchewan", "security deposit rules sk"],
-};
+});
 
 const faqItems = [
   {

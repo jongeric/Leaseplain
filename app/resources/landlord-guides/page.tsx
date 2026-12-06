@@ -6,22 +6,16 @@ import { Briefcase, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Guides: Lease Resources for Property Owners | LeasePlain",
-  description:
-    "Practical lease guides for landlords — avoid common mistakes, create airtight leases, and understand your obligations under Canadian landlord-tenant law.",
-  alternates: { canonical: "https://leaseplain.com/resources/landlord-guides" },
-  openGraph: {
-    title: "Landlord Guides: Lease Resources for Property Owners | LeasePlain",
-    description: "Practical lease guides for landlords — avoid common mistakes, create airtight leases, and understand your obligations under Canadian landlord-tenant law.",
-    url: "https://leaseplain.com/resources/landlord-guides",
-    type: "website",
-  },
+  description: "Practical lease guides for landlords — avoid common mistakes, create airtight leases, and understand your obligations under Canadian landlord-tenant law.",
+  path: "/resources/landlord-guides",
   keywords: ["landlord lease guide", "landlord obligations Canada", "residential lease tips landlord", "property owner lease help"],
-};
+});
 
 const articles = [
   {

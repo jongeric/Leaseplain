@@ -7,13 +7,13 @@ import CTASection from "@/components/CTASection";
 import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, XCircle, AlertTriangle } from "lucide-react";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "LeasePlain vs ChatGPT for Lease Review | Which AI Tool Is Better?",
-  description:
-    "Comparing LeasePlain vs ChatGPT for lease analysis: purpose-built vs general AI, structured output vs free-form chat, tenant-specific risk scoring vs generic summaries. Which tool actually helps renters?",
+  description: "Comparing LeasePlain vs ChatGPT for lease analysis: purpose-built vs general AI, structured output vs free-form chat, tenant-specific risk scoring vs generic summaries. Which tool actually helps renters?",
   keywords: [
     "leaseplain vs chatgpt",
     "AI lease review tool comparison",
@@ -21,15 +21,8 @@ export const metadata: Metadata = {
     "chatgpt lease analysis",
     "ai lease analyzer",
   ],
-  alternates: { canonical: "https://leaseplain.com/resources/leaseplain-vs-chatgpt" },
-  openGraph: {
-    title: "LeasePlain vs ChatGPT for Lease Review | Which AI Tool Is Better?",
-    description: "Comparing LeasePlain vs ChatGPT for lease analysis: purpose-built vs general AI, structured output vs free-form chat, tenant-specific risk scoring vs generic summaries. Which tool actually helps renters?",
-    url: "https://leaseplain.com/resources/leaseplain-vs-chatgpt",
-    type: "website",
-  },
-
-};
+  path: "/resources/leaseplain-vs-chatgpt",
+});
 
 const comparisonRows = [
   {

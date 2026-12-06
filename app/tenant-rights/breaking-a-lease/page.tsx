@@ -5,22 +5,16 @@ import Footer from "@/components/Footer";
 import { LogOut, CheckCircle, AlertTriangle, ChevronRight, Upload, FileText, Scale, Clock, MapPin } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Breaking a Lease in Ontario – Your Rights & Options | LeasePlain",
-  description:
-    "Can you break a lease early in Ontario? Learn your options: subletting, assignment, N9 notice, domestic violence provisions, and what the landlord can legally charge.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/breaking-a-lease" },
-  openGraph: {
-    type: "website",
-    title: "Breaking a Lease in Ontario – Your Rights & Options | LeasePlain",
-    description: "Can you break a lease early in Ontario? Learn your options: subletting, assignment, N9 notice, domestic violence provisions, and what the landlord can legally charge.",
-    url: "https://leaseplain.com/tenant-rights/breaking-a-lease",
-  },
+  description: "Can you break a lease early in Ontario? Learn your options: subletting, assignment, N9 notice, domestic violence provisions, and what the landlord can legally charge.",
+  path: "/tenant-rights/breaking-a-lease",
   keywords: ["breaking a lease Ontario", "early lease termination", "subletting Ontario", "N9 notice", "how to break a lease Canada"],
-};
+});
 
 const legalPaths = [
   {

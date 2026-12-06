@@ -7,6 +7,7 @@ import {
   Lightbulb, Eye, CheckCircle, Upload, ChevronRight,
 } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -23,18 +24,11 @@ const schema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Example Lease Analysis Report | LeasePlain",
-  description:
-    "See what a LeasePlain analysis report looks like. A sample plain-English breakdown of a residential lease showing all six report sections.",
-  alternates: { canonical: "https://leaseplain.com/example-report" },
-  openGraph: {
-    title: "Example Lease Analysis Report | LeasePlain",
-    description: "See what a LeasePlain analysis report looks like. A sample plain-English breakdown of a residential lease showing all six report sections.",
-    url: "https://leaseplain.com/example-report",
-    type: "website",
-  },
-};
+  description: "See what a LeasePlain analysis report looks like. A sample plain-English breakdown of a residential lease showing all six report sections.",
+  path: "/example-report",
+});
 
 export default function ExampleReportPage() {
   return (

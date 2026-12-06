@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import PrintChecklistButton from "@/components/PrintChecklistButton";
 import { ChevronRight, CheckSquare } from "lucide-react";
 import { CHECKLISTS, getChecklist } from "@/lib/checklists";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -23,19 +24,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const c = getChecklist(slug);
   if (!c) return { title: "Checklist Not Found | LeasePlain" };
-  return {
+  return buildMetadata({
     title: `${c.title} | LeasePlain`,
     description: c.metaDescription,
-    alternates: { canonical: `https://leaseplain.com/checklists/${c.slug}` },
-    openGraph: {
-      title: `${c.title} | LeasePlain`,
-      description: c.metaDescription,
-      url: `https://leaseplain.com/checklists/${c.slug}`,
-      type: "website",
-      images: [{ url: "https://leaseplain.com/og/checklists.png", width: 1200, height: 630 }],
-    },
+    path: `/checklists/${c.slug}`,
+    image: { url: "https://leaseplain.com/og/checklists.png", width: 1200, height: 630 },
     keywords: c.keywords,
-  };
+  });
 }
 
 export default async function ChecklistPage({

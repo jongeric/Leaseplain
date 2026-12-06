@@ -6,6 +6,7 @@ import { LogOut, AlertTriangle, CheckCircle, ChevronRight, Upload } from "lucide
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Early Termination Clause Explained – Breaking a Lease Legally | LeasePlain",
-  description:
-    "Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/early-termination" },
+  description: "Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable.",
+  path: "/lease-clause/early-termination",
   keywords: ["early termination clause", "break a lease Ontario", "lease break fee Canada", "tenant rights early exit", "ending tenancy early Ontario"],
-  openGraph: {
-    title: "Early Termination Clause Explained – Breaking a Lease Legally | LeasePlain",
-    description: "Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable.",
-    url: "https://leaseplain.com/lease-clause/early-termination",
-    type: "website",
-  },
-};
+});
 
 const tenantRights = [
   "You can end a fixed-term tenancy by giving 60 days written notice before the end of the term (Form N9).",

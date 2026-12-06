@@ -6,22 +6,16 @@ import { BookOpen, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease vs Rental Agreement: What's the Difference? | LeasePlain",
-  description:
-    "Learn the key differences between a fixed-term lease and a month-to-month rental agreement in Ontario — and which is better for tenants.",
-  alternates: { canonical: "https://leaseplain.com/resources/lease-vs-rental-agreement" },
-  openGraph: {
-    title: "Lease vs Rental Agreement: What's the Difference? | LeasePlain",
-    description: "Learn the key differences between a fixed-term lease and a month-to-month rental agreement in Ontario — and which is better for tenants.",
-    url: "https://leaseplain.com/resources/lease-vs-rental-agreement",
-    type: "website",
-  },
+  description: "Learn the key differences between a fixed-term lease and a month-to-month rental agreement in Ontario — and which is better for tenants.",
+  path: "/resources/lease-vs-rental-agreement",
   keywords: ["lease vs rental agreement", "fixed-term lease", "month-to-month tenancy", "lease difference Ontario", "rental agreement types Canada"],
-};
+});
 
 const faqItems = [
   { q: "What is the main difference between a lease and a rental agreement?", a: "A lease is a fixed-term contract (typically 12 months) that can only be ended by proper notice at renewal or for legal cause. A rental agreement is usually month-to-month, giving both parties more flexibility to terminate with the required notice." },

@@ -6,6 +6,7 @@ import { Users, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide-
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -19,19 +20,12 @@ const speakableSchema = {
   },
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Guest Clause in a Lease: How Long Can Guests Stay? | LeasePlain",
-  description:
-    "What does a guest clause in a lease mean? Learn the difference between guests and occupants in Ontario, whether guest restrictions are enforceable, and what red flags to avoid.",
-  alternates: { canonical: "https://leaseplain.com/lease-clause/guests" },
+  description: "What does a guest clause in a lease mean? Learn the difference between guests and occupants in Ontario, whether guest restrictions are enforceable, and what red flags to avoid.",
+  path: "/lease-clause/guests",
   keywords: ["guest clause lease", "how long can guests stay rental", "guest vs occupant Ontario", "tenant guest rights Canada", "overnight guest lease rules"],
-  openGraph: {
-    title: "Guest Clause in a Lease: How Long Can Guests Stay? | LeasePlain",
-    description: "What does a guest clause in a lease mean? Learn the difference between guests and occupants in Ontario, whether guest restrictions are enforceable, and what red flags to avoid.",
-    url: "https://leaseplain.com/lease-clause/guests",
-    type: "website",
-  },
-};
+});
 
 const redFlags = [
   {

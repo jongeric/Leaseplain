@@ -4,22 +4,17 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Review by Province & City | LeasePlain",
-  description:
-    "Get your lease reviewed against the tenancy laws that apply where you live. Province and city-specific lease review for Ontario, Toronto, British Columbia, Vancouver, Alberta, and Quebec.",
-  alternates: { canonical: "https://leaseplain.com/lease-review" },
+  description: "Get your lease reviewed against the tenancy laws that apply where you live. Province and city-specific lease review for Ontario, Toronto, British Columbia, Vancouver, Alberta, and Quebec.",
+  path: "/lease-review",
   keywords: ["lease review Canada", "review my lease", "Ontario lease review", "Toronto lease review", "Vancouver lease review", "Alberta lease review", "Quebec lease review"],
-  openGraph: {
-    title: "Lease Review by Province & City | LeasePlain",
-    description: "Get your lease reviewed against the tenancy laws that apply where you live.",
-    url: "https://leaseplain.com/lease-review",
-    type: "website",
-  },
-};
+  ogDescription: "Get your lease reviewed against the tenancy laws that apply where you live.",
+});
 
 const locations = [
   { name: "Ontario", href: "/lease-review/ontario", desc: "Checked against the Residential Tenancies Act, 2006." },

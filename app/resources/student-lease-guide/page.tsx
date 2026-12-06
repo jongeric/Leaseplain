@@ -6,22 +6,16 @@ import { Users, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Student Lease Guide: Renting Near Campus in Ontario | LeasePlain",
-  description:
-    "How leases work for students in Ontario — roommates, joint tenancy, subletting over summer, student housing, and lease red flags to watch for.",
-  alternates: { canonical: "https://leaseplain.com/resources/student-lease-guide" },
-  openGraph: {
-    title: "Student Lease Guide: Renting Near Campus in Ontario | LeasePlain",
-    description: "How leases work for students in Ontario — roommates, joint tenancy, subletting over summer, student housing, and lease red flags to watch for.",
-    url: "https://leaseplain.com/resources/student-lease-guide",
-    type: "website",
-  },
+  description: "How leases work for students in Ontario — roommates, joint tenancy, subletting over summer, student housing, and lease red flags to watch for.",
+  path: "/resources/student-lease-guide",
   keywords: ["student lease guide", "renting near campus Ontario", "student tenant rights", "joint tenancy students", "subletting over summer"],
-};
+});
 
 export default function StudentLeaseGuidePage() {
   return (

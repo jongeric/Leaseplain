@@ -6,22 +6,16 @@ import { MapPin, ChevronRight, Upload, CheckCircle, ShieldCheck, Gauge, FileSear
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Vancouver Lease Review: Check Your Lease for Risks Before You Sign | LeasePlain",
-  description:
-    "Get your Vancouver lease reviewed in minutes. LeasePlain checks your lease against BC's Residential Tenancy Act, flags illegal deposits, hidden fees, and landlord red flags.",
-  alternates: { canonical: "https://leaseplain.com/lease-review/vancouver" },
+  description: "Get your Vancouver lease reviewed in minutes. LeasePlain checks your lease against BC's Residential Tenancy Act, flags illegal deposits, hidden fees, and landlord red flags.",
+  path: "/lease-review/vancouver",
   keywords: ["Vancouver lease review", "review my lease Vancouver", "is my lease legal Vancouver", "RTA lease check BC", "Vancouver tenancy agreement review"],
-  openGraph: {
-    title: "Vancouver Lease Review: Check Your Lease for Risks Before You Sign | LeasePlain",
-    description: "Get your Vancouver lease reviewed in minutes. LeasePlain checks your lease against BC's Residential Tenancy Act, flags illegal deposits, hidden fees, and landlord red flags.",
-    url: "https://leaseplain.com/lease-review/vancouver",
-    type: "website",
-  },
-};
+});
 
 const checks = [
   { icon: ShieldCheck, title: "RTA Compliance", desc: "Every clause is checked against BC's Residential Tenancy Act — the binding tenancy law that governs Vancouver rentals, including basement suites." },

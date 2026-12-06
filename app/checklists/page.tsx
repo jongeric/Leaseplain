@@ -5,22 +5,17 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { ClipboardCheck, ChevronRight } from "lucide-react";
 import { CHECKLISTS } from "@/lib/checklists";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Free Printable Tenant Checklists (Ontario) | LeasePlain",
-  description:
-    "Free printable checklists for Ontario renters — before you sign a lease, moving in, and moving out. Print them or save as a PDF to protect your deposit and your rights.",
-  alternates: { canonical: "https://leaseplain.com/checklists" },
-  openGraph: {
-    title: "Free Printable Tenant Checklists (Ontario) | LeasePlain",
-    description: "Before-you-sign, move-in, and move-out checklists — print or save as PDF.",
-    url: "https://leaseplain.com/checklists",
-    type: "website",
-    images: [{ url: "https://leaseplain.com/og/checklists.png", width: 1200, height: 630 }],
-  },
-};
+  description: "Free printable checklists for Ontario renters — before you sign a lease, moving in, and moving out. Print them or save as a PDF to protect your deposit and your rights.",
+  path: "/checklists",
+  ogDescription: "Before-you-sign, move-in, and move-out checklists — print or save as PDF.",
+  image: { url: "https://leaseplain.com/og/checklists.png", width: 1200, height: 630 },
+});
 
 export default function ChecklistsHubPage() {
   const itemListSchema = {

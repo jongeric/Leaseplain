@@ -5,21 +5,16 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-  description:
-    "Understand your rights as an Ontario renter under the Residential Tenancies Act (RTA). Learn about LTB hearings, rent increase guidelines, Form N12, and lease protections.",
-  alternates: { canonical: "https://leaseplain.com/canada/ontario" },
-  openGraph: {
-    title: "Ontario Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-    description: "Understand your rights as an Ontario renter under the Residential Tenancies Act (RTA). Learn about LTB hearings, rent increase guidelines, Form N12, and lease protections.",
-    url: "https://leaseplain.com/canada/ontario",
-    type: "website",
-  },
-};
+  description: "Understand your rights as an Ontario renter under the Residential Tenancies Act (RTA). Learn about LTB hearings, rent increase guidelines, Form N12, and lease protections.",
+  path: "/canada/ontario",
+  image: "/canada/ontario/opengraph-image.png",
+});
 
 const tenantProtections = [
   "A fixed-term lease expires on its end date without any notice required — the tenancy automatically converts to month-to-month if neither party acts. If a tenant on a month-to-month tenancy wishes to end the tenancy, they must give 60 days written notice (Form N9).",

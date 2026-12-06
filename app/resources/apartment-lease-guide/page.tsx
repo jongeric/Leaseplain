@@ -6,22 +6,16 @@ import { Building2, ChevronRight, Upload, CheckCircle, AlertTriangle } from "luc
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Apartment Lease Guide: What to Know Before Renting | LeasePlain",
-  description:
-    "Types of apartment rentals, standard lease clauses explained, and how to vet a landlord before signing. A complete guide for apartment renters in Canada and the US.",
-  alternates: { canonical: "https://leaseplain.com/resources/apartment-lease-guide" },
-  openGraph: {
-    title: "Apartment Lease Guide: What to Know Before Renting | LeasePlain",
-    description: "Types of apartment rentals, standard lease clauses explained, and how to vet a landlord before signing. A complete guide for apartment renters in Canada and the US.",
-    url: "https://leaseplain.com/resources/apartment-lease-guide",
-    type: "website",
-  },
+  description: "Types of apartment rentals, standard lease clauses explained, and how to vet a landlord before signing. A complete guide for apartment renters in Canada and the US.",
+  path: "/resources/apartment-lease-guide",
   keywords: ["apartment lease guide", "renting an apartment", "apartment lease clauses", "tenant guide Canada"],
-};
+});
 
 export default function ApartmentLeaseGuidePage() {
   return (

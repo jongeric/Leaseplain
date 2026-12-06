@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The PEI Eviction Process: Notices & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in PEI isn't an automatic removal. The notice types, the 10-day pay-and-stay window for unpaid rent (Form 4A), and how to dispute through IRAC's Residential Tenancy Office.",
-  alternates: { canonical: "https://leaseplain.com/blog/pei-eviction-process" },
-  openGraph: {
-    title: "The PEI Eviction Process: Notices & Your Rights | LeasePlain",
-    description:
-      "PEI eviction notice types, the Form 4A 10-day window, and the IRAC process.",
-    url: "https://leaseplain.com/blog/pei-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in PEI isn't an automatic removal. The notice types, the 10-day pay-and-stay window for unpaid rent (Form 4A), and how to dispute through IRAC's Residential Tenancy Office.",
+  path: "/blog/pei-eviction-process",
+  ogDescription: "PEI eviction notice types, the Form 4A 10-day window, and the IRAC process.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/pei-eviction-process/opengraph-image.png",
   keywords: ["pei eviction process", "form 4a pei", "how to fight eviction pei", "residential tenancy office pei", "eviction prince edward island"],
-};
+});
 
 const faqItems = [
   {

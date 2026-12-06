@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Behind on Rent in Ontario? Rent Banks & Arrears Help | LeasePlain",
-  description:
-    "Falling behind on rent in Ontario doesn't have to mean eviction. Rent banks, the Canada-Ontario Housing Benefit, LTB payment plans, and how to act before an N4 becomes an eviction order.",
-  alternates: { canonical: "https://leaseplain.com/blog/rent-bank-arrears-help-ontario" },
-  openGraph: {
-    title: "Behind on Rent in Ontario? Rent Banks & Arrears Help | LeasePlain",
-    description:
-      "Rent banks, housing benefits, and LTB payment plans for tenants behind on rent in Ontario.",
-    url: "https://leaseplain.com/blog/rent-bank-arrears-help-ontario",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Falling behind on rent in Ontario doesn't have to mean eviction. Rent banks, the Canada-Ontario Housing Benefit, LTB payment plans, and how to act before an N4 becomes an eviction order.",
+  path: "/blog/rent-bank-arrears-help-ontario",
+  ogDescription: "Rent banks, housing benefits, and LTB payment plans for tenants behind on rent in Ontario.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/rent-bank-arrears-help-ontario/opengraph-image.png",
   keywords: ["rent bank ontario", "help paying rent arrears ontario", "behind on rent ontario", "emergency rent assistance ontario", "can't pay rent ontario help"],
-};
+});
 
 const faqItems = [
   {

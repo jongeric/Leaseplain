@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How to Dispute a Rent Increase in Ontario | LeasePlain",
-  description:
-    "Think your Ontario rent increase is too high or invalid? When an increase is illegal, how to respond to an N1 or an above-guideline (AGI) application, and how to recover money you were wrongly charged.",
-  alternates: { canonical: "https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario" },
-  openGraph: {
-    title: "How to Dispute a Rent Increase in Ontario | LeasePlain",
-    description:
-      "When an Ontario rent increase is invalid, how to respond, and how to recover an illegal charge.",
-    url: "https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Think your Ontario rent increase is too high or invalid? When an increase is illegal, how to respond to an N1 or an above-guideline (AGI) application, and how to recover money you were wrongly charged.",
+  path: "/blog/how-to-dispute-a-rent-increase-ontario",
+  ogDescription: "When an Ontario rent increase is invalid, how to respond, and how to recover an illegal charge.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/how-to-dispute-a-rent-increase-ontario/opengraph-image.png",
   keywords: ["how to dispute rent increase ontario", "illegal rent increase ontario", "fight rent increase ontario", "n1 rent increase ontario", "above guideline increase dispute ontario"],
-};
+});
 
 const faqItems = [
   {

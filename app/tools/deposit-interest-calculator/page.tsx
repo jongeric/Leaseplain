@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import DepositInterestCalculatorClient from "./DepositInterestCalculatorClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Last Month's Rent Deposit Interest Calculator (Ontario) | LeasePlain",
-  description:
-    "Ontario landlords owe you interest on your last month's rent deposit every year, at the rent increase guideline rate. Free calculator to see how much interest has built up and what you're owed.",
-  alternates: { canonical: "https://leaseplain.com/tools/deposit-interest-calculator" },
-  openGraph: {
-    title: "Last Month's Rent Deposit Interest Calculator (Ontario) | LeasePlain",
-    description:
-      "See how much interest your landlord owes on your last month's rent deposit in Ontario — year by year.",
-    url: "https://leaseplain.com/tools/deposit-interest-calculator",
-  },
-};
+  description: "Ontario landlords owe you interest on your last month's rent deposit every year, at the rent increase guideline rate. Free calculator to see how much interest has built up and what you're owed.",
+  path: "/tools/deposit-interest-calculator",
+  ogDescription: "See how much interest your landlord owes on your last month's rent deposit in Ontario — year by year.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

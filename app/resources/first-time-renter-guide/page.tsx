@@ -7,22 +7,16 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import EmailCapture from "@/components/EmailCapture";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "First-Time Renter Guide: How to Read and Sign a Lease | LeasePlain",
-  description:
-    "Everything a first-time renter needs to know — budgeting, understanding lease terms, the signing process, move-in checklist, and your rights in Ontario.",
-  alternates: { canonical: "https://leaseplain.com/resources/first-time-renter-guide" },
-  openGraph: {
-    title: "First-Time Renter Guide: How to Read and Sign a Lease | LeasePlain",
-    description: "Everything a first-time renter needs to know — budgeting, understanding lease terms, the signing process, move-in checklist, and your rights in Ontario.",
-    url: "https://leaseplain.com/resources/first-time-renter-guide",
-    type: "website",
-  },
+  description: "Everything a first-time renter needs to know — budgeting, understanding lease terms, the signing process, move-in checklist, and your rights in Ontario.",
+  path: "/resources/first-time-renter-guide",
   keywords: ["first-time renter guide", "renting for the first time", "how to sign a lease", "tenant rights Ontario", "lease guide beginners"],
-};
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

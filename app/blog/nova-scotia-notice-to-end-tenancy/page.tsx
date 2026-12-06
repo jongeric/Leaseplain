@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice to End a Tenancy in Nova Scotia? | LeasePlain",
-  description:
-    "How much notice you must give to move out of a Nova Scotia rental, and how much your landlord must give you. Month-to-month notice (Form C), year-to-year rules, and what makes a notice valid.",
-  alternates: { canonical: "https://leaseplain.com/blog/nova-scotia-notice-to-end-tenancy" },
-  openGraph: {
-    title: "How Much Notice to End a Tenancy in Nova Scotia? | LeasePlain",
-    description:
-      "Tenant and landlord notice to quit periods in Nova Scotia, explained.",
-    url: "https://leaseplain.com/blog/nova-scotia-notice-to-end-tenancy",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "How much notice you must give to move out of a Nova Scotia rental, and how much your landlord must give you. Month-to-month notice (Form C), year-to-year rules, and what makes a notice valid.",
+  path: "/blog/nova-scotia-notice-to-end-tenancy",
+  ogDescription: "Tenant and landlord notice to quit periods in Nova Scotia, explained.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/nova-scotia-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["notice to quit nova scotia", "how much notice to move out nova scotia", "form c nova scotia", "ending tenancy nova scotia", "notice period nova scotia"],
-};
+});
 
 const faqItems = [
   {

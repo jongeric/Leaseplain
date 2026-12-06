@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "No Heat in Your Apartment? Tenant Rights by U.S. State | LeasePlain",
-  description:
-    "Landlords in every U.S. state must provide heat under the implied warranty of habitability. 'Heat season' dates, minimum temperatures, and your remedies — repair-and-deduct, withholding, and reporting.",
-  alternates: { canonical: "https://leaseplain.com/blog/no-heat-tenant-rights-by-us-state" },
-  openGraph: {
-    title: "No Heat in Your Apartment? Tenant Rights by U.S. State | LeasePlain",
-    description:
-      "Heat is a legal requirement in every state. 'Heat season' rules, minimum indoor temperatures, and your remedies when the landlord won't fix it.",
-    url: "https://leaseplain.com/blog/no-heat-tenant-rights-by-us-state",
-    type: "article",
-    publishedTime: "2026-11-20T00:00:00Z",
-    modifiedTime: "2026-11-20T00:00:00Z",
-  },
+  description: "Landlords in every U.S. state must provide heat under the implied warranty of habitability. 'Heat season' dates, minimum temperatures, and your remedies — repair-and-deduct, withholding, and reporting.",
+  path: "/blog/no-heat-tenant-rights-by-us-state",
+  ogDescription: "Heat is a legal requirement in every state. 'Heat season' rules, minimum indoor temperatures, and your remedies when the landlord won't fix it.",
+  type: "article",
+  publishedTime: "2026-11-20T00:00:00Z",
+  modifiedTime: "2026-11-20T00:00:00Z",
+  image: "/blog/no-heat-tenant-rights-by-us-state/opengraph-image.png",
   keywords: ["no heat in apartment tenant rights", "landlord won't fix heat", "heat season law", "minimum heat temperature apartment", "tenant rights no heat by state"],
-};
+});
 
 const faqItems = [
   {

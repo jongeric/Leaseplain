@@ -7,21 +7,16 @@ import CTASection from "@/components/CTASection";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import GlossarySearch from "@/components/GlossarySearch";
 import { BookOpen, AlertTriangle, CheckCircle, TrendingDown } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Glossary: Plain-English Rental Terms | LeasePlain",
-  description:
-    "Understand every term in your lease. Plain-English definitions of security deposit, guarantor, subletting, holdover tenant, force majeure, quiet enjoyment, and 15+ more rental terms.",
-  alternates: { canonical: "https://leaseplain.com/glossary" },
-  openGraph: {
-    title: "Lease Glossary: Plain-English Rental Terms | LeasePlain",
-    description: "Understand every term in your lease. Plain-English definitions of security deposit, guarantor, subletting, holdover tenant, force majeure, quiet enjoyment, and 15+ more rental terms.",
-    url: "https://leaseplain.com/glossary",
-    type: "website",
-  },
-};
+  description: "Understand every term in your lease. Plain-English definitions of security deposit, guarantor, subletting, holdover tenant, force majeure, quiet enjoyment, and 15+ more rental terms.",
+  path: "/glossary",
+  image: "/glossary/opengraph-image.png",
+});
 
 const terms = [
   { slug: "security-deposit", term: "Security Deposit", category: "Financial", risk: "medium" },

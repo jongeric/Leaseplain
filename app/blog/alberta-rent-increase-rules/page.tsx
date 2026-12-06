@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Alberta Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-  description:
-    "Alberta has no rent control, so there's no percentage cap on increases — but landlords can only raise rent once a year and must give proper written notice. How the timing rules work and what still protects you.",
-  alternates: { canonical: "https://leaseplain.com/blog/alberta-rent-increase-rules" },
-  openGraph: {
-    title: "Alberta Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-    description:
-      "Alberta has no rent cap, but strict once-a-year timing and notice rules still apply. Here's how.",
-    url: "https://leaseplain.com/blog/alberta-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Alberta has no rent control, so there's no percentage cap on increases — but landlords can only raise rent once a year and must give proper written notice. How the timing rules work and what still protects you.",
+  path: "/blog/alberta-rent-increase-rules",
+  ogDescription: "Alberta has no rent cap, but strict once-a-year timing and notice rules still apply. Here's how.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/alberta-rent-increase-rules/opengraph-image.png",
   keywords: ["alberta rent increase rules", "how much can landlord raise rent alberta", "rent increase notice alberta", "is there rent control in alberta", "rent increase frequency alberta"],
-};
+});
 
 const faqItems = [
   {

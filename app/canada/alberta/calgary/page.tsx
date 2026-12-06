@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Calgary, Alberta | Tenant Rights | LeasePlain",
-  description:
-    "Calgary renters: understand your rights under Alberta's Residential Tenancies Act. Learn about Calgary's oil-driven rental cycles, no rent control, and RTDRS dispute process.",
-  alternates: { canonical: "https://leaseplain.com/canada/alberta/calgary" },
-  openGraph: {
-    title: "Lease Help in Calgary, Alberta | Tenant Rights | LeasePlain",
-    description: "Calgary renters: understand your rights under Alberta's Residential Tenancies Act. Learn about Calgary's oil-driven rental cycles, no rent control, and RTDRS dispute process.",
-    url: "https://leaseplain.com/canada/alberta/calgary",
-    type: "website",
-  },
-};
+  description: "Calgary renters: understand your rights under Alberta's Residential Tenancies Act. Learn about Calgary's oil-driven rental cycles, no rent control, and RTDRS dispute process.",
+  path: "/canada/alberta/calgary",
+});
 
 const calgaryRights = [
   "Alberta's Residential Tenancies Act (RTA) applies fully to all private residential rentals in Calgary.",

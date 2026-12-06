@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { DoorOpen, ChevronRight } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Landlord Entry Rules by Province in Canada (2026) | LeasePlain",
-  description:
-    "How much notice a landlord must give before entering your rental, and the hours entry is allowed, in every Canadian province — Ontario, BC, Alberta, Quebec, and more — in one citable table. Nearly all require 24 hours' written notice.",
-  alternates: { canonical: "https://leaseplain.com/landlord-entry-rules-canada" },
-  openGraph: {
-    title: "Landlord Entry Rules by Province in Canada (2026) | LeasePlain",
-    description:
-      "Notice required and permitted hours for a landlord to enter your rental, for every Canadian province in one table.",
-    url: "https://leaseplain.com/landlord-entry-rules-canada",
-    type: "article",
-  },
+  description: "How much notice a landlord must give before entering your rental, and the hours entry is allowed, in every Canadian province — Ontario, BC, Alberta, Quebec, and more — in one citable table. Nearly all require 24 hours' written notice.",
+  path: "/landlord-entry-rules-canada",
+  ogDescription: "Notice required and permitted hours for a landlord to enter your rental, for every Canadian province in one table.",
+  type: "article",
+  image: "/landlord-entry-rules-canada/opengraph-image.png",
   keywords: [
     "landlord entry rules canada",
     "can my landlord enter without notice",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "landlord entry hours by province",
     "right to privacy tenant canada",
   ],
-};
+});
 
 // Verified against provincial residential-tenancy authorities (Oct 2026).
 // Nearly every province requires 24 hours' written notice; the permitted

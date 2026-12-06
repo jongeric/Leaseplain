@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Newfoundland Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-  description:
-    "Newfoundland and Labrador has no rent control, so there's no percentage cap — but rent can rise only once a year with long written notice. How the timing and notice rules protect you.",
-  alternates: { canonical: "https://leaseplain.com/blog/newfoundland-rent-increase-rules" },
-  openGraph: {
-    title: "Newfoundland Rent Increase Rules: No Cap, But Real Limits | LeasePlain",
-    description:
-      "Newfoundland has no rent cap, but the once-a-year rule and long notice still apply.",
-    url: "https://leaseplain.com/blog/newfoundland-rent-increase-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Newfoundland and Labrador has no rent control, so there's no percentage cap — but rent can rise only once a year with long written notice. How the timing and notice rules protect you.",
+  path: "/blog/newfoundland-rent-increase-rules",
+  ogDescription: "Newfoundland has no rent cap, but the once-a-year rule and long notice still apply.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/newfoundland-rent-increase-rules/opengraph-image.png",
   keywords: ["newfoundland rent increase", "is there rent control in newfoundland", "how much can landlord raise rent newfoundland", "rent increase notice nl", "nl rent control"],
-};
+});
 
 const faqItems = [
   {

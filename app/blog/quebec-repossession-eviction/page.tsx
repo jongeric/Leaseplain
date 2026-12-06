@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Repossession & Eviction in Quebec: Your Rights | LeasePlain",
-  description:
-    "In Quebec a landlord can repossess your unit for family use, or evict for major work — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work.",
-  alternates: { canonical: "https://leaseplain.com/blog/quebec-repossession-eviction" },
-  openGraph: {
-    title: "Repossession & Eviction in Quebec: Your Rights | LeasePlain",
-    description:
-      "Reprise de logement and eviction in Quebec: notice, compensation, and your right to refuse at the TAL.",
-    url: "https://leaseplain.com/blog/quebec-repossession-eviction",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In Quebec a landlord can repossess your unit for family use, or evict for major work — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work.",
+  path: "/blog/quebec-repossession-eviction",
+  ogDescription: "Reprise de logement and eviction in Quebec: notice, compensation, and your right to refuse at the TAL.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/quebec-repossession-eviction/opengraph-image.png",
   keywords: ["repossession quebec", "reprise de logement", "eviction quebec tenant rights", "landlord wants unit back quebec", "quebec eviction notice"],
-};
+});
 
 const faqItems = [
   {

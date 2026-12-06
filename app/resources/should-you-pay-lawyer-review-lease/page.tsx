@@ -7,13 +7,13 @@ import CTASection from "@/components/CTASection";
 import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, DollarSign, AlertTriangle, Scale } from "lucide-react";
 import Link from "next/link";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Should I Pay a Lawyer to Review My Lease? | LeasePlain",
-  description:
-    "Is it worth paying a lawyer to review your lease? Decision framework covering when AI suffices, when a lawyer is worth it, typical costs, and how to decide for your situation.",
+  description: "Is it worth paying a lawyer to review your lease? Decision framework covering when AI suffices, when a lawyer is worth it, typical costs, and how to decide for your situation.",
   keywords: [
     "should I pay a lawyer to review my lease",
     "lawyer lease review cost",
@@ -21,16 +21,8 @@ export const metadata: Metadata = {
     "residential lease legal review",
     "tenant lawyer cost canada",
   ],
-  alternates: {
-    canonical: "https://leaseplain.com/resources/should-you-pay-lawyer-review-lease",
-  },
-  openGraph: {
-    title: "Should I Pay a Lawyer to Review My Lease? | LeasePlain",
-    description: "Is it worth paying a lawyer to review your lease? Decision framework covering when AI suffices, when a lawyer is worth it, typical costs, and how to decide for your situation.",
-    url: "https://leaseplain.com/resources/should-you-pay-lawyer-review-lease",
-    type: "website",
-  },
-};
+  path: "/resources/should-you-pay-lawyer-review-lease",
+});
 
 const faqs = [
   {

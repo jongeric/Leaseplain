@@ -16,21 +16,15 @@ import {
   BookOpen,
   TrendingUp,
 } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "LeasePlain Methodology | How We Score and Analyze Leases",
-  description:
-    "Learn how LeasePlain evaluates lease clauses, assigns risk scores (high/medium/low), and categorizes findings across 6 analysis dimensions. Transparent, educational, and honest about limitations.",
-  alternates: { canonical: "https://leaseplain.com/methodology" },
-  openGraph: {
-    title: "LeasePlain Methodology | How We Score and Analyze Leases",
-    description: "Learn how LeasePlain evaluates lease clauses, assigns risk scores (high/medium/low), and categorizes findings across 6 analysis dimensions. Transparent, educational, and honest about limitations.",
-    url: "https://leaseplain.com/methodology",
-    type: "website",
-  },
-};
+  description: "Learn how LeasePlain evaluates lease clauses, assigns risk scores (high/medium/low), and categorizes findings across 6 analysis dimensions. Transparent, educational, and honest about limitations.",
+  path: "/methodology",
+});
 
 const schema = {
   "@context": "https://schema.org",

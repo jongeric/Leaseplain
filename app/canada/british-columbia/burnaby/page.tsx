@@ -4,21 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Burnaby, BC | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Burnaby renters: understand your rights under BC's Residential Tenancy Act. Learn about SFU and BCIT housing, condo leases, and the RTB in Burnaby.",
-  alternates: { canonical: "https://leaseplain.com/canada/british-columbia/burnaby" },
-  openGraph: {
-    title: "Lease Help in Burnaby, BC | Tenant Rights & Lease Review | LeasePlain",
-    description: "Burnaby renters: understand your rights under BC's Residential Tenancy Act. Learn about SFU and BCIT housing, condo leases, and the RTB in Burnaby.",
-    url: "https://leaseplain.com/canada/british-columbia/burnaby",
-    type: "website",
-  },
-};
+  description: "Burnaby renters: understand your rights under BC's Residential Tenancy Act. Learn about SFU and BCIT housing, condo leases, and the RTB in Burnaby.",
+  path: "/canada/british-columbia/burnaby",
+});
 
 const burnabyRights = [
   "BC's Residential Tenancy Act applies fully in Burnaby, including all strata (condo) rentals.",

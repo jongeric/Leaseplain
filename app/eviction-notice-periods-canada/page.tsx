@@ -6,21 +6,17 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { Scale, ChevronRight, AlertTriangle } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Eviction Notice Periods by Province in Canada (2026) | LeasePlain",
-  description:
-    "How much notice a landlord must give for non-payment of rent, how long you have to pay and stay, and where evictions are decided — every Canadian province in one citable table.",
-  alternates: { canonical: "https://leaseplain.com/eviction-notice-periods-canada" },
-  openGraph: {
-    title: "Eviction Notice Periods by Province in Canada (2026) | LeasePlain",
-    description:
-      "Non-payment eviction notice, pay-and-stay windows, and the tribunal for every Canadian province in one table.",
-    url: "https://leaseplain.com/eviction-notice-periods-canada",
-    type: "article",
-  },
+  description: "How much notice a landlord must give for non-payment of rent, how long you have to pay and stay, and where evictions are decided — every Canadian province in one citable table.",
+  path: "/eviction-notice-periods-canada",
+  ogDescription: "Non-payment eviction notice, pay-and-stay windows, and the tribunal for every Canadian province in one table.",
+  type: "article",
+  image: "/eviction-notice-periods-canada/opengraph-image.png",
   keywords: [
     "eviction notice period by province canada",
     "how many days eviction notice",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
     "eviction rules by province",
     "pay and stay eviction canada",
   ],
-};
+});
 
 // Verified against provincial residential-tenancy authorities (Sept 2026).
 // Focus: eviction for NON-PAYMENT of rent, the most common eviction — plus the

@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Illinois Tenant Rights & Lease Help | Coming Soon | LeasePlain",
-  description:
-    "Illinois tenant rights: security-deposit return and interest rules, eviction notice periods, rent-control preemption, and Chicago's stronger RLTO protections. A plain-English guide.",
-  alternates: { canonical: "https://leaseplain.com/united-states/illinois" },
-  openGraph: {
-    title: "Illinois Tenant Rights & Lease Help | Coming Soon | LeasePlain",
-    description: "Illinois tenant rights: deposits, eviction notice, rent-control preemption, and the Chicago RLTO.",
-    url: "https://leaseplain.com/united-states/illinois",
-    type: "website",
-  },
-};
+  description: "Illinois tenant rights: security-deposit return and interest rules, eviction notice periods, rent-control preemption, and Chicago's stronger RLTO protections. A plain-English guide.",
+  path: "/united-states/illinois",
+  ogDescription: "Illinois tenant rights: deposits, eviction notice, rent-control preemption, and the Chicago RLTO.",
+});
 
 const protections = [
   "No statewide cap on security deposits; the Rent Control Preemption Act (50 ILCS 825) also bars Illinois cities from enacting rent control.",

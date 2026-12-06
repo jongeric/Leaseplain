@@ -6,22 +6,16 @@ import { ChevronRight } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import BlogIndex from "@/components/BlogIndex";
 import { BLOG_POSTS } from "@/lib/blogPosts";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights Blog | Canadian Rental Law Updates | LeasePlain",
-  description:
-    "Guides, updates, and plain-English explanations of Canadian rental law — rent increase rules, eviction notices, tenant rights by province, and more.",
-  alternates: { canonical: "https://leaseplain.com/blog" },
-  openGraph: {
-    title: "Tenant Rights Blog | Canadian Rental Law Updates | LeasePlain",
-    description:
-      "Guides, updates, and plain-English explanations of Canadian rental law — rent increase rules, eviction notices, tenant rights by province, and more.",
-    url: "https://leaseplain.com/blog",
-    type: "website",
-  },
-};
+  description: "Guides, updates, and plain-English explanations of Canadian rental law — rent increase rules, eviction notices, tenant rights by province, and more.",
+  path: "/blog",
+  image: "/blog/opengraph-image.png",
+});
 
 const posts = BLOG_POSTS;
 

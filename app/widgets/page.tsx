@@ -4,22 +4,16 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Code2, Check } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Free Embeddable Tenant Tools & Widgets | LeasePlain",
-  description:
-    "Embed LeasePlain's free rent-increase and lease tools on your website. Copy-paste widgets for tenant-resource pages, property managers, student housing, and legal-aid sites — always up to date, no cost.",
-  alternates: { canonical: "https://leaseplain.com/widgets" },
-  openGraph: {
-    title: "Free Embeddable Tenant Tools & Widgets | LeasePlain",
-    description:
-      "Copy-paste free rent-increase and lease widgets for your website. Always up to date, no cost.",
-    url: "https://leaseplain.com/widgets",
-    type: "website",
-  },
-};
+  description: "Embed LeasePlain's free rent-increase and lease tools on your website. Copy-paste widgets for tenant-resource pages, property managers, student housing, and legal-aid sites — always up to date, no cost.",
+  path: "/widgets",
+  ogDescription: "Copy-paste free rent-increase and lease widgets for your website. Always up to date, no cost.",
+});
 
 const widgets = [
   {

@@ -7,22 +7,17 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // HELD NOINDEX until a licensed US legal review is complete (per launch plan).
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Pennsylvania Tenant Rights 2026: Deposits, Eviction & Notice | LeasePlain",
-  description:
-    "Pennsylvania tenant rights: the tiered security-deposit cap (two months year one, one month after), the 30-day deposit-return rule with double damages, eviction notice, and rent rules.",
-  alternates: { canonical: "https://leaseplain.com/united-states/pennsylvania" },
-  openGraph: {
-    title: "Pennsylvania Tenant Rights 2026: Deposits, Eviction & Notice | LeasePlain",
-    description: "Pennsylvania tenant rights: deposit cap and return, eviction notice, and rent rules.",
-    url: "https://leaseplain.com/united-states/pennsylvania",
-    type: "website",
-  },
-};
+  description: "Pennsylvania tenant rights: the tiered security-deposit cap (two months year one, one month after), the 30-day deposit-return rule with double damages, eviction notice, and rent rules.",
+  path: "/united-states/pennsylvania",
+  ogDescription: "Pennsylvania tenant rights: deposit cap and return, eviction notice, and rent rules.",
+});
 
 const protections = [
   "Security deposits are capped at two months' rent in the first year and drop to one month's rent from the second year onward.",

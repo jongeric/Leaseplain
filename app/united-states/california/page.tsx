@@ -7,21 +7,15 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "California Tenant Rights 2026: Rent Caps, Deposits & Eviction | LeasePlain",
-  description:
-    "Learn about California tenant rights under AB 1482, statewide rent cap, just cause eviction, and the Anti-Price Gouging Law. LeasePlain's AI lease analysis for California is coming soon.",
-  alternates: { canonical: "https://leaseplain.com/united-states/california" },
-  openGraph: {
-    title: "California Tenant Rights 2026: Rent Caps, Deposits & Eviction | LeasePlain",
-    description: "Learn about California tenant rights under AB 1482, statewide rent cap, just cause eviction, and the Anti-Price Gouging Law. LeasePlain's AI lease analysis for California is coming soon.",
-    url: "https://leaseplain.com/united-states/california",
-    type: "website",
-  },
-};
+  description: "Learn about California tenant rights under AB 1482, statewide rent cap, just cause eviction, and the Anti-Price Gouging Law. LeasePlain's AI lease analysis for California is coming soon.",
+  path: "/united-states/california",
+});
 
 const californiaProtections = [
   "AB 1482 (Tenant Protection Act of 2019) caps annual rent increases at 5% plus local CPI, with a maximum of 10%, for most covered tenancies.",

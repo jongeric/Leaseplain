@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Standard Lease Explained: What Every Section of Form 2229E Means | LeasePlain",
-  description:
-    "The Ontario Standard Lease (Form 2229E) is mandatory for most residential rentals. Learn what all 17 sections mean, what landlords can and cannot add, and what to do if your landlord refuses to use it.",
-  alternates: { canonical: "https://leaseplain.com/blog/ontario-standard-lease-explained" },
-  openGraph: {
-    title: "Ontario Standard Lease Explained: What Every Section of Form 2229E Means | LeasePlain",
-    description:
-      "Form 2229E became mandatory in Ontario on April 30, 2018. Here is what all 17 sections actually mean — and what to do if your landlord won't use the standard lease.",
-    url: "https://leaseplain.com/blog/ontario-standard-lease-explained",
-    type: "article",
-    publishedTime: "2026-06-05T00:00:00Z",
-    modifiedTime: "2026-06-05T00:00:00Z",
-  },
+  description: "The Ontario Standard Lease (Form 2229E) is mandatory for most residential rentals. Learn what all 17 sections mean, what landlords can and cannot add, and what to do if your landlord refuses to use it.",
+  path: "/blog/ontario-standard-lease-explained",
+  image: "/blog/ontario-standard-lease-explained/opengraph-image.png",
+  ogDescription: "Form 2229E became mandatory in Ontario on April 30, 2018. Here is what all 17 sections actually mean — and what to do if your landlord won't use the standard lease.",
+  type: "article",
+  publishedTime: "2026-06-05T00:00:00Z",
+  modifiedTime: "2026-06-05T00:00:00Z",
   keywords: [
     "ontario standard lease",
     "form 2229E",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "standard lease ontario",
     "mandatory lease ontario",
   ],
-};
+});
 
 const faqItems = [
   {

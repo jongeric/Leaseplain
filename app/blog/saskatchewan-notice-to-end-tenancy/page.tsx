@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice to End a Tenancy in Saskatchewan? | LeasePlain",
-  description:
-    "How much notice you must give to move out of a Saskatchewan rental, and how much your landlord must give you. Month-to-month notice, owner-occupancy, fixed terms, and what makes a notice valid.",
-  alternates: { canonical: "https://leaseplain.com/blog/saskatchewan-notice-to-end-tenancy" },
-  openGraph: {
-    title: "How Much Notice to End a Tenancy in Saskatchewan? | LeasePlain",
-    description:
-      "Tenant and landlord notice periods to end a tenancy in Saskatchewan, explained.",
-    url: "https://leaseplain.com/blog/saskatchewan-notice-to-end-tenancy",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "How much notice you must give to move out of a Saskatchewan rental, and how much your landlord must give you. Month-to-month notice, owner-occupancy, fixed terms, and what makes a notice valid.",
+  path: "/blog/saskatchewan-notice-to-end-tenancy",
+  ogDescription: "Tenant and landlord notice periods to end a tenancy in Saskatchewan, explained.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/saskatchewan-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["how much notice to move out saskatchewan", "notice to end tenancy saskatchewan", "one month notice saskatchewan", "landlord notice saskatchewan", "ending tenancy sk"],
-};
+});
 
 const faqItems = [
   {

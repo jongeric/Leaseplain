@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "The Saskatchewan Eviction Process: Notices & Your Rights | LeasePlain",
-  description:
-    "An eviction notice in Saskatchewan isn't an automatic removal. The notice types, how to remedy unpaid rent, and how the Office of Residential Tenancies process really works.",
-  alternates: { canonical: "https://leaseplain.com/blog/saskatchewan-eviction-process" },
-  openGraph: {
-    title: "The Saskatchewan Eviction Process: Notices & Your Rights | LeasePlain",
-    description:
-      "Saskatchewan eviction notice types, the ORT process, and how to dispute a notice.",
-    url: "https://leaseplain.com/blog/saskatchewan-eviction-process",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "An eviction notice in Saskatchewan isn't an automatic removal. The notice types, how to remedy unpaid rent, and how the Office of Residential Tenancies process really works.",
+  path: "/blog/saskatchewan-eviction-process",
+  ogDescription: "Saskatchewan eviction notice types, the ORT process, and how to dispute a notice.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/saskatchewan-eviction-process/opengraph-image.png",
   keywords: ["saskatchewan eviction process", "eviction notice saskatchewan", "how to fight eviction saskatchewan", "office of residential tenancies", "eviction sk"],
-};
+});
 
 const faqItems = [
   {

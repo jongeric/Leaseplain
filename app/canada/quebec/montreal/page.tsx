@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Help in Montreal, Quebec | Tenant Rights & Lease Review | LeasePlain",
-  description:
-    "Montreal renters: understand your rights under Quebec's Civil Code and the standard bail form. Learn about bilingual leases, July 1 moving day, TAL disputes, and strong Montreal tenant protections.",
-  alternates: { canonical: "https://leaseplain.com/canada/quebec/montreal" },
-  openGraph: {
-    title: "Lease Help in Montreal, Quebec | Tenant Rights & Lease Review | LeasePlain",
-    description: "Montreal renters: understand your rights under Quebec's Civil Code and the standard bail form. Learn about bilingual leases, July 1 moving day, TAL disputes, and strong Montreal tenant protections.",
-    url: "https://leaseplain.com/canada/quebec/montreal",
-    type: "website",
-  },
-};
+  description: "Montreal renters: understand your rights under Quebec's Civil Code and the standard bail form. Learn about bilingual leases, July 1 moving day, TAL disputes, and strong Montreal tenant protections.",
+  path: "/canada/quebec/montreal",
+});
 
 const montrealRights = [
   "Landlords must use the mandatory standard lease form (bail) produced by the TAL for most residential tenancies in Montreal.",

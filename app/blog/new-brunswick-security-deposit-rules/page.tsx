@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "New Brunswick Security Deposit Rules: What a Landlord Can Charge | LeasePlain",
-  description:
-    "In New Brunswick a security deposit is capped (one month's rent for most leases), and the landlord must send it to the Tenant and Landlord Relations Office to hold. The rules on limits, holding, and refunds.",
-  alternates: { canonical: "https://leaseplain.com/blog/new-brunswick-security-deposit-rules" },
-  openGraph: {
-    title: "New Brunswick Security Deposit Rules: What a Landlord Can Charge | LeasePlain",
-    description:
-      "Deposit limits, the Tenant and Landlord Relations Office, and refunds in New Brunswick.",
-    url: "https://leaseplain.com/blog/new-brunswick-security-deposit-rules",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "In New Brunswick a security deposit is capped (one month's rent for most leases), and the landlord must send it to the Tenant and Landlord Relations Office to hold. The rules on limits, holding, and refunds.",
+  path: "/blog/new-brunswick-security-deposit-rules",
+  ogDescription: "Deposit limits, the Tenant and Landlord Relations Office, and refunds in New Brunswick.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/new-brunswick-security-deposit-rules/opengraph-image.png",
   keywords: ["new brunswick security deposit", "damage deposit new brunswick", "security deposit refund new brunswick", "how much deposit new brunswick", "rental deposit nb"],
-};
+});
 
 const faqItems = [
   {

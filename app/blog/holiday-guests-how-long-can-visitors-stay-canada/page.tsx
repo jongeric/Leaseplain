@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Holiday Guests: How Long Can Visitors Stay? | LeasePlain",
-  description:
-    "Can your landlord limit holiday guests? You have the right to reasonable visitors — but a guest can become an 'occupant' or unauthorized tenant. When a visit crosses the line, and what guest clauses can and can't do.",
-  alternates: { canonical: "https://leaseplain.com/blog/holiday-guests-how-long-can-visitors-stay-canada" },
-  openGraph: {
-    title: "Holiday Guests: How Long Can Visitors Stay? | LeasePlain",
-    description:
-      "You have the right to reasonable guests — but a long stay can turn a visitor into an occupant. What guest clauses can and can't do over the holidays.",
-    url: "https://leaseplain.com/blog/holiday-guests-how-long-can-visitors-stay-canada",
-    type: "article",
-    publishedTime: "2026-11-06T00:00:00Z",
-    modifiedTime: "2026-11-06T00:00:00Z",
-  },
+  description: "Can your landlord limit holiday guests? You have the right to reasonable visitors — but a guest can become an 'occupant' or unauthorized tenant. When a visit crosses the line, and what guest clauses can and can't do.",
+  path: "/blog/holiday-guests-how-long-can-visitors-stay-canada",
+  ogDescription: "You have the right to reasonable guests — but a long stay can turn a visitor into an occupant. What guest clauses can and can't do over the holidays.",
+  type: "article",
+  publishedTime: "2026-11-06T00:00:00Z",
+  modifiedTime: "2026-11-06T00:00:00Z",
+  image: "/blog/holiday-guests-how-long-can-visitors-stay-canada/opengraph-image.png",
   keywords: ["how long can a guest stay rental", "landlord guest policy", "guest vs tenant", "visitor rules apartment", "holiday guests lease"],
-};
+});
 
 const faqItems = [
   {

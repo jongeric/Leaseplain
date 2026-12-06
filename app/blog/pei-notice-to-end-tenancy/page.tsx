@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Notice to End a Tenancy in PEI? | LeasePlain",
-  description:
-    "How much notice you must give to move out of a PEI rental, and how much your landlord must give you. Month-to-month notice, fixed terms, and what makes a notice valid through IRAC.",
-  alternates: { canonical: "https://leaseplain.com/blog/pei-notice-to-end-tenancy" },
-  openGraph: {
-    title: "How Much Notice to End a Tenancy in PEI? | LeasePlain",
-    description:
-      "Tenant and landlord notice periods to end a tenancy in Prince Edward Island, explained.",
-    url: "https://leaseplain.com/blog/pei-notice-to-end-tenancy",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "How much notice you must give to move out of a PEI rental, and how much your landlord must give you. Month-to-month notice, fixed terms, and what makes a notice valid through IRAC.",
+  path: "/blog/pei-notice-to-end-tenancy",
+  ogDescription: "Tenant and landlord notice periods to end a tenancy in Prince Edward Island, explained.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/pei-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["notice to end tenancy pei", "how much notice to move out pei", "notice to quit pei", "ending tenancy prince edward island", "one month notice pei"],
-};
+});
 
 const faqItems = [
   {

@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "How Much Does a Tenant Lawyer Cost in Canada? | LeasePlain",
-  description:
-    "What a tenant lawyer or paralegal actually costs — hourly rates, flat fees for a hearing, and the free options (legal clinics, tenant duty counsel, legal aid) most renters don't know about.",
-  alternates: { canonical: "https://leaseplain.com/blog/tenant-lawyer-cost-canada" },
-  openGraph: {
-    title: "How Much Does a Tenant Lawyer Cost in Canada? | LeasePlain",
-    description:
-      "Hourly rates, flat fees, and the free tenant-help options most renters miss — plus when you actually need a lawyer.",
-    url: "https://leaseplain.com/blog/tenant-lawyer-cost-canada",
-    type: "article",
-    publishedTime: "2026-10-16T00:00:00Z",
-    modifiedTime: "2026-10-16T00:00:00Z",
-  },
+  description: "What a tenant lawyer or paralegal actually costs — hourly rates, flat fees for a hearing, and the free options (legal clinics, tenant duty counsel, legal aid) most renters don't know about.",
+  path: "/blog/tenant-lawyer-cost-canada",
+  ogDescription: "Hourly rates, flat fees, and the free tenant-help options most renters miss — plus when you actually need a lawyer.",
+  type: "article",
+  publishedTime: "2026-10-16T00:00:00Z",
+  modifiedTime: "2026-10-16T00:00:00Z",
+  image: "/blog/tenant-lawyer-cost-canada/opengraph-image.png",
   keywords: ["how much does a tenant lawyer cost", "tenant lawyer cost canada", "landlord tenant lawyer cost", "eviction lawyer cost", "paralegal cost LTB"],
-};
+});
 
 const faqItems = [
   {

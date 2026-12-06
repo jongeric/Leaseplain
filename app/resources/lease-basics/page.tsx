@@ -6,22 +6,16 @@ import { BookOpen, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Basics: Guides to Rental Agreements | LeasePlain",
-  description:
-    "Master the fundamentals of lease agreements. Plain-English guides explaining what a lease is, how to read one, and the differences between lease types.",
-  alternates: { canonical: "https://leaseplain.com/resources/lease-basics" },
-  openGraph: {
-    title: "Lease Basics: Guides to Rental Agreements | LeasePlain",
-    description: "Master the fundamentals of lease agreements. Plain-English guides explaining what a lease is, how to read one, and the differences between lease types.",
-    url: "https://leaseplain.com/resources/lease-basics",
-    type: "website",
-  },
+  description: "Master the fundamentals of lease agreements. Plain-English guides explaining what a lease is, how to read one, and the differences between lease types.",
+  path: "/resources/lease-basics",
   keywords: ["lease basics", "rental agreement fundamentals", "what is a lease", "lease types Canada", "how to read a lease"],
-};
+});
 
 const articles = [
   {

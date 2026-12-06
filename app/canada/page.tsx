@@ -5,21 +5,16 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights & Lease Help in Canada | LeasePlain",
-  description:
-    "Understand Canadian tenant rights by province. Each province has its own Residential Tenancies Act. Learn about Ontario, BC, Alberta, and Quebec rental law.",
-  alternates: { canonical: "https://leaseplain.com/canada" },
-  openGraph: {
-    title: "Tenant Rights & Lease Help in Canada | LeasePlain",
-    description: "Understand Canadian tenant rights by province. Each province has its own Residential Tenancies Act. Learn about Ontario, BC, Alberta, and Quebec rental law.",
-    url: "https://leaseplain.com/canada",
-    type: "website",
-  },
-};
+  description: "Understand Canadian tenant rights by province. Each province has its own Residential Tenancies Act. Learn about Ontario, BC, Alberta, and Quebec rental law.",
+  path: "/canada",
+  image: "/canada/opengraph-image.png",
+});
 
 const provinces = [
   {

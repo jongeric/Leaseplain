@@ -10,25 +10,21 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ending a Lease in Quebec: Renewal, Notice & Early Exit | LeasePlain",
-  description:
-    "Quebec leases renew automatically — so to leave, you must give notice in a specific window. The 3-to-6-month non-renewal rule, why you usually can't just break a fixed lease, and the limited grounds for early exit.",
-  alternates: { canonical: "https://leaseplain.com/blog/quebec-ending-your-lease" },
-  openGraph: {
-    title: "Ending a Lease in Quebec: Renewal, Notice & Early Exit | LeasePlain",
-    description:
-      "How Quebec's automatic lease renewal works, the notice to not renew, and when you can end a lease early.",
-    url: "https://leaseplain.com/blog/quebec-ending-your-lease",
-    type: "article",
-    publishedTime: "2026-09-11T00:00:00Z",
-    modifiedTime: "2026-09-11T00:00:00Z",
-  },
+  description: "Quebec leases renew automatically — so to leave, you must give notice in a specific window. The 3-to-6-month non-renewal rule, why you usually can't just break a fixed lease, and the limited grounds for early exit.",
+  path: "/blog/quebec-ending-your-lease",
+  ogDescription: "How Quebec's automatic lease renewal works, the notice to not renew, and when you can end a lease early.",
+  type: "article",
+  publishedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-09-11T00:00:00Z",
+  image: "/blog/quebec-ending-your-lease/opengraph-image.png",
   keywords: ["ending lease quebec", "quebec lease renewal notice", "break lease quebec", "quebec lease automatic renewal", "how to end lease quebec"],
-};
+});
 
 const faqItems = [
   {

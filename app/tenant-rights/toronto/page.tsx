@@ -6,22 +6,16 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { MapPin, ShieldCheck, CheckCircle, ChevronRight, Upload, Phone, Thermometer, Building2 } from "lucide-react";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights in Toronto – Local Resources & Housing Help | LeasePlain",
-  description:
-    "Tenant rights guide for Toronto renters. Ontario RTA applies city-wide, plus Toronto-specific protections: RentSafeTO, stricter heat rules, rooming houses, and condo rentals.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/toronto" },
-  openGraph: {
-    type: "website",
-    title: "Tenant Rights in Toronto – Local Resources & Housing Help | LeasePlain",
-    description: "Tenant rights guide for Toronto renters. Ontario RTA applies city-wide, plus Toronto-specific protections: RentSafeTO, stricter heat rules, rooming houses, and condo rentals.",
-    url: "https://leaseplain.com/tenant-rights/toronto",
-  },
+  description: "Tenant rights guide for Toronto renters. Ontario RTA applies city-wide, plus Toronto-specific protections: RentSafeTO, stricter heat rules, rooming houses, and condo rentals.",
+  path: "/tenant-rights/toronto",
   keywords: ["tenant rights Toronto", "Toronto housing help", "Toronto tenant legal clinic", "RentSafeTO", "renting in Toronto", "Ontario RTA Toronto"],
-};
+});
 
 const localResources = [
   {

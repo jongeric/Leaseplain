@@ -5,23 +5,17 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { HelpCircle, ChevronRight } from "lucide-react";
 import { ANSWERS } from "@/lib/answers";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Ontario Tenant Questions, Answered | LeasePlain",
-  description:
-    "Quick, plain-English answers to the most common Ontario tenant questions — rent increases, evictions, deposits, repairs, privacy, and moving out. Straight answers, with links to the details.",
-  alternates: { canonical: "https://leaseplain.com/answers" },
-  openGraph: {
-    title: "Ontario Tenant Questions, Answered | LeasePlain",
-    description:
-      "Straight answers to common Ontario tenant questions — rent, evictions, deposits, repairs, privacy, and moving.",
-    url: "https://leaseplain.com/answers",
-    type: "website",
-    images: [{ url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 }],
-  },
-};
+  description: "Quick, plain-English answers to the most common Ontario tenant questions — rent increases, evictions, deposits, repairs, privacy, and moving out. Straight answers, with links to the details.",
+  path: "/answers",
+  ogDescription: "Straight answers to common Ontario tenant questions — rent, evictions, deposits, repairs, privacy, and moving.",
+  image: { url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 },
+});
 
 const CATEGORY_ORDER = ["Rent", "Eviction", "Deposits", "Repairs", "Privacy", "Pets", "Moving"] as const;
 

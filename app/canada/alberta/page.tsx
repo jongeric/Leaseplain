@@ -5,21 +5,16 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Alberta Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-  description:
-    "Understand your rights as an Alberta renter. Alberta has no rent control — learn how the Residential Tenancies Act, RTDRS process, and security deposit rules protect you.",
-  alternates: { canonical: "https://leaseplain.com/canada/alberta" },
-  openGraph: {
-    title: "Alberta Tenant Rights: Lease Help Under the Residential Tenancies Act | LeasePlain",
-    description: "Understand your rights as an Alberta renter. Alberta has no rent control — learn how the Residential Tenancies Act, RTDRS process, and security deposit rules protect you.",
-    url: "https://leaseplain.com/canada/alberta",
-    type: "website",
-  },
-};
+  description: "Understand your rights as an Alberta renter. Alberta has no rent control — learn how the Residential Tenancies Act, RTDRS process, and security deposit rules protect you.",
+  path: "/canada/alberta",
+  image: "/canada/alberta/opengraph-image.png",
+});
 
 const albertaProtections = [
   "Security deposits are capped at one month's rent — this is the maximum regardless of lease length.",

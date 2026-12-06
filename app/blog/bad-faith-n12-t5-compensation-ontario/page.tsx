@@ -10,23 +10,19 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Bad-Faith N12: What If Your Landlord Didn't Actually Move In? (T5 Compensation) | LeasePlain",
-  description:
-    "Evicted for a landlord's 'own use' but they re-rented the unit instead? Ontario lets you file a T5 for bad-faith eviction — recovering rent differences, moving costs, and more. Here's how the one-year rule and T5 work.",
-  alternates: { canonical: "https://leaseplain.com/blog/bad-faith-n12-t5-compensation-ontario" },
-  openGraph: {
-    title: "Bad-Faith N12: What If Your Landlord Didn't Actually Move In? (T5 Compensation) | LeasePlain",
-    description:
-      "If your landlord evicted you for 'own use' and then re-rented, a T5 application can win compensation. How the one-year rule and bad-faith presumption work.",
-    url: "https://leaseplain.com/blog/bad-faith-n12-t5-compensation-ontario",
-    type: "article",
-    publishedTime: "2026-08-03T00:00:00Z",
-    modifiedTime: "2026-08-03T00:00:00Z",
-  },
+  description: "Evicted for a landlord's 'own use' but they re-rented the unit instead? Ontario lets you file a T5 for bad-faith eviction — recovering rent differences, moving costs, and more. Here's how the one-year rule and T5 work.",
+  path: "/blog/bad-faith-n12-t5-compensation-ontario",
+  ogDescription: "If your landlord evicted you for 'own use' and then re-rented, a T5 application can win compensation. How the one-year rule and bad-faith presumption work.",
+  type: "article",
+  publishedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-08-03T00:00:00Z",
+  image: "/blog/bad-faith-n12-t5-compensation-ontario/opengraph-image.png",
   keywords: [
     "bad faith N12 ontario",
     "T5 application ontario",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     "landlord didn't move in ontario",
     "N12 compensation ontario",
   ],
-};
+});
 
 const faqItems = [
   {

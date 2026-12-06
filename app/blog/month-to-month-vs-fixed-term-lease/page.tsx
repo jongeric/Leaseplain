@@ -10,27 +10,18 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
-  title:
-    "Month-to-Month vs Fixed-Term Lease in Canada: Key Differences and Tenant Rights | LeasePlain",
-  description:
-    "Understand the real difference between a fixed-term and month-to-month lease in Canada. In Ontario, your fixed-term lease automatically converts to month-to-month when it expires — your landlord cannot evict you just because the end date has passed.",
-  alternates: {
-    canonical: "https://leaseplain.com/blog/month-to-month-vs-fixed-term-lease",
-  },
-  openGraph: {
-    title:
-      "Month-to-Month vs Fixed-Term Lease in Canada: Key Differences and Tenant Rights | LeasePlain",
-    description:
-      "Understand the real difference between a fixed-term and month-to-month lease in Canada. In Ontario, your fixed-term lease automatically converts to month-to-month when it expires — your landlord cannot evict you just because the end date has passed.",
-    url: "https://leaseplain.com/blog/month-to-month-vs-fixed-term-lease",
-    type: "article",
-    publishedTime: "2026-06-05T00:00:00Z",
-    modifiedTime: "2026-06-05T00:00:00Z",
-  },
+export const metadata: Metadata = buildMetadata({
+  title: "Month-to-Month vs Fixed-Term Lease in Canada: Key Differences and Tenant Rights | LeasePlain",
+  description: "Understand the real difference between a fixed-term and month-to-month lease in Canada. In Ontario, your fixed-term lease automatically converts to month-to-month when it expires — your landlord cannot evict you just because the end date has passed.",
+  path: "/blog/month-to-month-vs-fixed-term-lease",
+  image: "/blog/month-to-month-vs-fixed-term-lease/opengraph-image.png",
+  type: "article",
+  publishedTime: "2026-06-05T00:00:00Z",
+  modifiedTime: "2026-06-05T00:00:00Z",
   keywords: [
     "month to month lease Canada",
     "fixed term lease Canada",
@@ -38,7 +29,7 @@ export const metadata: Metadata = {
     "month-to-month vs fixed term",
     "can landlord evict at end of lease",
   ],
-};
+});
 
 const faqItems = [
   {

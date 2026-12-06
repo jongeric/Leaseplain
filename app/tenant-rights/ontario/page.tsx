@@ -6,22 +6,17 @@ import { ShieldCheck, CheckCircle, AlertTriangle, ChevronRight, Upload, BookOpen
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FAQAccordion from "@/components/FAQAccordion";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Tenant Rights in Ontario: Complete Guide | LeasePlain",
-  description:
-    "A plain-English guide to tenant rights in Ontario under the Residential Tenancies Act. Covers rent, maintenance, eviction, entry, deposits, and more.",
-  alternates: { canonical: "https://leaseplain.com/tenant-rights/ontario" },
-  openGraph: {
-    type: "website",
-    title: "Tenant Rights in Ontario: Complete Guide | LeasePlain",
-    description: "Plain-English guide to Ontario tenant rights under the RTA — rent, eviction, deposits, maintenance, and illegal landlord actions.",
-    url: "https://leaseplain.com/tenant-rights/ontario",
-  },
+  description: "A plain-English guide to tenant rights in Ontario under the Residential Tenancies Act. Covers rent, maintenance, eviction, entry, deposits, and more.",
+  path: "/tenant-rights/ontario",
+  ogDescription: "Plain-English guide to Ontario tenant rights under the RTA — rent, eviction, deposits, maintenance, and illegal landlord actions.",
   keywords: ["tenant rights Ontario", "Ontario RTA", "residential tenancies act", "Ontario landlord tenant rights", "LTB Ontario"],
-};
+});
 
 const coreRights = [
   { right: "Right to safe and habitable housing", detail: "Your landlord must keep the unit in a good state of repair and comply with health and safety standards at all times." },

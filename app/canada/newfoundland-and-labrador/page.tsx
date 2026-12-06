@@ -5,21 +5,15 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Newfoundland and Labrador Tenant Rights: Lease Help for NL Renters | LeasePlain",
-  description:
-    "Understand your rights as a Newfoundland and Labrador renter under the Residential Tenancies Act. Learn about Service NL, the 75% deposit cap, 8-week notice rules, and lease protections in St. John's and across NL.",
-  alternates: { canonical: "https://leaseplain.com/canada/newfoundland-and-labrador" },
-  openGraph: {
-    title: "Newfoundland and Labrador Tenant Rights: Lease Help for NL Renters | LeasePlain",
-    description: "Understand your rights as a Newfoundland and Labrador renter under the Residential Tenancies Act. Learn about Service NL, the 75% deposit cap, 8-week notice rules, and lease protections in St. John's and across NL.",
-    url: "https://leaseplain.com/canada/newfoundland-and-labrador",
-    type: "website",
-  },
-};
+  description: "Understand your rights as a Newfoundland and Labrador renter under the Residential Tenancies Act. Learn about Service NL, the 75% deposit cap, 8-week notice rules, and lease protections in St. John's and across NL.",
+  path: "/canada/newfoundland-and-labrador",
+});
 
 const tenantProtections = [
   "Security deposits are capped at 75% of one month's rent — a unique limit not found in most other Canadian provinces.",

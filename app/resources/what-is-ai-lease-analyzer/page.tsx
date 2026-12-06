@@ -6,22 +6,16 @@ import { Zap, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "What Is an AI Lease Analyzer? How It Works | LeasePlain",
-  description:
-    "Learn what an AI lease analyzer is, how it works, what it can and cannot do, and how LeasePlain uses AI to explain your lease in plain English.",
-  alternates: { canonical: "https://leaseplain.com/resources/what-is-ai-lease-analyzer" },
-  openGraph: {
-    title: "What Is an AI Lease Analyzer? How It Works | LeasePlain",
-    description: "Learn what an AI lease analyzer is, how it works, what it can and cannot do, and how LeasePlain uses AI to explain your lease in plain English.",
-    url: "https://leaseplain.com/resources/what-is-ai-lease-analyzer",
-    type: "website",
-  },
+  description: "Learn what an AI lease analyzer is, how it works, what it can and cannot do, and how LeasePlain uses AI to explain your lease in plain English.",
+  path: "/resources/what-is-ai-lease-analyzer",
   keywords: ["AI lease analyzer", "what is AI lease review", "how lease AI works", "lease analysis tool", "LeasePlain AI"],
-};
+});
 
 const faqItems = [
   { q: "What is an AI lease analyzer?", a: "An AI lease analyzer is a tool that uses artificial intelligence to read a lease agreement and automatically identify important terms, unusual clauses, potential red flags, and items worth negotiating — all explained in plain English." },

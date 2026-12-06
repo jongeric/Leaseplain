@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
 import LeaseBreakClient from "./LeaseBreakClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Lease Break Cost Estimator Canada | LeasePlain",
-  description:
-    "Estimate your cost exposure when breaking a lease early in Canada. See province-specific rules, landlord duty to mitigate, and action steps for Ontario, BC, Alberta, and all provinces.",
-  alternates: { canonical: "https://leaseplain.com/tools/lease-break-calculator" },
-  openGraph: {
-    title: "Lease Break Cost Estimator Canada | LeasePlain",
-    description:
-      "How much will it cost to break your lease? Enter your province, rent, and months remaining to see your estimated exposure and province-specific rules.",
-    url: "https://leaseplain.com/tools/lease-break-calculator",
-  },
-};
+  description: "Estimate your cost exposure when breaking a lease early in Canada. See province-specific rules, landlord duty to mitigate, and action steps for Ontario, BC, Alberta, and all provinces.",
+  path: "/tools/lease-break-calculator",
+  ogDescription: "How much will it cost to break your lease? Enter your province, rent, and months remaining to see your estimated exposure and province-specific rules.",
+});
 
 const howToSchema = {
   "@context": "https://schema.org",

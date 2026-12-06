@@ -6,22 +6,16 @@ import { Briefcase, ChevronRight, Upload, AlertTriangle, CheckCircle } from "luc
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Common Landlord Lease Mistakes (and How to Avoid Them) | LeasePlain",
-  description:
-    "The most frequent lease drafting errors that create legal exposure for Canadian landlords — and what to do instead. Avoid these mistakes before your next tenancy.",
-  alternates: { canonical: "https://leaseplain.com/resources/landlord-lease-mistakes" },
-  openGraph: {
-    title: "Common Landlord Lease Mistakes (and How to Avoid Them) | LeasePlain",
-    description: "The most frequent lease drafting errors that create legal exposure for Canadian landlords — and what to do instead. Avoid these mistakes before your next tenancy.",
-    url: "https://leaseplain.com/resources/landlord-lease-mistakes",
-    type: "website",
-  },
+  description: "The most frequent lease drafting errors that create legal exposure for Canadian landlords — and what to do instead. Avoid these mistakes before your next tenancy.",
+  path: "/resources/landlord-lease-mistakes",
   keywords: ["landlord lease mistakes", "lease drafting errors Canada", "illegal lease clauses landlord", "landlord mistakes Ontario", "lease compliance landlord"],
-};
+});
 
 const mistakes = [
   {

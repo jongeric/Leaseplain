@@ -6,22 +6,16 @@ import { Zap, ChevronRight, Upload } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Can AI Explain a Lease Agreement? What to Expect | LeasePlain",
-  description:
-    "Discover what AI does well when explaining lease agreements, where it struggles, and how to use AI lease explanations effectively.",
-  alternates: { canonical: "https://leaseplain.com/resources/can-ai-explain-a-lease" },
-  openGraph: {
-    title: "Can AI Explain a Lease Agreement? What to Expect | LeasePlain",
-    description: "Discover what AI does well when explaining lease agreements, where it struggles, and how to use AI lease explanations effectively.",
-    url: "https://leaseplain.com/resources/can-ai-explain-a-lease",
-    type: "website",
-  },
+  description: "Discover what AI does well when explaining lease agreements, where it struggles, and how to use AI lease explanations effectively.",
+  path: "/resources/can-ai-explain-a-lease",
   keywords: ["AI explain lease", "AI lease explanation", "understand lease agreement", "lease plain English", "AI lease tool"],
-};
+});
 
 const faqItems = [
   { q: "Can AI really explain a legal lease agreement?", a: "Yes. Modern AI models like Claude (which powers LeasePlain) are highly capable at reading legal text and translating it into plain English. They can identify key terms, flag unusual clauses, and explain what provisions mean in practice." },

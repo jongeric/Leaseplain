@@ -11,8 +11,16 @@ import LeadRequestForm from "@/components/LeadRequestForm";
 import { ChevronRight, Scale, Phone, Info, Star, Users } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS_BY_PROVINCE, PROVINCE_META, getCity, getListingsByCity } from "@/lib/legalHelp";
 import { buildMetadata } from "@/lib/seo";
+import { CITY_LOCAL, TRIBUNAL_INFO, PROVINCE_HUB } from "@/lib/lawyerCities";
+import { MapPin, ExternalLink } from "lucide-react";
 
 export const dynamic = "force-static";
+
+// City guides that exist under /canada/<province>/<city> (SEO plan P15 cross-links).
+const CITY_GUIDES = new Set([
+  "toronto", "ottawa", "mississauga", "hamilton", "brampton", "london", "kitchener", "waterloo", "kingston", "oshawa",
+  "vancouver", "burnaby", "surrey", "victoria", "calgary", "edmonton", "montreal", "quebec-city", "laval",
+]);
 
 export async function generateStaticParams() {
   return DIRECTORY_CITIES.map((c) => ({ city: c.slug }));
@@ -106,7 +114,7 @@ function cityFaqs(name: string, province: "ON" | "BC" | "AB" | "QC" | "MB" | "NS
     },
     {
       q: `How much does it cost to file a tenancy dispute in ${name}?`,
-      a: `Filing with the ${p.tribunalFull} (${p.tribunal}) carries only a modest fee, and fee waivers are available if you can't afford it. Free advice from advocates and clinics can help you prepare, so many ${name} tenants spend little or nothing.`,
+      a: `${TRIBUNAL_INFO[province].fee} Free advice from advocates and clinics can help you prepare, so many ${name} tenants spend little or nothing on representation.`,
     },
     {
       q: `Can someone represent me at the ${p.tribunal} in ${name}?`,
@@ -129,7 +137,28 @@ export default async function TenantLawyerCityPage({
   const h1 = c.province === "ON"
     ? `Tenant Lawyers & Paralegals in ${c.name}`
     : `Tenant Lawyers & Legal Help in ${c.name}`;
-  const faqs = cityFaqs(c.name, c.province);
+  const local = CITY_LOCAL[c.slug];
+  const tribunal = TRIBUNAL_INFO[c.province];
+  const hub = PROVINCE_HUB[c.province];
+  const cityGuide = CITY_GUIDES.has(c.slug) ? `${hub}/${c.slug}` : null;
+  const faqs = [...(local?.faqs ?? []), ...cityFaqs(c.name, c.province)];
+  // JSON-LD only for verified listings with real name/address/phone (none yet).
+  const listingSchema = (ls: ReturnType<typeof getListingsByCity>) =>
+    ls.length === 0
+      ? null
+      : {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: `Tenant legal help listed in ${c.name}`,
+          itemListElement: ls.map((l, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            item:
+              l.address && l.phone
+                ? { "@type": "LegalService", name: l.name, telephone: l.phone, address: l.address, ...(l.contactUrl ? { url: l.contactUrl } : {}) }
+                : { "@type": "Thing", name: l.name, ...(l.contactUrl ? { url: l.contactUrl } : {}) },
+          })),
+        };
   const listings = getListingsByCity(c.slug);
   // Prefer other cities in the same province, then fill from the rest.
   const otherCities = [
@@ -137,8 +166,13 @@ export default async function TenantLawyerCityPage({
     ...DIRECTORY_CITIES.filter((o) => o.province !== c.province),
   ].slice(0, 6);
 
+  const ld = listingSchema(listings);
+
   return (
     <>
+      {ld && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
+      )}
       <div className="flex flex-col min-h-full">
         <Navbar />
         <main>
@@ -217,8 +251,61 @@ export default async function TenantLawyerCityPage({
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                {local && (
+                  <div>
+                    <h2 className="text-2xl font-bold text-slate-900 mb-2">Local tenant help in {c.name}</h2>
+                    {local.note && <p className="text-slate-700 leading-relaxed mb-4">{local.note}</p>}
+                    <ul className="space-y-3">
+                      {local.orgs.map((o) => (
+                        <li key={o.href} className="rounded-xl border border-slate-200 bg-white p-5">
+                          <a href={o.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-indigo-700 hover:underline inline-flex items-center gap-1">
+                            {o.name} <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                          </a>
+                          <p className="text-sm text-slate-700 mt-1 leading-relaxed">{o.what}</p>
+                          {(o.address || o.phone) && (
+                            <p className="text-sm text-slate-600 mt-2 flex flex-wrap gap-x-4 gap-y-1">
+                              {o.address && (
+                                <span className="inline-flex items-center gap-1"><MapPin className="w-3.5 h-3.5 text-slate-400" aria-hidden="true" />{o.address}</span>
+                              )}
+                              {o.phone && (
+                                <span className="inline-flex items-center gap-1"><Phone className="w-3.5 h-3.5 text-slate-400" aria-hidden="true" />{o.phone}</span>
+                              )}
+                            </p>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="text-xs text-slate-500 mt-3">Listed for information, not endorsement. Contact details checked on each organization&apos;s website in December 2026.</p>
+                  </div>
+                )}
+
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-2">Ways to get tenant legal help in {c.name}</h2>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-2">Where {c.name} tenants file a dispute</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">
+                    Tenancy disputes in {c.name} go to the <strong>{tribunal.name}</strong>.
+                  </p>
+                  <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700 mb-3">
+                    {tribunal.contact.map((t) => <li key={t}>{t}</li>)}
+                  </ul>
+                  <p className="text-slate-700 leading-relaxed text-sm"><strong>Filing fee:</strong> {tribunal.fee}</p>
+                  <p className="text-xs text-slate-500 mt-2">
+                    Source:{" "}
+                    <a href={tribunal.sourceHref} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">{tribunal.sourceLabel}</a>
+                  </p>
+                  <p className="text-sm text-slate-700 mt-4">
+                    More for {c.name} renters:{" "}
+                    <Link href={hub} className="text-blue-600 hover:underline">{p.name} tenant rights</Link>
+                    {cityGuide && (
+                      <>
+                        {" · "}
+                        <Link href={cityGuide} className="text-blue-600 hover:underline">{c.name} renter guide</Link>
+                      </>
+                    )}
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-2">Province-wide ways to get tenant legal help</h2>
                   <p className="text-slate-600 mb-6">
                     {p.systemNote} Work down this list — most {c.name} tenants can get help without
                     hiring a private lawyer.

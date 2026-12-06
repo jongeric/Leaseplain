@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" role="img" aria-labelledby="t">
+  <title id="t">Listed on LeasePlain</title>
+  <rect x="0.5" y="0.5" width="179" height="47" rx="10" fill="#ffffff" stroke="#4f46e5"/>
+  <rect x="8" y="8" width="32" height="32" rx="8" fill="#4f46e5"/>
+  <path d="M17 24.5l5 5 9.5-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="21" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#64748b">Listed on</text>
+  <text x="50" y="36" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e1b4b">LeasePlain</text>
+</svg>

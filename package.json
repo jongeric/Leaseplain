@@ -9,7 +9,8 @@
     "deploy:cloudflare": "opennextjs-cloudflare deploy",
     "start": "next start",
     "lint": "eslint",
-    "check:jsonld": "node scripts/check-jsonld.mjs"
+    "check:jsonld": "node scripts/check-jsonld.mjs",
+    "check:city-similarity": "node scripts/check-city-similarity.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.94.0",

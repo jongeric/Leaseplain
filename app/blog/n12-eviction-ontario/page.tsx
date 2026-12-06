@@ -14,6 +14,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
+import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -401,6 +402,7 @@ export default function N12EvictionOntarioPage() {
               </aside>
             </div>
           </section>
+          <TenantHelpCities province="ON" />
         </main>
 
         <Footer />

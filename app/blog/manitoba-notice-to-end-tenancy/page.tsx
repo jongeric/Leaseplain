@@ -13,6 +13,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
+import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -192,6 +193,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
               </aside>
             </div>
           </section>
+          <TenantHelpCities province="MB" />
         </main>
 
         <Footer />

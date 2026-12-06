@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
+import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -218,6 +219,7 @@ export default function BramptonPage() {
             </aside>
           </div>
         </section>
+        <TenantHelpCities province="ON" city="brampton" />
       </main>
 
       <Footer />

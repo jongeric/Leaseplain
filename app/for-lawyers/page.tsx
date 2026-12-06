@@ -264,6 +264,24 @@ export default function ForLawyersPage() {
           </section>
 
           {/* Get listed + form */}
+          {/* SEO plan P15: backlink badge for verified listings */}
+          <section id="badge" className="py-14 px-4 bg-surface scroll-mt-20">
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-2xl font-bold text-ink mb-3">Add this badge to your site</h2>
+              <p className="text-muted leading-relaxed mb-5">
+                Once your listing is verified and live, add the &ldquo;Listed on LeasePlain&rdquo; badge to your
+                website so clients can find your city page. Replace <code className="px-1 rounded bg-surface-2">toronto</code> with
+                your city from the list above.
+              </p>
+              <div className="flex items-center gap-6 flex-wrap mb-5">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/badges/listed.svg" alt="Listed on LeasePlain" width={180} height={48} loading="lazy" />
+              </div>
+              <pre className="text-xs bg-slate-900 text-slate-100 rounded-xl p-4 overflow-x-auto whitespace-pre-wrap break-all"><code>{`<a href="https://leaseplain.com/tenant-lawyer/toronto" title="Tenant legal help in Toronto on LeasePlain"><img src="https://leaseplain.com/badges/listed.svg" alt="Listed on LeasePlain" width="180" height="48"></a>`}</code></pre>
+              <p className="text-xs text-subtle mt-3">Only for professionals with a verified listing. We may ask you to remove the badge if a listing ends.</p>
+            </div>
+          </section>
+
           <section id="get-listed" className="py-16 px-4 bg-surface scroll-mt-20">
             <div className="max-w-4xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
               <div>

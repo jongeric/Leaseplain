@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
+import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -204,6 +205,7 @@ export default function OntarioPage() {
                   {[
                     { label: "2026 Rent Increase Guideline", href: "/blog/ontario-rent-increase-guideline-2026" },
                     { label: "How to Dispute a Rent Increase", href: "/blog/how-to-dispute-a-rent-increase-ontario" },
+                    { label: "Post-2018 Rent Control Exemption", href: "/blog/post-2018-rent-control-exemption-ontario" },
                     { label: "Got an N4? Non-Payment Explained", href: "/blog/n4-non-payment-rent-ontario" },
                     { label: "N12: Landlord's Own Use Eviction", href: "/blog/n12-eviction-ontario" },
                     { label: "How to Break a Lease in Ontario", href: "/tenant-rights/breaking-a-lease" },
@@ -272,6 +274,7 @@ export default function OntarioPage() {
             </aside>
           </div>
         </section>
+        <TenantHelpCities province="ON" />
       </main>
 
       <Footer />

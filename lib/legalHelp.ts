@@ -252,6 +252,8 @@ export interface DirectoryListing {
   cities: string[];     // city slugs served
   blurb: string;
   contactUrl?: string;  // website or booking link
+  address?: string;     // verified street address (needed for LegalService JSON-LD)
+  phone?: string;       // verified phone (needed for LegalService JSON-LD)
   featured?: boolean;
 }
 

@@ -179,8 +179,7 @@ export default function CashForKeysOntarioPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Watch for a Bad-Faith N12 in Disguise</h2>
                   <p className="text-slate-700 leading-relaxed">
                     Sometimes a landlord frames an N12 (&quot;I need the unit for myself or a buyer&quot;) as a
-                    take-it-or-leave-it deal. Remember: an N12 requires genuine intent, one month&apos;s
-                    compensation, and — if you leave and they don&apos;t actually move in — may entitle you to
+                    take-it-or-leave-it deal. Remember: an N12 requires genuine intent, one month&apos;s compensation (unless a landlord&apos;s own-use notice gives 120+ days), and — if you leave and they don&apos;t actually move in — may entitle you to
                     a <Link href="/blog/bad-faith-n12-t5-compensation-ontario" className="text-blue-600 hover:underline">bad-faith compensation claim (T5)</Link>.
                     Don&apos;t accept a lowball cash offer just because an N12 was waved at you.
                   </p>

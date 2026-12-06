@@ -7,6 +7,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -118,11 +119,11 @@ const noticeDetails = [
     ltbApplication: "L2 application (if tenant does not vacate)",
     sections: ["RTA ss. 48, 48.1, 49"],
     detail:
-      "Used when the landlord (or their spouse, parent, child, or a purchaser) genuinely intends to move into the unit for residential use. The requirement of genuine intent is critical — bad faith N12 evictions are a serious violation of the RTA. Compensation equal to one month's rent is mandatory and must be paid before or on the termination date.",
+      "Used when the landlord (or their spouse, parent, child, or a purchaser) genuinely intends to move into the unit for residential use. The requirement of genuine intent is critical — bad faith N12 evictions are a serious violation of the RTA. Compensation equal to one month's rent (or an offer of another acceptable unit) is required and must be paid on or before the termination date, unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice.",
     keyPoints: [
       "Who qualifies: landlord, landlord's spouse, parent, child — or a purchaser under certain conditions.",
       "Genuine intention to occupy is required — the landlord cannot use N12 as a pretext to remove a tenant.",
-      "Compensation: one month's rent (RTA s. 48.1) — must be paid before or on the termination date.",
+      "Compensation: one month's rent (RTA s. 48.1), paid on or before the termination date. Not required for a landlord's own-use notice given on or after September 21, 2026 with at least 120 days' notice (s. 48.1(2)); a purchaser's notice always requires it.",
       "If landlord does not move in (or moves out quickly), tenant can file a T5 application for bad faith.",
       "Bad faith penalty: up to 12 months' rent awarded to the tenant.",
       "Tenant can dispute at LTB — the LTB will scrutinize whether the landlord truly intends to occupy.",
@@ -627,7 +628,7 @@ export default function EvictionNoticesPage() {
                       { ref: "s. 61", desc: "N6 — illegal act" },
                       { ref: "s. 66", desc: "N7 — serious safety impairment" },
                       { ref: "s. 58", desc: "N8 — persistent late payment" },
-                      { ref: "s. 48/48.1", desc: "N12 — landlord/family use; 1-month compensation" },
+                      { ref: "s. 48/48.1", desc: "N12 — landlord/family use; 1-month compensation unless 120+ days' notice (own use)" },
                       { ref: "s. 50/52-54", desc: "N13 — demolition/renovation; 3-month compensation" },
                       { ref: "s. 83", desc: "Relief from eviction — hardship discretion" },
                       { ref: "s. 21", desc: "Illegal service shutoffs" },
@@ -674,6 +675,7 @@ export default function EvictionNoticesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/tenant-rights/eviction-notices" />
         </main>
 
         <Footer />

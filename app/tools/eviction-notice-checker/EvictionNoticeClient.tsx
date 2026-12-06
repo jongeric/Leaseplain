@@ -50,8 +50,8 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
       {
         label: "N12 – Personal use by landlord or buyer",
         requiredDays: 60,
-        note: "60 days' notice required. The landlord or purchaser must also pay the tenant one month's compensation. The landlord/buyer must genuinely intend to occupy the unit for at least one year.",
-        secondaryNote: "Note: compensation of one month's rent is also required.",
+        note: "60 days' notice required. The landlord or purchaser must also pay one month's rent or offer another acceptable unit, unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice. The landlord/buyer must genuinely intend to occupy the unit for at least one year.",
+        secondaryNote: "Note: one month's compensation is required unless a landlord's own-use notice gives at least 120 days' notice (purchaser notices always require it).",
       },
       {
         label: "N13 – Demolition, conversion, or major renovation",

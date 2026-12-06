@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -137,7 +138,7 @@ export default function BadFaithN12T5OntarioPage() {
                   "File a <strong>T5</strong> at the LTB — it can order compensation and an administrative fine on the landlord.",
                   "Deadline: generally <strong>within one year</strong> of moving out because of the notice.",
                   "The <strong>one-year occupancy rule</strong>: if the unit is re-rented or sold soon after, the LTB may presume bad faith.",
-                  "Remedies can include the <strong>rent difference</strong> (up to a year), moving/storage, and other costs — on top of the one month's N12 compensation.",
+                  "Remedies can include the <strong>rent difference</strong> (up to a year), moving/storage, and other costs — on top of any one month's N12 compensation.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_bad_faith_n12_t5_compensation_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
@@ -152,7 +153,7 @@ export default function BadFaithN12T5OntarioPage() {
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li>At least <strong>60 days&apos; notice</strong>, ending on the last day of a rental period;</li>
-                    <li><strong>One month&apos;s rent in compensation</strong> paid to you (or an offer of another acceptable unit);</li>
+                    <li><strong>One month&apos;s rent in compensation</strong> paid to you (or an offer of another acceptable unit), unless the notice is for the landlord&apos;s own use (not a purchaser&apos;s) and gives at least 120 days&apos; notice;</li>
                     <li>A <strong>genuine intention</strong> for the named person to move in and live there for at least a year.</li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed">
@@ -262,6 +263,7 @@ export default function BadFaithN12T5OntarioPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/bad-faith-n12-t5-compensation-ontario" />
         </main>
 
         <Footer />

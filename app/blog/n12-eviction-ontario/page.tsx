@@ -15,11 +15,12 @@ import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "N12 Eviction Ontario 2026: Your Rights When a Landlord Wants Their Unit Back | LeasePlain",
-  description: "Received an N12 notice in Ontario? Learn your rights — including one month's compensation, the right to dispute at the LTB, and how to spot bad-faith evictions.",
+  description: "Received an N12 notice in Ontario? Learn your rights — when you're owed one month's compensation (and the new 120-day exception), the right to dispute at the LTB, and how to spot bad-faith evictions.",
   path: "/blog/n12-eviction-ontario",
   image: "/blog/n12-eviction-ontario/opengraph-image.png",
   type: "article",
@@ -40,8 +41,8 @@ const faqItems = [
     a: "No. An N12 notice is not an eviction order. You are legally entitled to remain in your unit until the Landlord and Tenant Board (LTB) issues an actual eviction order. The landlord must file an L2 application at the LTB after the termination date if you choose to stay, and a hearing will be held where both sides can present evidence.",
   },
   {
-    q: "What is the one-month compensation for an N12?",
-    a: "Under s.48.1 of the Residential Tenancies Act, a landlord who serves an N12 must pay the tenant compensation equal to one month's rent. This payment must be made on or before the termination date stated in the notice. If the landlord fails to pay compensation by that date, the notice may be considered invalid and the LTB can dismiss the L2 application.",
+    q: "Do I get one month's compensation for an N12?",
+    a: "Usually. Under s.48.1 of the Residential Tenancies Act, a landlord who serves an N12 must pay compensation equal to one month's rent, or offer another acceptable unit, on or before the termination date. Since September 21, 2026, no compensation is owed if the landlord's own-use notice gives at least 120 days' notice and ends on the last day of a rental period (or the end of a fixed term). A purchaser's N12 always requires compensation. If the landlord fails to pay compensation by that date, the notice may be considered invalid and the LTB can dismiss the L2 application.",
   },
   {
     q: "What happens if my landlord doesn't move in after an N12?",
@@ -63,7 +64,7 @@ export default function N12EvictionOntarioPage() {
     <>
       <ArticleSchema
         headline="N12 Eviction in Ontario: Your Rights When a Landlord Wants Their Unit Back (2026 Guide)"
-        description="Received an N12 notice in Ontario? Learn your rights — including one month's compensation, the right to dispute at the LTB, and how to spot bad-faith evictions."
+        description="Received an N12 notice in Ontario? Learn your rights — when you're owed one month's compensation (and the new 120-day exception), the right to dispute at the LTB, and how to spot bad-faith evictions."
         url="https://leaseplain.com/blog/n12-eviction-ontario"
         datePublished="2026-06-03"
         dateModified="2026-12-06"
@@ -143,12 +144,12 @@ export default function N12EvictionOntarioPage() {
                 <KeyTakeaways items={[
                   "An N12 is an <strong>own-use</strong> eviction — for the landlord, their spouse/parent/child (s.48), or a purchaser (s.49).",
                   "It needs at least <strong>60 days' notice</strong> ending on the last day of a rental period, on the official LTB form.",
-                  "You're owed <strong>one month's rent</strong> in compensation, paid on or before the termination date.",
+                  "You're usually owed <strong>one month's rent</strong> in compensation, paid on or before the termination date — but not if your landlord's own-use notice gives <strong>120 days or more</strong> (notices from September 21, 2026).",
                   "You don't have to leave on an N12 alone — only an <strong>LTB order</strong> (enforced by the Sheriff) can evict you.",
                   "If the person never moves in (bad faith), you can file a <strong>T5</strong> for up to 12 months' rent plus costs.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_n12_eviction_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 {/* What is an N12 */}
@@ -187,7 +188,7 @@ export default function N12EvictionOntarioPage() {
                     </li>
                     <li className="flex gap-3 text-slate-700">
                       <span className="mt-1 flex-shrink-0 w-5 h-5 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs font-bold">2</span>
-                      <span><strong>One month&apos;s compensation (RTA s.48.1).</strong> The landlord must pay you compensation equal to one month&apos;s rent on or before the termination date. This is mandatory — it is not optional and cannot be waived.</span>
+                      <span><strong>One month&apos;s compensation (RTA s.48.1).</strong> The landlord must pay you compensation equal to one month&apos;s rent (or offer another acceptable unit) on or before the termination date. The exception: for notices given on or after September 21, 2026, a landlord&apos;s own-use N12 with at least 120 days&apos; notice, ending on the last day of a rental period, needs no compensation (s. 48.1(2)). A purchaser&apos;s N12 always requires it.</span>
                     </li>
                     <li className="flex gap-3 text-slate-700">
                       <span className="mt-1 flex-shrink-0 w-5 h-5 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs font-bold">3</span>
@@ -220,7 +221,7 @@ export default function N12EvictionOntarioPage() {
                           { req: "Correct termination date", detail: "Last day of a rental period, at least 60 days from when you received the notice." },
                           { req: "Named person identified", detail: "Must state the person who requires the unit and their relationship to the landlord." },
                           { req: "Eligible family member", detail: "Only landlord, spouse, parent, or child qualify under s.48. Purchaser qualifies under s.49." },
-                          { req: "Compensation paid on time", detail: "One month's rent must be paid on or before the termination date — not after." },
+                          { req: "Compensation paid on time", detail: "One month's rent must be paid on or before the termination date — not after — unless a landlord's own-use notice gives at least 120 days' notice." },
                           { req: "Genuine intent", detail: "The named person must genuinely intend to occupy the unit — not a pretextual claim." },
                         ].map((row) => (
                           <tr key={row.req} className="hover:bg-slate-50 transition-colors">
@@ -293,7 +294,7 @@ export default function N12EvictionOntarioPage() {
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li>Minimum 60 days&apos; notice, terminating on the last day of a rental period.</li>
-                    <li>One month&apos;s compensation must be paid on or before the termination date.</li>
+                    <li>One month&apos;s compensation must be paid on or before the termination date. The 120-day exception does not apply to purchaser notices.</li>
                     <li>You have the same right to remain, dispute at the LTB, and file a T5 for bad faith.</li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed">
@@ -324,7 +325,7 @@ export default function N12EvictionOntarioPage() {
                         {[
                           { feature: "Reason", n12: "Landlord, family, or purchaser needs the unit", n13: "Demolition, conversion, or major renovation requiring vacant possession" },
                           { feature: "Notice period", n12: "60 days minimum", n13: "120 days minimum" },
-                          { feature: "Compensation", n12: "1 month's rent", n13: "3 months' rent" },
+                          { feature: "Compensation", n12: "1 month's rent (none for a landlord's own-use notice with 120+ days)", n13: "3 months' rent" },
                           { feature: "Right of first refusal", n12: "Not applicable", n13: "Tenant has right of first refusal to return at same rent (if renovation)" },
                           { feature: "Relevant RTA section", n12: "s.48 / s.49", n13: "s.50" },
                         ].map((row) => (
@@ -403,6 +404,7 @@ export default function N12EvictionOntarioPage() {
             </div>
           </section>
           <TenantHelpCities province="ON" />
+          <ReviewedBy path="/blog/n12-eviction-ontario" />
         </main>
 
         <Footer />

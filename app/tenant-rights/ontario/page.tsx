@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -151,7 +152,7 @@ export default function OntarioTenantRightsPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">Form N12: Owner's Own Use Evictions</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  If a landlord wants to move into your unit (or have a close family member move in), they must serve you a Form N12 with at least 60 days notice and pay one month's rent as compensation (under RTA s.48.1, this applies regardless of notice period length). If the landlord does not genuinely occupy the unit within a reasonable time, you may have grounds for a bad-faith eviction claim at the LTB.
+                  If a landlord wants to move into your unit (or have a close family member move in), they must serve you a Form N12 with at least 60 days&apos; notice and pay one month&apos;s rent as compensation or offer another acceptable unit. Since September 21, 2026, no compensation is owed if the landlord&apos;s own-use notice gives at least 120 days&apos; notice (RTA s. 48.1(2)); a purchaser&apos;s N12 still requires it. If the landlord does not genuinely occupy the unit within a reasonable time, you may have grounds for a bad-faith eviction claim at the LTB.
                 </p>
               </div>
 
@@ -243,6 +244,7 @@ export default function OntarioTenantRightsPage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/tenant-rights/ontario" />
       </main>
 
       <Footer />

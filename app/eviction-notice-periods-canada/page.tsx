@@ -151,7 +151,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
                 <h2 className="text-2xl font-bold text-slate-900">Other eviction grounds</h2>
                 <p className="text-slate-700 leading-relaxed">
                   For a landlord&apos;s own use, renovations, or sale, notice periods are longer — for example,
-                  Ontario&apos;s N12 requires 60 days plus one month&apos;s compensation, BC&apos;s
+                  Ontario&apos;s N12 requires at least 60 days, plus one month&apos;s compensation unless a landlord&apos;s own-use notice gives 120 days or more, BC&apos;s
                   landlord-use notice is three months, Alberta&apos;s is 90 days, and Quebec repossession
                   needs six months. See the province eviction guides for the details that apply to you.
                 </p>

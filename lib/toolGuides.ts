@@ -66,7 +66,7 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
   "eviction-notice-checker": {
     example: {
       title: "Example: checking an N12",
-      text: "Your Ontario landlord gives you an N12 because they want to move in. The termination date must be at least 60 days after the notice is given and the last day of a rental period (or the end of a fixed term). An N12 alone doesn't make you leave: only a Landlord and Tenant Board order can, and you can keep living there until a hearing. If you do move out under an N12, the landlord owes you one month's rent as compensation.",
+      text: "Your Ontario landlord gives you an N12 because they want to move in. The termination date must be at least 60 days after the notice is given and the last day of a rental period (or the end of a fixed term). An N12 alone doesn't make you leave: only a Landlord and Tenant Board order can, and you can keep living there until a hearing. If you do move out under an N12, the landlord owes you one month's rent as compensation (or another acceptable unit), unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice.",
     },
     sources: [LTB_GUIDE, ON_RTA],
     guides: [

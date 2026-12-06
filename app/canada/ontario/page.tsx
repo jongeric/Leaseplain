@@ -9,6 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -23,7 +24,7 @@ const tenantProtections = [
   "Rent increases are limited to the provincial guideline (announced each year by the Ministry of Municipal Affairs and Housing).",
   "Landlords must use the standard Ontario lease form for most residential tenancies.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications cost $53 (or $48 through the Tribunals Ontario Portal); fee waivers are available for low-income applicants.",
-  "A landlord cannot evict a tenant for personal use without filing a valid Form N12 and paying one month's compensation — this applies regardless of notice period length.",
+  "A landlord ending a tenancy for personal use must serve a valid Form N12 and pay one month's rent (or offer another acceptable unit), unless the landlord's own-use notice was given on or after September 21, 2026 with at least 120 days' notice. A purchaser's N12 always requires compensation.",
   "Above-guideline rent increases (AGI) require a formal LTB application by the landlord with documented evidence.",
   "Tenants have the right to sublet their unit — a landlord cannot unreasonably withhold consent.",
   "Security deposits (\"last month's rent\") are capped at one month's rent and must earn interest.",
@@ -279,6 +280,7 @@ export default function OntarioPage() {
           </div>
         </section>
         <TenantHelpCities province="ON" />
+        <ReviewedBy path="/canada/ontario" />
       </main>
 
       <Footer />

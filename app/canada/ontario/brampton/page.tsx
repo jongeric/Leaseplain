@@ -9,6 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -22,7 +23,7 @@ const bramptonRights = [
   "Landlords must use the standard Ontario lease form — a verbal or non-standard lease still triggers full RTA protections.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications cost $53 (or $48 through the Tribunals Ontario Portal); fee waivers are available for low-income applicants.",
   "Newcomer tenants have full RTA protection and are additionally protected from discrimination under the Ontario Human Rights Code.",
-  "A landlord seeking to end a tenancy for personal use must serve a Form N12 with at least 60 days notice and pay one month's compensation — this applies regardless of notice period length (RTA s.48.1).",
+  "A landlord seeking to end a tenancy for personal use must serve a Form N12 with at least 60 days notice and pay one month's compensation, unless the landlord's own-use notice gives at least 120 days' notice (RTA s. 48.1(2), since September 21, 2026). A purchaser's N12 always requires compensation.",
   "Only a last month's rent deposit is permitted — landlords cannot collect a security deposit or demand more than one month's rent upfront.",
 ];
 
@@ -220,6 +221,7 @@ export default function BramptonPage() {
           </div>
         </section>
         <TenantHelpCities province="ON" city="brampton" />
+        <ReviewedBy path="/canada/ontario/brampton" />
       </main>
 
       <Footer />

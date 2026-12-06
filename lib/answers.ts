@@ -421,7 +421,7 @@ export const ANSWERS: AnswerDef[] = [
     exceptions: [
       "Landlord's use notices received on or after June 18, 2025 must give at least three months' notice, and you have 21 days to dispute. Older notices had different periods.",
       "You have 10 days to dispute a One Month Notice for cause.",
-      "With a valid landlord's-use notice you're entitled to one month's rent as compensation (you can withhold it from your last month's rent). If the landlord doesn't use the unit for the stated purpose for at least 12 months, they may have to pay you 12 months' rent.",
+      "With a valid landlord's-use notice you're entitled to one month's rent as compensation (you can withhold it from your last month's rent). If the landlord doesn't use the unit for the stated purpose for at least 12 months, they may have to pay you 12 months' rent, except in extenuating circumstances.",
     ],
     steps: [
       { text: "Check the notice type, the date you received it and the dispute deadline printed on it." },
@@ -920,7 +920,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me to move in a family member?",
     category: "Eviction",
     shortAnswer:
-      "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with 60 days' notice and one month's rent; in BC it's 3 months' notice and one month's rent.",
+      "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with at least 60 days' notice and one month's rent, unless a landlord's own-use notice gives 120 days or more; in BC it's 3 months' notice and one month's rent.",
     blocks: [
       { type: "p", text: "The person moving in must genuinely intend to live there — in Ontario and BC, for at least 12 months. If they never move in, or the unit is re-rented at a higher price soon after, that's bad faith." },
       { type: "p", text: "For a bad-faith own-use eviction you can claim substantial compensation — a T5 application in Ontario, and up to 12 months' rent in BC. Keep evidence like new listings." },

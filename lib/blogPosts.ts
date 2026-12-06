@@ -742,7 +742,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/n12-eviction-ontario",
     title: "N12 Eviction in Ontario: Your Rights When a Landlord Wants Their Unit Back",
     excerpt:
-      "Received an N12 notice? You are entitled to one month's compensation, 60 days notice, and the right to dispute at the LTB. Here's everything you need to know.",
+      "Received an N12 notice? You're entitled to at least 60 days' notice, usually one month's compensation (not if your landlord gives 120+ days' notice for their own use), and the right to dispute at the LTB. Here's everything you need to know.",
     date: "June 3, 2026",
     category: "Ontario",
   },

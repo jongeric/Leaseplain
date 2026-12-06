@@ -128,7 +128,7 @@ export default async function AnswerPage({
               <ContextCta variant={ctaFirst} province={ctaProvince} ctaId="answers_after_answer" className="mb-8" />
 
               <div className="mb-8">
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated={a.checked ?? "August 2026"} />
               </div>
 
               <div className="space-y-4 mb-10">
@@ -142,6 +142,63 @@ export default async function AnswerPage({
                   )
                 )}
               </div>
+
+              {a.rule && (
+                <div className="mb-8">
+                  <h2 className="text-xl font-bold text-slate-900 mb-3">The rule</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">{a.rule.text}</p>
+                  <p className="text-sm text-slate-500">
+                    Official sources:{" "}
+                    {a.rule.sources.map((src, i) => (
+                      <span key={src.url}>
+                        {i > 0 && " · "}
+                        <a href={src.url} className="text-blue-600 hover:underline" rel="noopener" target="_blank">{src.label}</a>
+                      </span>
+                    ))}
+                  </p>
+                </div>
+              )}
+
+              {a.exceptions && a.exceptions.length > 0 && (
+                <div className="mb-8">
+                  <h2 className="text-xl font-bold text-slate-900 mb-3">Exceptions and details</h2>
+                  <ul className="list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">
+                    {a.exceptions.map((e, i) => <li key={i}>{e}</li>)}
+                  </ul>
+                </div>
+              )}
+
+              {a.steps && a.steps.length > 0 && (
+                <div className="mb-8">
+                  <h2 className="text-xl font-bold text-slate-900 mb-3">What to do next</h2>
+                  <ol className="list-decimal pl-5 space-y-2 text-slate-700 leading-relaxed">
+                    {a.steps.map((st, i) => (
+                      <li key={i}>
+                        {st.text}
+                        {st.href && (
+                          <>
+                            {" "}
+                            <Link href={st.href} className="text-blue-600 hover:underline">{st.linkLabel ?? "Learn more"}</Link>
+                          </>
+                        )}
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+
+              {a.example && (
+                <div className="mb-8 rounded-2xl bg-amber-50/60 border border-amber-100 p-6">
+                  <h2 className="text-base font-bold text-slate-900 mb-2">Example</h2>
+                  <p className="text-slate-700 leading-relaxed">{a.example}</p>
+                </div>
+              )}
+
+              {a.checked && (
+                <p className="text-xs text-slate-500 mb-8">
+                  Facts on this page were last checked against the official sources above in {a.checked}. General information, not legal advice.
+                </p>
+              )}
 
               <ContextCta variant={ctaSecond} province={ctaProvince} ctaId="answers_before_read_more" className="mb-8" />
 

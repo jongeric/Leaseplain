@@ -17,6 +17,14 @@ export interface AnswerDef {
   blocks: AnswerBlock[];
   related: Array<{ label: string; href: string }>;
   keywords: string[];
+  // SEO plan P11: optional expanded-answer sections. Only add facts verified
+  // against the linked official source.
+  rule?: { text: string; sources: Array<{ label: string; url: string }> };
+  exceptions?: string[];
+  steps?: Array<{ text: string; href?: string; linkLabel?: string }>;
+  example?: string;
+  /** Month the expanded facts were last checked against the sources, e.g. "December 2026". */
+  checked?: string;
 }
 
 export const ANSWERS: AnswerDef[] = [
@@ -218,6 +226,24 @@ export const ANSWERS: AnswerDef[] = [
       { label: "When your landlord sells", href: "/blog/landlord-selling-property-tenant-rights" },
     ],
     keywords: ["landlord showing apartment ontario", "landlord entry to show unit ontario"],
+    rule: {
+      text: "Under Ontario's Residential Tenancies Act (s. 27), a landlord can enter to show your unit to a prospective buyer only after giving you written notice at least 24 hours in advance, stating the reason, the date and a time between 8 a.m. and 8 p.m. A real estate agent can enter only with the landlord's written authorization. If you or the landlord have already given notice to end the tenancy, the landlord can show the unit to prospective tenants without written notice, between 8 a.m. and 8 p.m., after informing you or making a reasonable effort to.",
+      sources: [
+        { label: "Residential Tenancies Act, 2006 (Ontario e-Laws)", url: "https://www.ontario.ca/laws/statute/06r17" },
+        { label: "LTB Interpretation Guideline 19: Landlord's right of entry", url: "https://tribunalsontario.ca/documents/ltb/Interpretation%20Guidelines/19%20-%20The%20Landlords%20Right%20of%20Entry%20into%20a%20Rental%20Unit.html" },
+      ],
+    },
+    exceptions: [
+      "You can always agree to a specific showing time with less notice.",
+      "A sale on its own doesn't end your tenancy: your lease carries on with the new owner.",
+    ],
+    steps: [
+      { text: "Check each notice for the reason, the date and an 8 a.m. to 8 p.m. time." },
+      { text: "Keep a dated log of showings and any entries without proper notice." },
+      { text: "If entries become excessive or improper, you can file a T2 application with the LTB.", href: "/blog/landlord-selling-property-tenant-rights", linkLabel: "Your rights when the landlord sells" },
+    ],
+    example: "On Monday at 3 p.m. your landlord emails a notice: the agent will show the unit to buyers on Tuesday between 4 and 6 p.m. That is more than 24 hours' written notice with a reason and a window inside 8 a.m. to 8 p.m., so the showing can go ahead even if you're not home.",
+    checked: "December 2026",
   },
   {
     slug: "how-long-does-an-eviction-take-ontario",
@@ -351,6 +377,25 @@ export const ANSWERS: AnswerDef[] = [
       { label: "BC security deposit rules", href: "/blog/bc-security-deposit-rules" },
     ],
     keywords: ["when do i get my deposit back bc", "deposit return 15 days bc"],
+    rule: {
+      text: "Under BC's Residential Tenancy Act, once your tenancy has ended and the landlord has your forwarding address in writing, they have 15 days to return your security deposit and any pet damage deposit, with any interest owed, or to apply to the Residential Tenancy Branch to keep some of it. They can't keep any of it on their own without your written agreement or an RTB order.",
+      sources: [
+        { label: "BC government: Tenancy deposits and fees", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/deposits-fees" },
+        { label: "BC government: Moving out of rental units", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/moving-out-of-rental-units" },
+      ],
+    },
+    exceptions: [
+      "You can give your forwarding address up to one year after the tenancy ends. If you don't, the landlord may keep the deposit.",
+      "If the landlord applies to the RTB within the 15 days, they can hold the deposit until the decision.",
+      "Deposit interest set by the BC government is 0% for 2026 (0.95% for 2025), so interest is often small.",
+    ],
+    steps: [
+      { text: "Serve your forwarding address in writing using an approved method, and keep proof of the date." },
+      { text: "Wait 15 days. If nothing arrives and the landlord hasn't applied, you can make a direct request to the RTB 20 days after the tenancy ended and you gave the address." },
+      { text: "The landlord may be ordered to pay you double the deposit.", href: "/tools/deposit-calculator", linkLabel: "Deposit return calculator" },
+    ],
+    example: "Your tenancy ends on June 30 and you email your forwarding address the same day (if email service is allowed between you). The landlord has until July 15 to return your $900 deposit or apply to the RTB. If they do neither, you can apply for a direct request and may be awarded $1,800.",
+    checked: "December 2026",
   },
   {
     slug: "can-my-landlord-evict-me-without-a-reason-bc",
@@ -365,6 +410,26 @@ export const ANSWERS: AnswerDef[] = [
       { label: "BC eviction notices & the RTB", href: "/blog/bc-eviction-notices-rtb" },
     ],
     keywords: ["can landlord evict without reason bc", "no fault eviction bc"],
+    rule: {
+      text: "BC's Residential Tenancy Act only lets a landlord end a tenancy for the reasons it lists, such as unpaid rent, cause, the landlord's or a buyer's use of the unit, or renovations or demolition, and each reason has its own notice form and period. You only have to leave by the date in a valid notice you don't dispute, or under an RTB order of possession.",
+      sources: [
+        { label: "BC government: Types of evictions", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/evictions/types-of-evictions" },
+        { label: "RTB Policy Guideline 2A: Landlord's use", url: "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/policy-guidelines/gl02a.pdf" },
+        { label: "RTB Policy Guideline 50: Compensation", url: "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/policy-guidelines/gl50.pdf" },
+      ],
+    },
+    exceptions: [
+      "Landlord's use notices received on or after June 18, 2025 must give at least three months' notice, and you have 21 days to dispute. Older notices had different periods.",
+      "You have 10 days to dispute a One Month Notice for cause.",
+      "With a valid landlord's-use notice you're entitled to one month's rent as compensation (you can withhold it from your last month's rent). If the landlord doesn't use the unit for the stated purpose for at least 12 months, they may have to pay you 12 months' rent.",
+    ],
+    steps: [
+      { text: "Check the notice type, the date you received it and the dispute deadline printed on it." },
+      { text: "If you disagree, apply for dispute resolution with the Residential Tenancy Branch before the deadline." },
+      { text: "Keep paying rent while you dispute, and keep copies of everything.", href: "/blog/bc-eviction-notices-rtb", linkLabel: "BC eviction notices explained" },
+    ],
+    example: "You receive a Three Month Notice for Landlord's Use on July 2. You have 21 days to dispute it. If you accept it, you're owed one month's rent as compensation, and if the landlord re-rents the unit two months after you leave, you can apply to the RTB for 12 months' rent.",
+    checked: "December 2026",
   },
   {
     slug: "can-my-landlord-enter-without-notice-bc",
@@ -717,6 +782,24 @@ export const ANSWERS: AnswerDef[] = [
       { label: "Security deposit limits by province", href: "/security-deposit-limits-canada" },
     ],
     keywords: ["pet deposit canada", "can a landlord charge a pet deposit", "pet damage deposit bc"],
+    rule: {
+      text: "In British Columbia, the Residential Tenancy Act lets a landlord who allows pets ask for one pet damage deposit of no more than half of one month's rent, regardless of how many pets you have. It is in addition to the regular security deposit (also capped at half a month's rent), it can only be used for pet-caused damage unless you agree otherwise in writing or the RTB orders it, and landlords can't charge any other pet fee such as a monthly pet fee.",
+      sources: [
+        { label: "BC government: Pets and tenancy", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/during-a-tenancy/pets-and-tenancy" },
+        { label: "BC government: Tenancy deposits and fees", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/deposits-fees" },
+      ],
+    },
+    exceptions: [
+      "Guide and service dogs are not pets in BC, so a landlord can't require a pet damage deposit for them, and certification is voluntary.",
+      "A BC landlord can't keep a pet damage deposit on their own: they need your written agreement or an RTB order.",
+    ],
+    steps: [
+      { text: "Check your province's deposit cap before paying anything extra.", href: "/security-deposit-limits-canada", linkLabel: "Deposit limits by province" },
+      { text: "Get a receipt for every deposit and keep a dated move-in inspection with photos." },
+      { text: "At move-out, give your forwarding address in writing so the return clock starts.", href: "/tools/deposit-calculator", linkLabel: "Deposit return calculator" },
+    ],
+    example: "Your BC rent is $1,500 a month. The landlord can ask for a security deposit of up to $750 and, if you have a dog, a pet damage deposit of up to $750 more, a total of $1,500. A request for $1,000 as a pet deposit, or a $50 monthly pet fee, isn't allowed.",
+    checked: "December 2026",
   },
   {
     slug: "how-much-notice-does-a-landlord-need-to-enter-canada",
@@ -749,6 +832,25 @@ export const ANSWERS: AnswerDef[] = [
       { label: "Alberta tenant rights", href: "/canada/alberta" },
     ],
     keywords: ["can my landlord enter without notice alberta", "landlord entry notice alberta"],
+    rule: {
+      text: "Under Alberta's Residential Tenancies Act (s. 23), a landlord needs your consent to enter, except in an emergency, if they reasonably believe you've abandoned the place, or after serving written notice at least 24 hours before entry. Notice is only allowed for repairs, inspections, pest control, showing the unit to buyers or mortgagees, or showing it to new tenants after notice to end the tenancy has been given (or in the last month of a fixed term). The notice must be signed and state the reason and the date and time, and entry must be between 8 a.m. and 8 p.m. and not on a holiday or your day of religious worship.",
+      sources: [
+        { label: "Residential Tenancies Act (Alberta King's Printer)", url: "https://kings-printer.alberta.ca/1266.cfm?display=html&isbncln=9780779844135&leg_type=Acts&page=R17P1.cfm" },
+        { label: "Alberta.ca: During a tenancy", url: "https://www.alberta.ca/during-a-tenancy" },
+      ],
+    },
+    exceptions: [
+      "With your consent (spoken or written), the landlord can enter at any time without notice.",
+      "Sunday counts as the day of worship unless you've told the landlord in writing that yours is a different day.",
+      "You don't have to be home for a properly noticed entry, and the landlord can't insist that you leave.",
+    ],
+    steps: [
+      { text: "Check that any notice is written, signed, states a reason and gives a time between 8 a.m. and 8 p.m." },
+      { text: "Keep a dated log of each entry, especially any without proper notice." },
+      { text: "Repeated improper entries can be raised with the Residential Tenancy Dispute Resolution Service (RTDRS) or the court.", href: "/landlord-entry-rules-canada", linkLabel: "Entry rules by province" },
+    ],
+    example: "Your landlord texts at 6 p.m. on Friday saying they'll come by at 10 a.m. Saturday to look at the furnace. That's under 24 hours and not a signed written notice, so you can say no unless it's an emergency or you agree.",
+    checked: "December 2026",
   },
   {
     slug: "can-a-landlord-ask-for-my-sin-canada",

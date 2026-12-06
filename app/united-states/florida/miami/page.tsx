@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -143,6 +144,14 @@ export default function MiamiPage() {
         <section className="py-14 px-4 bg-white">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+
+              <KeyTakeaways items={[
+                "Miami has <strong>no rent control</strong> — Florida law preempts local caps.",
+                "The Miami-Dade <strong>Tenant's Bill of Rights (2022) is no longer enforceable</strong> (preempted by HB 1417 in 2023).",
+                "Non-payment eviction needs a <strong>3-day notice</strong> (excluding weekends and holidays) — pay within it to stop the eviction.",
+                "Protections now come <strong>only from Florida's Chapter 83</strong>, not local ordinances.",
+                "Keep <strong>written proof</strong> of any payment made during the 3-day window.",
+              ]} />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida&apos;s Residential Landlord and Tenant Act</h2>

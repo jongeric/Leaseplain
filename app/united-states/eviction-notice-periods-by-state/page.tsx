@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { Scale, ChevronRight } from "lucide-react";
 
 export const dynamic = "force-static";
@@ -95,6 +96,13 @@ export default function EvictionNoticePeriodsByStatePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
+              <KeyTakeaways items={[
+                "Non-payment notice is short: <strong>3 days (CA, TX, FL), 5 days (IL), 14 days (NY)</strong>.",
+                "Ending a month-to-month tenancy needs more — often <strong>30–90 days</strong>, depending on how long you've lived there.",
+                "<strong>Just cause</strong> is required in California (tenants of 12+ months, AB 1482); most other states have no statewide rule.",
+                "A <strong>notice isn't an eviction</strong> — the landlord must file and win in court first.",
+                "Only a <strong>sheriff or marshal</strong> can carry out an eviction; a landlord can never lock you out.",
+              ]} />
               <ReviewedByline updated="October 2026" jurisdiction="state eviction statutes" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">

@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { DoorOpen, ChevronRight } from "lucide-react";
 
 export const dynamic = "force-static";
@@ -95,6 +96,13 @@ export default function LandlordEntryRulesByStatePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
+              <KeyTakeaways items={[
+                "Entry without notice is only for a <strong>genuine emergency</strong> (fire, flood, burst pipe) or with your consent.",
+                "Routine-entry notice: <strong>California 24 hours (written), Florida 12 hours</strong>; NY, TX, and IL use a &ldquo;reasonable notice&rdquo; standard (Chicago: 2 days).",
+                "Florida entry hours are <strong>7:30 a.m.–8 p.m.</strong>; California entry is during business hours.",
+                "Where there's <strong>no entry-notice law</strong>, your lease controls — get the requirement in writing.",
+                "Repeated entry without reasonable notice can <strong>breach your right to quiet enjoyment</strong> — keep an entry log.",
+              ]} />
               <ReviewedByline updated="October 2026" jurisdiction="state entry statutes & local ordinances" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">

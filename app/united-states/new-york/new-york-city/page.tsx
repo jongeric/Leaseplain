@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -144,6 +145,14 @@ export default function NewYorkCityPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+
+              <KeyTakeaways items={[
+                "Check if your unit is <strong>rent-stabilized</strong> via the lease rider (RA-LR1) or a DHCR lookup / rent-history request.",
+                "Pre-1974 buildings with <strong>6 or more units</strong> are generally covered unless deregulated.",
+                "<strong>Good Cause Eviction</strong> (April 2024) covers most market-rate units: caps increases at 5% + CPI (max 10%) and requires a valid reason not to renew.",
+                "Some units (single-family homes, condos, recent construction) are <strong>exempt</strong> — confirm your coverage.",
+                "Overcharged on a stabilized rent? File a <strong>DHCR complaint</strong> — up to a 6-year lookback and treble damages for willful overcharges.",
+              ]} />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">NYC&apos;s Rental Regulatory System</h2>

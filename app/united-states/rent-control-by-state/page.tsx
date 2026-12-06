@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { TrendingUp, ChevronRight } from "lucide-react";
 
 export const dynamic = "force-static";
@@ -95,6 +96,13 @@ export default function RentControlByStatePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
+              <KeyTakeaways items={[
+                "Rent control exists in <strong>California (AB 1482), New York (stabilization), and Washington (HB 1217, 2025)</strong>.",
+                "<strong>Texas, Florida, Georgia, and Illinois</strong> lack it and bar their cities from enacting it; Pennsylvania has none in practice.",
+                "California caps most covered units at <strong>5% + CPI, max 10%</strong>; stricter local caps can be lower.",
+                "California units <strong>under 15 years old</strong> and most single-family homes are exempt.",
+                "In no-control states, your protections are the <strong>lease, the mid-term freeze, and notice rules</strong>.",
+              ]} />
               <ReviewedByline updated="October 2026" jurisdiction="state rent-regulation law" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">

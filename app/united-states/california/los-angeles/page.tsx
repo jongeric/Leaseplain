@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -144,6 +145,14 @@ export default function LosAngelesPage() {
         <section className="py-14 px-4 bg-white">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+
+              <KeyTakeaways items={[
+                "LA's <strong>RSO</strong> covers most units in buildings built on or before <strong>Oct 1, 1978</strong> — check the city's rental registry.",
+                "Newer buildings fall under California's <strong>AB 1482</strong> (statewide cap plus just cause after 12 months).",
+                "<strong>Just cause</strong> to evict applies at all times in RSO units; without a valid reason the notice is invalid.",
+                "<strong>Ellis Act</strong> evictions need 120 days' notice (one year for seniors/disabled) plus relocation assistance.",
+                "Displaced RSO tenants get a <strong>right of first refusal</strong> if the units return to the market within 10 years.",
+              ]} />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">The LA Rent Stabilization Ordinance &amp; AB 1482</h2>

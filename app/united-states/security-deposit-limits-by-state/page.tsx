@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { PiggyBank, ChevronRight } from "lucide-react";
 
 export const dynamic = "force-static";
@@ -110,6 +111,13 @@ export default function SecurityDepositLimitsByStatePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
+              <KeyTakeaways items={[
+                "Caps vary: <strong>California one month</strong> (two for small landlords), <strong>New York one month</strong>; Texas, Florida, and Illinois have no statewide cap.",
+                "Return deadlines: <strong>NY 14, CA 21, TX 30, FL 15 (or 30 with a claim), IL 30–45 days</strong>.",
+                "Many states <strong>penalize late returns</strong> — Texas allows up to triple damages for bad faith.",
+                "Deductions only for <strong>unpaid rent and damage beyond normal wear</strong>, usually with an itemized statement.",
+                "<strong>Normal wear</strong> — faded paint, worn carpet, minor marks — isn't deductible.",
+              ]} />
               <ReviewedByline updated="October 2026" jurisdiction="state security-deposit statutes" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">

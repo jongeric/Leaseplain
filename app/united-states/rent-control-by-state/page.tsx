@@ -9,13 +9,13 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { TrendingUp, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
-// HELD NOINDEX until a licensed US legal review is complete (per launch plan).
 export const metadata: Metadata = buildMetadata({
   title: "Rent Control by State (US) | LeasePlain",
-  description: "Which US states allow rent control, which ban it, and the annual cap where one exists — California, New York, Texas, Florida, and Illinois — with the governing law for each.",
+  description: "Which US states allow rent control, which ban it, and the annual cap where one exists, across 8 states including California, New York, Texas and Florida, with the governing law for each.",
   path: "/united-states/rent-control-by-state",
   ogDescription: "Rent-control status, annual cap, and governing law for key US states in one table.",
   type: "article",
@@ -80,9 +80,10 @@ export default function RentControlByStatePage() {
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Does your state cap rent increases? A few do — most don&apos;t, and several actually ban
-                their own cities from trying. Here are California, New York, Texas, Florida, and Illinois
+                their own cities from trying. Here are eight states (California, New York, Texas, Florida, Illinois, Washington, Georgia, and Pennsylvania)
                 in one table, with the law for each.
               </p>
+              <UsTableQuickLinks currentHref="/united-states/rent-control-by-state" />
             </div>
           </section>
 

@@ -9,10 +9,10 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsStateQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
-// HELD NOINDEX until a licensed US legal review is complete (per launch plan).
 export const metadata: Metadata = buildMetadata({
   title: "Georgia Tenant Rights 2026: Deposits, Eviction & the Safe at Home Act | LeasePlain",
   description: "Georgia tenant rights: the 2024 Safe at Home Act's two-month deposit cap and habitability duty, the dispossessory eviction process, and why Georgia has no rent control.",
@@ -73,9 +73,9 @@ export default function GeorgiaPage() {
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>Georgia</span>
               </div>
-              <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-amber-200">
+              <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <Globe className="w-3.5 h-3.5" aria-hidden="true" />
-                AI Analysis Coming Soon
+                Plain-English State Guide
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
                 Georgia Tenant Rights &amp; Lease Help
@@ -85,6 +85,7 @@ export default function GeorgiaPage() {
                 state&apos;s first deposit cap and a habitability duty. Here&apos;s what Georgia law now
                 provides — deposits, the eviction process, and rent rules.
               </p>
+              <UsStateQuickLinks />
             </div>
           </section>
 
@@ -135,7 +136,6 @@ export default function GeorgiaPage() {
                       </div>
                     ))}
                   </div>
-                  <p className="mt-4 text-sm text-slate-500">City-specific guides for Atlanta and Savannah coming soon.</p>
                 </div>
 
                 <ContextCta variant="lease-check" ctaId="united_states_georgia_before_faq" />
@@ -149,8 +149,7 @@ export default function GeorgiaPage() {
                 <div className="bg-blue-600 rounded-2xl p-6 text-white">
                   <h3 className="font-bold text-lg mb-2">Analyze My Lease</h3>
                   <p className="text-blue-100 text-sm mb-5 leading-relaxed">
-                    Georgia AI analysis is coming soon. Have a Canadian lease? Upload it now for a free
-                    provincial-law analysis.
+                    Upload your Georgia lease for a free plain-English review of its key terms and red flags.
                   </p>
                   <Link href="/upload" className="inline-flex items-center gap-2 bg-white text-blue-700 font-semibold px-4 py-2.5 rounded-xl hover:bg-blue-50 transition-colors text-sm w-full justify-center">
                     <Upload className="w-4 h-4" aria-hidden="true" />

@@ -161,6 +161,11 @@ export default function EvictionNoticePeriodsCanadaPage() {
                 </p>
               </div>
 
+              <p className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
+                <strong>Renting in the U.S.?</strong>{" "}
+                <Link href="/united-states/eviction-notice-periods-by-state" className="font-semibold text-blue-600 hover:underline">See U.S. eviction notice periods by state →</Link>{" "}
+                Non-payment and termination notice in eight U.S. states, plus just-cause rules.
+              </p>
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

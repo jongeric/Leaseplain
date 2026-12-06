@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
@@ -112,6 +113,7 @@ export default function LosAngelesPage() {
               Stabilization Ordinance (RSO), AB 1482 statewide rent cap, and citywide just-cause eviction
               rules give LA renters significant rights — but only if you know which laws apply to your unit.
             </p>
+            <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/los-angeles" />
             <div className="mt-8">
               <Link
                 href="/upload"

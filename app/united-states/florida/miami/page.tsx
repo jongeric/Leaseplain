@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
@@ -111,6 +112,7 @@ export default function MiamiPage() {
               create lease issues you won&apos;t find anywhere else. Florida&apos;s Residential Landlord and
               Tenant Act (Chapter 83) sets baseline protections — and knowing them is your first line of defense.
             </p>
+            <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/miami" />
             <div className="mt-8">
               <Link
                 href="/upload"

@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
@@ -113,6 +114,7 @@ export default function NewYorkCityPage() {
               HSTPA closed longstanding loopholes, and the April 2024 Good Cause Eviction law extended
               protections to market-rate renters in New York City. Knowing which laws apply to your apartment is essential.
             </p>
+            <UsCityQuickLinks state="New York" stateHref="/united-states/new-york" currentHref="/united-states/new-york/new-york-city" />
             <div className="mt-8">
               <Link
                 href="/upload"

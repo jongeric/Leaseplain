@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
+import { Globe, ChevronRight, Upload, CheckCircle, MapPin } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
@@ -12,63 +12,80 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "US Tenant Rights & Lease Help — Coming to LeasePlain | LeasePlain",
-  description: "LeasePlain is expanding to the United States. Learn about US tenant rights by state — New York, California, Florida, and more — and how US leases differ from Canadian ones.",
+  title: "U.S. Tenant Rights by State (2026): Deposits, Rent, Eviction",
+  description: "Plain-English tenant rights guides for 8 U.S. states and Los Angeles, New York City and Miami, plus state-by-state tables for security deposits, rent control, eviction notice and landlord entry.",
   path: "/united-states",
 });
 
-const usStates = [
+// One-line summaries mirror the facts on each state page (verified against
+// state statutes; see each page for citations).
+const usStates: {
+  name: string;
+  href: string;
+  law: string;
+  summary: string;
+  cities?: { name: string; href: string }[];
+}[] = [
+  {
+    name: "California",
+    href: "/united-states/california",
+    law: "Civil Code §§ 1946.2, 1947.12, 1950.5 (AB 1482, AB 12)",
+    summary: "Most deposits capped at one month's rent; most increases limited to 5% + CPI (max 10%), with just-cause eviction.",
+    cities: [{ name: "Los Angeles", href: "/united-states/california/los-angeles" }],
+  },
   {
     name: "New York",
     href: "/united-states/new-york",
     law: "Housing Stability & Tenant Protection Act (HSTPA)",
-    highlight: "Rent stabilization, DHCR, strong eviction protections",
-  },
-  {
-    name: "California",
-    href: "/united-states/california",
-    law: "AB 1482 Tenant Protection Act",
-    highlight: "Statewide 5% + CPI rent cap, just cause eviction",
+    summary: "One-month deposit cap statewide, rent stabilization in NYC, and a 14-day rent demand before a non-payment case.",
+    cities: [{ name: "New York City", href: "/united-states/new-york/new-york-city" }],
   },
   {
     name: "Florida",
     href: "/united-states/florida",
-    law: "Florida Residential Landlord & Tenant Act",
-    highlight: "No statewide rent control, landlord-friendly framework",
+    law: "Florida Residential Landlord & Tenant Act (Ch. 83)",
+    summary: "No rent control and no deposit cap, but strict 15- and 30-day deposit-return rules.",
+    cities: [{ name: "Miami", href: "/united-states/florida/miami" }],
   },
   {
     name: "Texas",
     href: "/united-states/texas",
     law: "Texas Property Code, Chapter 92",
-    highlight: "No rent control, strict deposit-refund and eviction procedure",
+    summary: "No rent control or deposit cap; the deposit is due back within 30 days of move-out, with penalties for bad faith.",
   },
   {
     name: "Illinois",
     href: "/united-states/illinois",
     law: "Illinois statutes + Chicago RLTO",
-    highlight: "No statewide rent control; strong Chicago tenant ordinance",
+    summary: "No statewide rent control or deposit cap; Chicago's RLTO adds deposit-interest and late-fee protections.",
   },
   {
     name: "Washington",
     href: "/united-states/washington",
     law: "RCW 59.18 + HB 1217 rent cap",
-    highlight: "New 2025 statewide rent cap, just-cause eviction",
+    summary: "Statewide rent-increase cap (9.683% for 2026), just-cause eviction, and 90 days' notice of increases.",
   },
   {
     name: "Georgia",
     href: "/united-states/georgia",
     law: "Georgia Code + Safe at Home Act",
-    highlight: "2024 two-month deposit cap and habitability duty",
+    summary: "Deposits capped at two months' rent since 2024 and returned within 30 days; no rent control.",
   },
   {
     name: "Pennsylvania",
     href: "/united-states/pennsylvania",
     law: "Landlord and Tenant Act of 1951",
-    highlight: "Tiered deposit cap, double damages for late refunds",
+    summary: "Deposit capped at two months' rent in year one and one month after; no rent control.",
   },
 ];
 
-// US by-state comparison hubs (held noindex until legal review).
+const usCities = [
+  { name: "Los Angeles", href: "/united-states/california/los-angeles", state: "California", stateHref: "/united-states/california", desc: "City rent stabilization (RSO) on top of AB 1482" },
+  { name: "New York City", href: "/united-states/new-york/new-york-city", state: "New York", stateHref: "/united-states/new-york", desc: "Rent-stabilized apartments, the Rent Guidelines Board and HPD" },
+  { name: "Miami", href: "/united-states/florida/miami", state: "Florida", stateHref: "/united-states/florida", desc: "Chapter 83 rules, condo leases and hurricane clauses" },
+];
+
+// US by-state comparison tables.
 const usHubs = [
   { name: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state", desc: "How much a landlord can charge and how fast they must return it" },
   { name: "Rent Control by State", href: "/united-states/rent-control-by-state", desc: "Which states cap rent increases and which ban rent control" },
@@ -89,7 +106,7 @@ const faqItems = [
                   { q: "Does the US have a national tenancy law?", a: "No. Like Canada, residential tenancy law in the United States is governed at the state level (and sometimes city level). There is no single federal residential tenancy act — each state sets its own rules for deposits, rent control, evictions, and notice periods." },
                   { q: "Which US states have the strongest tenant protections?", a: "California, New York, and New Jersey are generally considered among the strongest. California and New York City have rent-control programs; many states have strong habitability and anti-retaliation protections. Always check your specific state's laws." },
                   { q: "Can a US landlord evict a tenant without cause?", a: "This depends on the state and whether the tenancy is fixed-term or month-to-month. In states with just-cause eviction laws (California, Oregon, New York City), landlords need a legal reason. In at-will states, month-to-month tenants can be terminated with proper notice." },
-                  { q: "What is the standard security deposit limit in the US?", a: "Security deposit limits vary significantly. Most states cap deposits at 1–2 months' rent. Some cities (like Los Angeles) cap at 2 months. Landlords must return deposits within a set period (typically 14–30 days) with itemized deductions." },
+                  { q: "What is the standard security deposit limit in the US?", a: "There is no national limit — it depends on the state. California and New York cap most deposits at one month's rent, Georgia at two months, and Pennsylvania at two months in the first year; Texas, Florida, and Illinois set no statewide cap. Return deadlines range from 14 days (New York) to 45 days (Illinois buildings with 5+ units), usually with an itemized list of deductions." },
                   { q: "Can I use LeasePlain to analyze a US lease?", a: "Yes. LeasePlain's AI can analyze leases from any US state. While our detailed location guides focus on major states like California, New York, and Florida, the AI lease analyzer works for all US residential leases." }
 ];
 
@@ -125,19 +142,30 @@ export default function UnitedStatesPage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>United States</span>
             </div>
-            <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-amber-200">
+            <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <Globe className="w-3.5 h-3.5" aria-hidden="true" />
-              Coming Soon to LeasePlain
+              8 states · 3 city guides · 4 state-by-state tables
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              US Tenant Rights &amp; Lease Help — Coming to LeasePlain
+              Tenant Rights in the United States, State by State
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              LeasePlain is expanding to the United States. Our AI lease analysis is currently
-              calibrated for Canadian provincial law. US state-level analysis — starting with New York,
-              California, and Florida — is in development. In the meantime, explore the educational
-              guides below to understand how US tenancy law works.
+              U.S. renters&apos; rights are set mostly by state and city law, so the rules on deposits,
+              rent increases, eviction notice and landlord entry change when you cross a state line.
+              Pick your state below for a plain-English guide with statute citations, or compare all
+              eight states side by side in the tables.
             </p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {usStates.map((s) => (
+                <Link
+                  key={s.href}
+                  href={s.href}
+                  className="text-sm font-medium bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-full hover:border-blue-300 hover:text-blue-700 transition-colors"
+                >
+                  {s.name}
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -155,62 +183,54 @@ export default function UnitedStatesPage() {
               <ContextCta variant="lease-check" ctaId="united_states_after_takeaways" />
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">How US Tenancy Law Works</h2>
-                <p className="text-slate-700 leading-relaxed mb-4">
-                  In the United States, residential tenancy law is a matter of state — not federal —
-                  jurisdiction. Each state has enacted its own landlord-tenant statutes, and many
-                  cities have passed additional local ordinances. For example, New York City's rent
-                  stabilization rules operate on top of New York State law; Los Angeles has its
-                  own Rent Stabilization Ordinance layered on top of California's AB 1482.
-                </p>
-                <p className="text-slate-700 leading-relaxed">
-                  Federal law has a limited role — primarily through the Fair Housing Act, which
-                  prohibits housing discrimination based on race, color, national origin, religion,
-                  sex, familial status, and disability. But beyond anti-discrimination protections,
-                  each state sets its own rules for deposits, evictions, maintenance, and lease terms.
-                </p>
-              </div>
-
-              <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">How US Leases Differ from Canadian Leases</h2>
-                <ul className="flex flex-col gap-3">
-                  {usVsCanada.map((f) => (
-                    <li key={f} className="flex items-start gap-3 text-slate-700 text-sm leading-relaxed">
-                      <CheckCircle className="w-4 h-4 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-5">Browse by State</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-5">Tenant Rights by State</h2>
                 <div className="grid sm:grid-cols-2 gap-4">
                   {usStates.map((s) => (
-                    <Link
+                    <div
                       key={s.href}
-                      href={s.href}
-                      className="block bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group"
+                      className="relative bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group"
                     >
                       <div className="flex items-start justify-between mb-2">
                         <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">
-                          {s.name}
+                          <Link href={s.href} className="after:absolute after:inset-0">
+                            {s.name} Tenant Rights
+                          </Link>
                         </h3>
-                        <div className="flex items-center gap-2">
-                          <span className="text-xs bg-amber-100 text-amber-700 font-semibold px-1.5 py-0.5 rounded-full border border-amber-200">
-                            Soon
-                          </span>
-                          <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
-                        </div>
+                        <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
                       </div>
                       <p className="text-xs text-blue-600 font-medium mb-1">{s.law}</p>
-                      <p className="text-sm text-slate-600">{s.highlight}</p>
-                    </Link>
+                      <p className="text-sm text-slate-600">{s.summary}</p>
+                      {s.cities && (
+                        <p className="relative z-10 mt-3 text-xs text-slate-500">
+                          City guide:{" "}
+                          {s.cities.map((c) => (
+                            <Link key={c.href} href={c.href} className="font-semibold text-blue-600 hover:underline">
+                              {c.name} tenant rights
+                            </Link>
+                          ))}
+                        </p>
+                      )}
+                    </div>
                   ))}
                 </div>
-                <p className="mt-4 text-sm text-slate-500">
-                  More states coming soon — Washington, Georgia, Pennsylvania, and others.
-                </p>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-5">City Guides</h2>
+                <div className="grid sm:grid-cols-3 gap-4">
+                  {usCities.map((c) => (
+                    <div key={c.href} className="bg-white border border-slate-200 rounded-2xl p-5">
+                      <h3 className="font-bold text-slate-900 mb-1 flex items-center gap-1.5">
+                        <MapPin className="w-4 h-4 text-blue-600" aria-hidden="true" />
+                        <Link href={c.href} className="hover:text-blue-700 hover:underline">{c.name}</Link>
+                      </h3>
+                      <p className="text-sm text-slate-600 mb-2">{c.desc}</p>
+                      <Link href={c.stateHref} className="text-xs text-blue-600 hover:underline">
+                        {c.state} state rules →
+                      </Link>
+                    </div>
+                  ))}
+                </div>
               </div>
 
               <div>
@@ -234,17 +254,52 @@ export default function UnitedStatesPage() {
                 </div>
               </div>
 
-              <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                <h3 className="font-semibold text-blue-900 mb-3">Currently Available: Canadian Lease Analysis</h3>
-                <p className="text-sm text-blue-800 leading-relaxed">
-                  LeasePlain's AI currently analyzes leases under Ontario, BC, Alberta, and Quebec law.
-                  If you have a Canadian lease, you can upload it today and receive a detailed analysis.
-                  US state analysis is under active development — enter your email on our homepage to
-                  be notified when your state is supported.
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">How US Tenancy Law Works</h2>
+                <p className="text-slate-700 leading-relaxed mb-4">
+                  In the United States, residential tenancy law is a matter of state — not federal —
+                  jurisdiction. Each state has enacted its own landlord-tenant statutes, and many
+                  cities have passed additional local ordinances. For example,{" "}
+                  <Link href="/united-states/new-york/new-york-city" className="text-blue-600 hover:underline">New York City&apos;s rent
+                  stabilization rules</Link> operate on top of New York State law;{" "}
+                  <Link href="/united-states/california/los-angeles" className="text-blue-600 hover:underline">Los Angeles has its
+                  own Rent Stabilization Ordinance</Link> layered on top of California&apos;s AB 1482. In{" "}
+                  <Link href="/united-states/florida/miami" className="text-blue-600 hover:underline">Miami</Link>, by contrast,
+                  Florida law leaves little room for local tenant rules.
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  Federal law has a limited role — primarily through the Fair Housing Act, which
+                  prohibits housing discrimination based on race, color, national origin, religion,
+                  sex, familial status, and disability. But beyond anti-discrimination protections,
+                  each state sets its own rules for deposits, evictions, maintenance, and lease terms.
                 </p>
               </div>
 
-            </div>
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">How US Leases Differ from Canadian Leases</h2>
+                <ul className="flex flex-col gap-3">
+                  {usVsCanada.map((f) => (
+                    <li key={f} className="flex items-start gap-3 text-slate-700 text-sm leading-relaxed">
+                      <CheckCircle className="w-4 h-4 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-sm text-slate-600">
+                  Renting in Canada instead? See{" "}
+                  <Link href="/canada" className="text-blue-600 hover:underline">tenant rights by province</Link> and{" "}
+                  <Link href="/security-deposit-limits-canada" className="text-blue-600 hover:underline">deposit limits in Canada</Link>.
+                </p>
+              </div>
+
+              <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
+                <h3 className="font-semibold text-blue-900 mb-3">Check a U.S. Lease</h3>
+                <p className="text-sm text-blue-800 leading-relaxed">
+                  Upload a lease from any state and LeasePlain explains each clause in plain English and
+                  flags terms worth questioning. Pair the results with your state guide above to see which
+                  rules apply where you rent. LeasePlain provides general information, not legal advice.
+                </p>
+              </div>
 
               <div>
                 <ContextCta variant="lease-check" ctaId="united_states_before_faq" className="mb-8" />
@@ -252,13 +307,14 @@ export default function UnitedStatesPage() {
                 <FAQAccordion items={faqItems} />
               </div>
 
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">
                 <h3 className="font-bold text-lg mb-2">Analyze My Lease</h3>
                 <p className="text-blue-100 text-sm mb-5 leading-relaxed">
-                  Canadian lease? Upload it now for a free AI analysis against your provincial law.
-                  US analysis coming soon.
+                  Upload your U.S. or Canadian lease for a free plain-English review of its key terms
+                  and red flags.
                 </p>
                 <Link
                   href="/upload"
@@ -274,9 +330,10 @@ export default function UnitedStatesPage() {
                 <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Pages</h3>
                 <ul className="flex flex-col gap-2">
                   {[
-                    { label: "New York Tenant Rights", href: "/united-states/new-york" },
                     { label: "California Tenant Rights", href: "/united-states/california" },
+                    { label: "New York Tenant Rights", href: "/united-states/new-york" },
                     { label: "Florida Tenant Rights", href: "/united-states/florida" },
+                    { label: "Tenant Rights in Canada", href: "/canada" },
                     { label: "All Locations", href: "/locations" },
                   ].map((l) => (
                     <li key={l.href}>

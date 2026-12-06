@@ -155,6 +155,11 @@ export default function SecurityDepositLimitsCanadaPage() {
                 </p>
               </div>
 
+              <p className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
+                <strong>Renting in the U.S.?</strong>{" "}
+                <Link href="/united-states/security-deposit-limits-by-state" className="font-semibold text-blue-600 hover:underline">See U.S. security deposit limits by state →</Link>{" "}
+                Deposit caps and return deadlines in eight U.S. states, including California, New York and Florida.
+              </p>
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

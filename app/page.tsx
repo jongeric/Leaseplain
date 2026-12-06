@@ -530,6 +530,26 @@ export default function HomePage() {
                 Tenant rights by U.S. state →
               </Link>
             </p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-sm">
+              <span className="flex items-center gap-1.5 font-semibold text-ink mr-1">
+                <MapPin className="w-4 h-4 text-brand" aria-hidden="true" />
+                U.S. renters:
+              </span>
+              {[
+                { href: "/united-states", label: "All 8 states" },
+                { href: "/united-states/california", label: "California" },
+                { href: "/united-states/new-york", label: "New York" },
+                { href: "/united-states/florida", label: "Florida" },
+              ].map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  className="px-3 py-1.5 rounded-full border border-line bg-white text-muted hover:border-indigo-200 hover:text-brand hover:bg-brand-soft transition-colors"
+                >
+                  {l.label}
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
 

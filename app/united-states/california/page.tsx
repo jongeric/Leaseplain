@@ -9,12 +9,13 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsStateQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "California Tenant Rights 2026: Rent Caps, Deposits & Eviction | LeasePlain",
-  description: "Learn about California tenant rights under AB 1482, statewide rent cap, just cause eviction, and the Anti-Price Gouging Law. LeasePlain's AI lease analysis for California is coming soon.",
+  description: "Learn about California tenant rights under AB 1482, statewide rent cap, just cause eviction, and the Anti-Price Gouging Law. Plus deposit limits, eviction rules, and a Los Angeles guide.",
   path: "/united-states/california",
 });
 
@@ -73,19 +74,19 @@ export default function CaliforniaPage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>California</span>
             </div>
-            <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-amber-200">
+            <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <Globe className="w-3.5 h-3.5" aria-hidden="true" />
-              AI Analysis Coming Soon
+              Plain-English State Guide
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
               California Tenant Rights 2026: Rent Caps, Deposits &amp; Eviction
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
               California enacted landmark statewide tenant protections in 2019 with AB 1482, capping
-              rent increases and requiring just cause for most evictions. LeasePlain's AI lease
-              analysis for California is in development — here's a guide to current California tenant
-              rights.
+              rent increases and requiring just cause for most evictions. Here&apos;s a plain-English guide
+              to current California tenant rights.
             </p>
+            <UsStateQuickLinks cities={[{ label: "Los Angeles tenant rights", href: "/united-states/california/los-angeles" }]} />
           </div>
         </section>
 
@@ -163,7 +164,6 @@ export default function CaliforniaPage() {
                     </Link>
                   ))}
                 </div>
-                <p className="mt-4 text-sm text-slate-500">More California cities coming soon — San Francisco, San Diego, Oakland, and others.</p>
               </div>
 
               <ContextCta variant="lease-check" ctaId="united_states_california_before_faq" />
@@ -177,8 +177,7 @@ export default function CaliforniaPage() {
               <div className="bg-blue-600 rounded-2xl p-6 text-white">
                 <h3 className="font-bold text-lg mb-2">Analyze My Lease</h3>
                 <p className="text-blue-100 text-sm mb-5 leading-relaxed">
-                  California AI analysis coming soon. Canadian lease? Upload it now for a free
-                  provincial-law analysis.
+                  Upload your California lease for a free plain-English review of its key terms and red flags.
                 </p>
                 <Link
                   href="/upload"

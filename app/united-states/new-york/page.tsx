@@ -9,12 +9,13 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsStateQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "New York Tenant Rights 2026: Rent Stabilization, Deposits & Eviction | LeasePlain",
-  description: "Learn about New York tenant rights under the Housing Stability & Tenant Protection Act, rent stabilization, and DHCR oversight. LeasePlain's AI lease analysis for New York is coming soon.",
+  description: "Learn about New York tenant rights under the Housing Stability & Tenant Protection Act, rent stabilization, and DHCR oversight. Plus deposit limits, eviction notice periods, and a New York City guide.",
   path: "/united-states/new-york",
 });
 
@@ -73,9 +74,9 @@ export default function NewYorkPage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>New York</span>
             </div>
-            <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-amber-200">
+            <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <Globe className="w-3.5 h-3.5" aria-hidden="true" />
-              AI Analysis Coming Soon
+              Plain-English State Guide
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
               New York Tenant Rights 2026: Rent Stabilization, Deposits &amp; Eviction
@@ -83,9 +84,10 @@ export default function NewYorkPage() {
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
               New York has some of the strongest tenant protections in the United States, anchored by
               the 2019 Housing Stability and Tenant Protection Act and New York City's rent stabilization
-              system. LeasePlain's AI lease analysis for New York is in development — here's what you
-              need to know about NY tenant rights in the meantime.
+              system. Here&apos;s what New York tenants need to know about deposits, rent increases, repairs,
+              and eviction.
             </p>
+            <UsStateQuickLinks cities={[{ label: "New York City tenant rights", href: "/united-states/new-york/new-york-city" }]} />
           </div>
         </section>
 
@@ -163,7 +165,6 @@ export default function NewYorkPage() {
                     </Link>
                   ))}
                 </div>
-                <p className="mt-4 text-sm text-slate-500">More NY cities coming soon — Buffalo, Albany, Rochester, and others.</p>
               </div>
 
               <ContextCta variant="lease-check" ctaId="united_states_new_york_before_faq" />
@@ -177,8 +178,7 @@ export default function NewYorkPage() {
               <div className="bg-blue-600 rounded-2xl p-6 text-white">
                 <h3 className="font-bold text-lg mb-2">Analyze My Lease</h3>
                 <p className="text-blue-100 text-sm mb-5 leading-relaxed">
-                  New York AI analysis coming soon. Canadian lease? Upload it now for a full
-                  provincial-law review.
+                  Upload your New York lease for a free plain-English review of its key terms and red flags.
                 </p>
                 <Link
                   href="/upload"

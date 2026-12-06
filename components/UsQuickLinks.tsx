@@ -1,0 +1,74 @@
+import Link from "next/link";
+
+// First-screen internal links for the US section (P9). Server component, no JS.
+
+export const US_STATE_TABLES = [
+  { label: "Security deposits by state", href: "/united-states/security-deposit-limits-by-state" },
+  { label: "Rent control by state", href: "/united-states/rent-control-by-state" },
+  { label: "Eviction notice by state", href: "/united-states/eviction-notice-periods-by-state" },
+  { label: "Landlord entry by state", href: "/united-states/landlord-entry-rules-by-state" },
+];
+
+export const US_CITY_GUIDES = [
+  { label: "Los Angeles", href: "/united-states/california/los-angeles" },
+  { label: "New York City", href: "/united-states/new-york/new-york-city" },
+  { label: "Miami", href: "/united-states/florida/miami" },
+];
+
+interface LinkItem {
+  label: string;
+  href: string;
+}
+
+const pill =
+  "inline-block text-xs font-medium bg-white border border-slate-200 text-blue-700 px-2.5 py-1 rounded-full hover:border-blue-300 hover:bg-blue-50 transition-colors";
+
+function Row({ title, links }: { title: string; links: LinkItem[] }) {
+  if (links.length === 0) return null;
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      <span className="text-xs font-semibold uppercase tracking-wide text-slate-500 mr-1">{title}</span>
+      {links.map((l) => (
+        <Link key={l.href} href={l.href} className={pill}>
+          {l.label}
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+/** Hero link block for a US state page: its city guide(s) + the by-state tables. */
+export function UsStateQuickLinks({ cities = [] }: { cities?: LinkItem[] }) {
+  return (
+    <nav aria-label="Related U.S. guides" className="mt-6 flex flex-col gap-2.5">
+      <Row title={cities.length > 1 ? "City guides" : "City guide"} links={cities} />
+      <Row title="Compare states" links={US_STATE_TABLES} />
+    </nav>
+  );
+}
+
+/** Hero link block for a US city page: back to its state and the US hub, plus other cities. */
+export function UsCityQuickLinks({ state, stateHref, currentHref }: { state: string; stateHref: string; currentHref: string }) {
+  return (
+    <nav aria-label="Related U.S. guides" className="mt-6 flex flex-col gap-2.5">
+      <Row
+        title="See also"
+        links={[
+          { label: `${state} tenant rights`, href: stateHref },
+          { label: "All U.S. states", href: "/united-states" },
+        ]}
+      />
+      <Row title="Other cities" links={US_CITY_GUIDES.filter((c) => c.href !== currentHref)} />
+    </nav>
+  );
+}
+
+/** Hero link block for a US by-state comparison table: city guides + the other tables. */
+export function UsTableQuickLinks({ currentHref }: { currentHref: string }) {
+  return (
+    <nav aria-label="Related U.S. guides" className="mt-6 flex flex-col gap-2.5">
+      <Row title="City guides" links={US_CITY_GUIDES.map((c) => ({ label: `${c.label} tenant rights`, href: c.href }))} />
+      <Row title="Other tables" links={US_STATE_TABLES.filter((t) => t.href !== currentHref)} />
+    </nav>
+  );
+}

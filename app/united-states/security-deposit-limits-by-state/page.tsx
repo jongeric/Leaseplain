@@ -9,13 +9,13 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { PiggyBank, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
-// HELD NOINDEX until a licensed US legal review is complete (per launch plan).
 export const metadata: Metadata = buildMetadata({
   title: "Security Deposit Limits by State (US) | LeasePlain",
-  description: "How much a landlord can charge for a security deposit, and how fast they must return it, in California, New York, Texas, Florida, and Illinois — with the governing statute for each.",
+  description: "How much a landlord can charge for a security deposit, and how fast they must return it, in 8 states including California, New York, Texas and Florida — with the governing statute for each.",
   path: "/united-states/security-deposit-limits-by-state",
   ogDescription: "Maximum deposit, return deadline, and the governing statute for key US states in one comparison table.",
   type: "article",
@@ -94,9 +94,9 @@ export default function SecurityDepositLimitsByStatePage() {
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 How much can a US landlord charge for a security deposit — and how fast must they give
-                it back? It varies sharply by state. Here are California, New York, Texas, Florida, and
-                Illinois in one table, with the governing statute for each.
+                it back? It varies sharply by state. Here are eight states (California, New York, Texas, Florida, Illinois, Washington, Georgia, and Pennsylvania) in one table, with the governing statute for each.
               </p>
+              <UsTableQuickLinks currentHref="/united-states/security-deposit-limits-by-state" />
             </div>
           </section>
 

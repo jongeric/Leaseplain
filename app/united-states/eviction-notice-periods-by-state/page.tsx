@@ -9,13 +9,13 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { Scale, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
-// HELD NOINDEX until a licensed US legal review is complete (per launch plan).
 export const metadata: Metadata = buildMetadata({
   title: "Eviction Notice Periods by State (US) | LeasePlain",
-  description: "How much notice a landlord must give before eviction — for non-payment and for ending a month-to-month tenancy — in California, New York, Texas, Florida, and Illinois, plus whether 'just cause' is required.",
+  description: "How much notice a landlord must give before eviction — for non-payment and for ending a month-to-month tenancy — in 8 states including California, New York, Texas and Florida, plus whether 'just cause' is required.",
   path: "/united-states/eviction-notice-periods-by-state",
   ogDescription: "Non-payment notice, month-to-month termination notice, and just-cause rules for key US states.",
   type: "article",
@@ -81,8 +81,9 @@ export default function EvictionNoticePeriodsByStatePage() {
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 How much warning does a landlord have to give before eviction? It depends on the state and
                 the reason — from 3 days for non-payment to 90 days to end a long tenancy. Here are
-                California, New York, Texas, Florida, and Illinois in one table.
+                eight states (California, New York, Texas, Florida, Illinois, Washington, Georgia, and Pennsylvania) in one table.
               </p>
+              <UsTableQuickLinks currentHref="/united-states/eviction-notice-periods-by-state" />
             </div>
           </section>
 

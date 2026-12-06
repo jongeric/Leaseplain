@@ -9,13 +9,13 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { DoorOpen, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 
 export const dynamic = "force-static";
 
-// HELD NOINDEX until a licensed US legal review is complete (per launch plan).
 export const metadata: Metadata = buildMetadata({
   title: "Landlord Entry Rules by State (US) | LeasePlain",
-  description: "How much notice a landlord must give before entering your rental — California, New York, Texas, Florida, and Illinois. Some states set a strict hours rule; others rely on your lease.",
+  description: "How much notice a landlord must give before entering your rental in 8 states including California, New York, Texas and Florida. Some states set a strict hours rule; others rely on your lease.",
   path: "/united-states/landlord-entry-rules-by-state",
   ogDescription: "Notice required before a landlord can enter, for key US states in one table.",
   type: "article",
@@ -80,9 +80,10 @@ export default function LandlordEntryRulesByStatePage() {
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Can your landlord just show up? Some states set a strict notice-and-hours rule; others
-                leave it to your lease. Here&apos;s what California, New York, Texas, Florida, and Illinois
+                leave it to your lease. Here&apos;s what eight states (California, New York, Texas, Florida, Illinois, Washington, Georgia, and Pennsylvania)
                 require before a landlord can enter.
               </p>
+              <UsTableQuickLinks currentHref="/united-states/landlord-entry-rules-by-state" />
             </div>
           </section>
 

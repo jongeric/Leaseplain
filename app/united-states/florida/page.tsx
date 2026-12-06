@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -97,6 +98,7 @@ export default function FloridaPage() {
                   "Entry needs at least <strong>12 hours' notice</strong>, between 7:30 a.m. and 8:00 p.m. (§ 83.53).",
                   "For repairs, give <strong>7 days' written notice</strong>; then you may withhold rent or terminate (§ 83.56).",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_florida_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Florida Statutes, Chapter 83" />
 
                 <div>
@@ -149,6 +151,7 @@ export default function FloridaPage() {
                   <p className="mt-4 text-sm text-slate-500">City-specific guides for Tampa, Orlando, and Jacksonville coming soon.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="united_states_florida_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

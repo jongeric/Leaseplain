@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -134,6 +135,7 @@ export default function MiamiPage() {
                 "Protections now come <strong>only from Florida's Chapter 83</strong>, not local ordinances.",
                 "Keep <strong>written proof</strong> of any payment made during the 3-day window.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_florida_miami_after_takeaways" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida&apos;s Residential Landlord and Tenant Act</h2>
@@ -252,6 +254,7 @@ export default function MiamiPage() {
                 </p>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_florida_miami_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

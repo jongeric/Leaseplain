@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -127,6 +128,7 @@ export default function HowToBreakALeaseOntarioPage() {
                   "If you just leave, the landlord has a <strong>duty to mitigate</strong> — they must try to re-rent, which limits what you owe.",
                   "A lease clause charging a flat <strong>penalty to break</strong> is generally not enforceable in Ontario.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_how_to_break_a_lease_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -208,6 +210,7 @@ export default function HowToBreakALeaseOntarioPage() {
                   </ul>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_how_to_break_a_lease_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

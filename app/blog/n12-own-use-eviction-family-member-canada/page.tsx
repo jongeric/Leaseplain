@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -128,6 +129,7 @@ export default function OwnUseEvictionPage() {
                   "Bad faith (never moves in, or re-rents higher) can mean <strong>substantial compensation</strong> — Ontario T5; BC up to 12 months' rent.",
                   "Keep evidence like <strong>new rental listings</strong> if you suspect bad faith.",
                 ]} />
+                <ContextCta variant="notice-check" province="ON" ctaId="blog_n12_own_use_eviction_family_member_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="provincial residential-tenancy law" />
                 <TableOfContents />
 
@@ -177,6 +179,7 @@ export default function OwnUseEvictionPage() {
                   </ol>
                 </div>
 
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_n12_own_use_eviction_family_member_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

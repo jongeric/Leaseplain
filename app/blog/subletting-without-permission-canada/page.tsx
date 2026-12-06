@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -125,6 +126,7 @@ export default function SublettingWithoutPermissionPage() {
                   "You stay <strong>responsible to the landlord</strong> for rent and damage during a sublet.",
                   "A subtenant has rights too — even with <strong>no written agreement</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_subletting_without_permission_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian residential-tenancy law" />
                 <TableOfContents />
 
@@ -154,6 +156,7 @@ export default function SublettingWithoutPermissionPage() {
                   <p className="text-slate-700 leading-relaxed">These are different, and it matters: in a <strong>sublet</strong> you leave temporarily and intend to return, staying liable to the landlord; in an <strong>assignment</strong> you transfer the lease for good and typically end your liability. If you&apos;re leaving permanently, assignment is usually the better route — see <Link href="/blog/subletting-assignment-ontario" className="text-blue-600 hover:underline">subletting &amp; assignment in Ontario</Link> and, in Quebec, the strong <Link href="/blog/quebec-lease-assignment-sublet" className="text-blue-600 hover:underline">lease-assignment rights</Link>.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_subletting_without_permission_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

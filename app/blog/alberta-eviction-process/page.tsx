@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function AlbertaEvictionProcessPage() {
                   "Even if you can't pay, <strong>attend the hearing</strong> to explain your circumstances.",
                   "Only after an order is granted can a bailiff schedule the <strong>actual removal</strong>.",
                 ]} />
+                <ContextCta variant="notice-check" province="AB" ctaId="blog_alberta_eviction_process_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -153,6 +155,7 @@ export default function AlbertaEvictionProcessPage() {
                   <p className="text-slate-700 leading-relaxed">Alberta tenants can get support from organizations like the Centre for Public Legal Education Alberta (CPLEA), which publishes plain-language guides, and local legal clinics. If the stakes are high, get advice before your hearing.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="AB" ctaId="blog_alberta_eviction_process_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

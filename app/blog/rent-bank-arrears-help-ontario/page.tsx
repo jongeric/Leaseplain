@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function RentBankArrearsHelpOntarioPage() {
                   "A missed month isn't automatic eviction — an <strong>N4 can be voided by paying</strong> within the notice period.",
                   "<strong>Act early</strong>, before an N4 becomes an eviction order, for the most options.",
                 ]} />
+                <ContextCta variant="notice-check" province="ON" ctaId="blog_rent_bank_arrears_help_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function RentBankArrearsHelpOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">If your case reaches the Landlord and Tenant Board, you can ask for a <strong>repayment plan</strong> to clear the arrears over time and keep your home. Bring a realistic budget. Tenant Duty Counsel at the hearing can help you request one — don&apos;t skip the hearing.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_rent_bank_arrears_help_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

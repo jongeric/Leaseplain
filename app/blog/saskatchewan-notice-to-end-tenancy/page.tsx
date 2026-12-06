@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function SaskatchewanNoticeToEndTenancyPage() {
                   "Unpaid rent: a landlord can give notice once rent is <strong>15 days late</strong> (usually remediable by paying).",
                   "Eviction notices are handled through the <strong>Office of Residential Tenancies (ORT)</strong> — only that process can force you out.",
                 ]} />
+                <ContextCta variant="notice-check" province="SK" ctaId="blog_saskatchewan_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function SaskatchewanNoticeToEndTenancyPage() {
                   <p className="text-slate-700 leading-relaxed">Any notice must be <strong>in writing</strong>, dated, name the rental, and give the correct termination date. Landlord notices are served through the <strong>Office of Residential Tenancies (ORT)</strong>. A defective notice can be disputed — read it carefully before acting.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="SK" ctaId="blog_saskatchewan_notice_to_end_tenancy_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

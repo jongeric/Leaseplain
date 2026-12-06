@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -112,6 +113,7 @@ export default function LavalPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+              <ContextCta variant="lease-check" province="QC" ctaId="canada_quebec_laval_after_intro" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Laval's Rental Market Overview</h2>
@@ -185,6 +187,7 @@ export default function LavalPage() {
                 </ul>
               </div>
 
+              <ContextCta variant="lease-check" province="QC" ctaId="canada_quebec_laval_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <div className="flex flex-col gap-6">

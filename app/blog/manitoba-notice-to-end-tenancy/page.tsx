@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
                   "An unpaid-rent notice can usually be <strong>stopped by paying</strong> what you owe.",
                   "Only the <strong>Residential Tenancies Branch</strong> process — not the landlord directly — can force you out.",
                 ]} />
+                <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
                   <p className="text-slate-700 leading-relaxed">Any notice must be <strong>in writing</strong>, properly dated, name the rental, give the correct termination date, and (for a landlord) state the reason. A notice with the wrong date or missing details can be disputed through the Residential Tenancies Branch — so read it carefully before acting.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="MB" ctaId="blog_manitoba_notice_to_end_tenancy_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

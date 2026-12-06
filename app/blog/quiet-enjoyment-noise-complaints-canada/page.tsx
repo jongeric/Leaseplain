@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -120,6 +121,7 @@ export default function QuietEnjoymentPage() {
                   "Persistent, serious noise can be <strong>grounds for the disruptive tenant's eviction</strong>.",
                   "A tenancy board can order a <strong>rent abatement</strong> where the landlord fails to act or causes the disturbance.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_quiet_enjoyment_noise_complaints_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian residential-tenancy law" />
                 <TableOfContents />
 
@@ -155,6 +157,7 @@ export default function QuietEnjoymentPage() {
                   <p className="text-slate-700 leading-relaxed">If a serious disturbance continues — whether the landlord causes it (endless construction, illegal entries, harassment) or fails to address another tenant&apos;s conduct — tenancy boards can order a <strong>rent abatement</strong> (a partial refund for the period your enjoyment was reduced), orders to stop the conduct, and other remedies. In serious cases, the disruptive tenant can face eviction. A persistent breach can also support <Link href="/breaking-a-lease-canada" className="text-blue-600 hover:underline">ending your own tenancy</Link> early.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_quiet_enjoyment_noise_complaints_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

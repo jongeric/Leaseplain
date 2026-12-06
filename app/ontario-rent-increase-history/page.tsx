@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { TrendingUp, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -121,6 +122,8 @@ export default function OntarioRentIncreaseHistoryPage() {
                 </table>
               </div>
 
+              <ContextCta variant="rent-increase" province="ON" ctaId="ontario_rent_increase_history_after_table" />
+
               <figure>
                 <img
                   src="/diagrams/ontario-rent-increase-2026.png"
@@ -159,6 +162,8 @@ export default function OntarioRentIncreaseHistoryPage() {
                 </p>
                 <p className="text-sm text-slate-400">Last reviewed: August 2026.</p>
               </div>
+
+              <ContextCta variant="lease-check" province="ON" ctaId="ontario_rent_increase_history_before_faq" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

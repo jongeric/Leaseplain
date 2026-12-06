@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function PeiRentIncreaseRulesPage() {
                   "Don't pay above the allowable increase <strong>until there's an order</strong>.",
                   "Rules are set by the <strong>Residential Tenancy Office (IRAC)</strong>, which also decides disputes.",
                 ]} />
+                <ContextCta variant="rent-increase" province="PE" ctaId="blog_pei_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -142,6 +144,7 @@ export default function PeiRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If a landlord exceeds the allowable increase without approval, skips the notice, or increases more than once a year, it isn&apos;t valid. Object in writing, keep paying your lawful rent, and apply to IRAC.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="PE" ctaId="blog_pei_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

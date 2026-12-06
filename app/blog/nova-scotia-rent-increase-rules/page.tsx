@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                   "An increase <strong>above 5% isn't valid</strong> while the cap holds — object in writing and keep paying your lawful rent.",
                   "If the landlord insists, apply to the <strong>Residential Tenancies Program</strong>.",
                 ]} />
+                <ContextCta variant="rent-increase" province="NS" ctaId="blog_nova_scotia_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -142,6 +144,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If a landlord tries to raise rent above 5%, more than once a year, or without four months&apos; notice, the increase isn&apos;t valid. Put your objection in writing, keep paying your lawful rent, and apply to the <strong>Residential Tenancies Program</strong> if needed.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="NS" ctaId="blog_nova_scotia_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

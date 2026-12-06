@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { PiggyBank, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -108,6 +109,7 @@ export default function SecurityDepositLimitsByStatePage() {
                 "Deductions only for <strong>unpaid rent and damage beyond normal wear</strong>, usually with an itemized statement.",
                 "<strong>Normal wear</strong> — faded paint, worn carpet, minor marks — isn't deductible.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_security_deposit_limits_by_state_after_takeaways" />
               <ReviewedByline updated="October 2026" jurisdiction="state security-deposit statutes" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
@@ -161,6 +163,7 @@ export default function SecurityDepositLimitsByStatePage() {
                 </p>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_security_deposit_limits_by_state_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

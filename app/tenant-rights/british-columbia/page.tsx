@@ -7,6 +7,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -116,6 +117,7 @@ export default function BritishColumbiaTenantRightsPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-10">
+              <ContextCta variant="lease-check" province="BC" ctaId="tenant_rights_british_columbia_after_intro" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">BC Residential Tenancy Act Overview</h2>
@@ -223,6 +225,7 @@ export default function BritishColumbiaTenantRightsPage() {
                 </div>
               </div>
 
+              <ContextCta variant="lease-check" province="BC" ctaId="tenant_rights_british_columbia_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

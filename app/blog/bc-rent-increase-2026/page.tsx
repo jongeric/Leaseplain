@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -143,6 +144,7 @@ export default function BCRentIncrease2026Page() {
                   "Rent can rise only <strong>once every 12 months</strong>, with three full months' notice.",
                   "Above-cap increases are allowed only if the <strong>RTB approves</strong> them.",
                 ]} />
+                <ContextCta variant="rent-increase" province="BC" ctaId="blog_bc_rent_increase_2026_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -257,6 +259,7 @@ export default function BCRentIncrease2026Page() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_rent_increase_2026_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -124,6 +125,7 @@ export default function CosignerGuarantorPage() {
                   "Push to <strong>cap the guarantee</strong> to a specific term and amount, not open-ended.",
                   "<strong>Read the exact wording</strong> before signing — the liability is entirely in the document.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_cosigner_guarantor_lease_rights_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian residential-tenancy & contract law" />
                 <TableOfContents />
 
@@ -157,6 +159,7 @@ export default function CosignerGuarantorPage() {
                   </ul>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_cosigner_guarantor_lease_rights_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function QuebecRentIncreaseRulesPage() {
                   "Notice for a 12-month-plus lease is <strong>3 to 6 months before it ends</strong>, in writing, stating the new rent.",
                   "A new building (<strong>5 years or newer, &ldquo;F&rdquo; clause</strong>) can remove the right to contest — check your lease.",
                 ]} />
+                <ContextCta variant="rent-increase" province="QC" ctaId="blog_quebec_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -153,6 +155,7 @@ export default function QuebecRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">Units in buildings that are <strong>five years old or newer</strong> (and certain newly-created units) can carry an <strong>&quot;F&quot; clause</strong> on the lease that removes your right to contest an increase for that period. Check whether your lease has one before you rely on the refusal right.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

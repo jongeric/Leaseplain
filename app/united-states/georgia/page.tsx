@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -97,6 +98,7 @@ export default function GeorgiaPage() {
                   "Eviction is a court <strong>&ldquo;dispossessory&rdquo;</strong> action — self-help lockouts are not allowed.",
                   "Month-to-month notice: <strong>60 days from the landlord, 30 from the tenant</strong>; there's no statutory entry-notice rule, so the lease controls.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_georgia_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Georgia Code & the Safe at Home Act" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Georgia Tenancy Law Overview</h2>
@@ -136,6 +138,7 @@ export default function GeorgiaPage() {
                   <p className="mt-4 text-sm text-slate-500">City-specific guides for Atlanta and Savannah coming soon.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="united_states_georgia_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

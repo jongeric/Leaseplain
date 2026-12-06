@@ -7,6 +7,7 @@ import { MapPin, ShieldCheck, CheckCircle, ChevronRight, Upload, Phone, Thermome
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -143,6 +144,7 @@ export default function TorontoTenantRightsPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+              <ContextCta variant="lease-check" province="ON" ctaId="tenant_rights_toronto_after_intro" />
 
               {/* Section 1: RentSafeTO */}
               <div>
@@ -395,6 +397,7 @@ export default function TorontoTenantRightsPage() {
                 </div>
               </div>
 
+              <ContextCta variant="lease-check" province="ON" ctaId="tenant_rights_toronto_before_faq" />
               {/* FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

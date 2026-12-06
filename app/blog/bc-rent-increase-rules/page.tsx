@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function BcRentIncreaseRulesPage() {
                   "A <strong>verbal or short-notice</strong> increase isn't enforceable.",
                   "Above-cap increases are allowed only if the <strong>RTB approves</strong> them — otherwise don't pay more.",
                 ]} />
+                <ContextCta variant="rent-increase" province="BC" ctaId="blog_bc_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function BcRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If your landlord tries to raise rent by more than the limit, more than once a year, or without proper notice, the increase isn&apos;t valid. Put your objection in writing, keep paying your lawful rent, and apply to the RTB if needed. You can recover overpayments you were wrongly charged.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

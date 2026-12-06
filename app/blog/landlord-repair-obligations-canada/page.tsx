@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -152,6 +153,7 @@ export default function LandlordRepairObligationsCanadaPage() {
                   "Document with <strong>dated photos and video</strong> and a written (emailed) repair request.",
                   "No response in about 7–10 days? Contact <strong>bylaw enforcement or property standards</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_landlord_repair_obligations_canada_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -514,6 +516,7 @@ Sincerely,
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_landlord_repair_obligations_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions

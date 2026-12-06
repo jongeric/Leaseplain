@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function PeiNoticeToEndTenancyPage() {
                   "A landlord still needs a <strong>valid reason and proper notice</strong> to end the tenancy.",
                   "Disputes are decided by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
+                <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function PeiNoticeToEndTenancyPage() {
                   <p className="text-slate-700 leading-relaxed">Any notice must be <strong>in writing</strong> on the correct form, dated, and give the proper end date. A defective notice can be disputed at <strong>IRAC</strong> — read it carefully before you act.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="PE" ctaId="blog_pei_notice_to_end_tenancy_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

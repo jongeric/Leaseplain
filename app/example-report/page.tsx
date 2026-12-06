@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import {
@@ -8,6 +7,8 @@ import {
 } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
+import TrackedCtaLink from "@/components/TrackedCtaLink";
+import { LEASE_CHECK_PRIVACY } from "@/lib/cta";
 
 export const dynamic = "force-static";
 
@@ -51,6 +52,17 @@ export default function ExampleReportPage() {
               content below is based on a fictional standard Ontario residential lease for
               illustration purposes.
             </p>
+            <div className="mt-8">
+              <TrackedCtaLink
+                href="/upload"
+                ctaId="example_report_hero"
+                className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-blue-700 transition-colors shadow-sm"
+              >
+                <Upload className="w-4 h-4" aria-hidden="true" />
+                Check My Lease Free
+              </TrackedCtaLink>
+              <p className="text-xs text-slate-500 mt-3">{LEASE_CHECK_PRIVACY} · Not legal advice</p>
+            </div>
           </div>
         </section>
 
@@ -256,14 +268,15 @@ export default function ExampleReportPage() {
             <div className="bg-blue-600 rounded-2xl p-8 text-center text-white">
               <h2 className="text-2xl font-bold mb-3">Get your own analysis</h2>
               <p className="text-blue-100 mb-6">Upload your lease and get a report like this — tailored to your exact clauses — in under a minute.</p>
-              <Link
+              <TrackedCtaLink
+                ctaId="example_report_bottom"
                 href="/upload"
                 className="inline-flex items-center gap-2 bg-white text-blue-700 font-semibold px-7 py-3.5 rounded-xl hover:bg-blue-50 transition-colors"
               >
                 <Upload className="w-4 h-4" aria-hidden="true" />
                 Upload My Lease
                 <ChevronRight className="w-4 h-4" aria-hidden="true" />
-              </Link>
+              </TrackedCtaLink>
             </div>
           </div>
         </section>

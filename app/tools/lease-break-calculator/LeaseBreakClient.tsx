@@ -6,7 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { FileX, CheckCircle, Info } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
-import Link from "next/link";
+import ContextCta from "@/components/ContextCta";
 
 interface ProvinceRule {
   name: string;
@@ -348,12 +348,7 @@ export default function LeaseBreakClient() {
             <strong>Not legal advice.</strong> Rules vary by province and individual lease terms. Always verify with your provincial tenancy authority or a legal professional.
           </div>
 
-          <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-8 text-center">
-            <p className="text-slate-700 text-sm mb-3">Want to review the early termination clause in your lease? LeasePlain analyzes the full text and flags concerning clauses.</p>
-            <Link href="/upload" className="inline-flex items-center gap-2 bg-amber-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-amber-700 transition-colors text-sm">
-              Analyze My Lease Free
-            </Link>
-          </div>
+          <ContextCta variant="lease-check" ctaId="tools_lease_break_calculator_before_faq" className="mb-8" />
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={faqs} />

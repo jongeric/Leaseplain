@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -128,6 +129,7 @@ export default function LandlordHarassmentOntarioPage() {
                   "File a <strong>T2</strong> (Application About Tenant Rights) at the LTB.",
                   "A T2 can bring a <strong>rent abatement, a fine, an order to stop</strong>, and compensation.",
                 ]} />
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_landlord_harassment_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -194,6 +196,7 @@ export default function LandlordHarassmentOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_landlord_harassment_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

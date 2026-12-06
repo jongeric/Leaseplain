@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function AlbertaSecurityDepositRulesPage() {
                   "Deductions are only for <strong>unpaid rent and damage beyond normal wear and tear</strong>.",
                   "Dispute an unfair hold through the <strong>RTDRS</strong> or Provincial Court — move-out photos and the inspection report are key.",
                 ]} />
+                <ContextCta variant="deposit" province="AB" ctaId="blog_alberta_security_deposit_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function AlbertaSecurityDepositRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If you think a deduction is unfair, ask for the itemized statement and compare it against what&apos;s actually allowed. You can bring a claim through the <strong>Residential Tenancy Dispute Resolution Service (RTDRS)</strong> or Provincial Court to recover money wrongly withheld. Photos from move-out are powerful evidence.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_security_deposit_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

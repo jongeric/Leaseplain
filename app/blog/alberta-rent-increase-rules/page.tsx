@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function AlbertaRentIncreaseRulesPage() {
                   "Rent is <strong>fixed during a fixed term</strong> — a new rent can only start when the lease renews or converts.",
                   "An increase inside the 12-month window, or without proper notice, <strong>isn't valid</strong>.",
                 ]} />
+                <ContextCta variant="rent-increase" province="AB" ctaId="blog_alberta_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function AlbertaRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">Even without rent control, a landlord can&apos;t use a rent increase as a disguised eviction or to retaliate, can&apos;t skip the notice rules, and can&apos;t increase more than once a year. If the timing or notice is wrong, the increase isn&apos;t valid — put your objection in writing.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

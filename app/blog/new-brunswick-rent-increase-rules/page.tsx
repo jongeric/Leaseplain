@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NewBrunswickRentIncreaseRulesPage() {
                   "Act within the time limits and <strong>keep paying your lawful rent</strong> meanwhile.",
                   "A new rent can only take effect on <strong>renewal or in a periodic tenancy</strong>, with proper notice.",
                 ]} />
+                <ContextCta variant="rent-increase" province="NB" ctaId="blog_new_brunswick_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -142,6 +144,7 @@ export default function NewBrunswickRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">Don&apos;t ignore an increase you think is unfair. Put your objection in writing, keep paying your existing lawful rent, and contact the Tribunal promptly — there are time limits to dispute.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="NB" ctaId="blog_new_brunswick_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

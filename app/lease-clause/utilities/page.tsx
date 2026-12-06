@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -122,6 +123,7 @@ export default function UtilitiesClausePage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-10">
+              <ContextCta variant="lease-check" ctaId="lease_clause_utilities_after_intro" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">What Does a Utilities Clause Cover?</h2>
@@ -210,6 +212,7 @@ export default function UtilitiesClausePage() {
             {/* Sidebar */}
 
               <div>
+                <ContextCta variant="lease-check" ctaId="lease_clause_utilities_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
                   { q: "What utilities should be included in a Canadian rental?", a: "There is no standard requirement — it depends on what is negotiated in the lease. Common arrangements include all-inclusive (heat, water, electricity), or heat and water included with tenant paying electricity. Always clarify in writing before signing." },

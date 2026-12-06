@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function QuebecLeaseAssignmentSubletPage() {
                   "<strong>Assignment (cession de bail)</strong> releases you from future obligations; a sublet keeps you responsible.",
                   "No fee allowed — only <strong>reasonable actual costs</strong> (e.g. a credit check), and no higher rent for consenting.",
                 ]} />
+                <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_lease_assignment_sublet_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -143,6 +145,7 @@ export default function QuebecLeaseAssignmentSubletPage() {
                   <p className="text-slate-700 leading-relaxed">The landlord can only charge you their <strong>reasonable expenses</strong> related to the assignment or sublet (such as a credit check) — they can&apos;t demand a fee or a higher rent from you for agreeing. In an assignment, the new tenant simply takes over your existing rent.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_lease_assignment_sublet_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

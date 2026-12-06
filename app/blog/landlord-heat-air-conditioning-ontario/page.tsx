@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -138,6 +139,7 @@ export default function LandlordHeatACOntarioPage() {
                   "Tenants can usually <strong>install a window or portable AC</strong>, done safely and within building rules.",
                   "Check your <strong>city's bylaws</strong> for exact figures and any emerging maximum-temperature/cooling rules.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_landlord_heat_air_conditioning_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -219,6 +221,7 @@ export default function LandlordHeatACOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_landlord_heat_air_conditioning_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

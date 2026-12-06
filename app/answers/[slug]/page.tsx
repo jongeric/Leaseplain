@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import { ChevronRight } from "lucide-react";
 import { ANSWERS, getAnswer } from "@/lib/answers";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta, { type ContextCtaVariant } from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -31,6 +32,27 @@ export async function generateMetadata({
     image: { url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 },
     keywords: a.keywords,
   });
+}
+
+// P5: pick in-content CTAs from the answer's category and province (slug).
+type CtaProvince = "ON" | "BC" | "AB" | "QC" | "MB" | "SK" | "NS";
+function answerProvince(slug: string): CtaProvince | undefined {
+  if (slug.endsWith("-ontario")) return "ON";
+  if (slug.endsWith("-bc")) return "BC";
+  if (slug.endsWith("-alberta")) return "AB";
+  if (slug.endsWith("-quebec")) return "QC";
+  if (slug.endsWith("-manitoba")) return "MB";
+  if (slug.endsWith("-saskatchewan")) return "SK";
+  if (slug.endsWith("-nova-scotia")) return "NS";
+  return undefined;
+}
+function answerCtas(category: string): [ContextCtaVariant, ContextCtaVariant] {
+  switch (category) {
+    case "Rent": return ["rent-increase", "lease-check"];
+    case "Eviction": return ["notice-check", "lawyer"];
+    case "Deposits": return ["deposit", "lease-check"];
+    default: return ["lease-check", "lease-check"];
+  }
 }
 
 export default async function AnswerPage({
@@ -58,6 +80,9 @@ export default async function AnswerPage({
       },
     },
   };
+
+  const ctaProvince = answerProvince(a.slug);
+  const [ctaFirst, ctaSecond] = answerCtas(a.category);
 
   const others = ANSWERS.filter((o) => o.category === a.category && o.slug !== a.slug).slice(0, 4);
 
@@ -100,6 +125,8 @@ export default async function AnswerPage({
                 <p className="text-lg text-slate-800 leading-relaxed speakable-summary font-medium">{a.shortAnswer}</p>
               </div>
 
+              <ContextCta variant={ctaFirst} province={ctaProvince} ctaId="answers_after_answer" className="mb-8" />
+
               <div className="mb-8">
                 <ReviewedByline updated="August 2026" />
               </div>
@@ -115,6 +142,8 @@ export default async function AnswerPage({
                   )
                 )}
               </div>
+
+              <ContextCta variant={ctaSecond} province={ctaProvince} ctaId="answers_before_read_more" className="mb-8" />
 
               <div className="rounded-2xl bg-slate-50 border border-slate-100 p-6">
                 <h2 className="text-sm font-bold text-slate-900 mb-3">Read more</h2>

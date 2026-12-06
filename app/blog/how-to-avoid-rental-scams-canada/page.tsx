@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -136,6 +137,7 @@ export default function RentalScamsPage() {
                   "<strong>Never send money</strong> before seeing the unit and signing a written lease.",
                   "In Ontario, the only lawful upfront money is a <strong>last month's rent deposit and a key deposit</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_how_to_avoid_rental_scams_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian Anti-Fraud Centre guidance" />
                 <TableOfContents />
 
@@ -177,6 +179,7 @@ export default function RentalScamsPage() {
                   </ul>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_how_to_avoid_rental_scams_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

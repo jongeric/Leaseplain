@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -149,6 +150,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                   "When a fixed term converts, your <strong>rent stays the same</strong>.",
                   "Any increase still needs <strong>90 days' notice</strong> and must follow the guideline for rent-controlled units.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_month_to_month_vs_fixed_term_lease_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -492,6 +494,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_month_to_month_vs_fixed_term_lease_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions

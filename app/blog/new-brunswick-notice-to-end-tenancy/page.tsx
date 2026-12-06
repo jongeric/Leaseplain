@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NewBrunswickNoticeToEndTenancyPage() {
                   "Disputes are decided by the <strong>Residential Tenancies Tribunal (Service NB)</strong>.",
                   "A landlord <strong>can't force you out</strong> without the proper process.",
                 ]} />
+                <ContextCta variant="notice-check" province="NB" ctaId="blog_new_brunswick_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function NewBrunswickNoticeToEndTenancyPage() {
                   <p className="text-slate-700 leading-relaxed">Any notice must be <strong>in writing</strong>, dated, name the rental, and give the correct end date. A defective notice can be challenged through the <strong>Residential Tenancies Tribunal</strong> — read it carefully before acting.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="NB" ctaId="blog_new_brunswick_notice_to_end_tenancy_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

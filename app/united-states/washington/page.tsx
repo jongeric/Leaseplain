@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -97,6 +98,7 @@ export default function WashingtonPage() {
                   "Entry needs at least <strong>2 days' notice</strong> (1 day to show the unit), except in a genuine emergency.",
                   "Rent-increase notice is <strong>90 days</strong> statewide (Seattle requires 180).",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_washington_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Washington RCW 59.18 & HB 1217" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Washington Tenancy Law Overview</h2>
@@ -137,6 +139,7 @@ export default function WashingtonPage() {
                   <p className="mt-4 text-sm text-slate-500">A dedicated Seattle guide is coming soon.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="united_states_washington_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

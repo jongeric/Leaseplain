@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
+import TrackedCtaLink from "@/components/TrackedCtaLink";
 
 export const dynamic = "force-static";
 
@@ -129,13 +130,14 @@ export default function LeaseAnalyzerPage() {
               Understand every clause, spot red flags, and know your rights — before you sign.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
-              <Link
+              <TrackedCtaLink
+                ctaId="lease_analyzer_hero"
                 href="/upload"
                 className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-blue-700 transition-colors shadow-sm"
               >
                 <Upload className="w-4 h-4" aria-hidden="true" />
                 Upload Your Lease Free
-              </Link>
+              </TrackedCtaLink>
               <Link
                 href="/example-report"
                 className="inline-flex items-center justify-center gap-2 border border-slate-200 text-slate-700 font-semibold px-6 py-3.5 rounded-xl hover:bg-white transition-colors"
@@ -220,13 +222,14 @@ export default function LeaseAnalyzerPage() {
                 Upload your lease now and get a plain-English analysis in under 60 seconds.
                 No account required to get started.
               </p>
-              <Link
+              <TrackedCtaLink
+                ctaId="lease_analyzer_bottom"
                 href="/upload"
                 className="inline-flex items-center gap-2 bg-white text-blue-700 font-semibold px-5 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm"
               >
                 <Upload className="w-4 h-4" aria-hidden="true" />
                 Upload Your Lease
-              </Link>
+              </TrackedCtaLink>
               <p className="text-xs text-blue-200 mt-4">
                 Not legal advice. Always consult a licensed attorney before signing.
               </p>

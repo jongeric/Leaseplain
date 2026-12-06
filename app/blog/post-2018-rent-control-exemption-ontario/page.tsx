@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -138,6 +139,7 @@ export default function Post2018ExemptionOntarioPage() {
                   "<strong>Vacancy decontrol</strong>: between tenants a landlord can set any starting rent (this applies to nearly all units).",
                   "Confirm your unit's first-occupancy date via the landlord, building/occupancy records, or the LTB.",
                 ]} />
+                <ContextCta variant="rent-increase" province="ON" ctaId="blog_post_2018_rent_control_exemption_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -212,6 +214,7 @@ export default function Post2018ExemptionOntarioPage() {
                   </ul>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_post_2018_rent_control_exemption_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

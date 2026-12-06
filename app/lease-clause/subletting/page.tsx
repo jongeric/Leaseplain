@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function SublettingPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-10">
+              <ContextCta variant="lease-check" ctaId="lease_clause_subletting_after_intro" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Sublet vs. Assignment: What's the Difference?</h2>
@@ -200,6 +202,7 @@ export default function SublettingPage() {
             </div>
 
               <div>
+                <ContextCta variant="lease-check" ctaId="lease_clause_subletting_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
                   { q: "What is subletting and how does it differ from assigning a lease?", a: "Subletting means you (the original tenant) temporarily move out, a subtenant takes over, but you remain liable under the original lease. Assignment means you transfer the entire lease to someone else and leave permanently. Assignment requires the landlord's consent in most provinces." },

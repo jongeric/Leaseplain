@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function AlbertaLandlordRepairsMaintenancePage() {
                   "Report minimum-standards violations to <strong>Alberta Health Services</strong> (environmental public health) or your municipality.",
                   "Pursue unresolved repairs through the <strong>RTDRS</strong> or Provincial Court.",
                 ]} />
+                <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_landlord_repairs_maintenance_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function AlbertaLandlordRepairsMaintenancePage() {
                   <p className="text-slate-700 leading-relaxed">You can also bring a claim through the <strong>RTDRS</strong> or Provincial Court for the landlord&apos;s failure to maintain the premises, seeking remedies such as compensation. Don&apos;t simply withhold rent on your own — pursue the proper channels so you stay protected.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_landlord_repairs_maintenance_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

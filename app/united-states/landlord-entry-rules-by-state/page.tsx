@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { DoorOpen, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -94,6 +95,7 @@ export default function LandlordEntryRulesByStatePage() {
                 "Where there's <strong>no entry-notice law</strong>, your lease controls — get the requirement in writing.",
                 "Repeated entry without reasonable notice can <strong>breach your right to quiet enjoyment</strong> — keep an entry log.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_landlord_entry_rules_by_state_after_takeaways" />
               <ReviewedByline updated="October 2026" jurisdiction="state entry statutes & local ordinances" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
@@ -146,6 +148,7 @@ export default function LandlordEntryRulesByStatePage() {
                 </p>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_landlord_entry_rules_by_state_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

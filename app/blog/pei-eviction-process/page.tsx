@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function PeiEvictionProcessPage() {
                   "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence; appeals go to IRAC.",
                   "Residential tenancies are run by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
+                <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_eviction_process_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function PeiEvictionProcessPage() {
                   <p className="text-slate-700 leading-relaxed">Keep the notice, your rent records, texts and emails, photos, and any witnesses. Documentation is what decides a disputed eviction.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="PE" ctaId="blog_pei_eviction_process_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -125,6 +126,7 @@ export default function RentalApplicationRightsPage() {
                   "You don't have to hand over <strong>full, unredacted bank statements</strong>.",
                   "Thin or no credit history? Offer <strong>references, proof of income, or a guarantor</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_rental_application_what_landlords_can_ask_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian privacy & human-rights law" />
                 <TableOfContents />
 
@@ -167,6 +169,7 @@ export default function RentalApplicationRightsPage() {
                   <p className="text-slate-700 leading-relaxed mt-3">A landlord can assess income and references, but can&apos;t use an income rule as a backdoor to screen out families or people on assistance.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_rental_application_what_landlords_can_ask_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

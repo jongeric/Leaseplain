@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -205,6 +206,7 @@ export default function LeaseRedFlagsPage() {
                   "Void clauses still signal a <strong>landlord's approach</strong> — try to get them removed before signing.",
                   "At minimum, document that you <strong>signed under protest</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_lease_red_flags_to_watch_for_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -265,6 +267,7 @@ export default function LeaseRedFlagsPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_lease_red_flags_to_watch_for_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

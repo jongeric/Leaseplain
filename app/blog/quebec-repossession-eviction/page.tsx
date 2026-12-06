@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function QuebecRepossessionEvictionPage() {
                   "The TAL checks the claim is <strong>genuine and in good faith</strong>; bad-faith repossession can mean damages and penalties.",
                   "Certain tenants — e.g. long-term <strong>senior tenants with modest income</strong> — have added protection; get advice first.",
                 ]} />
+                <ContextCta variant="notice-check" province="QC" ctaId="blog_quebec_repossession_eviction_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function QuebecRepossessionEvictionPage() {
                   <p className="text-slate-700 leading-relaxed">Quebec gives added protection to some tenants — for example, older tenants who have lived in the unit for a long time and have modest income can be <strong>protected from eviction and repossession</strong> in many cases. If you&apos;re a senior or long-term tenant, get advice before agreeing to leave.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="QC" ctaId="blog_quebec_repossession_eviction_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

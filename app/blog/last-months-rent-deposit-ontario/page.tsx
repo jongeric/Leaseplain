@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -138,6 +139,7 @@ export default function LastMonthsRentDepositOntarioPage() {
                   "You usually don't get it back as cash — it covers your last month; overpayments are recoverable with a <strong>T1</strong>.",
                   "A landlord can ask you to <strong>top up</strong> the deposit after a lawful rent increase (often covered by the interest owed).",
                 ]} />
+                <ContextCta variant="deposit" province="ON" interest ctaId="blog_last_months_rent_deposit_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -233,6 +235,7 @@ export default function LastMonthsRentDepositOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_last_months_rent_deposit_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

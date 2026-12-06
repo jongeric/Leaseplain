@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -125,6 +126,7 @@ export default function Page() {
                   "A short visit <strong>never changes your rent</strong>; increases require the formal process and notice.",
                   "If a guest will stay long-term, ask about <strong>adding them as an occupant</strong> or the sublet rules.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_holiday_guests_how_long_can_visitors_stay_canada_after_takeaways" />
                 <ReviewedByline updated="November 2026" jurisdiction="Canadian residential tenancy law" />
                 <TableOfContents />
 
@@ -188,6 +190,7 @@ export default function Page() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_holiday_guests_how_long_can_visitors_stay_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function BcNoticeToEndTenancyPage() {
                   "A 10-day unpaid-rent notice is <strong>cancelled by paying within 5 days</strong>.",
                   "A fixed-term lease usually <strong>continues month-to-month</strong> after the end date — you can't be forced out just because the term ended.",
                 ]} />
+                <ContextCta variant="notice-check" province="BC" ctaId="blog_bc_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -153,6 +155,7 @@ export default function BcNoticeToEndTenancyPage() {
                   <p className="text-slate-700 leading-relaxed">A notice to end tenancy must be in the approved form, signed and dated, give the correct effective date, and state the reason (for landlord notices). A notice with the wrong date or missing information can be challenged. If in doubt, don&apos;t move out — dispute it at the RTB first.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="BC" ctaId="blog_bc_notice_to_end_tenancy_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

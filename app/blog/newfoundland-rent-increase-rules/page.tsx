@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NewfoundlandRentIncreaseRulesPage() {
                   "A <strong>short-notice</strong> increase isn't valid.",
                   "A new rent can only take effect on <strong>renewal or in a periodic tenancy</strong>, with proper notice.",
                 ]} />
+                <ContextCta variant="rent-increase" province="NL" ctaId="blog_newfoundland_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -142,6 +144,7 @@ export default function NewfoundlandRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">Because there&apos;s no cap, the market and your lease are the main checks. A fixed-term lease locks your rent for the whole term. If an increase is unaffordable, you can give notice and move at the end of your term.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="NL" ctaId="blog_newfoundland_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

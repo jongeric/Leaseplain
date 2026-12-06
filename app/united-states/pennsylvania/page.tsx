@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -97,6 +98,7 @@ export default function PennsylvaniaPage() {
                   "Non-payment eviction needs a <strong>10-day notice to quit</strong> — but many leases waive it (check yours); only a court can evict.",
                   "There's <strong>no statutory entry-notice</strong> period — the lease governs, so ask for reasonable notice in writing.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_pennsylvania_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Pennsylvania Landlord and Tenant Act of 1951" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Pennsylvania Tenancy Law Overview</h2>
@@ -137,6 +139,7 @@ export default function PennsylvaniaPage() {
                   <p className="mt-4 text-sm text-slate-500">A dedicated Philadelphia guide is coming soon.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="united_states_pennsylvania_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

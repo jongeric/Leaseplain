@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -125,6 +126,7 @@ export default function Page() {
                   "Don't simply <strong>withhold rent</strong> — many states require paying into escrow; doing it wrong risks eviction.",
                   "<strong>Retaliation</strong> — eviction or a rent hike for complaining — is illegal in most states.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_no_heat_tenant_rights_by_us_state_after_takeaways" />
                 <ReviewedByline updated="November 2026" jurisdiction="U.S. habitability & housing codes" />
                 <TableOfContents />
 
@@ -192,6 +194,7 @@ export default function Page() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_no_heat_tenant_rights_by_us_state_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

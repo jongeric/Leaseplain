@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function BcEvictionNoticesRtbPage() {
                   "Dispute deadlines are tight: 5 days to pay/dispute a 10-day notice, generally <strong>10 days</strong> for a one-month cause notice — miss it and the notice takes effect.",
                   "Free help: <strong>TRAC</strong> (Tenant Resource &amp; Advisory Centre), legal aid, and RTB application fee waivers.",
                 ]} />
+                <ContextCta variant="notice-check" province="BC" ctaId="blog_bc_eviction_notices_rtb_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -154,6 +156,7 @@ export default function BcEvictionNoticesRtbPage() {
                   <p className="text-slate-700 leading-relaxed">BC has strong tenant supports: TRAC (the Tenant Resource &amp; Advisory Centre) provides information and templates, and legal aid or advocacy organizations can help with hearings. Don&apos;t go it alone if the stakes are high.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="BC" ctaId="blog_bc_eviction_notices_rtb_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

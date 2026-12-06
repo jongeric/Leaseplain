@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
                   "You can end a fixed term early for <strong>domestic violence or care needs</strong>, using Form G or Form H with confirmation.",
                   "A landlord's unpaid-rent notice is <strong>15 days (Form D)</strong> — paying within the window usually stops it.",
                 ]} />
+                <ContextCta variant="notice-check" province="NS" ctaId="blog_nova_scotia_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
                   <p className="text-slate-700 leading-relaxed">Any notice to quit must be <strong>in writing</strong> on the correct form, dated, and give the proper termination date. A defective notice can be challenged through the <strong>Residential Tenancies Program</strong> — so read it carefully before you act.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="NS" ctaId="blog_nova_scotia_notice_to_end_tenancy_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

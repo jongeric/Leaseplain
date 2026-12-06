@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -98,6 +99,7 @@ export default function CaliforniaPage() {
                 "Strong <strong>habitability</strong> standard — repair-and-deduct (up to one month's rent) for serious failures.",
                 "Tenants can generally <strong>sublet with consent</strong> that can't be unreasonably withheld.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_california_after_takeaways" />
               <ReviewedByline updated="October 2026" jurisdiction="California Civil Code & AB 1482" />
 
               <div>
@@ -164,6 +166,7 @@ export default function CaliforniaPage() {
                 <p className="mt-4 text-sm text-slate-500">More California cities coming soon — San Francisco, San Diego, Oakland, and others.</p>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_california_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

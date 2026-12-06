@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -135,6 +136,7 @@ export default function LosAngelesPage() {
                 "<strong>Ellis Act</strong> evictions need 120 days' notice (one year for seniors/disabled) plus relocation assistance.",
                 "Displaced RSO tenants get a <strong>right of first refusal</strong> if the units return to the market within 10 years.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_california_los_angeles_after_takeaways" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">The LA Rent Stabilization Ordinance &amp; AB 1482</h2>
@@ -206,6 +208,7 @@ export default function LosAngelesPage() {
                 </ul>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_california_los_angeles_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

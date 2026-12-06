@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function ManitobaEvictionProcessPage() {
                   "Bring your <strong>lease and payment records</strong>; for unpaid rent, paying the arrears usually cancels the notice.",
                   "Owner-occupation needs at least <strong>3 months' notice</strong> stating the reason — disputable if it isn't genuine.",
                 ]} />
+                <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_eviction_process_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -153,6 +155,7 @@ export default function ManitobaEvictionProcessPage() {
                   <p className="text-slate-700 leading-relaxed">Manitoba tenants can get information and help from the <strong>Residential Tenancies Branch</strong> itself, and from tenant advocacy organizations in Winnipeg and across the province. If the stakes are high, get advice before your hearing.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="MB" ctaId="blog_manitoba_eviction_process_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

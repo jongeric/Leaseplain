@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NewBrunswickSecurityDepositRulesPage() {
                   "To get it back, apply to Service NB; the landlord then has about <strong>7 days to file a claim</strong> or it's returned with interest.",
                   "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — the Tribunal decides disputes.",
                 ]} />
+                <ContextCta variant="deposit" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -142,6 +144,7 @@ export default function NewBrunswickSecurityDepositRulesPage() {
                   <p className="text-slate-700 leading-relaxed">Because the money is held by the government, a landlord can&apos;t simply keep it. If you disagree with a claim, the <strong>Residential Tenancies Tribunal</strong> decides. Move-in and move-out photos are your strongest evidence.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

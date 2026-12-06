@@ -18,13 +18,15 @@ typed by the user or form field values. Params are enums, slugs, provinces and c
 | `clause_scan_used` | Homepage hero clause scanner runs (Scan button or an example chip). | `components/HeroClauseScanner.tsx` | `clause_type`: `custom` \| `example_entry` \| `example_deposit` \| `example_repairs`; `flags_found` |
 | `lawyer_application_submitted` | The "get listed" form submits successfully (on /for-lawyers, /tenant-lawyer and /tenant-lawyer/[city]). | `components/GetListedForm.tsx` | `page_path` |
 | `lawyer_contact_click` | Click on a listed professional's contact link on `/tenant-lawyer/[city]`. | `components/LawyerCard.tsx` → `components/TrackedLawyerContactLink.tsx` | `city` (slug), `contact_method`: `phone` \| `email` \| `website` |
-| `cta_click` | In-content CTA click (P5 CTA component). Call `trackCtaClick({ cta_id, page_type })` from the click handler. | helper in `lib/analytics.ts` (P5 wires it up) | `cta_id`, `page_type`, `page_path` (defaults to `location.pathname`) |
+| `cta_click` | Click on an in-content CTA card (`components/ContextCta.tsx`), a hero/bottom "start a lease check" button on `/lease-analyzer`, `/example-report`, `/how-it-works`, or the Analyze button on `/upload` (fires on every click, even if validation then blocks submission). | `components/TrackedCtaLink.tsx` → `trackCtaClick()` in `lib/analytics.ts`; `app/upload/UploadClient.tsx` | `cta_id`, `page_type` (first path segment, e.g. `blog`, `tenant-rights`), `page_path` (`location.pathname`) |
 
 `tool_name` values: `agi_checker`, `clause_checker`, `deposit_calculator`,
 `deposit_interest_calculator`, `eviction_notice_checker`, `landlord_quiz`,
 `lease_break_calculator`, `move_in_cost_calculator`, `move_out_notice_calculator`,
 `notice_period_calculator`, `rent_increase_calculator`,
 `rent_increase_date_calculator`, `tenant_rights_lookup`.
+
+`cta_id` convention: `<route_with_underscores>_after_takeaways` / `_after_intro` (first card, after the Key Takeaways or intro) and `_before_faq` (second card). Templates use a fixed id plus `page_path`: `answers_after_answer`, `answers_before_read_more`, `ltb_forms_<code>_after_key_points`, `ltb_forms_<code>_before_faq`. Buttons: `lease_analyzer_hero`, `lease_analyzer_bottom`, `example_report_hero`, `example_report_bottom`, `how_it_works_hero`, `how_it_works_bottom`, `upload_analyze_submit`.
 
 ## Firing once per action
 

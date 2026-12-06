@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -149,6 +150,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                   "BC uses a <strong>4-month notice (RTB-30)</strong> with 1 month compensation; apply in writing within 30 days to protect your return right.",
                   "You never have to leave until the tribunal issues an <strong>order</strong> — cosmetic renovations can't justify eviction.",
                 ]} />
+                <ContextCta variant="notice-check" ctaId="blog_renoviction_canada_tenant_rights_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -468,6 +470,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" ctaId="blog_renoviction_canada_tenant_rights_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions

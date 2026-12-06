@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -97,6 +98,7 @@ export default function TexasPage() {
                   "Eviction needs a written <strong>notice to vacate (commonly 3 days)</strong>, then a court suit — self-help lockouts are illegal.",
                   "No simple rent withholding — use the statutory <strong>repair-and-remedy process</strong> (§ 92.056).",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_texas_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Texas Property Code, Chapter 92" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Texas Tenancy Law Overview</h2>
@@ -139,6 +141,7 @@ export default function TexasPage() {
                   <p className="mt-4 text-sm text-slate-500">City-specific lease guides for Houston, Dallas, Austin, and San Antonio coming soon.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="united_states_texas_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

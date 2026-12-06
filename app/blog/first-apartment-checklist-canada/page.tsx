@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -207,6 +208,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                   "Do a <strong>move-in inspection</strong> and document existing damage, however minor.",
                   "Know your province's <strong>tenancy board</strong> before you ever need it.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_first_apartment_checklist_canada_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -719,6 +721,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                   </ul>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_first_apartment_checklist_canada_before_faq" />
                 {/* FAQ */}
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">

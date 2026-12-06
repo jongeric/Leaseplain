@@ -6,6 +6,7 @@ import { Shield, ChevronRight, Upload, AlertTriangle, CheckCircle } from "lucide
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -143,6 +144,7 @@ export default function QuebecTenantRightsPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-10">
+              <ContextCta variant="lease-check" province="QC" ctaId="tenant_rights_quebec_after_intro" />
 
               {/* Civil Code framework */}
               <div>
@@ -508,6 +510,7 @@ export default function QuebecTenantRightsPage() {
                 </div>
               </div>
 
+              <ContextCta variant="lease-check" province="QC" ctaId="tenant_rights_quebec_before_faq" />
               {/* FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>

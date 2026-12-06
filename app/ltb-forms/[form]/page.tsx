@@ -9,6 +9,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { ChevronRight, Check, Info } from "lucide-react";
 import { LTB_FORMS, GROUP_LABEL, getForm } from "@/lib/ltbForms";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta, { type ContextCtaVariant } from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -55,6 +56,15 @@ function formFaqs(code: string, name: string, isTenantFiled: boolean) {
   ];
 }
 
+// P5: pick in-content CTAs from the form's group / code.
+function formCtas(code: string, group: string): [ContextCtaVariant, ContextCtaVariant] {
+  if (code === "N1" || code === "N2") return ["rent-increase", "lease-check"];
+  if (group === "landlord-notice") return ["notice-check", "lawyer"];
+  if (group === "landlord-application") return ["lawyer", "notice-check"];
+  if (group === "tenant-application") return ["lawyer", "lease-check"];
+  return ["lease-check", "lawyer"];
+}
+
 export default async function LTBFormPage({
   params,
 }: {
@@ -67,6 +77,9 @@ export default async function LTBFormPage({
   const isTenantFiled = f.group === "tenant-notice" || f.group === "tenant-application";
   const faqs = formFaqs(f.code, f.name, isTenantFiled);
 
+
+  const [ctaFirst, ctaSecond] = formCtas(f.code, f.group);
+  const ctaBase = `ltb_forms_${f.slug.replace(/-/g, "_")}`;
 
   const related = LTB_FORMS.filter((o) => o.group === f.group && o.slug !== f.slug).slice(0, 5);
 
@@ -129,6 +142,8 @@ export default async function LTBFormPage({
                 </ul>
               </div>
 
+              <ContextCta variant={ctaFirst} province="ON" ctaId={`${ctaBase}_after_key_points`} className="mb-8" />
+
               <div className="flex items-start gap-3 rounded-xl bg-brand-soft border border-line p-4 mb-10">
                 <Info className="w-5 h-5 text-brand flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <p className="text-sm text-ink">
@@ -150,6 +165,8 @@ export default async function LTBFormPage({
                   ))}
                 </ul>
               </div>
+
+              <ContextCta variant={ctaSecond} province="ON" ctaId={`${ctaBase}_before_faq`} className="mb-10" />
 
               <div className="mb-10">
                 <h2 className="text-2xl font-bold text-ink mb-4">Frequently asked questions</h2>

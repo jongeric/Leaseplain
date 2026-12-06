@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -137,6 +138,7 @@ export default function N4NonPaymentRentOntarioPage() {
                   "An N4 with the <strong>wrong amount or dates</strong> can be found defective — bring your own payment records.",
                   "At the hearing you can propose a <strong>repayment plan</strong> instead of eviction.",
                 ]} />
+                <ContextCta variant="notice-check" province="ON" ctaId="blog_n4_non_payment_rent_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -221,6 +223,7 @@ export default function N4NonPaymentRentOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_n4_non_payment_rent_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

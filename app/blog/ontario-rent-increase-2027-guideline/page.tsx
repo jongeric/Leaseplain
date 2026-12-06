@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -124,6 +125,7 @@ export default function Ontario2027GuidelinePage() {
                   "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> (no percentage cap) — but still need notice and once-per-12-months.",
                   "Any increase still requires <strong>Form N1 and 90 days' written notice</strong>.",
                 ]} />
+                <ContextCta variant="rent-increase" province="ON" ctaId="blog_ontario_rent_increase_2027_guideline_after_takeaways" />
                 <ReviewedByline updated="October 2026" />
                 <TableOfContents />
 
@@ -164,6 +166,7 @@ export default function Ontario2027GuidelinePage() {
                   <p className="text-slate-700 leading-relaxed">Run the numbers with our free <Link href="/tools/rent-increase-calculator" className="text-blue-600 hover:underline">rent increase calculator</Link>, confirm your landlord&apos;s math with the <Link href="/tools/agi-checker" className="text-blue-600 hover:underline">guideline checker</Link>, and compare the rules across the country on our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase by province</Link> hub.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_rent_increase_2027_guideline_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

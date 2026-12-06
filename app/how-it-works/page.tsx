@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import {
@@ -8,6 +7,8 @@ import {
 } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
+import TrackedCtaLink from "@/components/TrackedCtaLink";
+import { LEASE_CHECK_PRIVACY } from "@/lib/cta";
 
 export const dynamic = "force-static";
 
@@ -23,7 +24,7 @@ const steps = [
     number: "01",
     title: "Upload Your Lease",
     description:
-      "Upload your lease as a PDF, or paste the text directly. LeasePlain accepts standard residential lease agreements from any province. Your document is processed securely and never stored.",
+      "Upload your lease as a PDF, or paste the text directly. LeasePlain accepts standard residential lease agreements from any province. Your document is sent securely to our servers and our AI provider to generate your report.",
     details: [
       "Supports PDF and plain-text formats",
       "Works with leases from Ontario, BC, Alberta, and more",
@@ -104,7 +105,7 @@ const faqs = [
   },
   {
     q: "Is my lease document kept private?",
-    a: "Yes. Your document is processed in real-time and immediately discarded after your report is generated. We do not store, sell, or share your lease.",
+    a: "Your lease is processed securely to generate your analysis, using our servers and our AI provider. LeasePlain does not sell your lease data. See our privacy policy for full details.",
   },
   {
     q: "Does this work for all Canadian provinces?",
@@ -140,6 +141,17 @@ export default function HowItWorksPage() {
               Upload your lease, let AI do the reading, and get a plain-English report in under a
               minute. Here's exactly what happens at each step.
             </p>
+            <div className="mt-8">
+              <TrackedCtaLink
+                href="/upload"
+                ctaId="how_it_works_hero"
+                className="inline-flex items-center justify-center gap-2 bg-blue-600 text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-blue-700 transition-colors shadow-sm"
+              >
+                <Upload className="w-4 h-4" aria-hidden="true" />
+                Check My Lease Free
+              </TrackedCtaLink>
+              <p className="text-xs text-slate-500 mt-3">{LEASE_CHECK_PRIVACY} · Not legal advice</p>
+            </div>
           </div>
         </section>
 
@@ -221,16 +233,17 @@ export default function HowItWorksPage() {
           <div className="max-w-2xl mx-auto text-center">
             <h2 className="text-3xl font-bold text-white mb-4">Try it on your lease right now</h2>
             <p className="text-blue-100 mb-8">
-              Free to start. No account required. Your lease stays private.
+              Free to start. No account required.
             </p>
-            <Link
+            <TrackedCtaLink
+              ctaId="how_it_works_bottom"
               href="/upload"
               className="inline-flex items-center gap-2 bg-white text-blue-700 font-semibold px-7 py-3.5 rounded-xl hover:bg-blue-50 transition-colors"
             >
               <Upload className="w-4 h-4" aria-hidden="true" />
               Upload My Lease
               <ChevronRight className="w-4 h-4" aria-hidden="true" />
-            </Link>
+            </TrackedCtaLink>
             <p className="text-xs text-blue-200 mt-5">
               Not legal advice. Always consult a licensed attorney before signing.
             </p>

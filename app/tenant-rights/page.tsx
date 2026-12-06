@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { ShieldCheck, ChevronRight, MapPin, BookOpen } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -142,6 +143,11 @@ export default function TenantRightsIndexPage() {
               Our guides cover Ontario tenant rights in plain English, from signing a lease to
               resolving disputes with your landlord.
             </p>
+          </div>
+        </section>
+        <section className="px-4 pt-10 bg-white">
+          <div className="max-w-4xl mx-auto">
+            <ContextCta variant="lease-check" ctaId="tenant_rights_after_intro" />
           </div>
         </section>
 

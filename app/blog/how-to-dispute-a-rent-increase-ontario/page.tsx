@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
                   "Participate in the <strong>LTB hearing</strong> for any above-guideline (AGI) application.",
                   "If you already overpaid an invalid increase, file a <strong>T1</strong> to recover it.",
                 ]} />
+                <ContextCta variant="rent-increase" province="ON" ctaId="blog_how_to_dispute_a_rent_increase_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -153,6 +155,7 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">If you already paid an increase that turns out to be invalid, you can apply to the LTB (a <strong>T1</strong>) to recover the overpayment. There are time limits, so act rather than waiting. An illegal increase doesn&apos;t become legal just because you paid it for a while.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_how_to_dispute_a_rent_increase_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

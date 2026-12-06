@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -137,6 +138,7 @@ export default function SublettingAssignmentOntarioPage() {
                   "If they refuse unreasonably or don't respond within <strong>7 days</strong>, apply to the LTB or end your tenancy on 30 days' notice.",
                   "You <strong>can't charge a subtenant more</strong> than the lawful rent you pay.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_subletting_assignment_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -228,6 +230,7 @@ export default function SublettingAssignmentOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_subletting_assignment_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

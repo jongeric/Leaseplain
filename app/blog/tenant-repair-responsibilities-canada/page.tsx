@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -183,6 +184,7 @@ export default function TenantRepairResponsibilitiesCanadaPage() {
                   "<strong>Clogged drains</strong> you caused (hair, food) are yours; infrastructure failures (a blocked main drain) are the landlord's.",
                   "It turns on <strong>who or what caused it</strong>, not who noticed it.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_tenant_repair_responsibilities_canada_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -404,6 +406,7 @@ export default function TenantRepairResponsibilitiesCanadaPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_tenant_repair_responsibilities_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

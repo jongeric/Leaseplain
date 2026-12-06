@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                   "Above-guideline increases need <strong>RTB approval</strong> based on documented costs, and you can object.",
                   "Don't pay above the guideline unless the increase has been <strong>approved</strong>.",
                 ]} />
+                <ContextCta variant="rent-increase" province="MB" ctaId="blog_manitoba_rent_increase_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If an increase exceeds the guideline without approval, skips the three-month notice, or comes more than once a year, you can <strong>object through the Residential Tenancies Branch</strong>. Keep paying your lawful rent and put your objection in writing.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="MB" ctaId="blog_manitoba_rent_increase_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

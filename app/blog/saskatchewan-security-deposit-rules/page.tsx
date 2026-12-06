@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function SaskatchewanSecurityDepositRulesPage() {
                   "Deductions only for <strong>unpaid rent/utilities and damage beyond normal wear</strong>.",
                   "Dispute an unfair hold through the <strong>Office of Residential Tenancies (ORT)</strong> — an inspection report and photos help.",
                 ]} />
+                <ContextCta variant="deposit" province="SK" ctaId="blog_saskatchewan_security_deposit_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function SaskatchewanSecurityDepositRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to the <strong>Office of Residential Tenancies (ORT)</strong>. A move-in and move-out inspection and photos are your strongest evidence.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="SK" ctaId="blog_saskatchewan_security_deposit_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

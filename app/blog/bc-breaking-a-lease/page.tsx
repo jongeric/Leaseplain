@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function BcBreakingALeasePage() {
                   "You can end early to escape <strong>family or household violence</strong>, or to move into long-term care, with the required notice and confirmation.",
                   "Assignment or sublet is usually the <strong>cleanest exit</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_breaking_a_lease_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function BcBreakingALeasePage() {
                   </ul>
                 </div>
 
+                <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_breaking_a_lease_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

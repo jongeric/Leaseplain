@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -127,6 +128,7 @@ export default function CashForKeysOntarioPage() {
                   "Tenants often negotiate <strong>several months' rent or more</strong>, especially in tight markets.",
                   "Harassment or pressure after you decline can support a <strong>T2</strong> application.",
                 ]} />
+                <ContextCta variant="notice-check" province="ON" ctaId="blog_cash_for_keys_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -204,6 +206,7 @@ export default function CashForKeysOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_cash_for_keys_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

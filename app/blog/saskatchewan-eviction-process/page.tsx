@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function SaskatchewanEvictionProcessPage() {
                   "<strong>Respond before the deadline</strong> and make your case at the ORT with your lease and payment records.",
                   "Free help: <strong>Pro Bono Law Saskatchewan</strong>, CLASSIC, and Legal Aid Saskatchewan for eligible tenants.",
                 ]} />
+                <ContextCta variant="notice-check" province="SK" ctaId="blog_saskatchewan_eviction_process_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function SaskatchewanEvictionProcessPage() {
                   <p className="text-slate-700 leading-relaxed">Saskatchewan tenants can get help from the ORT, Pro Bono Law Saskatchewan, CLASSIC (Community Legal Assistance Services for Saskatoon Inner City), and Legal Aid Saskatchewan. Get advice early if the stakes are high.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="SK" ctaId="blog_saskatchewan_eviction_process_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

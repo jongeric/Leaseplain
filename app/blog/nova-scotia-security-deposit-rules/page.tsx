@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NovaScotiaSecurityDepositRulesPage() {
                   "The deposit <strong>earns interest</strong> at the province's set rate.",
                   "Dispute an unfair hold through the <strong>Residential Tenancies Program</strong> — move-in/move-out photos help.",
                 ]} />
+                <ContextCta variant="deposit" province="NS" ctaId="blog_nova_scotia_security_deposit_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function NovaScotiaSecurityDepositRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to the <strong>Residential Tenancies Program</strong> (Director of Residential Tenancies). Photos at move-in and move-out are your strongest evidence.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="NS" ctaId="blog_nova_scotia_security_deposit_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

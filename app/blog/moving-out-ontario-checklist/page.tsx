@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -226,6 +227,7 @@ export default function MovingOutOntarioChecklistPage() {
                   "Do a <strong>move-out inspection</strong> and take dated photos of the empty unit.",
                   "Return the keys and leave a <strong>forwarding address</strong> for any money owed.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_moving_out_ontario_checklist_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -327,6 +329,7 @@ export default function MovingOutOntarioChecklistPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_moving_out_ontario_checklist_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

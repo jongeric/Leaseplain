@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -125,6 +126,7 @@ export default function TenantLawyerCostPage() {
                   "You can <strong>represent yourself</strong> at the LTB — help matters most for evictions, large claims, or a bad-faith N12.",
                   "Don't assume you'll <strong>recover your costs</strong> — tribunals award them sparingly.",
                 ]} />
+                <ContextCta variant="lawyer" ctaId="blog_tenant_lawyer_cost_canada_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian legal-aid & tribunal practice" />
                 <TableOfContents />
 
@@ -158,6 +160,7 @@ export default function TenantLawyerCostPage() {
                   <p className="text-slate-700 leading-relaxed">You can represent yourself at the LTB and most provincial tribunals, and many tenants do. Representation pays off most when: it&apos;s an <Link href="/blog/how-to-fight-an-illegal-eviction-ontario" className="text-blue-600 hover:underline">eviction</Link>, there&apos;s a large money claim, the facts are genuinely disputed, it&apos;s a possible <Link href="/blog/bad-faith-n12-t5-compensation-ontario" className="text-blue-600 hover:underline">bad-faith N12</Link>, or the landlord already has a representative.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_tenant_lawyer_cost_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

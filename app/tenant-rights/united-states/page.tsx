@@ -6,6 +6,7 @@ import { MapPin, ChevronRight, Upload, Globe, Shield, AlertTriangle, CheckCircle
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -100,6 +101,11 @@ export default function UnitedStatesTenantRightsPage() {
               through the Fair Housing Act and other statutes. This guide covers federal
               protections, state-by-state key rules, and where to get help.
             </p>
+          </div>
+        </section>
+        <section className="px-4 pt-10">
+          <div className="max-w-4xl mx-auto">
+            <ContextCta variant="lease-check" ctaId="tenant_rights_united_states_after_intro" />
           </div>
         </section>
 
@@ -620,6 +626,7 @@ export default function UnitedStatesTenantRightsPage() {
         {/* FAQ */}
         <section className="py-14 px-4 border-b border-slate-100">
           <div className="max-w-4xl mx-auto">
+            <ContextCta variant="lease-check" ctaId="tenant_rights_united_states_before_faq" className="mb-8" />
             <h2 className="text-2xl font-bold text-slate-900 mb-2">Frequently Asked Questions</h2>
             <p className="text-slate-600 text-sm mb-8 leading-relaxed">
               Common questions about tenant rights in the United States.

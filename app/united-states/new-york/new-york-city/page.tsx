@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -135,6 +136,7 @@ export default function NewYorkCityPage() {
                 "Some units (single-family homes, condos, recent construction) are <strong>exempt</strong> — confirm your coverage.",
                 "Overcharged on a stabilized rent? File a <strong>DHCR complaint</strong> — up to a 6-year lookback and treble damages for willful overcharges.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_new_york_new_york_city_after_takeaways" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">NYC&apos;s Rental Regulatory System</h2>
@@ -211,6 +213,7 @@ export default function NewYorkCityPage() {
                 </ul>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_new_york_new_york_city_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

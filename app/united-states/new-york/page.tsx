@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -98,6 +99,7 @@ export default function NewYorkPage() {
                 "Eviction notice scales with tenancy: <strong>14 days for non-payment</strong>; 30 / 60 / 90 days for month-to-month by length.",
                 "Landlords must keep units <strong>habitable</strong> — report serious violations to NYC HPD.",
               ]} />
+              <ContextCta variant="lease-check" ctaId="united_states_new_york_after_takeaways" />
               <ReviewedByline updated="October 2026" jurisdiction="New York Real Property Law & HSTPA" />
 
               <div>
@@ -164,6 +166,7 @@ export default function NewYorkPage() {
                 <p className="mt-4 text-sm text-slate-500">More NY cities coming soon — Buffalo, Albany, Rochester, and others.</p>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="united_states_new_york_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

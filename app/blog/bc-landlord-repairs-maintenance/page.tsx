@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function BcLandlordRepairsMaintenancePage() {
                   "For non-emergencies, <strong>apply to the RTB</strong> rather than withholding or deducting rent on your own.",
                   "The RTB can order repairs <strong>plus a rent reduction</strong> for the time you went without.",
                 ]} />
+                <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_landlord_repairs_maintenance_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function BcLandlordRepairsMaintenancePage() {
                   <p className="text-slate-700 leading-relaxed">When repairs aren&apos;t done or a service is lost, the RTB can order a <strong>rent reduction</strong> for the period you went without, plus other remedies. You generally shouldn&apos;t just stop paying rent on your own — apply to the RTB instead, so you&apos;re protected.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_landlord_repairs_maintenance_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

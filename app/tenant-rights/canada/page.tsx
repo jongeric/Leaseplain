@@ -7,6 +7,7 @@ import { Shield, ChevronRight, Upload, MapPin, CheckCircle, AlertTriangle } from
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -226,6 +227,11 @@ export default function CanadaTenantRightsPage() {
               increases, deposits, and eviction. Here is how the provinces compare and what every
               Canadian tenant is entitled to regardless of where they live.
             </p>
+          </div>
+        </section>
+        <section className="px-4 pt-10">
+          <div className="max-w-5xl mx-auto">
+            <ContextCta variant="lease-check" ctaId="tenant_rights_canada_after_intro" />
           </div>
         </section>
 
@@ -479,6 +485,7 @@ export default function CanadaTenantRightsPage() {
         {/* FAQ */}
         <section className="py-14 px-4 border-b border-slate-100">
           <div className="max-w-4xl mx-auto">
+            <ContextCta variant="lease-check" ctaId="tenant_rights_canada_before_faq" className="mb-8" />
             <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>
             <div className="border border-slate-100 rounded-xl px-6">
               <FAQAccordion items={faqItems} />

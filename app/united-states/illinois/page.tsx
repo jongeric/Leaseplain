@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -97,6 +98,7 @@ export default function IllinoisPage() {
                   "<strong>Chicago's RLTO</strong> adds strong protections: deposit interest, late-fee limits, and up to 2&times; the deposit for violations.",
                   "Repair-and-deduct is <strong>limited</strong> — follow the statute (or Chicago RLTO) precisely; outright withholding is risky.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_illinois_after_takeaways" />
                 <ReviewedByline updated="October 2026" jurisdiction="Illinois statutes & the Chicago RLTO" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Illinois Tenancy Law Overview</h2>
@@ -138,6 +140,7 @@ export default function IllinoisPage() {
                   <p className="mt-4 text-sm text-slate-500">A dedicated Chicago RLTO guide is coming soon.</p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="united_states_illinois_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

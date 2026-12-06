@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
                   "Rent can only rise under the <strong>normal rules</strong> — the guideline, once every 12 months, 90 days' notice on Form N1.",
                   "A <strong>verbal agreement to a bigger increase isn't enforceable</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_no_written_lease_tenant_rights_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">A verbal periodic tenancy is treated as month-to-month. To leave, give <strong>60 days&apos; written notice on Form N9</strong>. The landlord can only end it for a valid reason through the LTB — never by simply telling you to go.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_no_written_lease_tenant_rights_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

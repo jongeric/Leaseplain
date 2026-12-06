@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import { Percent, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import Link from "next/link";
+import ContextCta from "@/components/ContextCta";
 
 // Ontario's rent increase guideline by year. The interest a landlord owes on a
 // last month's rent (LMR) deposit is set at the guideline in effect for the
@@ -161,6 +162,8 @@ export default function DepositInterestCalculatorClient() {
               Deposit Interest Request Letter
             </Link>
           </div>
+
+          <ContextCta variant="lease-check" province="ON" ctaId="tools_deposit_interest_calculator_before_faq" className="mb-8" />
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={[

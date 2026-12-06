@@ -7,6 +7,7 @@ import { TrendingUp, CheckCircle, AlertTriangle, ChevronRight, Upload, Info } fr
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -218,6 +219,7 @@ export default function RentIncreaseRulesPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-16">
+              <ContextCta variant="rent-increase" ctaId="tenant_rights_rent_increase_rules_after_intro" />
 
               {/* ── Ontario ── */}
               <div id="ontario">
@@ -584,6 +586,7 @@ export default function RentIncreaseRulesPage() {
                 </p>
               </div>
 
+              <ContextCta variant="lease-check" ctaId="tenant_rights_rent_increase_rules_before_faq" />
               {/* ── FAQ ── */}
               <div id="faq">
                 <h2 className="text-2xl font-bold text-slate-900 mb-5">Frequently Asked Questions</h2>

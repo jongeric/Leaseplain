@@ -5,10 +5,12 @@ import { useRouter } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import DisclaimerBanner from "@/components/DisclaimerBanner";
-import { Upload, FileText, Type, AlertCircle, Loader2, X, CheckCircle } from "lucide-react";
+import Link from "next/link";
+import { Upload, FileText, Type, AlertCircle, Loader2, X, CheckCircle, Lock } from "lucide-react";
 import { cn } from "@/lib/utils";
 import FAQAccordion from "@/components/FAQAccordion";
-import { track, setPendingAnalysisCompleted } from "@/lib/analytics";
+import { track, trackCtaClick, setPendingAnalysisCompleted } from "@/lib/analytics";
+import { LEASE_CHECK_PRIVACY } from "@/lib/cta";
 
 type InputMode = "paste" | "upload";
 
@@ -185,9 +187,9 @@ export default function UploadClient() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main className="flex-1 py-8 sm:py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
-          <div className="text-center mb-10">
+          <div className="text-center mb-6">
             <h1 className="text-3xl font-bold text-slate-900 mb-2">
               Analyze Your Lease
             </h1>
@@ -197,9 +199,8 @@ export default function UploadClient() {
             </p>
           </div>
 
-          <DisclaimerBanner />
-
-          <div className="mt-6 bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+          {/* The input is the first thing on the page; the disclaimer sits below the card. */}
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
             {/* Mode toggle */}
             <div className="flex gap-2 p-1 bg-slate-100 rounded-xl mb-6">
               <button
@@ -331,6 +332,17 @@ export default function UploadClient() {
               </div>
             )}
 
+            {/* Privacy line — keep factual: lease text is sent to our server and the AI
+                provider, and /api/analyze attempts to save it (see lib/db.ts). */}
+            <p className="mt-3 flex items-start gap-1.5 text-xs text-slate-500">
+              <Lock className="w-3.5 h-3.5 mt-px flex-shrink-0" aria-hidden="true" />
+              <span>
+                {LEASE_CHECK_PRIVACY}. Your lease is sent securely to our servers and our AI provider to
+                generate your report.{" "}
+                <Link href="/privacy" className="underline hover:text-slate-700">Privacy policy</Link>
+              </span>
+            </p>
+
             {/* Error message */}
             {error && (
               <div className="mt-4 flex items-start gap-2 text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl p-3">
@@ -341,7 +353,10 @@ export default function UploadClient() {
 
             {/* Submit */}
             <button
-              onClick={handleSubmit}
+              onClick={() => {
+                trackCtaClick({ cta_id: "upload_analyze_submit", page_type: "upload" });
+                handleSubmit();
+              }}
               disabled={loading || extracting}
               className="mt-6 w-full flex items-center justify-center gap-2 bg-indigo-600 text-white font-semibold py-3.5 rounded-xl hover:bg-indigo-700 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
             >
@@ -367,6 +382,10 @@ export default function UploadClient() {
               Analysis takes 10–30 seconds. Not legal advice.
             </p>
           </div>
+
+          <div className="mt-6">
+            <DisclaimerBanner />
+          </div>
         </div>
 
         <div className="max-w-2xl mx-auto mt-12">
@@ -375,7 +394,7 @@ export default function UploadClient() {
             { q: "What file size limit does LeasePlain accept?", a: "LeasePlain accepts PDF files up to 10MB. Most residential lease PDFs are well under 5MB. If your file is larger, try compressing the PDF before uploading." },
             { q: "Can I paste my lease text instead of uploading a PDF?", a: "Yes. Use the text tab to paste your lease text directly. This works well for leases you receive as Word documents, emails, or online forms. Copy the full text, including any addenda, for the most complete analysis." },
             { q: "What happens after I upload my lease?", a: "LeasePlain's AI reads the full document and generates a structured analysis within 30–60 seconds. You'll see a summary, financial terms, red flags, unclear clauses, questions to ask, and negotiation suggestions." },
-            { q: "Is my uploaded lease kept private?", a: "Your lease is processed securely to generate your analysis. LeasePlain does not sell or share your lease data. Create an account to save and access your analysis history. See our privacy policy for full details." },
+            { q: "Is my uploaded lease kept private?", a: "Your lease is processed securely to generate your analysis. LeasePlain does not sell your lease data; it is sent to our AI provider only to generate your analysis. Create an account to save and access your analysis history. See our privacy policy for full details." },
             { q: "Can I analyze more than one lease?", a: "Yes. Free users can analyze leases with full access to core features. Pro users get unlimited analyses and access to the complete financial terms section. If you are comparing multiple apartments, Pro is well worth it." }
           ]} />
         </div>

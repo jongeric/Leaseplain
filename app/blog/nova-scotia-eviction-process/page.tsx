@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NovaScotiaEvictionProcessPage() {
                   "For unpaid rent, <strong>paying what's owed</strong> usually cancels the notice.",
                   "Free help: <strong>Dalhousie Legal Aid Service</strong> and Nova Scotia Legal Aid for eligible tenants.",
                 ]} />
+                <ContextCta variant="notice-check" province="NS" ctaId="blog_nova_scotia_eviction_process_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function NovaScotiaEvictionProcessPage() {
                   <p className="text-slate-700 leading-relaxed">Nova Scotia tenants can get help from the Residential Tenancies Program, Dalhousie Legal Aid Service, and Nova Scotia Legal Aid. Get advice early if the stakes are high.</p>
                 </div>
 
+                <ContextCta variant="lawyer" province="NS" ctaId="blog_nova_scotia_eviction_process_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

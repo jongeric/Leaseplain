@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function QuebecSecurityDepositRulesPage() {
                   "Without a deposit, the landlord must <strong>prove damage</strong> and claim through the TAL — they can't withhold anything.",
                   "Move-in and move-out <strong>photos</strong> are your best protection.",
                 ]} />
+                <ContextCta variant="deposit" province="QC" ctaId="blog_quebec_security_deposit_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -143,6 +145,7 @@ export default function QuebecSecurityDepositRulesPage() {
                   <p className="text-slate-700 leading-relaxed">Because there&apos;s no deposit, disputes about damage in Quebec are handled differently: the landlord must prove any damage you&apos;re responsible for and claim it through the TAL, rather than simply withholding money they&apos;re already holding. Document the unit&apos;s condition at move-in and move-out to protect yourself.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_security_deposit_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

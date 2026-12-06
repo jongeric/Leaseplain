@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -125,6 +126,7 @@ export default function Page() {
                   "For non-payment, <strong>paying the arrears</strong> before the order takes effect usually stops the eviction.",
                   "Rules differ by province — check your tribunal (Ontario's LTB, BC's RTB, Quebec's TAL).",
                 ]} />
+                <ContextCta variant="notice-check" ctaId="blog_can_you_be_evicted_in_winter_canada_after_takeaways" />
                 <ReviewedByline updated="November 2026" jurisdiction="Canadian residential tenancy law" />
                 <TableOfContents />
 
@@ -185,6 +187,7 @@ export default function Page() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" ctaId="blog_can_you_be_evicted_in_winter_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

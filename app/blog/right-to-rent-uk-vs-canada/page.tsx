@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -179,6 +180,7 @@ export default function RightToRentUkVsCanadaPage() {
                   "UK penalties are steep — <strong>fines up to £10k–£20k</strong> and possible criminal prosecution.",
                   "A Canadian landlord can ask relevant questions but <strong>can't require proof of citizenship, PR, or a visa</strong>.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_right_to_rent_uk_vs_canada_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -296,6 +298,7 @@ export default function RightToRentUkVsCanadaPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_right_to_rent_uk_vs_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

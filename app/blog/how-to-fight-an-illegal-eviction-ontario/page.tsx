@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -142,6 +143,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   "You never have to move just because you received a notice (including an N12) — <strong>wait for an order</strong>.",
                   "Free help: <strong>community legal clinics</strong> and Tenant Duty Counsel at the LTB (1-888-332-3234).",
                 ]} />
+                <ContextCta variant="notice-check" province="ON" ctaId="blog_how_to_fight_an_illegal_eviction_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -248,6 +250,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_how_to_fight_an_illegal_eviction_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

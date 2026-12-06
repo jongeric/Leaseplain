@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -138,6 +139,7 @@ export default function LTBWaitTimes2026Page() {
                   "You can't skip the line, but a <strong>complete, correct application with evidence</strong> avoids self-inflicted delays.",
                   "File anyway — it preserves your rights, and many cases settle faster through <strong>LTB mediation</strong>. (Check Tribunals Ontario for current figures.)",
                 ]} />
+                <ContextCta variant="notice-check" province="ON" ctaId="blog_ltb_wait_times_2026_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -229,6 +231,7 @@ export default function LTBWaitTimes2026Page() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_ltb_wait_times_2026_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -174,6 +175,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                   "Keep paying the <strong>lawful guideline portion</strong> while you dispute — the AGI amount waits for the order.",
                   "You can <strong>dispute at the hearing</strong>: challenge the expenses, their useful life, and whether the work was elective.",
                 ]} />
+                <ContextCta variant="rent-increase" province="ON" agi ctaId="blog_above_guideline_rent_increase_ontario_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -446,6 +448,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                   </div>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_above_guideline_rent_increase_ontario_before_faq" />
                 {/* FAQ */}
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

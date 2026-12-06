@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                   "Disputes are decided through <strong>Residential Tenancies (Service NL)</strong>.",
                   "Dated move-in/move-out photos are your <strong>best protection</strong>.",
                 ]} />
+                <ContextCta variant="deposit" province="NL" ctaId="blog_newfoundland_security_deposit_rules_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -147,6 +149,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                   <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to <strong>Residential Tenancies</strong> (Service NL). A move-in and move-out record and photos are your strongest evidence.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="NL" ctaId="blog_newfoundland_security_deposit_rules_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

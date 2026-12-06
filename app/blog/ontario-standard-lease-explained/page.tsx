@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -144,6 +145,7 @@ export default function OntarioStandardLeaseExplainedPage() {
                   "Extra clauses are allowed (s.15), but any that <strong>conflict with the RTA are void</strong> even if signed.",
                   "Common void add-ons: <strong>guest bans, all-repairs-on-tenant, and extra deposits</strong> beyond last month's rent.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_standard_lease_explained_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -307,6 +309,7 @@ export default function OntarioStandardLeaseExplainedPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_standard_lease_explained_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

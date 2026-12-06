@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function MouldInARentalOntarioPage() {
                   "File a <strong>T6</strong> at the LTB for a remediation order plus a rent abatement.",
                   "Mould alone isn't an automatic right to leave — <strong>get tenant-clinic advice</strong> before breaking the lease.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_mould_in_a_rental_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -152,6 +154,7 @@ export default function MouldInARentalOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">Withholding rent on your own can put you at risk of an N4 and eviction. Instead, document everything, escalate through the city and the LTB, and let a T6 application recover an abatement. See <Link href="/blog/withholding-rent-repairs-ontario" className="text-blue-600 hover:underline">can I withhold rent over repairs?</Link> for why the formal route is safer.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_mould_in_a_rental_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

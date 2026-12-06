@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -119,6 +120,7 @@ export default function RoomingHouseTenantRightsOntarioPage() {
                   "If covered, only the <strong>LTB can order an eviction</strong>, enforced by the Sheriff.",
                   "A landlord who <strong>locks you out</strong> or removes your belongings is acting illegally.",
                 ]} />
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_rooming_house_tenant_rights_ontario_after_takeaways" />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 
@@ -153,6 +155,7 @@ export default function RoomingHouseTenantRightsOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">Some rooming houses aren&apos;t licensed or up to fire code. As with an <Link href="/blog/illegal-basement-apartment-ontario" className="text-blue-600 hover:underline">illegal basement apartment</Link>, that doesn&apos;t strip your tenant rights — but do check you have working smoke and carbon-monoxide alarms and a safe exit.</p>
                 </div>
 
+                <ContextCta variant="lease-check" province="ON" ctaId="blog_rooming_house_tenant_rights_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

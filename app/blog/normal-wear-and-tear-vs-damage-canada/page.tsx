@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -189,6 +190,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                   "Tribunals apply <strong>depreciation</strong> — a 10-year-old carpet with a 15-year life means you owe only 5/15ths of replacement.",
                   "<strong>Dated move-in and move-out photos</strong> are your best defence.",
                 ]} />
+                <ContextCta variant="lease-check" ctaId="blog_normal_wear_and_tear_vs_damage_canada_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -412,6 +414,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                   </div>
                 </div>
 
+                <ContextCta variant="lease-check" ctaId="blog_normal_wear_and_tear_vs_damage_canada_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

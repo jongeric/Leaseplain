@@ -11,6 +11,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -143,6 +144,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                   "It needs <strong>60 days' notice, one month's compensation</strong>, and the official Form N12 — and you can dispute it at the LTB.",
                   "Rent can't change outside the <strong>normal rent-increase rules</strong>.",
                 ]} />
+                <ContextCta variant="notice-check" ctaId="blog_landlord_selling_property_tenant_rights_after_takeaways" />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 
@@ -418,6 +420,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                   </p>
                 </div>
 
+                <ContextCta variant="lawyer" ctaId="blog_landlord_selling_property_tenant_rights_before_faq" />
                 {/* FAQ */}
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">

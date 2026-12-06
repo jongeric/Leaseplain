@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -99,6 +100,13 @@ export default function GeorgiaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "The <strong>Safe at Home Act (2024)</strong> caps Georgia deposits at <strong>two months' rent</strong> — the state's first deposit limit.",
+                  "Deposits must be returned within <strong>30 days</strong> with an itemized statement of deductions.",
+                  "Georgia has <strong>no rent control</strong> (preempted statewide); rent is fixed during a lease.",
+                  "Eviction is a court <strong>&ldquo;dispossessory&rdquo;</strong> action — self-help lockouts are not allowed.",
+                  "Month-to-month notice: <strong>60 days from the landlord, 30 from the tenant</strong>; there's no statutory entry-notice rule, so the lease controls.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Georgia Code & the Safe at Home Act" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Georgia Tenancy Law Overview</h2>

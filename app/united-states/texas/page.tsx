@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -99,6 +100,13 @@ export default function TexasPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Texas has <strong>no rent control</strong> — no cap on how much or how often rent rises; your lease terms govern.",
+                  "There's <strong>no statutory cap</strong> on the deposit; it must be returned within <strong>30 days</strong> of surrendering the unit.",
+                  "Bad-faith withholding can cost a landlord <strong>3&times; the amount, plus $100 and attorney's fees</strong>.",
+                  "Eviction needs a written <strong>notice to vacate (commonly 3 days)</strong>, then a court suit — self-help lockouts are illegal.",
+                  "No simple rent withholding — use the statutory <strong>repair-and-remedy process</strong> (§ 92.056).",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Texas Property Code, Chapter 92" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Texas Tenancy Law Overview</h2>

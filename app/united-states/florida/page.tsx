@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -99,6 +100,13 @@ export default function FloridaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Florida has <strong>no rent control</strong> (a 2023 state law bars cities and counties from enacting it).",
+                  "There's <strong>no cap</strong> on the deposit; return it within <strong>15 days</strong> (no claim) or send written notice within <strong>30 days</strong> to keep any.",
+                  "Rent-increase/termination notice: <strong>30 days (month-to-month), 60 days (year-to-year)</strong>.",
+                  "Entry needs at least <strong>12 hours' notice</strong>, between 7:30 a.m. and 8:00 p.m. (§ 83.53).",
+                  "For repairs, give <strong>7 days' written notice</strong>; then you may withhold rent or terminate (§ 83.56).",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Florida Statutes, Chapter 83" />
 
                 <div>

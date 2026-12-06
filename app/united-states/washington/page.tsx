@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -99,6 +100,13 @@ export default function WashingtonPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Rent increases are capped (HB 1217, 2025) at the lesser of 7% + CPI or 10% — <strong>9.683% for 2026</strong> — with none in the first year.",
+                  "<strong>No statewide deposit dollar cap</strong>, but a move-in checklist is required and the deposit returns within <strong>30 days</strong> (Seattle caps at one month).",
+                  "Washington requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650); non-payment uses a 14-day pay-or-vacate notice.",
+                  "Entry needs at least <strong>2 days' notice</strong> (1 day to show the unit), except in a genuine emergency.",
+                  "Rent-increase notice is <strong>90 days</strong> statewide (Seattle requires 180).",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Washington RCW 59.18 & HB 1217" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Washington Tenancy Law Overview</h2>

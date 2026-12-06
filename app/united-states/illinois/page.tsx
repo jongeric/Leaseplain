@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -99,6 +100,13 @@ export default function IllinoisPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Illinois has <strong>no rent control</strong> — it's preempted statewide (50 ILCS 825).",
+                  "<strong>No statewide deposit cap</strong>; landlords with 5+ units must itemize within 30 days and refund within <strong>45 days</strong>.",
+                  "Eviction notice: <strong>5 days for non-payment, 10 days for a lease violation</strong>, then a court case — lockouts are illegal.",
+                  "<strong>Chicago's RLTO</strong> adds strong protections: deposit interest, late-fee limits, and up to 2&times; the deposit for violations.",
+                  "Repair-and-deduct is <strong>limited</strong> — follow the statute (or Chicago RLTO) precisely; outright withholding is risky.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Illinois statutes & the Chicago RLTO" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Illinois Tenancy Law Overview</h2>

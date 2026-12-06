@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -108,6 +109,13 @@ export default function NewYorkPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+              <KeyTakeaways items={[
+                "New York has one of the strongest <strong>rent-regulation</strong> systems; NYC has rent-stabilized and rent-controlled units.",
+                "Security deposits are capped at <strong>one month's rent</strong> statewide (2019 HSTPA).",
+                "<strong>Rent-stabilized</strong> tenants get guaranteed renewals; increases are set by the Rent Guidelines Board.",
+                "Eviction notice scales with tenancy: <strong>14 days for non-payment</strong>; 30 / 60 / 90 days for month-to-month by length.",
+                "Landlords must keep units <strong>habitable</strong> — report serious violations to NYC HPD.",
+              ]} />
               <ReviewedByline updated="October 2026" jurisdiction="New York Real Property Law & HSTPA" />
 
               <div>

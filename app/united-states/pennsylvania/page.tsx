@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -99,6 +100,13 @@ export default function PennsylvaniaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Deposits are capped at <strong>two months' rent in year one</strong>, dropping to <strong>one month from year two</strong> onward.",
+                  "Deposits return within <strong>30 days</strong> with an itemized list; a late return can mean <strong>double</strong> the wrongfully withheld amount.",
+                  "Pennsylvania has <strong>no rent control</strong>; rent is fixed during a lease term.",
+                  "Non-payment eviction needs a <strong>10-day notice to quit</strong> — but many leases waive it (check yours); only a court can evict.",
+                  "There's <strong>no statutory entry-notice</strong> period — the lease governs, so ask for reasonable notice in writing.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Pennsylvania Landlord and Tenant Act of 1951" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Pennsylvania Tenancy Law Overview</h2>

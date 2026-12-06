@@ -6,6 +6,7 @@ import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -108,6 +109,13 @@ export default function CaliforniaPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+              <KeyTakeaways items={[
+                "<strong>Statewide rent control</strong> (AB 1482): annual increases capped at 5% + local CPI (max 10%) for most buildings 15+ years old.",
+                "Security deposits are capped at <strong>one month's rent</strong> (AB 12, 2024), returned within <strong>21 days</strong>.",
+                "<strong>Just cause</strong> is required to evict under AB 1482; no-fault evictions after 12 months need relocation assistance.",
+                "Strong <strong>habitability</strong> standard — repair-and-deduct (up to one month's rent) for serious failures.",
+                "Tenants can generally <strong>sublet with consent</strong> that can't be unreasonably withheld.",
+              ]} />
               <ReviewedByline updated="October 2026" jurisdiction="California Civil Code & AB 1482" />
 
               <div>

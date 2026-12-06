@@ -30,7 +30,7 @@ const steps = [
       "Supports PDF and plain-text formats",
       "Works with leases from Ontario, BC, Alberta, and more",
       "No account required for your first analysis",
-      "Your lease is never saved or shared",
+      "Your lease is never sold",
     ],
   },
   {

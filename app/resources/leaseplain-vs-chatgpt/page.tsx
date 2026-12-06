@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "LeasePlain vs ChatGPT for Lease Review | Which AI Tool Is Better?",
-  description: "Comparing LeasePlain vs ChatGPT for lease analysis: purpose-built vs general AI, structured output vs free-form chat, tenant-specific risk scoring vs generic summaries. Which tool actually helps renters?",
+  description: "LeasePlain vs ChatGPT for lease review: a fixed lease report with severity-rated red flags vs an open-ended chat. What each does well, what LeasePlain does with your lease, and when to use which.",
   keywords: [
     "leaseplain vs chatgpt",
     "AI lease review tool comparison",
@@ -27,62 +27,62 @@ export const metadata: Metadata = buildMetadata({
 const comparisonRows = [
   {
     feature: "Purpose",
-    leaseplain: "Purpose-built for residential lease analysis",
+    leaseplain: "Built only for residential lease review",
     chatgpt: "General-purpose AI assistant (all topics)",
     lpWins: true,
   },
   {
     feature: "Output structure",
-    leaseplain: "Structured report: summary, financials, red flags, questions, negotiation points",
-    chatgpt: "Free-form conversational response — varies every time",
+    leaseplain: "Same six-part report every time: summary, financial terms, red flags, unclear clauses, questions to ask, negotiation suggestions",
+    chatgpt: "Free-form answer; structure depends on your prompt",
     lpWins: true,
   },
   {
-    feature: "Risk scoring",
-    leaseplain: "Explicit high/medium/low risk flag per clause",
-    chatgpt: "No consistent risk categorization by default",
+    feature: "Red flag severity",
+    leaseplain: "Each red flag is rated high, medium or low",
+    chatgpt: "Only if you ask for it",
     lpWins: true,
   },
   {
-    feature: "Jurisdiction awareness",
-    leaseplain: "Trained on Canadian provincial and US state tenancy law",
-    chatgpt: "General legal knowledge — may not know current provincial rules",
-    lpWins: true,
+    feature: "Law in your province or state",
+    leaseplain: "Report is based on your lease text; it is not checked against a statute database. Our free guides explain the rules by province and state, with official sources",
+    chatgpt: "General knowledge; may not reflect the latest provincial or state rules",
+    lpWins: false,
   },
   {
-    feature: "Privacy",
-    leaseplain: "Document processed and discarded; never stored or used for training",
-    chatgpt: "Conversations may be used for model training (check settings)",
-    lpWins: true,
+    feature: "What happens to your lease",
+    leaseplain: "Sent to Anthropic's Claude API to generate the report. LeasePlain saves the lease text and the report, and uploaded PDFs are kept in file storage. See our privacy policy",
+    chatgpt: "Kept in your ChatGPT history; may be used to improve models unless you turn this off in settings",
+    lpWins: false,
   },
   {
     feature: "Ease of use",
-    leaseplain: "Upload and receive report — no prompting required",
+    leaseplain: "Paste or upload, get the report; no prompting needed",
     chatgpt: "Requires crafting prompts; output quality depends on how you ask",
     lpWins: true,
   },
   {
     feature: "Follow-up questions",
-    leaseplain: "Limited — currently focused on the initial report",
-    chatgpt: "Excellent — you can ask unlimited follow-up questions",
+    leaseplain: "None: one report per lease, no chat",
+    chatgpt: "Yes: you can keep asking about any clause",
     lpWins: false,
   },
   {
-    feature: "File upload",
-    leaseplain: "PDF, DOCX, image files natively supported",
-    chatgpt: "File upload available in paid ChatGPT tiers only",
-    lpWins: true,
+    feature: "What you can submit",
+    leaseplain: "Pasted text or a PDF up to 10 MB (text-based PDFs work best)",
+    chatgpt: "Text and file uploads; limits depend on your plan",
+    lpWins: false,
   },
   {
     feature: "Cost",
-    leaseplain: "Free",
-    chatgpt: "Free tier available; advanced features require Plus ($20/month)",
+    leaseplain: "Free, no account required",
+    chatgpt: "Free tier; paid plans add higher limits and features",
     lpWins: true,
   },
   {
     feature: "Legal disclaimer clarity",
-    leaseplain: "Explicit not-legal-advice disclaimer on every analysis",
-    chatgpt: "Disclaimer depends on how you phrase your question",
+    leaseplain: "Every report says it is not legal advice",
+    chatgpt: "May or may not include one",
     lpWins: true,
   },
 ];
@@ -90,19 +90,19 @@ const comparisonRows = [
 const faqs = [
   {
     q: "Can I just paste my lease into ChatGPT instead of using LeasePlain?",
-    a: "You can, but the results will be inconsistent and require you to know the right questions to ask. ChatGPT is a general-purpose tool — it will produce a response, but the structure, depth, and jurisdiction-specific accuracy will vary significantly based on how you prompt it. LeasePlain produces a consistent, structured report every time with jurisdiction-aware analysis.",
+    a: "You can. ChatGPT will answer, but what it covers and how it is organized depends on how you ask, and it may skip things you didn't ask about. LeasePlain gives the same six-part report every time (summary, financial terms, red flags rated by severity, unclear clauses, questions to ask, negotiation suggestions) without any prompting. Neither one checks your lease against your province's or state's statutes for you.",
   },
   {
     q: "Is LeasePlain more accurate than ChatGPT for lease review?",
-    a: "LeasePlain is purpose-trained for lease analysis with specific knowledge of Canadian provincial tenancy law and US residential leases. For this specific task, it produces more consistently structured and jurisdiction-relevant output than asking ChatGPT the same question. However, both are AI tools with limitations, and neither replaces a qualified lawyer.",
+    a: "Not necessarily. LeasePlain is not a specially trained model: it runs Anthropic's Claude with fixed lease-review instructions. What it adds is consistency (the same structured report with severity-rated red flags every time), not extra legal knowledge. Both are AI tools that can make mistakes, and neither replaces a qualified lawyer or paralegal.",
   },
   {
-    q: "What about using ChatGPT-4 or Claude for lease review?",
-    a: "More capable general AI models (GPT-4, Claude) will produce better results than older models when prompted correctly, but they still lack the purpose-built structure, consistent output format, and jurisdiction-specific training that LeasePlain provides. They also require more user effort to get useful results.",
+    q: "What about using GPT-4 or Claude directly for lease review?",
+    a: "Capable general models can do a good job if you prompt them well. LeasePlain itself uses Anthropic's Claude. The difference is that LeasePlain gives it the same lease-review instructions every time and returns a fixed report format, so you don't have to write the prompt or remember to ask about red flags.",
   },
   {
     q: "Does LeasePlain use ChatGPT (OpenAI) under the hood?",
-    a: "LeasePlain uses large language model technology for its analysis. The specific model and infrastructure are proprietary, but the key distinction is that LeasePlain's analysis pipeline is purpose-built for lease review — including the document parsing, clause identification logic, and structured output formatting — regardless of the underlying model.",
+    a: "No. LeasePlain uses Anthropic's Claude through its API, not OpenAI. It sends your lease text (or PDF) with fixed instructions to explain it in plain English for clarity only, and formats the answer into its six-part report. If the AI service is unavailable, a simpler rule-based check of common lease terms may be used instead.",
   },
   {
     q: "When would I use ChatGPT instead of LeasePlain?",
@@ -115,10 +115,10 @@ export default function LeasePlainVsChatGPTPage() {
     <>
       <ArticleSchema
         headline="LeasePlain vs ChatGPT for Lease Review"
-        description="Comparing LeasePlain vs ChatGPT for lease analysis: purpose-built vs general AI, structured output vs free-form chat, tenant-specific risk scoring vs generic summaries. Which tool actually helps renters?"
+        description="LeasePlain vs ChatGPT for lease review: a fixed lease report with severity-rated red flags vs an open-ended chat. What each does well, what LeasePlain does with your lease, and when to use which."
         url="https://leaseplain.com/resources/leaseplain-vs-chatgpt"
-        datePublished="2025-01-15"
-        dateModified="2026-05-15"
+        datePublished="2026-05-07"
+        dateModified="2026-12-06"
         keywords={["leaseplain vs chatgpt", "AI lease review tool comparison", "best AI for lease review", "chatgpt lease analysis", "ai lease analyzer"]}
       />
       <script
@@ -170,13 +170,13 @@ export default function LeasePlainVsChatGPTPage() {
             <p className="text-slate-600 leading-relaxed mb-4">
               ChatGPT and similar general AI tools <em>can</em> help you understand a lease, but
               getting useful output requires knowing how to prompt them — and the results are
-              inconsistent. LeasePlain was built specifically for lease review and produces a
-              structured, risk-scored, jurisdiction-aware report with no prompting required.
+              inconsistent. LeasePlain was built specifically for lease review and produces the same
+                structured report every time, with red flags rated by severity and no prompting required.
             </p>
             <p className="text-slate-600 leading-relaxed">
               For a first-time renter or anyone who just wants clear answers without learning AI
               prompting techniques, LeasePlain is the better starting point. For deep follow-up
-              questions on specific clauses, a capable general AI (GPT-4, Claude) can be a useful
+              questions on specific clauses, a general AI chat tool can be a useful
               complement.
             </p>
           </section>
@@ -228,26 +228,25 @@ export default function LeasePlainVsChatGPTPage() {
           {/* Purpose-Built Advantage */}
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <h2 className="text-xl font-bold text-slate-900 mb-4">
-              What &ldquo;Purpose-Built&rdquo; Actually Means
+              What &ldquo;Built for Leases&rdquo; Actually Means
             </h2>
             <div className="space-y-4 text-slate-600 text-sm leading-relaxed">
               <p>
-                When we say LeasePlain is purpose-built for lease analysis, we mean the entire
-                pipeline — from document parsing to output formatting — was designed specifically
-                for this task. ChatGPT is a general intelligence tool that can discuss leases among
-                millions of other topics.
+                LeasePlain does one job. It sends your lease to Anthropic&apos;s Claude with the same
+                lease-review instructions every time and turns the answer into a fixed report.
+                ChatGPT is a general assistant that can discuss leases among many other topics.
               </p>
               <p>
                 The practical difference: LeasePlain consistently identifies the same six categories
-                (summary, financials, red flags, unclear clauses, questions, negotiation points)
-                in every analysis. ChatGPT&apos;s output structure depends entirely on how you ask. If
+                (summary, financial terms, red flags, unclear clauses, questions to ask, negotiation
+                suggestions) in every report. ChatGPT&apos;s output structure depends entirely on how you ask. If
                 you forget to ask about red flags, ChatGPT may not mention them.
               </p>
               <p>
-                LeasePlain also has specific awareness of Canadian provincial tenancy legislation
-                (Ontario&apos;s RTA, BC&apos;s RTA, Alberta&apos;s RTSA, etc.) and US state landlord-tenant law.
-                A general AI may have some of this knowledge, but it&apos;s not the focus of its
-                training.
+                What LeasePlain does not do: the report is based on the text of your lease, and it is not
+                checked against a database of statutes or court decisions. For the rules where you live,
+                read our <Link href="/tenant-rights" className="text-indigo-600 hover:underline">tenant rights guides</Link>,
+                which cite official sources.
               </p>
             </div>
           </section>
@@ -263,9 +262,9 @@ export default function LeasePlainVsChatGPTPage() {
                     "You want a comprehensive analysis of your whole lease without any effort",
                     "You need structured output organized by category",
                     "You want explicit risk flags per clause",
-                    "You're uploading a PDF or DOCX file directly",
-                    "You care about jurisdiction-specific accuracy",
-                    "Privacy is a concern — your document should not be stored",
+                    "You have a PDF or can paste the lease text",
+                    "You want the same checklist-style report for every lease you compare",
+                    
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-2 text-sm text-indigo-800">
                       <CheckCircle className="w-3.5 h-3.5 text-indigo-500 mt-0.5 flex-shrink-0" />
@@ -346,7 +345,7 @@ export default function LeasePlainVsChatGPTPage() {
 
       <CTASection
         heading="See for yourself — it takes 60 seconds"
-        subheading="Upload your lease and get a structured, risk-scored analysis. No prompting required."
+        subheading="Upload your lease and get a structured report with severity-rated red flags. No prompting required."
         variant="dark"
       />
 

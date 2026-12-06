@@ -194,7 +194,7 @@ const faqs = [
   },
   {
     q: "Does LeasePlain store my lease document?",
-    a: "No. Your lease is processed in real time and immediately discarded after analysis. We do not store your document, share it with third parties, or use it to train AI models.",
+    a: "LeasePlain sends your lease to our AI provider, Anthropic, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We do not sell your lease or use it to train AI models. See our privacy policy for details.",
   },
   {
     q: "Which provinces and states does LeasePlain cover?",
@@ -206,7 +206,7 @@ const faqs = [
   },
   {
     q: "What file formats does LeasePlain accept?",
-    a: "LeasePlain accepts PDF files (both native and scanned), Microsoft Word documents (.docx), and image files. Scanned documents are processed with OCR technology.",
+    a: "LeasePlain accepts pasted lease text or a PDF up to 10 MB. Text-based PDFs work best. A scanned PDF is sent to the AI as a file and may be read less reliably. Word documents and image files aren't supported, so save them as a PDF or paste the text.",
   },
 ];
 

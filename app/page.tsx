@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "Is my lease document private?",
-    a: "Yes. Your document is processed securely and never stored on our servers. We analyze it in real time and discard it immediately after generating your report.",
+    a: "Your lease is sent securely to our servers and to our AI provider, Anthropic, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease. See our privacy policy for details.",
   },
   {
     q: "Can LeasePlain replace a lawyer?",
@@ -263,7 +263,7 @@ export default function HomePage() {
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3 sm:gap-6 items-center justify-center lg:justify-start text-xs" style={{ color: "color-mix(in srgb, var(--brand-fg) 68%, transparent)" }}>
-                <span className="flex items-center gap-1.5"><Lock className="w-3.5 h-3.5" /> Private &amp; never stored</span>
+                <span className="flex items-center gap-1.5"><Lock className="w-3.5 h-3.5" /> Encrypted upload &amp; not sold</span>
                 <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5" /> Built for renters in Canada &amp; the U.S.</span>
                 <span className="flex items-center gap-1.5"><CheckCircle className="w-3.5 h-3.5" /> No legal knowledge required</span>
               </div>
@@ -281,7 +281,7 @@ export default function HomePage() {
           <div className="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-0 gap-y-3 divide-x divide-line">
             {[
               { icon: MapPin, stat: "Canada + U.S.", label: "provinces and states covered" },
-              { icon: Lock, stat: "Private", label: "your document is never stored" },
+              { icon: Lock, stat: "Private", label: "your lease is never sold" },
               { icon: Clock, stat: "Under 30s", label: "to a full risk breakdown" },
             ].map((item) => (
               <div key={item.label} className="flex items-center gap-2 px-6 first:pl-0 last:pr-0">
@@ -297,7 +297,7 @@ export default function HomePage() {
         <section className="py-8 px-4 bg-white border-y border-line">
           <div className="max-w-5xl mx-auto flex flex-wrap justify-center gap-x-10 gap-y-4">
             {[
-              { icon: ShieldCheck, label: "Private & secure — document never stored" },
+              { icon: ShieldCheck, label: "Encrypted upload — your lease is never sold" },
               { icon: Clock, label: "Analysis in under 30 seconds" },
               { icon: Eye, label: "Plain English, zero legal jargon" },
               { icon: MapPin, label: "Checked against province- and state-specific rules" },
@@ -960,7 +960,7 @@ export default function HomePage() {
                 { icon: MapPin, title: "Canada & the U.S.", body: "Guidance and data for every Canadian province and major U.S. states, kept jurisdiction-specific." },
                 { icon: ShieldCheck, title: "Checked against the law", body: "Content is verified against provincial and state tenancy authorities and dated when reviewed." },
                 { icon: DollarSign, title: "Free, no account", body: "Every tool, guide, and letter is free — no paywall, no signup, no upsell." },
-                { icon: Lock, title: "Private by design", body: "Uploaded leases are analyzed in real time and never stored." },
+                { icon: Lock, title: "Your lease isn't sold", body: "Leases are sent securely to our AI provider to create your report. We save the report and lease content, and we never sell them." },
               ].map((item) => (
                 <div key={item.title} className="bg-surface-2 rounded-xl p-5 border border-line">
                   <item.icon className="w-5 h-5 text-brand mb-3" aria-hidden="true" />
@@ -1007,14 +1007,12 @@ export default function HomePage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-ink text-center mb-3">Built for Privacy, Clarity, and Renter Confidence</h2>
             <p className="text-muted text-center mb-12 max-w-2xl mx-auto text-sm leading-relaxed">
-              LeasePlain checks your lease against the tenancy rules of the applicable Canadian province or U.S. state and flags clauses
-              that deviate from what&apos;s typical or legally enforceable. Your document is processed in real time and never
-              stored after your report is generated.
+              LeasePlain uses AI to explain your lease in plain English and flag clauses that look unusual or one-sided. The report is based on your lease text; it is not checked against a statute database, so use our tenant rights guides for the rules where you live.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               {[
-                { icon: ShieldCheck, title: "How we review your lease", body: "Every clause is checked against general tenancy norms and the rules published by your province's or state's tenancy authority. Results are informational, not a legal determination." },
-                { icon: Lock, title: "Your document stays private", body: "Leases are processed to generate your report and are not retained afterward. We don't sell or share uploaded documents." },
+                { icon: ShieldCheck, title: "How we review your lease", body: "Your lease is read by Anthropic's Claude with fixed instructions to explain it for clarity only. You get a summary, financial terms, red flags, unclear clauses, questions to ask and negotiation suggestions. Results are informational, not a legal determination." },
+                { icon: Lock, title: "What happens to your lease", body: "Your lease text and report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease or share it beyond the providers that run the service." },
                 { icon: ShieldCheck, title: "Not a law firm", body: "LeasePlain provides lease education and risk information for renters. It is not a law firm and does not provide legal advice. For legal decisions or disputes, consult a qualified legal professional or your provincial or state tenancy authority." },
               ].map((t) => (
                 <div key={t.title} className="bg-surface-2 rounded-2xl p-6 border border-line">

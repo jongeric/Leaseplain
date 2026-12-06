@@ -120,7 +120,7 @@ const comparisonRows = [
   {
     feature: "Privacy / no data retention",
     chatgpt: "Check settings — not guaranteed",
-    leaseplain: "Document discarded after analysis",
+    leaseplain: "Lease content and report saved by LeasePlain; never sold (see privacy policy)",
     lawyer: "Protected by solicitor-client privilege",
   },
   {
@@ -140,7 +140,7 @@ const comparisonRows = [
 const faqs = [
   {
     q: "Can I just paste my Ontario lease into ChatGPT?",
-    a: "You can, and ChatGPT will give you a response. But it will likely miss key Ontario-specific issues: illegal key deposits, invalid no-pet clauses, above-guideline rent increase rules, and the requirement to use the mandatory standard lease form. For Ontario leases, a tool purpose-trained on the RTA will catch far more relevant issues.",
+    a: "You can, and ChatGPT will give you a response. But it will likely miss key Ontario-specific issues: illegal key deposits, invalid no-pet clauses, above-guideline rent increase rules, and the requirement to use the mandatory standard lease form. Whatever tool you use, check its points against Ontario's Residential Tenancies Act or our free Ontario tenant-rights guide, which links to official sources.",
   },
   {
     q: "Does ChatGPT know Canadian tenancy law?",
@@ -168,7 +168,7 @@ export default function CanChatGPTReviewALeasePage() {
         description="ChatGPT can explain lease language, but it doesn't know Canadian provincial law. Here's what it can and can't do — and what to use instead."
         url="https://leaseplain.com/resources/can-chatgpt-review-a-lease"
         datePublished="2026-03-15"
-        dateModified="2026-05-18"
+        dateModified="2026-12-06"
         keywords={["can chatgpt review a lease", "chatgpt lease review Canada", "AI lease review Ontario", "chatgpt vs leaseplain", "chatgpt Canadian tenancy law"]}
       />
       <script

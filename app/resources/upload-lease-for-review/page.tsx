@@ -192,7 +192,7 @@ export default function UploadLeaseForReviewPage() {
                 <ul className="space-y-3">
                   {[
                     "All data is transmitted over encrypted HTTPS connections.",
-                    "Lease content is processed only to generate your analysis and is not retained beyond the analysis session.",
+                    "Lease content is used to generate your analysis. Pasted text and the report are saved in our database, and an uploaded PDF may be kept in our file storage.",
                     "LeasePlain does not sell or share your lease content with third parties.",
                     "For full details, see our Privacy Policy.",
                   ].map((item, i) => (

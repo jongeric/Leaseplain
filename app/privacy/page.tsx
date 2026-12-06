@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/privacy",
 });
 
-const lastUpdated = "May 6, 2026";
+const lastUpdated = "December 6, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -53,8 +53,8 @@ export default function PrivacyPage() {
             <div>
               <h2 className="text-xl font-bold text-slate-900 mb-3">2. Information We Collect</h2>
               <p className="mb-3"><strong>Account information:</strong> When you create an account, we collect your email address and a password (stored as a secure hash). We do not collect your name unless you provide it.</p>
-              <p className="mb-3"><strong>Lease documents:</strong> When you upload a lease for analysis, the document is transmitted to our servers for processing. It is analyzed immediately and then permanently deleted. We do not store lease documents beyond the duration of the analysis.</p>
-              <p className="mb-3"><strong>Analysis reports:</strong> If you have an account, we store the generated analysis report (not your original lease document) in your account history. You can delete these at any time from your dashboard.</p>
+              <p className="mb-3"><strong>Lease content:</strong> When you submit a lease for analysis, it is sent to our servers and to our AI provider (see section 5) to generate your report. If you paste lease text, or upload a text-based PDF that your browser converts to text, we save that text in our database together with the report. If a PDF is sent as a file, we save the file name and the report in our database, and the PDF file itself may be kept in our file storage.</p>
+              <p className="mb-3"><strong>Analysis reports:</strong> We save each generated report so it can be opened from its link. If you are signed in, the report is also linked to your account history. To ask us to delete your reports or lease content, contact us (see section 6).</p>
               <p><strong>Usage data:</strong> We collect basic usage information (pages visited, features used, error logs) for product improvement. This data is not linked to your lease content.</p>
             </div>
 
@@ -76,10 +76,10 @@ export default function PrivacyPage() {
               </p>
               <ul className="list-disc list-inside space-y-2 text-slate-700">
                 <li>The document is transmitted using encrypted HTTPS.</li>
-                <li>It is processed in memory to generate your analysis report.</li>
-                <li>The original document is permanently deleted immediately after the analysis completes.</li>
-                <li>We do not store, index, or share your lease document with any third parties.</li>
-                <li>Your lease is never used to train machine learning models.</li>
+                <li>It is sent to our AI provider, Anthropic, to generate your analysis report.</li>
+                <li>The lease text and the report are saved in our database; a PDF sent as a file may be kept in our file storage.</li>
+                <li>We do not sell your lease or share it with third parties other than the service providers listed in section 5.</li>
+                <li>We do not use your lease to train machine learning models.</li>
               </ul>
             </div>
 
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
               <h2 className="text-xl font-bold text-slate-900 mb-3">5. Third-Party Services</h2>
               <p className="mb-3">We use the following third-party services:</p>
               <ul className="list-disc list-inside space-y-2 text-slate-700">
-                <li><strong>Anthropic (Claude API):</strong> Our AI analysis is powered by Anthropic's API. Lease content processed through the API is subject to Anthropic's data handling policies. We use the API in a manner that does not permit Anthropic to retain or train on your data.</li>
+                <li><strong>Anthropic (Claude API):</strong> Our AI analysis is powered by Anthropic&apos;s API. Lease content is sent to Anthropic&apos;s API to generate your report and is handled under Anthropic&apos;s commercial terms and data policies.</li>
                 <li><strong>Google Tag Manager / Analytics:</strong> Aggregated, anonymized traffic and usage analytics.</li>
               </ul>
             </div>
@@ -107,9 +107,7 @@ export default function PrivacyPage() {
             <div>
               <h2 className="text-xl font-bold text-slate-900 mb-3">7. Data Retention</h2>
               <p>
-                Account data is retained for as long as your account is active. If you delete your
-                account, all associated data — including analysis reports — is permanently deleted
-                within 30 days. Lease documents are never retained beyond the analysis session.
+                Account data is kept while your account is active. To ask us to delete your account and its analysis reports, contact us (see section 6).
               </p>
             </div>
 

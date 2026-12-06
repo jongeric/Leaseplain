@@ -49,7 +49,7 @@ const faqs = [
       },
       {
         q: "Is my lease kept private?",
-        a: "Yes. Your lease is processed in real time and discarded immediately after your report is generated. We do not store, sell, or share your lease document.",
+        a: "Your lease is sent securely to our servers and to our AI provider, Anthropic, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease. See our privacy policy for details.",
       },
       {
         q: "How accurate is the analysis?",
@@ -57,7 +57,7 @@ const faqs = [
       },
       {
         q: "Do I need an account to use LeasePlain?",
-        a: "You can run your first analysis without creating an account. Creating a free account lets you save your report history. A Pro subscription unlocks unlimited analyses and priority processing.",
+        a: "No. You can analyze a lease without creating an account. A free account lets you see your past reports in one place. There is no paid plan; every feature is free.",
       },
     ],
   },

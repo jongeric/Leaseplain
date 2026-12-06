@@ -31,7 +31,7 @@ const steps = [
     number: "01",
     title: "You upload your lease",
     description:
-      "LeasePlain accepts PDF, DOCX, and image files. Your document is transmitted securely over encrypted HTTPS and processed in an isolated environment. We never store your lease document after processing is complete.",
+      "LeasePlain accepts pasted lease text or a PDF up to 10 MB. Your lease is sent over encrypted HTTPS to our servers and to our AI provider, Anthropic, to generate your report. The lease text and report are saved in our database, and an uploaded PDF may be kept in our file storage.",
   },
   {
     icon: ScanText,
@@ -45,7 +45,7 @@ const steps = [
     number: "03",
     title: "AI clause detection & interpretation",
     description:
-      "The extracted text is sent to a large language model trained on legal documents. The AI identifies specific clause types (rent, security deposit, maintenance, termination, etc.), interprets what each clause actually requires of both parties, and rewrites each in plain English — without legalese.",
+      "The lease text (or the PDF itself, if no text could be read) is sent to Anthropic's Claude, a general large language model, with fixed lease-review instructions. The AI identifies specific clause types (rent, security deposit, maintenance, termination, etc.), interprets what each clause actually requires of both parties, and rewrites each in plain English — without legalese.",
   },
   {
     icon: AlertTriangle,
@@ -105,7 +105,7 @@ const analysisCategories = [
 const faqs = [
   {
     q: "Does LeasePlain store my lease document?",
-    a: "No. Your lease is processed in real time and discarded immediately after analysis. We do not store, index, or retain the text of your lease document. See our Privacy Policy for full details.",
+    a: "Yes. Your lease text and your report are saved in our database, and an uploaded PDF may be kept in our file storage. Your lease is also sent to our AI provider, Anthropic, to generate the report. We don't sell your lease. See our Privacy Policy for full details.",
   },
   {
     q: "How accurate is the AI analysis?",

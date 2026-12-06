@@ -101,7 +101,7 @@ export default function UploadPage() {
             { q: "Can I paste my lease text instead of uploading a PDF?", a: "Yes. Use the text tab to paste your lease text directly. This works well for leases you receive as Word documents, emails, or online forms. Copy the full text, including any addenda, for the most complete analysis." },
             { q: "What happens after I upload my lease?", a: "LeasePlain's AI reads the full document and generates a structured analysis within 30–60 seconds. You'll see a summary, financial terms, red flags, unclear clauses, questions to ask, and negotiation suggestions." },
             { q: "Is my uploaded lease kept private?", a: "Your lease is processed securely to generate your analysis. LeasePlain does not sell your lease data; it is sent to our AI provider only to generate your analysis. Create an account to save and access your analysis history. See our privacy policy for full details." },
-            { q: "Can I analyze more than one lease?", a: "Yes. Free users can analyze leases with full access to core features. Pro users get unlimited analyses and access to the complete financial terms section. If you are comparing multiple apartments, Pro is well worth it." }
+            { q: "Can I analyze more than one lease?", a: "Yes. LeasePlain is free, with no paid plan: you can analyze as many leases as you like and every report includes all sections, including financial terms. If you're comparing apartments, run each lease separately." }
           ]} />
         </div>
       </main>

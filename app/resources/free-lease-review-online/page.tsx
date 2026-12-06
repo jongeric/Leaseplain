@@ -32,7 +32,7 @@ const options = [
       "Purpose-built for Canadian lease analysis with provincial law awareness",
       "Structured output: red flags, financial summary, negotiation points",
       "Free to use",
-      "Privacy-focused — document processed and discarded",
+      "Free, with no account needed — your lease is never sold",
     ],
     cons: [
       "Not legal advice — cannot represent you at tribunal",
@@ -141,7 +141,7 @@ const faqs = [
   },
   {
     q: "Does LeasePlain work for BC and Quebec leases, not just Ontario?",
-    a: "Yes. LeasePlain is trained on Canadian provincial tenancy law across Ontario, British Columbia, Alberta, and Quebec. The analysis identifies province-specific issues — BC's security deposit rules, Quebec's mandatory lease form (bail), Alberta's notice period requirements — and flags clauses that conflict with each province's residential tenancy legislation.",
+    a: "Yes. You can analyze a residential lease from any province, including BC and Quebec. LeasePlain is not a specially trained model and doesn't check your lease against a statute database: it uses Anthropic's Claude with fixed lease-review instructions to read your lease and flag clauses that look unusual or risky for a tenant. For the actual rules in your province, see our free tenant-rights guides, which link to official sources.",
   },
 ];
 
@@ -153,7 +153,7 @@ export default function FreeLeaseReviewOnlinePage() {
         description="Compare your options for getting a lease reviewed for free online — AI tools, legal clinics, tenant helplines, and what each can and can't do."
         url="https://leaseplain.com/resources/free-lease-review-online"
         datePublished="2026-03-01"
-        dateModified="2026-05-18"
+        dateModified="2026-12-06"
         keywords={["free lease review online", "lease review free Canada", "tenant legal clinic", "AI lease review", "provincial tenant helpline"]}
       />
       <script

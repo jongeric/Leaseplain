@@ -34,7 +34,7 @@ const schema = {
   description:
     "How LeasePlain evaluates residential lease agreements using AI: risk scoring, clause categorization, and interpretation framework.",
   url: "https://leaseplain.com/methodology",
-  dateModified: "2025-05-01",
+  dateModified: "2026-12-06",
   publisher: { "@id": "https://leaseplain.com/#organization" },
   about: {
     "@type": "Thing",
@@ -194,14 +194,11 @@ export default function MethodologyPage() {
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">How the Analysis Works</h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              When you upload a lease, LeasePlain processes it through several stages: OCR
-              extraction (for scanned documents), clause identification, plain-English
+              When you submit a lease, LeasePlain processes it through several stages: text extraction (in your browser for text-based PDFs; a PDF with no readable text is sent to the AI as a file), clause identification, plain-English
               interpretation, risk assessment, and structured output generation.
             </p>
             <p className="text-slate-600 leading-relaxed mb-4">
-              The AI model powering this analysis is a large language model (LLM) trained on legal
-              documents, tenancy legislation, and residential lease templates from Canadian provinces
-              and US states. It identifies clause types, extracts key terms, interprets their
+              The AI model powering this analysis is Anthropic&apos;s Claude, a general large language model (LLM), used with fixed lease-review instructions. It is not specially trained by LeasePlain, and the report is not checked against a statute database. It identifies clause types, extracts key terms, interprets their
               meaning in context, and flags items that deviate from standard practice or that carry
               tenant risk.
             </p>

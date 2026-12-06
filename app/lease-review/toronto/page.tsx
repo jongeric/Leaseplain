@@ -65,20 +65,6 @@ export default function TorontoLeaseReviewPage() {
         keywords={["Toronto lease review", "review my lease Toronto", "is my lease legal Toronto", "Toronto condo lease check"]}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "<") }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqItems.map((item) => ({
-              "@type": "Question",
-              name: item.q,
-              acceptedAnswer: { "@type": "Answer", text: item.a },
-            })),
-          }).replace(/</g, "<"),
-        }}
-      />
       <div className="flex flex-col min-h-full">
         <BreadcrumbSchema items={[
           { name: "Home", href: "https://leaseplain.com" },

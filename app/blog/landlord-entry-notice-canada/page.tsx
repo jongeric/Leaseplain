@@ -62,18 +62,6 @@ const faqItems = [
 ];
 
 export default function LandlordEntryNoticeCanadaPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.a,
-      },
-    })),
-  };
 
   const webPageSchema = {
     "@context": "https://schema.org",
@@ -113,10 +101,6 @@ export default function LandlordEntryNoticeCanadaPage() {
             href: "https://leaseplain.com/blog/landlord-entry-notice-canada",
           },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
       />
       <script
         type="application/ld+json"

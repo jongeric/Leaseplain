@@ -151,15 +151,6 @@ const resourcesItemListSchema = {
 };
 
 export default function ResourcesPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: resourcesFaqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -167,10 +158,6 @@ export default function ResourcesPage() {
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(resourcesItemListSchema).replace(/</g, "<") }}

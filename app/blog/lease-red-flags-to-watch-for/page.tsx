@@ -126,15 +126,6 @@ const faqItems = [
 ];
 
 export default function LeaseRedFlagsPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -155,10 +146,6 @@ export default function LeaseRedFlagsPage() {
         { name: "Blog", href: "https://leaseplain.com/blog" },
         { name: "7 Lease Red Flags", href: "https://leaseplain.com/blog/lease-red-flags-to-watch-for" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

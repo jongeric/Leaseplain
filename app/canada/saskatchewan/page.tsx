@@ -67,22 +67,6 @@ export default function SaskatchewanPage() {
         dateModified="2026-05-28"
         keywords={["Saskatchewan tenant rights", "Residential Tenancies Act Saskatchewan", "ORT Saskatchewan", "Saskatchewan lease", "Saskatchewan security deposit"]}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: [
-              { "@type": "Question", name: "Does Saskatchewan have rent control?", acceptedAnswer: { "@type": "Answer", text: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must provide at least one full rental period's written notice (e.g., one month for monthly leases) before the increase takes effect." } },
-              { "@type": "Question", name: "What is the security deposit limit in Saskatchewan?", acceptedAnswer: { "@type": "Answer", text: "Saskatchewan caps security deposits at one month's rent. Landlords must provide a receipt and return the deposit within 7 business days of the tenancy ending, or within 30 days with an itemized statement of any claimed deductions." } },
-              { "@type": "Question", name: "How do I file a dispute in Saskatchewan?", acceptedAnswer: { "@type": "Answer", text: "Contact the Office of Residential Tenancies (ORT), which operates offices in Saskatoon and Regina and handles applications province-wide. Hearings are conducted in person, by phone, or by written submission." } },
-              { "@type": "Question", name: "Can a Saskatchewan landlord refuse to rent to a tenant with pets?", acceptedAnswer: { "@type": "Answer", text: "Yes, Saskatchewan landlords may include pet-restriction clauses in leases. However, service animals and guide dogs cannot be refused under The Saskatchewan Human Rights Code." } },
-              { "@type": "Question", name: "What is required for a valid lease in Saskatchewan?", acceptedAnswer: { "@type": "Answer", text: "While leases can be verbal in Saskatchewan, a written tenancy agreement is strongly recommended. It should include rent amount, payment date, deposit details, and any specific rules. The ORT provides standard agreement templates." } },
-            ],
-          }).replace(/</g, "\u003c")
-        }}
-      />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "\u003c") }} />
     <div className="flex flex-col min-h-full">
       <BreadcrumbSchema items={[

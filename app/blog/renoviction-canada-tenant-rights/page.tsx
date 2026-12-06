@@ -64,18 +64,6 @@ const faqItems = [
 ];
 
 export default function RenovictionCanadaTenantRightsPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.a,
-      },
-    })),
-  };
 
   return (
     <>
@@ -102,10 +90,6 @@ export default function RenovictionCanadaTenantRightsPage() {
             href: "https://leaseplain.com/blog/renoviction-canada-tenant-rights",
           },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <script
         type="application/ld+json"
@@ -497,7 +481,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions
                   </h2>
-                  <FAQAccordion items={faqItems} includeSchema={false} />
+                  <FAQAccordion items={faqItems} />
                 </div>
               </div>
 

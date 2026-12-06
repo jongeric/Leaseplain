@@ -64,18 +64,6 @@ const faqItems = [
 ];
 
 export default function LandlordRepairObligationsCanadaPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.a,
-      },
-    })),
-  };
 
   const webPageSchema = {
     "@context": "https://schema.org",
@@ -113,10 +101,6 @@ export default function LandlordRepairObligationsCanadaPage() {
             href: "https://leaseplain.com/blog/landlord-repair-obligations-canada",
           },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <script
         type="application/ld+json"
@@ -543,7 +527,7 @@ Sincerely,
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions
                   </h2>
-                  <FAQAccordion items={faqItems} includeSchema={false} />
+                  <FAQAccordion items={faqItems} />
                 </div>
               </div>
 

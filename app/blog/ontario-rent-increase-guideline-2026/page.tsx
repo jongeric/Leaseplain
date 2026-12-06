@@ -64,15 +64,6 @@ const faqItems = [
 ];
 
 export default function OntarioRentIncrease2026Page() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -96,10 +87,6 @@ export default function OntarioRentIncrease2026Page() {
         { name: "Blog", href: "https://leaseplain.com/blog" },
         { name: "Ontario Rent Increase Guideline 2026", href: "https://leaseplain.com/blog/ontario-rent-increase-guideline-2026" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

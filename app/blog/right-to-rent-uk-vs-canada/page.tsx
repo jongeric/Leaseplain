@@ -93,15 +93,6 @@ const comparison = [
 ];
 
 export default function RightToRentUkVsCanadaPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -125,10 +116,6 @@ export default function RightToRentUkVsCanadaPage() {
           { name: "Blog", href: "https://leaseplain.com/blog" },
           { name: "Right to Rent: UK vs Canada", href: "https://leaseplain.com/blog/right-to-rent-uk-vs-canada" },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
       />
       <script
         type="application/ld+json"
@@ -315,7 +302,7 @@ export default function RightToRentUkVsCanadaPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                  <FAQAccordion items={faqItems} includeSchema={false} />
+                  <FAQAccordion items={faqItems} />
                 </div>
               </div>
 

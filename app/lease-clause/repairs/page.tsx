@@ -112,20 +112,6 @@ export default function RepairsClausePage() {
         { name: "Repairs", href: "https://leaseplain.com/lease-clause/repairs" },
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "<") }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: faqs.map(faq => ({
-              "@type": "Question",
-              name: faq.q,
-              acceptedAnswer: { "@type": "Answer", text: faq.a }
-            }))
-          }).replace(/</g, "<")
-        }}
-      />
       <Navbar />
 
       <main>
@@ -258,7 +244,7 @@ export default function RepairsClausePage() {
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                <FAQAccordion items={faqs} includeSchema={false} />
+                <FAQAccordion items={faqs} />
               </div>
 
             <aside className="flex flex-col gap-5">

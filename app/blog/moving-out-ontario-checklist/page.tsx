@@ -104,15 +104,6 @@ const faqItems = [
 ];
 
 export default function MovingOutOntarioChecklistPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -134,10 +125,6 @@ export default function MovingOutOntarioChecklistPage() {
         { name: "Blog", href: "https://leaseplain.com/blog" },
         { name: "Moving Out Ontario Checklist", href: "https://leaseplain.com/blog/moving-out-ontario-checklist" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

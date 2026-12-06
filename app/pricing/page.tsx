@@ -21,23 +21,6 @@ export const metadata: Metadata = {
   },
 };
 
-const freeSchema = {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  name: "LeasePlain Lease Analyzer",
-  description: "AI-powered residential lease analysis for renters — completely free.",
-  url: "https://leaseplain.com/pricing",
-  brand: { "@type": "Organization", name: "LeasePlain" },
-  offers: {
-    "@type": "Offer",
-    name: "Free",
-    price: "0",
-    priceCurrency: "CAD",
-    availability: "https://schema.org/InStock",
-    url: "https://leaseplain.com/upload",
-  },
-};
-
 const included = [
   "Full AI lease analysis — every section, no locked content",
   "Unlimited analyses",
@@ -51,7 +34,6 @@ const included = [
 export default function PricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(freeSchema).replace(/</g, "\\u003c") }} />
       <div className="flex flex-col min-h-full">
         <Navbar />
         <main>

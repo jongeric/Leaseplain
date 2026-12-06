@@ -91,15 +91,6 @@ const alternatives = [
 ];
 
 export default function RentingWithoutCreditHistoryCanadaPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   const howToSchema = {
     "@context": "https://schema.org",
@@ -138,10 +129,6 @@ export default function RentingWithoutCreditHistoryCanadaPage() {
           { name: "Blog", href: "https://leaseplain.com/blog" },
           { name: "Renting With No Credit History", href: "https://leaseplain.com/blog/renting-without-credit-history-canada" },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
       />
       <script
         type="application/ld+json"
@@ -336,7 +323,7 @@ export default function RentingWithoutCreditHistoryCanadaPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
-                  <FAQAccordion items={faqItems} includeSchema={false} />
+                  <FAQAccordion items={faqItems} />
                 </div>
               </div>
 

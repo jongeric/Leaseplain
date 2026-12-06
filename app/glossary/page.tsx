@@ -152,18 +152,6 @@ export default function GlossaryPage() {
           }).replace(/</g, "\u003c")
         }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqs.map((item) => ({
-            "@type": "Question",
-            name: item.q,
-            acceptedAnswer: { "@type": "Answer", text: item.a },
-          })),
-        }).replace(/</g, "\u003c") }}
-      />
     <div className="flex flex-col min-h-full">
       <Navbar />
 
@@ -315,7 +303,7 @@ export default function GlossaryPage() {
           {/* FAQ */}
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <h2 className="text-xl font-bold text-slate-900 mb-6">Common Questions</h2>
-            <FAQAccordion items={faqs} includeSchema={false} />
+            <FAQAccordion items={faqs} />
           </section>
         </div>
       </main>

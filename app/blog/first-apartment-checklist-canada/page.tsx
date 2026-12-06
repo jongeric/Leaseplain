@@ -107,18 +107,6 @@ export default function FirstApartmentChecklistCanadaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqItems.map((item) => ({
-            "@type": "Question",
-            name: item.q,
-            acceptedAnswer: { "@type": "Answer", text: item.a },
-          })),
-        }).replace(/</g, "<") }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({
-          "@context": "https://schema.org",
           "@type": "ItemList",
           "name": "First Apartment Checklist for Canada",
           "description": "Key steps and items to check when renting your first apartment in Canada.",

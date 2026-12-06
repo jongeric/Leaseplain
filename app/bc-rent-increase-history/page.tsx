@@ -74,16 +74,10 @@ export default function BcRentIncreaseHistoryPage() {
     creator: { "@type": "Organization", name: "LeasePlain", url: "https://leaseplain.com" },
     keywords: ["British Columbia", "rent increase", "rent control"],
   };
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-  };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetSchema).replace(/</g, "\\u003c") }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
       <div className="flex flex-col min-h-full">
         <Navbar />
         <main>

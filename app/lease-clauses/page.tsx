@@ -107,15 +107,6 @@ const clausesItemListSchema = {
 };
 
 export default function LeaseClausesPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: clausesFaqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -123,10 +114,6 @@ export default function LeaseClausesPage() {
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Lease Clauses", href: "https://leaseplain.com/lease-clauses" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(clausesItemListSchema).replace(/</g, "<") }}

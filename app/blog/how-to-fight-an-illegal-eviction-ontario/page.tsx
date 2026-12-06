@@ -61,15 +61,6 @@ const faqItems = [
 ];
 
 export default function FightIllegalEvictionOntarioPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -92,10 +83,6 @@ export default function FightIllegalEvictionOntarioPage() {
         { name: "Blog", href: "https://leaseplain.com/blog" },
         { name: "How to Fight an Illegal Eviction", href: "https://leaseplain.com/blog/how-to-fight-an-illegal-eviction-ontario" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

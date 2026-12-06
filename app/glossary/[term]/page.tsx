@@ -957,25 +957,12 @@ export default async function GlossaryTermPage({
     },
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: entry.faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.q,
-      acceptedAnswer: { "@type": "Answer", text: faq.a },
-    })),
-  };
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermSchema).replace(/</g, "\u003c") }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\u003c") }}
       />
       <script
         type="application/ld+json"
@@ -1073,7 +1060,7 @@ export default async function GlossaryTermPage({
             <h2 className="text-xl font-bold text-slate-900 mb-6">
               Frequently Asked Questions about {entry.term}
             </h2>
-            <FAQAccordion items={entry.faqs} includeSchema={false} />
+            <FAQAccordion items={entry.faqs} />
           </section>
 
           {/* Related Links */}

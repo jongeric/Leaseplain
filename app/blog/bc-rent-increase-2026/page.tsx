@@ -60,15 +60,6 @@ const faqItems = [
 ];
 
 export default function BCRentIncrease2026Page() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -92,10 +83,6 @@ export default function BCRentIncrease2026Page() {
         { name: "Blog", href: "https://leaseplain.com/blog" },
         { name: "BC Rent Increase 2026", href: "https://leaseplain.com/blog/bc-rent-increase-2026" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

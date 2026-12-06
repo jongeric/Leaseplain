@@ -73,15 +73,6 @@ const faqItems = [
 ];
 
 export default function SecurityDepositRulesCanadaPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -103,10 +94,6 @@ export default function SecurityDepositRulesCanadaPage() {
         { name: "Blog", href: "https://leaseplain.com/blog" },
         { name: "Security Deposit Rules by Province", href: "https://leaseplain.com/blog/security-deposit-rules-canada" },
       ]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "<") }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -10,6 +10,11 @@ interface FAQItem {
 
 interface FAQAccordionProps {
   items: FAQItem[];
+  /**
+   * FAQAccordion is the single FAQPage JSON-LD emitter for a page. Do not add a
+   * separate inline FAQPage script to pages that render this component (that
+   * produces duplicate FAQPage blocks; `npm run check:jsonld` fails on it).
+   */
   includeSchema?: boolean;
 }
 
@@ -31,10 +36,10 @@ export default function FAQAccordion({ items, includeSchema = true }: FAQAccordi
 
   return (
     <>
-      {includeSchema && (
+      {includeSchema && items.length > 0 && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
         />
       )}
       <div className="divide-y divide-slate-100">

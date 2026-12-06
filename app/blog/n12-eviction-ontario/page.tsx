@@ -60,18 +60,6 @@ const faqItems = [
 ];
 
 export default function N12EvictionOntarioPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: item.a,
-      },
-    })),
-  };
 
   return (
     <>
@@ -95,10 +83,6 @@ export default function N12EvictionOntarioPage() {
           { name: "Blog", href: "https://leaseplain.com/blog" },
           { name: "N12 Eviction Ontario 2026 Guide", href: "https://leaseplain.com/blog/n12-eviction-ontario" },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <script
         type="application/ld+json"

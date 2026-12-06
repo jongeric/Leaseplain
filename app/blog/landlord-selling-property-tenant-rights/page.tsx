@@ -61,15 +61,6 @@ const faqItems = [
 ];
 
 export default function LandlordSellingPropertyTenantRightsPage() {
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
 
   return (
     <>
@@ -95,10 +86,6 @@ export default function LandlordSellingPropertyTenantRightsPage() {
             href: "https://leaseplain.com/blog/landlord-selling-property-tenant-rights",
           },
         ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <script
         type="application/ld+json"
@@ -443,7 +430,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions
                   </h2>
-                  <FAQAccordion items={faqItems} includeSchema={false} />
+                  <FAQAccordion items={faqItems} />
                 </div>
               </div>
 

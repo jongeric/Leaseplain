@@ -71,17 +71,11 @@ export default async function LTBFormPage({
   const isTenantFiled = f.group === "tenant-notice" || f.group === "tenant-application";
   const faqs = formFaqs(f.code, f.name, isTenantFiled);
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((q) => ({ "@type": "Question", name: q.q, acceptedAnswer: { "@type": "Answer", text: q.a } })),
-  };
 
   const related = LTB_FORMS.filter((o) => o.group === f.group && o.slug !== f.slug).slice(0, 5);
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

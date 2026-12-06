@@ -15,6 +15,7 @@ import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 import ClusterRelated from "@/components/ClusterRelated";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -196,6 +197,7 @@ export default function AlbertaBreakingALeasePage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/alberta-breaking-a-lease" />
         </main>
 
         <Footer />

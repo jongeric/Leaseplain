@@ -13,6 +13,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -195,6 +196,7 @@ export default function QuietEnjoymentPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/quiet-enjoyment-noise-complaints-canada" />
         </main>
         <Footer />
       </div>

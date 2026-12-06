@@ -15,6 +15,7 @@ import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -191,6 +192,7 @@ export default function NewfoundlandEvictionProcessPage() {
             </div>
           </section>
           <TenantHelpCities province="NL" />
+          <ReviewedBy path="/blog/newfoundland-eviction-process" />
         </main>
 
         <Footer />

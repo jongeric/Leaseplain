@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -168,6 +169,7 @@ export default function AlbertaLeaseReviewPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/lease-review/alberta" />
         </main>
 
         <Footer />

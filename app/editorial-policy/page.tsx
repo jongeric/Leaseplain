@@ -22,7 +22,7 @@ const schema = {
   description:
     "LeasePlain's standards for content accuracy, review, and updates across our educational lease resources.",
   url: "https://leaseplain.com/editorial-policy",
-  dateModified: "2025-05-01",
+  dateModified: "2026-12-06",
   publisher: {
     "@id": "https://leaseplain.com/#organization",
   },
@@ -204,6 +204,43 @@ export default function EditorialPolicyPage() {
                   . We take all accuracy reports seriously and review them promptly.
                 </p>
               </div>
+            </div>
+          </section>
+
+          {/* How we review (SEO plan P16) */}
+          <section id="review-process" className="mb-12 scroll-mt-24">
+            <h2 className="text-xl font-bold text-slate-900 mb-4">How We Review Legal Content</h2>
+            <div className="space-y-4 text-slate-700 leading-relaxed">
+              <p>
+                Every rule, deadline, percentage and fee we publish is checked against an official source:
+                the statute on the government&apos;s legislation site, the tribunal&apos;s own pages and forms,
+                or a government news release. On our most-read guides, these sources are listed in a
+                &ldquo;Sources&rdquo; box at the end of the page so you can check them yourself. If we
+                can&apos;t verify a claim, we leave it out.
+              </p>
+              <p>
+                <strong>Last reviewed dates</strong> change only when we actually re-check or change a page,
+                not when the site is rebuilt.
+              </p>
+              <p>
+                <strong>Named legal reviewers.</strong> We&apos;re working to have our guides reviewed by
+                licensed professionals, such as lawyers and Ontario licensed paralegals. A page shows
+                &ldquo;Reviewed by&rdquo; only after a named, licensed reviewer has reviewed that page. Their
+                credentials and licence details will appear on a reviewers page once anyone is listed. Until then, pages are researched and checked by the LeasePlain
+                editorial team, and we don&apos;t claim a legal review we haven&apos;t had.
+              </p>
+              <p>
+                <strong>Update cadence.</strong> We re-check rent increase guidelines and caps when each
+                province announces the next year&apos;s figure (most do this between June and October). We
+                re-check tribunal fees and forms when the tribunal publishes changes. Pages with
+                changing figures, such as average rents, show the month the data was last updated.
+              </p>
+              <p>
+                <strong>Corrections.</strong> To report an error, use our{" "}
+                <a href="/contact" className="text-indigo-600 hover:underline">contact page</a>. Tell us
+                the page and the source that shows the correct rule. We check the source, fix the page if
+                we got it wrong, and update its last reviewed date.
+              </p>
             </div>
           </section>
 

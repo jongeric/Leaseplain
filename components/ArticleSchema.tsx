@@ -1,3 +1,6 @@
+import { getPageSources } from "@/lib/pageSources";
+import { getReview } from "@/lib/reviewers";
+
 interface ArticleSchemaProps {
   headline: string;
   description: string;
@@ -17,6 +20,9 @@ export default function ArticleSchema({
   keywords = [],
   imageUrl = "https://leaseplain.com/opengraph-image.png",
 }: ArticleSchemaProps) {
+  const path = url.replace(/^https?:\/\/(www\.)?leaseplain\.com/, "").replace(/\/$/, "") || "/";
+  const sources = getPageSources(path);
+  const review = getReview(path);
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -24,7 +30,7 @@ export default function ArticleSchema({
     description,
     url,
     datePublished,
-    dateModified,
+    dateModified: review?.lastReviewed ?? dateModified,
     keywords: keywords.join(", "),
     image: { "@type": "ImageObject", url: imageUrl, width: 1200, height: 630 },
     author: {
@@ -41,7 +47,26 @@ export default function ArticleSchema({
       url: "https://leaseplain.com",
       logo: { "@type": "ImageObject", url: "https://leaseplain.com/logo.png", width: 400, height: 120 },
     },
-    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    // SEO plan P16: citations for the official sources shown on the page.
+    ...(sources?.length
+      ? { citation: sources.map((src) => ({ "@type": "CreativeWork", name: src.label, url: src.href })) }
+      : {}),
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
+      // reviewedBy only when a real reviewer is on file (lib/reviewers.ts).
+      ...(review
+        ? {
+            reviewedBy: {
+              "@type": "Person",
+              name: review.reviewer.name,
+              jobTitle: review.reviewer.credential,
+              sameAs: [review.reviewer.licenceDirectoryUrl, ...(review.reviewer.profileUrl ? [review.reviewer.profileUrl] : [])],
+            },
+            lastReviewed: review.lastReviewed,
+          }
+        : {}),
+    },
     isPartOf: { "@type": "WebSite", name: "LeasePlain", url: "https://leaseplain.com" },
   };
 

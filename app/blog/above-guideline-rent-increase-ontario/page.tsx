@@ -14,6 +14,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -498,6 +499,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/above-guideline-rent-increase-ontario" />
         </main>
 
         <Footer />

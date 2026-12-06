@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle, BookOpen, Scale } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -280,6 +281,7 @@ export default function CanadianLeaseLawsPage() {
 
           </div>
         </section>
+        <ReviewedBy path="/canadian-lease-laws" />
       </main>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\u003c") }} />

@@ -14,6 +14,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -184,6 +185,7 @@ export default function NewBrunswickSecurityDepositRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/new-brunswick-security-deposit-rules" />
         </main>
 
         <Footer />

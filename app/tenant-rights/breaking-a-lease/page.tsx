@@ -9,6 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -637,6 +638,7 @@ export default function BreakingALeasePage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/tenant-rights/breaking-a-lease" />
         </main>
 
         <Footer />

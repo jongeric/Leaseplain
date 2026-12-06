@@ -9,6 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -249,6 +250,7 @@ export default function ManitobaPage() {
           </div>
         </section>
         <TenantHelpCities province="MB" />
+        <ReviewedBy path="/canada/manitoba" />
       </main>
 
       <Footer />

@@ -14,6 +14,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -189,6 +190,7 @@ export default function NewBrunswickNoticeToEndTenancyPage() {
             </div>
           </section>
           <TenantHelpCities province="NB" />
+          <ReviewedBy path="/blog/new-brunswick-notice-to-end-tenancy" />
         </main>
 
         <Footer />

@@ -9,6 +9,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 const speakableSchema = {
@@ -258,6 +259,7 @@ export default function GuestsClausePage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/lease-clause/guests" />
       </main>
 
       <Footer />

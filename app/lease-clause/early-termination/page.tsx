@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 const speakableSchema = {
@@ -233,6 +234,7 @@ export default function EarlyTerminationPage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/lease-clause/early-termination" />
       </main>
 
       <Footer />

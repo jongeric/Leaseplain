@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -608,6 +609,7 @@ export default function QuebecTenantRightsPage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/tenant-rights/quebec" />
       </main>
 
       <Footer />

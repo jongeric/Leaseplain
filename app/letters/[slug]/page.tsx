@@ -10,6 +10,7 @@ import { ChevronRight, Info } from "lucide-react";
 import { LETTERS, getLetter } from "@/lib/letters";
 import { buildMetadata } from "@/lib/seo";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export async function generateStaticParams() {
@@ -123,6 +124,7 @@ export default async function LetterPage({
               </aside>
             </div>
           </section>
+          <ReviewedBy path={`/letters/${l.slug}`} />
         </main>
         <Footer />
       </div>

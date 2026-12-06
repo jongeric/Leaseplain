@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
@@ -257,7 +259,7 @@ function InfoRow({ label, value }: { label: string; value: string }) {
   );
 }
 
-export default function TenantRightsLookupClient() {
+export default function TenantRightsLookupClient({ children }: { children?: React.ReactNode }) {
   const [province, setProvince] = useState("");
   const data = province ? PROVINCES[province] : null;
 
@@ -453,6 +455,7 @@ export default function TenantRightsLookupClient() {
             ]}
           />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

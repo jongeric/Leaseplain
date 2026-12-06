@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -178,7 +180,7 @@ const faqs = [
   },
 ];
 
-export default function LeaseBreakClient() {
+export default function LeaseBreakClient({ children }: { children?: React.ReactNode }) {
   const [province, setProvince] = useState("");
   const [monthlyRent, setMonthlyRent] = useState("");
   const [monthsRemaining, setMonthsRemaining] = useState("");
@@ -359,6 +361,7 @@ export default function LeaseBreakClient() {
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={faqs} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

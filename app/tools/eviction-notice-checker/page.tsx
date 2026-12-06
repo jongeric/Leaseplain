@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import EvictionNoticeClient from "./EvictionNoticeClient";
+import ToolGuide from "@/components/ToolGuide";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -54,7 +55,9 @@ export default function EvictionNoticeCheckerPage() {
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }} />
-      <EvictionNoticeClient />
+      <EvictionNoticeClient>
+        <ToolGuide tool="eviction-notice-checker" />
+      </EvictionNoticeClient>
     </>
   );
 }

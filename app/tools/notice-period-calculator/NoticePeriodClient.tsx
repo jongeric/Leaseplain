@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
@@ -373,7 +375,7 @@ const PROVINCE_LABELS: Record<string, string> = {
   NL: "Newfoundland & Labrador",
 };
 
-export default function NoticePeriodClient() {
+export default function NoticePeriodClient({ children }: { children?: React.ReactNode }) {
   const [province, setProvince] = useState("");
   const [noticeType, setNoticeType] = useState<NoticeType | "">("");
 
@@ -520,6 +522,7 @@ export default function NoticePeriodClient() {
             },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

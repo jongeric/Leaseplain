@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import NoticePeriodClient from "./NoticePeriodClient";
+import ToolGuide from "@/components/ToolGuide";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -53,7 +54,9 @@ export default function NoticePeriodCalculatorPage() {
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }} />
-      <NoticePeriodClient />
+      <NoticePeriodClient>
+        <ToolGuide tool="notice-period-calculator" />
+      </NoticePeriodClient>
     </>
   );
 }

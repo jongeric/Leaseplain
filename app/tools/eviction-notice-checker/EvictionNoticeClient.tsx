@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -162,7 +164,7 @@ interface CheckResult {
   secondaryNote?: string;
 }
 
-export default function EvictionNoticeClient() {
+export default function EvictionNoticeClient({ children }: { children?: React.ReactNode }) {
   const [province, setProvince] = useState("");
   const [noticeIndex, setNoticeIndex] = useState<string>("");
   const [daysGiven, setDaysGiven] = useState("");
@@ -387,6 +389,7 @@ export default function EvictionNoticeClient() {
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={faqs} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
@@ -307,7 +309,7 @@ const VERDICT_CONFIG: Record<Verdict, { icon: React.ReactNode; bg: string; borde
   },
 };
 
-export default function LandlordQuizClient() {
+export default function LandlordQuizClient({ children }: { children?: React.ReactNode }) {
   const [selectedScenario, setSelectedScenario] = useState<Scenario | null>(null);
   const [province, setProvince] = useState("");
 
@@ -482,6 +484,7 @@ export default function LandlordQuizClient() {
             ]}
           />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

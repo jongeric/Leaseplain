@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
@@ -141,7 +143,7 @@ function formatCurrency(amount: number): string {
   return new Intl.NumberFormat("en-CA", { style: "currency", currency: "CAD", maximumFractionDigits: 2 }).format(amount);
 }
 
-export default function MoveInCostClient() {
+export default function MoveInCostClient({ children }: { children?: React.ReactNode }) {
   const [province, setProvince] = useState("");
   const [monthlyRent, setMonthlyRent] = useState("");
   const [hasPet, setHasPet] = useState(false);
@@ -342,6 +344,7 @@ export default function MoveInCostClient() {
             },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

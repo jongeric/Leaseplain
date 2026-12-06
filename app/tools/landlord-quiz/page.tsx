@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import LandlordQuizClient from "./LandlordQuizClient";
+import ToolGuide from "@/components/ToolGuide";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -52,7 +53,9 @@ export default function LandlordQuizPage() {
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }} />
-      <LandlordQuizClient />
+      <LandlordQuizClient>
+        <ToolGuide tool="landlord-quiz" />
+      </LandlordQuizClient>
     </>
   );
 }

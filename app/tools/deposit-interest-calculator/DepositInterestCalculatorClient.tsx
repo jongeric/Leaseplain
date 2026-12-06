@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -19,7 +21,7 @@ const GUIDELINE: Record<number, number> = {
 };
 const LATEST_YEAR = 2027;
 
-export default function DepositInterestCalculatorClient() {
+export default function DepositInterestCalculatorClient({ children }: { children?: React.ReactNode }) {
   const [deposit, setDeposit] = useState("");
   const [startYear, setStartYear] = useState("");
   const [result, setResult] = useState<null | {
@@ -179,6 +181,7 @@ export default function DepositInterestCalculatorClient() {
             { q: "Can the landlord use the interest to increase my deposit?", a: "Yes. A landlord can require your LMR deposit to always equal one month's current rent. In practice they often apply the annual interest toward that top-up instead of paying it to you — which is allowed, and means you're not separately owed a cheque." },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

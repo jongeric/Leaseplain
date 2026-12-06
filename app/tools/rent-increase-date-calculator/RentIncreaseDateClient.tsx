@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -29,7 +31,7 @@ function addMonths(d: Date, m: number) { const x = new Date(d); x.setMonth(x.get
 function addDays(d: Date, days: number) { const x = new Date(d); x.setDate(x.getDate() + days); return x; }
 function fmt(d: Date) { return d.toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" }); }
 
-export default function RentIncreaseDateClient() {
+export default function RentIncreaseDateClient({ children }: { children?: React.ReactNode }) {
   const [lastDate, setLastDate] = useState("");
   const [province, setProvince] = useState("");
   const [result, setResult] = useState<null | { earliest: string; noticeBy: string; note: string }>(null);
@@ -137,6 +139,7 @@ export default function RentIncreaseDateClient() {
             { q: "Does this apply to every unit?", a: "The once-a-year and notice rules apply broadly, but rent-increase caps have exemptions (for example, newer buildings in Ontario and Manitoba, and no cap at all in Alberta, Saskatchewan, New Brunswick, and Newfoundland). Check the rules for your province." },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -18,7 +20,7 @@ const YEARS = [2027, 2026, 2025, 2024, 2023];
 
 type Verdict = "within" | "above" | "exempt";
 
-export default function AgiCheckerClient() {
+export default function AgiCheckerClient({ children }: { children?: React.ReactNode }) {
   const [currentRent, setCurrentRent] = useState("");
   const [newRent, setNewRent] = useState("");
   const [year, setYear] = useState("2027");
@@ -206,6 +208,7 @@ export default function AgiCheckerClient() {
             { q: "What can I do if I think the increase is illegal?", a: "Don't sign anything agreeing to it. Put your objection in writing, keep records, and if the landlord tries to collect an illegal increase you can raise it at the LTB (for example, a T1 to recover an illegal charge). A tenant clinic can help you respond to an AGI application." },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

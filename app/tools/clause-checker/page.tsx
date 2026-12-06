@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ClauseCheckerClient from "./ClauseCheckerClient";
+import ToolGuide from "@/components/ToolGuide";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -53,7 +54,9 @@ export default function ClauseCheckerPage() {
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }} />
-      <ClauseCheckerClient />
+      <ClauseCheckerClient>
+        <ToolGuide tool="clause-checker" />
+      </ClauseCheckerClient>
     </>
   );
 }

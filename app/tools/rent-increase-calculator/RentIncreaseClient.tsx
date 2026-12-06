@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -22,7 +24,7 @@ const PROVINCE_LIMITS: Record<string, { year: number; limit: number | null; note
   NL: { year: 2025, limit: null, note: "Newfoundland & Labrador has no rent increase cap" },
 };
 
-export default function RentIncreaseClient() {
+export default function RentIncreaseClient({ children }: { children?: React.ReactNode }) {
   const [currentRent, setCurrentRent] = useState("");
   const [newRent, setNewRent] = useState("");
   const [province, setProvince] = useState("");
@@ -192,6 +194,7 @@ export default function RentIncreaseClient() {
             { q: "Can a landlord raise rent more than once per year?", a: "No. In most Canadian provinces, landlords can only increase rent once per 12-month period, and must wait at least 12 months since the last increase (or since the tenant moved in)." },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

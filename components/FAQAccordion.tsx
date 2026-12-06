@@ -77,9 +77,10 @@ export default function FAQAccordion({ items, includeSchema = true }: FAQAccordi
                 aria-hidden="true"
               />
             </button>
-            {openIndex === index && (
-              <div className="pb-4 text-sm text-slate-600 leading-relaxed">{item.a}</div>
-            )}
+            {/* Always in the server HTML (crawlable); hidden until opened. */}
+            <div className="pb-4 text-sm text-slate-600 leading-relaxed" hidden={openIndex !== index}>
+              {item.a}
+            </div>
           </div>
         ))}
       </div>

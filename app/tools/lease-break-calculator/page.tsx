@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import LeaseBreakClient from "./LeaseBreakClient";
+import ToolGuide from "@/components/ToolGuide";
+import ClusterRelated from "@/components/ClusterRelated";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -53,7 +55,10 @@ export default function LeaseBreakCalculatorPage() {
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }} />
-      <LeaseBreakClient />
+      <LeaseBreakClient>
+        <ToolGuide tool="lease-break-calculator" />
+        <div className="mt-8"><ClusterRelated cluster="breaking-a-lease" current="/tools/lease-break-calculator" /></div>
+      </LeaseBreakClient>
     </>
   );
 }

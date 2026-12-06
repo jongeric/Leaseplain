@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -27,7 +29,7 @@ const PROVINCES: Record<string, { name: string; months: number; endOfPeriod: boo
 
 function fmt(d: Date) { return d.toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" }); }
 
-export default function MoveOutNoticeClient() {
+export default function MoveOutNoticeClient({ children }: { children?: React.ReactNode }) {
   const [moveOut, setMoveOut] = useState("");
   const [province, setProvince] = useState("");
   const [result, setResult] = useState<null | { giveBy: string; note: string; months: number }>(null);
@@ -134,6 +136,7 @@ export default function MoveOutNoticeClient() {
             { q: "Does notice have to be in writing?", a: "Yes. Give written notice (many provinces have a specific form, like Ontario's N9), date it, and keep a copy and proof of delivery. A verbal notice is easy for a landlord to dispute." },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

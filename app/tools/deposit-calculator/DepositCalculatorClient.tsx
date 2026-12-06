@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -9,7 +11,7 @@ import { DollarSign, CheckCircle, AlertTriangle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import Link from "next/link";
 
-export default function DepositCalculatorClient() {
+export default function DepositCalculatorClient({ children }: { children?: React.ReactNode }) {
   const [deposit, setDeposit] = useState("");
   const [landlordClaims, setLandlordClaims] = useState("");
   const [moveInDate, setMoveInDate] = useState("");
@@ -207,6 +209,7 @@ export default function DepositCalculatorClient() {
             { q: "How do I dispute unfair deposit deductions?", a: "First, request an itemized statement of deductions in writing. Then compare each item against what you can legally be charged for. If you disagree, file a T1 application (Ontario), RTB dispute (BC), or equivalent with your provincial tenancy authority. Take photos at move-out to document the condition." },
           ]} />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

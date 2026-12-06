@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import { useState } from "react";
 import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
@@ -185,7 +187,7 @@ const RISK_CONFIG: Record<RiskLevel, { border: string; bg: string; badge: string
   },
 };
 
-export default function ClauseCheckerClient() {
+export default function ClauseCheckerClient({ children }: { children?: React.ReactNode }) {
   const [text, setText] = useState("");
   const [results, setResults] = useState<MatchedFlag[] | null>(null);
 
@@ -330,6 +332,7 @@ export default function ClauseCheckerClient() {
             ]}
           />
         </div>
+        {children && <div className="max-w-3xl mx-auto">{children}</div>}
       </main>
       <Footer />
     </div>

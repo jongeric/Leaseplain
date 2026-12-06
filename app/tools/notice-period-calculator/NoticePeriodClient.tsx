@@ -46,7 +46,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "landlord-personal": {
       period: "60 days",
       legalBasis: "Residential Tenancies Act, s. 48 — landlord or immediate family member moving in.",
-      form: "Form N12 — compensation equal to 1 month's rent required",
+      form: "Form N12 — landlord must pay 1 month's rent or offer another acceptable unit, unless they give 120 days' notice or more",
       nonComplianceNote: "If the landlord does not actually move in, the tenant can file a T5 application for bad-faith eviction. Substantial penalties may apply.",
     },
     "eviction-nonpayment": {
@@ -79,15 +79,15 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "Insufficient notice may result in the tenant owing rent for the remaining notice period.",
     },
     "landlord-personal": {
-      period: "2 months",
-      legalBasis: "Residential Tenancy Act, s. 49 — landlord or close family member personal use requires 2 months notice. Demolition/renovation/conversion requires 4 months notice.",
-      nonComplianceNote: "If the landlord does not occupy the unit, the tenant can apply for double the monthly rent as compensation.",
+      period: "3 months",
+      legalBasis: "Residential Tenancy Act, s. 49 — Three Month Notice when the landlord or a close family member will occupy the unit (generated through the RTB web portal). Demolition or conversion requires a Four Month Notice.",
+      nonComplianceNote: "The landlord or close family member must live in the unit for at least 12 months. Contact the Residential Tenancy Branch if they don't.",
     },
     "eviction-nonpayment": {
       period: "10 days",
-      legalBasis: "Residential Tenancy Act, s. 46 — One Month Notice to End Tenancy for Unpaid Rent or Utilities.",
-      form: "One Month Notice to End Tenancy (RTB form)",
-      nonComplianceNote: "Tenant can dispute within 5 days. If rent is paid in full, the notice is cancelled.",
+      legalBasis: "Residential Tenancy Act, s. 46 — 10 Day Notice to End Tenancy for Unpaid Rent or Utilities, which can be served if rent is late by even one day.",
+      form: "10 Day Notice to End Tenancy (RTB Form 30)",
+      nonComplianceNote: "The tenant has 5 days to dispute the notice. If the tenant neither pays nor disputes, the landlord can ask for an Order of Possession through the RTB's direct request process.",
     },
     "eviction-cause": {
       period: "1 month",
@@ -162,18 +162,18 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
   MB: {
     "rent-increase": {
       period: "3 months",
-      legalBasis: "Residential Tenancies Act (Manitoba), s. 114 — written notice at least 3 full rental periods before effective date.",
-      nonComplianceNote: "An increase without proper notice is void. Tenants can file a complaint with the Residential Tenancies Branch.",
+      legalBasis: "Residential Tenancies Act (Manitoba), s. 25(1) — written notice at least three months before the increase takes effect; s. 118(1) — no more than one increase in any 12-month period.",
+      nonComplianceNote: "A landlord may not increase rent without this notice. Contact the Residential Tenancies Branch if your notice is late or incomplete.",
     },
     "landlord-entry": {
-      period: "24 hours",
-      legalBasis: "Residential Tenancies Act (Manitoba), s. 66 — written notice at least 24 hours before entry.",
-      nonComplianceNote: "Unauthorized entry may entitle the tenant to apply for a rent reduction or compensation.",
+      period: "24 hours to 2 weeks",
+      legalBasis: "Residential Tenancies Act (Manitoba), s. 54(1)(f) and 54(3) — written notice stating the purpose and a reasonable time of entry, given at least 24 hours and no more than 2 weeks before entry. Exceptions include emergencies and entry with your consent (s. 54(1)).",
+      nonComplianceNote: "Contact the Residential Tenancies Branch if a landlord enters without proper notice.",
     },
     "tenant-ending": {
       period: "1 rental month",
-      legalBasis: "Residential Tenancies Act (Manitoba), s. 88 — at least 1 full rental period written notice.",
-      nonComplianceNote: "Insufficient notice may make the tenant liable for rent for the notice period.",
+      legalBasis: "Residential Tenancies Act (Manitoba), s. 87(2) — for a tenancy with no end date, give notice on or before the last day of a rental period, effective no earlier than the last day of the next rental period.",
+      nonComplianceNote: "If your notice is short, it may not take effect on the date you chose. Check with the Residential Tenancies Branch.",
     },
     "landlord-personal": {
       period: "3 to 5 months (depends on local vacancy rate)",
@@ -181,14 +181,14 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "If the landlord does not actually use the unit, the tenant may seek compensation through the RTB.",
     },
     "eviction-nonpayment": {
-      period: "5 days (pay) or 30 days (vacate)",
-      legalBasis: "Residential Tenancies Act (Manitoba), s. 95 — tenant has 5 days to pay; if not paid, 30 days to vacate.",
-      nonComplianceNote: "Full payment within 5 days voids the notice. An order from the RTB is required for actual eviction.",
+      period: "Move-out date set in the notice",
+      legalBasis: "Residential Tenancies Act (Manitoba), s. 95.1 — if rent is still unpaid three days after it is due, the landlord may give a notice on the prescribed form stating the amount owed and a move-out date.",
+      nonComplianceNote: "Paying the total amount in the notice (plus any allowed costs) by the move-out date avoids termination (s. 95.1(2)(c)). Unless you leave, the landlord can only regain possession under a writ of possession (s. 80(2)).",
     },
     "eviction-cause": {
-      period: "30 days",
-      legalBasis: "Residential Tenancies Act (Manitoba), s. 95 — 30 days notice for significant breach of tenancy obligations.",
-      nonComplianceNote: "Tenant may apply to the RTB to dispute within the notice period.",
+      period: "1 rental period (5 days for serious cases)",
+      legalBasis: "Residential Tenancies Act (Manitoba), s. 96(1)-(2) — at least 1 rental payment period, ending on the last day of a rental period, after a written warning you did not remedy; s. 96(3) — not earlier than 5 days for serious safety risks, extraordinary damage or extraordinary disturbance.",
+      nonComplianceNote: "Contact the Residential Tenancies Branch if you want to dispute the notice.",
     },
   },
   SK: {

@@ -37,7 +37,7 @@ const faqItems = [
   },
   {
     q: "How long is an eviction notice for unpaid rent in Manitoba?",
-    a: "About five days. You can usually stop the eviction by paying the full amount owed within the notice period. If you can't pay, contact the Residential Tenancies Branch right away to explain your situation.",
+    a: "There's no fixed number of days. If rent is still unpaid three days after it's due, the landlord can give a notice on the prescribed form that states the amount owed and a move-out date (Residential Tenancies Act, s. 95.1). Paying the full amount in the notice, plus any allowed costs, by that date avoids termination. If you can't pay, contact the Residential Tenancies Branch right away to explain your situation.",
   },
   {
     q: "How do I fight an eviction in Manitoba?",
@@ -118,13 +118,13 @@ export default function ManitobaEvictionProcessPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Ending a tenancy over your objection goes through the <strong>Residential Tenancies Branch</strong> (appeals to the Residential Tenancies Commission); lockouts are illegal.",
-                  "An unpaid-rent notice is about <strong>5 days</strong> — paying the full amount within it usually stops the eviction.",
+                  "An unpaid-rent notice can be given once rent is <strong>three days overdue</strong> and sets a move-out date; paying the full amount in the notice by that date stops it.",
                   "Contact the <strong>RTB as soon as you get a notice</strong> — don't move out or ignore it.",
                   "Bring your <strong>lease and payment records</strong>; for unpaid rent, paying the arrears usually cancels the notice.",
                   "Owner-occupation needs <strong>3 to 5 months' notice</strong> (based on the local vacancy rate) stating the reason — disputable if it isn't genuine.",
                 ]} />
                 <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -136,10 +136,10 @@ export default function ManitobaEvictionProcessPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> a short notice (about <strong>5 days</strong>) — you can usually stop it by paying what you owe.</li>
-                    <li><strong>Breach of the tenancy agreement:</strong> at least one rental payment period of notice.</li>
+                    <li><strong>Unpaid rent:</strong> once rent is three days overdue, a notice stating the amount owed and a move-out date. Paying the full amount in the notice by that date stops it (s. 95.1).</li>
+                    <li><strong>Breach of the tenancy agreement:</strong> at least one rental payment period of notice, after a written warning you didn&apos;t fix (s. 96).</li>
                     <li><strong>Owner-occupation:</strong> 3 to 5 months&apos; notice, depending on the local vacancy rate (3 months at 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%; Residential Tenancies Regulation, s. 13).</li>
-                    <li><strong>Serious cases</strong> (safety, major damage) can move faster.</li>
+                    <li><strong>Serious cases</strong> (significant safety risks, extraordinary damage or disturbance): notice can take effect after as little as 5 days (s. 96(3)).</li>
                   </ul>
                 </div>
 

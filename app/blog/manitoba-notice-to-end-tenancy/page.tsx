@@ -44,7 +44,7 @@ const faqItems = [
   },
   {
     q: "Can I be evicted for unpaid rent in Manitoba?",
-    a: "A landlord can give a short notice (about five days) for unpaid rent, but you can usually stop the eviction by paying what you owe. Only the Residential Tenancies Branch process — not the landlord directly — can force you out.",
+    a: "Yes. If rent is still unpaid three days after it's due, the landlord can give a notice that states the amount owed and a move-out date (Residential Tenancies Act, s. 95.1). Paying the full amount in the notice, plus any allowed costs, by that date avoids termination. Only the Residential Tenancies Branch process — not the landlord directly — can force you out.",
   },
 ];
 
@@ -118,12 +118,12 @@ export default function ManitobaNoticeToEndTenancyPage() {
                 <KeyTakeaways items={[
                   "Monthly tenants give <strong>one full month's written notice</strong> ending on the last day of a rental period.",
                   "A fixed-term lease <strong>continues month-to-month</strong> after its end date — you can't be evicted just because the term ended.",
-                  "Landlord owner-occupation needs <strong>3 to 5 months' notice</strong>, depending on the local vacancy rate; unpaid rent is a short notice of about 5 days.",
+                  "Landlord owner-occupation needs <strong>3 to 5 months' notice</strong>, depending on the local vacancy rate; an unpaid-rent notice can be given once rent is three days overdue.",
                   "An unpaid-rent notice can usually be <strong>stopped by paying</strong> what you owe.",
                   "Only the <strong>Residential Tenancies Branch</strong> process — not the landlord directly — can force you out.",
                 ]} />
                 <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -148,7 +148,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Problems Have Shorter Notice</h2>
-                  <p className="text-slate-700 leading-relaxed">For <strong>unpaid rent</strong>, a landlord can give a short (about <strong>5-day</strong>) notice, which you can usually stop by paying what&apos;s owed. For a breach of the tenancy agreement, the notice is at least one rental payment period. Serious cases can move faster.</p>
+                  <p className="text-slate-700 leading-relaxed">For <strong>unpaid rent</strong>, once rent is three days overdue the landlord can give a notice stating the amount owed and a move-out date; paying the full amount in the notice by that date stops it (s. 95.1). For a breach of the tenancy agreement, the notice is at least one rental payment period, after a written warning you didn&apos;t fix (s. 96). In serious cases (significant safety risks, extraordinary damage or disturbance) a notice can take effect after as little as <strong>5 days</strong> (s. 96(3)).</p>
                 </div>
 
                 <div>

@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import RentIncreaseDeepDive from "@/components/RentIncreaseDeepDive";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 export const dynamic = "force-static";
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "PEI's 2026 allowable rent increase (2%), the once-a-year rule, and the 3-month notice.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/pei-rent-increase-rules/opengraph-image.png",
   keywords: ["pei rent increase 2026", "irac allowable rent increase", "how much can landlord raise rent pei", "rent increase notice pei", "pei rent control"],
 });
@@ -45,6 +46,14 @@ const faqItems = [
     q: "Who sets rent rules in PEI?",
     a: "The Residential Tenancy Office, part of the Island Regulatory and Appeals Commission (IRAC), which sets the annual allowable increase and decides disputes.",
   },
+  {
+    q: "Can a PEI landlord raise the rent for a new tenant?",
+    a: "No. In PEI, rent is attached to the unit, not the tenant, so a landlord can't legally raise the rent just because a new tenant moves in. Only the allowable annual increase (or an increase IRAC approves) can apply.",
+  },
+  {
+    q: "What is PEI's allowable rent increase for 2027?",
+    a: "2.1%, effective January 1, 2027, for all rental units, heated or unheated, including mobile home sites. It was set by the Director of Residential Tenancy.",
+  },
 ];
 
 export default function PeiRentIncreaseRulesPage() {
@@ -55,7 +64,7 @@ export default function PeiRentIncreaseRulesPage() {
         description={"PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond."}
         url="https://leaseplain.com/blog/pei-rent-increase-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["pei rent increase 2026", "irac allowable rent increase", "how much can landlord raise rent pei"]}
       />
       <BreadcrumbSchema items={[
@@ -99,7 +108,7 @@ export default function PeiRentIncreaseRulesPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />
-                  5 min read
+                  9 min read
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
@@ -115,14 +124,15 @@ export default function PeiRentIncreaseRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "PEI's <strong>2026 allowable increase is 2%</strong> (set by IRAC); by law the annual allowable can't exceed 3%.",
+                  "PEI's <strong>2026 allowable increase is 2%</strong> and <strong>2027's is 2.1%</strong>; by law the annual allowable can't exceed 3%.",
+                  "Rent is <strong>tied to the unit</strong>: a landlord can't raise it just because a new tenant moves in.",
                   "Rent can rise only <strong>once every 12 months</strong>, with at least <strong>3 months' written notice</strong>.",
                   "A landlord can charge more than the allowable amount <strong>only if IRAC approves</strong> it.",
                   "Don't pay above the allowable increase <strong>until there's an order</strong>.",
                   "Rules are set by the <strong>Residential Tenancy Office (IRAC)</strong>, which also decides disputes.",
                 ]} />
                 <ContextCta variant="rent-increase" province="PE" ctaId="blog_pei_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -144,6 +154,8 @@ export default function PeiRentIncreaseRulesPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If the Increase Is Wrong</h2>
                   <p className="text-slate-700 leading-relaxed">If a landlord exceeds the allowable increase without approval, skips the notice, or increases more than once a year, it isn&apos;t valid. Object in writing, keep paying your lawful rent, and apply to IRAC.</p>
                 </div>
+
+                <RentIncreaseDeepDive id="PE" />
 
                 <ContextCta variant="lease-check" province="PE" ctaId="blog_pei_rent_increase_rules_before_faq" />
                 <div>

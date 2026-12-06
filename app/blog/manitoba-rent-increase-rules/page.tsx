@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import RentIncreaseDeepDive from "@/components/RentIncreaseDeepDive";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 export const dynamic = "force-static";
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Manitoba's 2026 rent guideline is 1.8%. How the cap, notice, exemptions, and objections work.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/manitoba-rent-increase-rules/opengraph-image.png",
   keywords: ["manitoba rent increase guideline 2026", "how much can landlord raise rent manitoba", "rent increase notice manitoba", "manitoba rent control", "rent increase manitoba"],
 });
@@ -39,11 +40,19 @@ const faqItems = [
   },
   {
     q: "Is all rent controlled in Manitoba?",
-    a: "No. Manitoba exempts some units from the guideline, including certain newer buildings for a period after first occupancy and units above set rent thresholds. You can confirm your unit's status with the Residential Tenancies Branch.",
+    a: "No. Manitoba exempts some units from the guideline, including buildings first occupied after March 7, 2005 (for 20 years) and units renting at or above the threshold ($1,670 in 2026, $2,000 from 2027). You can confirm your unit's status with the Residential Tenancies Branch.",
   },
   {
     q: "Can my landlord raise rent above the guideline in Manitoba?",
     a: "Only if the Residential Tenancies Branch approves a larger increase based on documented costs. You'll be notified and can object. Don't pay above the guideline unless it's been approved.",
+  },
+  {
+    q: "What is Manitoba's rent increase guideline for 2027?",
+    a: "3%, effective January 1, 2027. From the same date, the rent exemption threshold rises to $2,000 a month (based on the rent payable on December 31 of the previous year), so more units are covered by the guideline.",
+  },
+  {
+    q: "Which Manitoba units are exempt from the guideline?",
+    a: "In 2026, units renting for $1,670 or more a month; from 2027, units at $2,000 or more. Also exempt are buildings first occupied after March 7, 2005 (for 20 years), government-run units, various social and co-operative housing, non-profit life-lease units and approved rehabilitated units.",
   },
 ];
 
@@ -55,7 +64,7 @@ export default function ManitobaRentIncreaseRulesPage() {
         description={"Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object."}
         url="https://leaseplain.com/blog/manitoba-rent-increase-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["manitoba rent increase guideline 2026", "how much can landlord raise rent manitoba", "rent increase notice manitoba"]}
       />
       <BreadcrumbSchema items={[
@@ -99,7 +108,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />
-                  6 min read
+                  9 min read
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
@@ -115,14 +124,14 @@ export default function ManitobaRentIncreaseRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Manitoba's <strong>2026 rent-increase guideline is 1.8%</strong> (effective January 1, 2026).",
+                  "Manitoba's <strong>2026 rent-increase guideline is 1.8%</strong>; for <strong>2027 it's 3%</strong>, and the exemption threshold rises to $2,000.",
                   "Rent can rise only <strong>once every 12 months</strong>, with <strong>3 months' written notice</strong> (a Jan 1 increase needs notice by Sept 30).",
-                  "Some units are <strong>exempt</strong> from the guideline (certain newer buildings; units above set rent thresholds) — confirm with the RTB.",
+                  "Units renting at <strong>$1,670+ (2026) or $2,000+ (2027)</strong>, and buildings first occupied after March 7, 2005 (for 20 years), are <strong>exempt</strong>.",
                   "Above-guideline increases need <strong>RTB approval</strong> based on documented costs, and you can object.",
                   "Don't pay above the guideline unless the increase has been <strong>approved</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="MB" ctaId="blog_manitoba_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -149,6 +158,8 @@ export default function ManitobaRentIncreaseRulesPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If You Think an Increase Is Wrong</h2>
                   <p className="text-slate-700 leading-relaxed">If an increase exceeds the guideline without approval, skips the three-month notice, or comes more than once a year, you can <strong>object through the Residential Tenancies Branch</strong>. Keep paying your lawful rent and put your objection in writing.</p>
                 </div>
+
+                <RentIncreaseDeepDive id="MB" />
 
                 <ContextCta variant="lease-check" province="MB" ctaId="blog_manitoba_rent_increase_rules_before_faq" />
                 <div>

@@ -137,6 +137,11 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
     guides: [
       { label: "Ontario rent increase history", href: "/ontario-rent-increase-history" },
       { label: "Post-2018 rent control exemption", href: "/blog/post-2018-rent-control-exemption-ontario" },
+      { label: "Rent increase rules by province", href: "/rent-increase-rules-canada" },
+      { label: "Alberta rent increase rules", href: "/blog/alberta-rent-increase-rules" },
+      { label: "Manitoba rent increase rules", href: "/blog/manitoba-rent-increase-rules" },
+      { label: "Nova Scotia rent increase rules", href: "/blog/nova-scotia-rent-increase-rules" },
+      { label: "PEI rent increase rules", href: "/blog/pei-rent-increase-rules" },
     ],
   },
   "rent-increase-date-calculator": {
@@ -148,6 +153,12 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
     guides: [
       { label: "How much can my landlord raise my rent in Ontario?", href: "/answers/how-much-can-my-landlord-raise-my-rent-in-ontario" },
       { label: "Rent increase rules", href: "/tenant-rights/rent-increase-rules" },
+      { label: "Ontario post-2018 rent control exemption", href: "/blog/post-2018-rent-control-exemption-ontario" },
+      { label: "Rent increase rules by province", href: "/rent-increase-rules-canada" },
+      { label: "Alberta rent increase rules", href: "/blog/alberta-rent-increase-rules" },
+      { label: "Manitoba rent increase rules", href: "/blog/manitoba-rent-increase-rules" },
+      { label: "Nova Scotia rent increase rules", href: "/blog/nova-scotia-rent-increase-rules" },
+      { label: "PEI rent increase rules", href: "/blog/pei-rent-increase-rules" },
     ],
   },
   "tenant-rights-lookup": {

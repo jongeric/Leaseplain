@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import RentIncreaseDeepDive from "@/components/RentIncreaseDeepDive";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 export const dynamic = "force-static";
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Units first occupied after Nov 15, 2018 are exempt from Ontario's rent increase guideline. How the exemption works and what still protects you.",
   type: "article",
   publishedTime: "2026-08-03T00:00:00Z",
-  modifiedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/post-2018-rent-control-exemption-ontario/opengraph-image.png",
   keywords: [
     "post 2018 rent control ontario",
@@ -37,7 +38,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How do I know if my Ontario unit is rent controlled?",
-    a: "The key date is November 15, 2018. If the unit was first occupied for residential purposes before that date, the annual rent increase guideline applies. If it was first occupied after November 15, 2018 — for example a new build, a new addition, or a conversion from non-residential use — it's exempt from the guideline.",
+    a: "The key date is November 15, 2018. If the unit was first occupied for residential purposes on or before that date, the annual rent increase guideline applies. If it was first occupied after November 15, 2018 — for example a new build, a new addition, or a conversion from non-residential use — it's exempt from the guideline.",
   },
   {
     q: "If my unit is exempt, can my landlord raise rent by any amount?",
@@ -55,6 +56,14 @@ const faqItems = [
     q: "How can I confirm when my unit was first occupied?",
     a: "Ask your landlord directly, check building records or the occupancy permit date for newer buildings, or contact the LTB. For a unit created by converting non-residential space, the relevant date is when it was first used as a residential rental.",
   },
+  {
+    q: "Does a post-2018 unit still need Form N1 and 90 days' notice?",
+    a: "Yes. The exemption removes only the percentage cap. The landlord still needs to give written notice on the proper LTB form at least 90 days ahead, and can raise rent only once every 12 months.",
+  },
+  {
+    q: "How long do I have to dispute a rent increase in Ontario?",
+    a: "You can dispute an improper notice or amount at the Landlord and Tenant Board within 12 months after the new rent was first charged. After that, the increase is generally treated as lawful.",
+  },
 ];
 
 export default function Post2018ExemptionOntarioPage() {
@@ -65,7 +74,7 @@ export default function Post2018ExemptionOntarioPage() {
         description="If your Ontario unit was first occupied after November 15, 2018, it's exempt from the annual rent increase guideline — your landlord can raise rent by any amount. Here's how the exemption works and what protections you still have."
         url="https://leaseplain.com/blog/post-2018-rent-control-exemption-ontario"
         datePublished="2026-08-03"
-        dateModified="2026-08-03"
+        dateModified="2026-12-06"
         keywords={[
           "post 2018 rent control ontario",
           "november 15 2018 rent control",
@@ -115,7 +124,7 @@ export default function Post2018ExemptionOntarioPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />
-                  6 min read
+                  9 min read
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
@@ -141,7 +150,7 @@ export default function Post2018ExemptionOntarioPage() {
                   "Confirm your unit's first-occupancy date via the landlord, building/occupancy records, or the LTB.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_post_2018_rent_control_exemption_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -152,8 +161,8 @@ export default function Post2018ExemptionOntarioPage() {
                     encourage construction. The dividing line is <strong>November 15, 2018</strong>:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li><strong>First occupied before November 15, 2018:</strong> the guideline applies. Your landlord can&apos;t exceed 2.1% in 2026 without LTB approval.</li>
-                    <li><strong>First occupied on or after November 15, 2018:</strong> the unit is exempt from the guideline. There&apos;s no percentage cap on the increase.</li>
+                    <li><strong>First occupied on or before November 15, 2018:</strong> the guideline applies. Your landlord can&apos;t exceed 2.1% in 2026 (1.9% in 2027) without LTB approval.</li>
+                    <li><strong>First occupied after November 15, 2018:</strong> the unit is exempt from the guideline. There&apos;s no percentage cap on the increase.</li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed">
                     &quot;First occupied&quot; means the first time the unit was ever used as a residential
@@ -214,6 +223,8 @@ export default function Post2018ExemptionOntarioPage() {
                     <li>The 90-day notice and once-a-year limits on increases.</li>
                   </ul>
                 </div>
+
+                <RentIncreaseDeepDive id="ON-2018" />
 
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_post_2018_rent_control_exemption_ontario_before_faq" />
                 <div>

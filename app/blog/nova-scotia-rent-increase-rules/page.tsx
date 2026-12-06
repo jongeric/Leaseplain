@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import RentIncreaseDeepDive from "@/components/RentIncreaseDeepDive";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 export const dynamic = "force-static";
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Nova Scotia's 5% rent cap (extended to end of 2027), the once-a-year rule, and the 4-month notice.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/nova-scotia-rent-increase-rules/opengraph-image.png",
   keywords: ["nova scotia rent increase 2026", "nova scotia rent cap 5 percent", "how much can landlord raise rent nova scotia", "rent increase notice nova scotia", "ns rent control"],
 });
@@ -45,6 +46,14 @@ const faqItems = [
     q: "What if my landlord raises rent above 5% in Nova Scotia?",
     a: "The increase isn't valid while the cap is in place. Object in writing, keep paying your lawful rent, and apply to the Residential Tenancies Program if the landlord insists.",
   },
+  {
+    q: "Can my Nova Scotia landlord get around the cap with a new lease?",
+    a: "No. The cap applies when an existing tenant signs a new fixed-term lease for the same unit, and removing a service or charging separately for one that was included counts as a rent increase.",
+  },
+  {
+    q: "How do I get back rent I paid above the 5% cap?",
+    a: "Apply to the Director of Residential Tenancies through the Residential Tenancies Program for an order that the landlord reimburse the rent collected above the cap. Applications for repayment are allowed until December 31, 2028.",
+  },
 ];
 
 export default function NovaScotiaRentIncreaseRulesPage() {
@@ -55,7 +64,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
         description={"Nova Scotia caps annual rent increases at 5% through the end of 2027, with increases allowed only once a year and four months' written notice. How the cap works and how to respond."}
         url="https://leaseplain.com/blog/nova-scotia-rent-increase-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["nova scotia rent increase 2026", "nova scotia rent cap 5 percent", "how much can landlord raise rent nova scotia"]}
       />
       <BreadcrumbSchema items={[
@@ -99,7 +108,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />
-                  6 min read
+                  9 min read
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
@@ -122,7 +131,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                   "If the landlord insists, apply to the <strong>Residential Tenancies Program</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="NS" ctaId="blog_nova_scotia_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -144,6 +153,8 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If the Increase Is Too High</h2>
                   <p className="text-slate-700 leading-relaxed">If a landlord tries to raise rent above 5%, more than once a year, or without four months&apos; notice, the increase isn&apos;t valid. Put your objection in writing, keep paying your lawful rent, and apply to the <strong>Residential Tenancies Program</strong> if needed.</p>
                 </div>
+
+                <RentIncreaseDeepDive id="NS" />
 
                 <ContextCta variant="lease-check" province="NS" ctaId="blog_nova_scotia_rent_increase_rules_before_faq" />
                 <div>

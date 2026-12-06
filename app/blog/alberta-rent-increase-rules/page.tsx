@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import RentIncreaseDeepDive from "@/components/RentIncreaseDeepDive";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 export const dynamic = "force-static";
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Alberta has no rent cap, but strict once-a-year timing and notice rules still apply. Here's how.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/alberta-rent-increase-rules/opengraph-image.png",
   keywords: ["alberta rent increase rules", "how much can landlord raise rent alberta", "rent increase notice alberta", "is there rent control in alberta", "rent increase frequency alberta"],
 });
@@ -45,6 +46,14 @@ const faqItems = [
     q: "Can my landlord raise rent during my fixed-term lease in Alberta?",
     a: "No. Rent is fixed for the duration of a fixed-term lease. A landlord can only propose a new rent when the term ends and the lease renews or converts to periodic, with the required notice.",
   },
+  {
+    q: "What makes an Alberta rent increase notice void?",
+    a: "It must be in writing, show the effective date, be dated and signed by the landlord, be served on each tenant, and give the full notice period (3 tenancy months for a monthly tenancy). A notice that misses any of these is void, and you can recover extra rent you paid under it through the RTDRS or court.",
+  },
+  {
+    q: "What happens if I don't respond to an Alberta rent increase notice?",
+    a: "For a periodic tenancy, if you don't give notice to end the tenancy on or before the date the increase takes effect, you're treated as having agreed to the new rent.",
+  },
 ];
 
 export default function AlbertaRentIncreaseRulesPage() {
@@ -55,7 +64,7 @@ export default function AlbertaRentIncreaseRulesPage() {
         description={"Alberta has no rent control, so there's no percentage cap on increases — but landlords can only raise rent once a year and must give proper written notice. How the timing rules work and what still protects you."}
         url="https://leaseplain.com/blog/alberta-rent-increase-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["alberta rent increase rules", "how much can landlord raise rent alberta", "rent increase notice alberta"]}
       />
       <BreadcrumbSchema items={[
@@ -99,7 +108,7 @@ export default function AlbertaRentIncreaseRulesPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />
-                  6 min read
+                  9 min read
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
@@ -122,7 +131,7 @@ export default function AlbertaRentIncreaseRulesPage() {
                   "An increase inside the 12-month window, or without proper notice, <strong>isn't valid</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="AB" ctaId="blog_alberta_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -152,8 +161,10 @@ export default function AlbertaRentIncreaseRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">What Still Protects You</h2>
-                  <p className="text-slate-700 leading-relaxed">Even without rent control, a landlord can&apos;t use a rent increase as a disguised eviction or to retaliate, can&apos;t skip the notice rules, and can&apos;t increase more than once a year. If the timing or notice is wrong, the increase isn&apos;t valid — put your objection in writing.</p>
+                  <p className="text-slate-700 leading-relaxed">Even without rent control, a landlord can&apos;t skip the notice rules or raise rent more than once in 365 days. A notice that doesn&apos;t meet section 14 is <strong>void</strong>, and if you paid an increase under a void notice you can recover the extra through the RTDRS or court.</p>
                 </div>
+
+                <RentIncreaseDeepDive id="AB" />
 
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_rent_increase_rules_before_faq" />
                 <div>

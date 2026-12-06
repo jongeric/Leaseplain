@@ -317,14 +317,18 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                   </p>
 
                   <figure className="mb-5">
-                    <img
+                    <picture className="block">
+                      <source type="image/webp" srcSet="/diagrams/tenant-maintenance-duties-ontario.webp" />
+                      <img
                       src="/diagrams/tenant-maintenance-duties-ontario.png"
                       alt="Timeline of Ontario's N5 notice process: day 0 the N5 is served, days 1 to 7 are the voiding window where the tenant can repair damage or clean to void the notice, from day 8 the landlord may file an L2 application with the LTB, and a second N5 within 6 months cannot be voided"
                       width={1200}
                       height={630}
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-auto rounded-xl border border-slate-200"
                     />
+                    </picture>
                     <figcaption className="text-sm text-slate-500 mt-2">
                       The N5 timeline: the first notice gives you a 7-day window to fix the
                       problem; a second within 6 months does not.

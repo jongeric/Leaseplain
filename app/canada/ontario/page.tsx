@@ -130,14 +130,18 @@ export default function OntarioPage() {
               </div>
 
               <figure className="mb-8">
-                <img
+                <picture className="block">
+                  <source type="image/webp" srcSet="/diagrams/renting-ontario-key-numbers.webp" />
+                  <img
                   src="/diagrams/renting-ontario-key-numbers.png"
                   alt="Ontario renting key numbers: 2.1% is the 2026 rent increase guideline, 90 days written notice before a rent increase, deposits limited to last month's rent with no damage deposit allowed, and 24 hours written notice before landlord entry"
                   width={1200}
                   height={630}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto rounded-xl border border-slate-200"
                 />
+                </picture>
                 <figcaption className="text-sm text-slate-500 mt-2">
                   Ontario's key rental numbers under the Residential Tenancies Act, 2006.
                 </figcaption>

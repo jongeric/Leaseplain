@@ -178,14 +178,18 @@ export default function SecurityDepositRulesCanadaPage() {
                 </div>
 
                 <figure className="mb-8">
-                  <img
+                  <picture className="block">
+                    <source type="image/webp" srcSet="/diagrams/security-deposit-rules.webp" />
+                    <img
                     src="/diagrams/security-deposit-rules.png"
                     alt="Maximum security deposit by Canadian province: Quebec none permitted, Ontario last month's rent only, BC half a month plus half a month pet deposit, Manitoba and Nova Scotia half a month, Newfoundland and Labrador 75% of a month, Alberta, Saskatchewan, New Brunswick and PEI one month"
                     width={1200}
                     height={630}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-auto rounded-xl border border-slate-200"
                   />
+                  </picture>
                   <figcaption className="text-sm text-slate-500 mt-2">
                     Deposit caps at a glance — full return deadlines and interest rules in the table below.
                   </figcaption>

@@ -125,14 +125,18 @@ export default function OntarioRentIncreaseHistoryPage() {
               <ContextCta variant="rent-increase" province="ON" ctaId="ontario_rent_increase_history_after_table" />
 
               <figure>
-                <img
+                <picture className="block">
+                  <source type="image/webp" srcSet="/diagrams/ontario-rent-increase-2026.webp" />
+                  <img
                   src="/diagrams/ontario-rent-increase-2026.png"
                   alt="Bar chart of Ontario's annual rent increase guideline from 2020 to 2026: 2.2% in 2020, a 0% freeze in 2021, 1.2% in 2022, 2.5% from 2023 to 2025, and 2.1% in 2026."
                   width={1200}
                   height={630}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto rounded-xl border border-slate-200"
                 />
+                </picture>
                 <figcaption className="text-sm text-slate-500 mt-2">
                   Ontario&apos;s rent increase guideline, 2020–2026 (the 2027 guideline is 1.9% — see the
                   table above). The guideline is capped at 2.5% by law.

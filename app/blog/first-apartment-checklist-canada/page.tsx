@@ -215,14 +215,18 @@ export default function FirstApartmentChecklistCanadaPage() {
 
                 {/* Section 1 */}
                 <figure className="mb-8">
-                  <img
+                  <picture className="block">
+                    <source type="image/webp" srcSet="/diagrams/first-apartment-checklist.webp" />
+                    <img
                     src="/diagrams/first-apartment-checklist.png"
                     alt="First apartment checklist for Canadian renters in three phases: before signing (read every clause, verify the landlord, check deposit limits), at move-in (photograph every room, complete a condition inspection report, email a copy to the landlord), and keep on file (lease, photos, and all written communication for at least two years after moving out)"
                     width={1200}
                     height={630}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-auto rounded-xl border border-slate-200"
                   />
+                  </picture>
                   <figcaption className="text-sm text-slate-500 mt-2">
                     The checklist in three phases — each expanded in full below.
                   </figcaption>

@@ -233,14 +233,18 @@ export default function MovingOutOntarioChecklistPage() {
                 <TableOfContents />
 
                 <figure className="mb-8">
-                  <img
+                  <picture className="block">
+                    <source type="image/webp" srcSet="/diagrams/moving-out-ontario.webp" />
+                    <img
                     src="/diagrams/moving-out-ontario.png"
                     alt="Timeline for moving out in Ontario: 60 or more days before, serve Form N9 written notice expiring on the last day of a rental period; final weeks, photograph the unit and book the elevator; final month, the last month's rent deposit is applied so you do not pay rent twice; move-out day, return keys and provide a forwarding address"
                     width={1200}
                     height={630}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-auto rounded-xl border border-slate-200"
                   />
+                  </picture>
                   <figcaption className="text-sm text-slate-500 mt-2">
                     The Ontario move-out timeline from first notice to key handover.
                   </figcaption>

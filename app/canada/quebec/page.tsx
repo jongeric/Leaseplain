@@ -124,14 +124,18 @@ export default function QuebecPage() {
               </div>
 
               <figure className="mb-8">
-                <img
+                <picture className="block">
+                  <source type="image/webp" srcSet="/diagrams/renting-quebec-key-facts.webp" />
+                  <img
                   src="/diagrams/renting-quebec-key-facts.png"
                   alt="Quebec renting key facts: security deposits are prohibited entirely, landlords must use the TAL standard lease form (the bail), tenants may refuse a rent increase and stay, and the Tribunal administratif du logement resolves disputes"
                   width={1200}
                   height={630}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto rounded-xl border border-slate-200"
                 />
+                </picture>
                 <figcaption className="text-sm text-slate-500 mt-2">
                   Quebec's key rental facts under the Civil Code of Quebec.
                 </figcaption>

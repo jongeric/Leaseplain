@@ -166,14 +166,18 @@ export default function BCRentIncrease2026Page() {
                     no post-2018 exemption for newer buildings.
                   </p>
                   <figure className="mt-5">
-                    <img
+                    <picture className="block">
+                      <source type="image/webp" srcSet="/diagrams/bc-rent-increase-2026.webp" />
+                      <img
                       src="/diagrams/bc-rent-increase-2026.png"
                       alt="Bar chart of British Columbia's maximum allowable rent increase from 2022 to 2026: 1.5% in 2022, 2.0% in 2023, 3.5% in 2024, 3.0% in 2025, and 2.3% in 2026"
                       width={1200}
                       height={630}
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-auto rounded-xl border border-slate-200"
                     />
+                    </picture>
                     <figcaption className="text-sm text-slate-500 mt-2">
                       BC&apos;s maximum allowable rent increase, 2022–2026. The cap has tracked
                       BC CPI since the CPI+2% formula was abolished in 2018.

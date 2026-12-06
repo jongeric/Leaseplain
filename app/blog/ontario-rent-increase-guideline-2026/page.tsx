@@ -179,14 +179,18 @@ export default function OntarioRentIncrease2026Page() {
                     </p>
                   </div>
                   <figure className="mt-5">
-                    <img
+                    <picture className="block">
+                      <source type="image/webp" srcSet="/diagrams/ontario-rent-increase-2026.webp" />
+                      <img
                       src="/diagrams/ontario-rent-increase-2026.png"
                       alt="Bar chart of Ontario's annual rent increase guideline from 2020 to 2026: 2.2% in 2020, 0% rent freeze in 2021, 1.2% in 2022, 2.5% in 2023 through 2025, and 2.1% in 2026"
                       width={1200}
                       height={630}
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-auto rounded-xl border border-slate-200"
                     />
+                    </picture>
                     <figcaption className="text-sm text-slate-500 mt-2">
                       Ontario&apos;s rent increase guideline, 2020–2026. The 2021 freeze was a
                       COVID-era measure; the guideline is capped at 2.5% by law.

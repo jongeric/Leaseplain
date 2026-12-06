@@ -125,14 +125,18 @@ export default function BritishColumbiaPage() {
               </div>
 
               <figure className="mb-8">
-                <img
+                <picture className="block">
+                  <source type="image/webp" srcSet="/diagrams/renting-bc-key-numbers.webp" />
+                  <img
                   src="/diagrams/renting-bc-key-numbers.png"
                   alt="British Columbia renting key numbers: 2.3% is the 2026 maximum allowable rent increase, 3 full months notice before a rent increase, security deposits capped at half a month's rent plus half a month for pets, and deposits returned within 15 days"
                   width={1200}
                   height={630}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto rounded-xl border border-slate-200"
                 />
+                </picture>
                 <figcaption className="text-sm text-slate-500 mt-2">
                   BC's key rental numbers under the Residential Tenancy Act.
                 </figcaption>

@@ -234,14 +234,18 @@ export default function TenantRepairResponsibilitiesCanadaPage() {
                 </div>
 
                 <figure>
-                  <img
+                  <picture className="block">
+                    <source type="image/webp" srcSet="/diagrams/tenant-repair-responsibilities.webp" />
+                    <img
                     src="/diagrams/tenant-repair-responsibilities.png"
                     alt="Decision flowchart for Canadian rentals: if damage was caused by the tenant, a guest, or misuse, the tenant pays for the repair; if it is normal wear and tear, aging, or a building system failure, the landlord must repair it"
                     width={1200}
                     height={630}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-auto rounded-xl border border-slate-200"
                   />
+                  </picture>
                   <figcaption className="text-sm text-slate-500 mt-2">
                     The one-question test that decides most repair disputes in Canadian rentals.
                   </figcaption>

@@ -226,14 +226,18 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                 </div>
 
                 <figure>
-                  <img
+                  <picture className="block">
+                    <source type="image/webp" srcSet="/diagrams/wear-and-tear-vs-damage.webp" />
+                    <img
                     src="/diagrams/wear-and-tear-vs-damage.png"
                     alt="Side-by-side comparison for Canadian rentals: normal wear and tear (faded paint, worn carpet, minor scuffs — landlord's cost) versus tenant damage (holes in walls, burns, pet damage, large stains — tenant's cost)"
                     width={1200}
                     height={630}
                     loading="lazy"
+                    decoding="async"
                     className="w-full h-auto rounded-xl border border-slate-200"
                   />
+                  </picture>
                   <figcaption className="text-sm text-slate-500 mt-2">
                     The dividing line at a glance — and even for genuine damage, tenants owe
                     depreciated value, not new-item replacement cost.

@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { Globe, ChevronRight, Upload, CheckCircle } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -160,6 +161,14 @@ export default function UnitedStatesPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+
+              <KeyTakeaways items={[
+                "US tenant law is mostly <strong>state and city law</strong> — rights differ sharply from one state to the next.",
+                "Every state recognizes an <strong>implied warranty of habitability</strong> (heat, water, safe conditions) that a lease can't waive.",
+                "<strong>Rent control</strong> exists in California, New York, and Washington; Texas, Florida, Georgia, and Illinois bar it.",
+                "<strong>Security deposit caps and return deadlines</strong> vary by state (often 14–30 days), and most require an itemized statement.",
+                "No landlord can evict you themselves — eviction is a <strong>court process</strong>, and only a sheriff or marshal can remove you.",
+              ]} />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">How US Tenancy Law Works</h2>

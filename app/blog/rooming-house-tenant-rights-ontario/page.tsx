@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function RoomingHouseTenantRightsOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Renting a room usually makes you a <strong>full tenant under the RTA</strong>.",
+                  "The exception: you <strong>share a kitchen or bathroom with the owner</strong> (or their close family) living in the building.",
+                  "Sharing with <strong>other tenants or roomers</strong> (not the owner) doesn't remove your coverage.",
+                  "If covered, only the <strong>LTB can order an eviction</strong>, enforced by the Sheriff.",
+                  "A landlord who <strong>locks you out</strong> or removes your belongings is acting illegally.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

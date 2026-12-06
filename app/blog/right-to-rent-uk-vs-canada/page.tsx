@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -188,6 +189,13 @@ export default function RightToRentUkVsCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Canada has <strong>no Right-to-Rent scheme</strong> — landlords have no duty (or right) to verify immigration status.",
+                  "<strong>Citizenship is a protected ground</strong> — demanding immigration papers to rent is illegal discrimination in Canada.",
+                  "The <strong>UK scheme</strong> (Immigration Act 2014) requires England landlords to check occupiers' status.",
+                  "UK penalties are steep — <strong>fines up to £10k–£20k</strong> and possible criminal prosecution.",
+                  "A Canadian landlord can ask relevant questions but <strong>can't require proof of citizenship, PR, or a visa</strong>.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

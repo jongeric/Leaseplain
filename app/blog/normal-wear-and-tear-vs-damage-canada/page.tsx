@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -197,6 +198,13 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Landlords <strong>can't charge for normal wear and tear</strong> — faded paint, light carpet wear, minor scuffs.",
+                  "<strong>Repainting</strong> generally can't be charged if the paint is reasonable for its age.",
+                  "<strong>Real damage</strong> (burns, large stains, pet damage, unauthorized paint, holes) can be charged back.",
+                  "Tribunals apply <strong>depreciation</strong> — a 10-year-old carpet with a 15-year life means you owe only 5/15ths of replacement.",
+                  "<strong>Dated move-in and move-out photos</strong> are your best defence.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

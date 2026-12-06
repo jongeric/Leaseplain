@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -235,6 +236,13 @@ export default function MovingOutOntarioChecklistPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Give at least <strong>60 days' written notice on Form N9</strong>, ending on the last day of a rental period.",
+                  "Your <strong>last month's rent deposit covers your final month</strong> — don't pay rent again for it.",
+                  "The LMR deposit <strong>can't be used for cleaning or damage</strong> — file a T1 if a landlord deducts for those.",
+                  "Do a <strong>move-out inspection</strong> and take dated photos of the empty unit.",
+                  "Return the keys and leave a <strong>forwarding address</strong> for any money owed.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -192,6 +193,13 @@ export default function TenantRepairResponsibilitiesCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Tenants must repair or pay for <strong>damage they, their guests, or occupants cause</strong> (RTA s.33–34) — broken windows, holes, burns.",
+                  "<strong>Routine deterioration and ordinary use</strong> are the landlord's responsibility (RTA s.20).",
+                  "A <strong>broken window</strong> is on you if you or a guest broke it; on the landlord if it failed from age or weather.",
+                  "<strong>Clogged drains</strong> you caused (hair, food) are yours; infrastructure failures (a blocked main drain) are the landlord's.",
+                  "It turns on <strong>who or what caused it</strong>, not who noticed it.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -169,6 +170,13 @@ export default function RightToRentCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "A landlord <strong>can't refuse you for being on social assistance</strong> (OW, ODSP, EI, OAS) — it's a protected ground.",
+                  "<strong>Family status is protected</strong> — &ldquo;adult-only&rdquo; buildings and refusing families with children are illegal (narrow seniors'-housing exception).",
+                  "Rejecting you <strong>just for thin or no credit history</strong> can amount to discrimination.",
+                  "Landlords should assess <strong>other evidence</strong> — employment letters, bank statements, or a guarantor.",
+                  "You can file a <strong>human rights complaint</strong> if you're refused on a protected ground.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

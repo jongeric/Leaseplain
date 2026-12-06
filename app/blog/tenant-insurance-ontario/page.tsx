@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -123,6 +124,13 @@ export default function TenantInsuranceOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Tenant insurance <strong>isn't required by provincial law</strong> — but a landlord can make it a condition of the lease.",
+                  "If your lease requires it, that's <strong>generally enforceable</strong>, and dropping coverage can be a breach.",
+                  "It covers your <strong>belongings, personal liability, and additional living expenses</strong> if a covered event displaces you.",
+                  "It does <strong>not cover the building</strong> — that's the landlord's insurance.",
+                  "It's inexpensive, so <strong>keeping a policy</strong> is the simplest path.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

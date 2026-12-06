@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "You have <strong>full tenant rights without a written lease</strong> — a verbal tenancy is fully covered by the RTA.",
+                  "If the landlord doesn't provide the <strong>Standard Lease within 21 days</strong> of a written request, you can withhold one month's rent.",
+                  "Still none <strong>30 days after that</strong>? You may not have to repay the withheld month.",
+                  "Rent can only rise under the <strong>normal rules</strong> — the guideline, once every 12 months, 90 days' notice on Form N1.",
+                  "A <strong>verbal agreement to a bigger increase isn't enforceable</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

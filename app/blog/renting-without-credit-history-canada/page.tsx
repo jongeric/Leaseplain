@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -204,6 +205,13 @@ export default function RentingWithoutCreditHistoryCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Rejecting you <strong>solely for lacking Canadian credit history</strong> can be discrimination (it disproportionately affects newcomers and youth).",
+                  "Landlords should weigh <strong>other evidence</strong> — employment letters, savings, international references, or a guarantor.",
+                  "In Ontario a landlord <strong>can't require 6–12 months' rent upfront</strong> — the max is last month's rent plus a refundable key deposit.",
+                  "A landlord <strong>may lawfully request a guarantor</strong> when ordinary screening isn't met (O. Reg. 290/98).",
+                  "Newcomers can offer a <strong>GIC, tuition proof, an institution letter, or international bank statements</strong>.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

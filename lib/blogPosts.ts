@@ -182,7 +182,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/pei-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in PEI?",
     excerpt:
-      "One month if you're leaving month-to-month; Form 4A 10-day notice for unpaid rent. Tenant and landlord notice periods and what makes a notice valid in PEI.",
+      "One month if you're leaving month-to-month; a Form 4(A) notice of at least 20 days for unpaid rent, cancelled if you pay within 10 days. Tenant and landlord notice periods and what makes a notice valid in PEI.",
     date: "September 14, 2026",
     category: "Prince Edward Island",
   },
@@ -190,7 +190,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/pei-eviction-process",
     title: "The PEI Eviction Process: Notices & Your Rights",
     excerpt:
-      "An eviction notice isn't an eviction. The notice types, the Form 4A 10-day pay-and-stay window, and how to dispute through IRAC's Residential Tenancy Office.",
+      "An eviction notice isn't an eviction. The notice types, the 20-day Form 4(A) unpaid-rent notice and its 10-day window to pay or dispute, and how to dispute through IRAC's Residential Tenancy Office.",
     date: "September 14, 2026",
     category: "Prince Edward Island",
   },
@@ -350,7 +350,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/quebec-repossession-eviction",
     title: "Repossession & Eviction in Quebec: Your Rights",
     excerpt:
-      "A Quebec landlord can repossess for family use or evict for major work — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement really works.",
+      "A Quebec landlord can repossess for family use or evict to subdivide, enlarge or change the use — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement really works.",
     date: "September 11, 2026",
     category: "Quebec",
   },
@@ -750,7 +750,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/renoviction-canada-tenant-rights",
     title: "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations",
     excerpt:
-      "N13 notices (Ontario) and Four Month Notices (BC) can be challenged. Learn your right of first refusal, what makes a renoviction valid, and how to spot bad-faith evictions.",
+      "N13 notices (Ontario) and BC renovation applications can be challenged. Learn your right of first refusal, what makes a renoviction valid, and how to spot bad-faith evictions.",
     date: "June 3, 2026",
     category: "Canada",
   },

@@ -68,7 +68,7 @@ const faqItems = [
   },
   {
     question: "Can my landlord evict me to renovate in Quebec?",
-    answer: "A landlord in Quebec can refuse to renew a lease (effectively evicting you) only for specific enumerated reasons: (1) the landlord or a close family member intends to occupy the dwelling personally; (2) major renovations or repairs that require the unit to be vacant (not merely cosmetic work); (3) subdivision or conversion to non-residential use. For a 12-month lease, the landlord must give at least 6 months' notice before the lease end. For leases under 12 months, at least 3 months' notice is required. If evicted for major renovation, you have the right to return to the unit at the same rent once renovations are complete (right of first refusal under Civil Code art. 1959). The landlord must also pay 3 months' rent in compensation plus moving costs.",
+    answer: "No. In Quebec, renovations are not a ground for eviction. If major work requires you to leave temporarily, your lease continues: the landlord must give written notice at least 10 days before the work starts, or at least 3 months before if you must leave for more than a week, and offer an indemnity for your reasonable expenses (Civil Code arts. 1922 to 1924). If you refuse to vacate, the landlord must ask the Tribunal administratif du logement (TAL) to rule (art. 1925). A landlord can end your lease only to repossess the dwelling for themselves or a close family member, or to evict you to subdivide it, substantially enlarge it or change its use (arts. 1957 and 1959). For those evictions the indemnity is 1 month's rent per year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (art. 1965), and a three-year moratorium has applied since June 6, 2024, with limited exceptions.",
   },
   {
     question: "What is the TAL and how do I file a complaint?",
@@ -84,7 +84,7 @@ export default function QuebecTenantRightsPage() {
         description="A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules."
         url="https://leaseplain.com/tenant-rights/quebec"
         datePublished="2026-05-06"
-        dateModified="2026-05-29"
+        dateModified="2026-12-06"
         keywords={["Quebec tenant rights", "TAL tribunal logement", "Quebec bail lease", "Quebec rent increase", "renter rights Quebec Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -313,8 +313,8 @@ export default function QuebecTenantRightsPage() {
                     <strong>Lease renewal right:</strong> In Quebec, at the end of a fixed-term
                     lease, the tenant has the <em>right to renew</em> on the same terms (subject to
                     any agreed rent adjustment). A landlord can only refuse renewal for specific
-                    enumerated reasons — personal use, major renovation, subdivision or conversion
-                    to non-residential. This is fundamentally different from most other provinces
+                    limited reasons — repossession for personal or family use, or eviction to
+                    subdivide, substantially enlarge or change the use of the dwelling. This is fundamentally different from most other provinces
                     where a landlord can simply not renew a lease when the term ends.
                   </p>
                 </div>
@@ -334,7 +334,7 @@ export default function QuebecTenantRightsPage() {
                 <ul className="flex flex-col gap-2 mb-5">
                   {[
                     "Rent increase disputes (where tenant has refused and landlord applies)",
-                    "Eviction applications by landlords (for non-payment, personal use, major renovation)",
+                    "Landlord applications (for non-payment, repossession, or eviction to subdivide, enlarge or change use)",
                     "Tenant complaints about habitability and necessary repairs",
                     "Claims for damages arising from landlord failure to maintain premises (Civil Code art. 1854)",
                     "Harassment complaints under Civil Code art. 1902",
@@ -394,16 +394,16 @@ export default function QuebecTenantRightsPage() {
                 <div className="flex flex-col gap-4 mb-5">
                   {[
                     {
-                      ground: "Personal use (owner or close family)",
-                      detail: "The landlord or a close family member (spouse, ascendant, descendant) intends to personally occupy the dwelling. The landlord must give notice 6 months before the end of a 12-month lease (3 months for leases under 12 months). Compensation: 3 months' rent plus moving costs. If the landlord does not actually move in within the required period, the tenant may have a remedy at the TAL.",
+                      ground: "Repossession for personal or family use (art. 1957)",
+                      detail: "The landlord (as an individual owner) intends to live in the dwelling, or to house a close family member listed in art. 1957. Notice: at least 6 months before the end of a lease of more than 6 months (1 month for a lease of 6 months or less). You have 1 month to reply; if you don't, you're deemed to refuse, and the landlord must apply to the TAL within 1 month. If the TAL authorizes it, it can impose conditions, including paying your moving expenses (art. 1967).",
                     },
                     {
-                      ground: "Major renovation requiring vacant possession",
-                      detail: "The work must be substantial enough that the dwelling cannot be inhabited during renovations — not merely cosmetic repairs. The landlord must provide a detailed description of the work. Notice: 6 months (12-month lease) or 3 months (shorter lease). Compensation: 3 months' rent plus moving costs. The tenant retains the right of first refusal to return at the same rent after renovations are complete (Civil Code art. 1959).",
+                      ground: "Eviction to subdivide, substantially enlarge, or change use (art. 1959)",
+                      detail: "Same notice periods as repossession (art. 1960). The landlord must pay an indemnity of 1 month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (art. 1965), and you can ask the TAL for more. A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions.",
                     },
                     {
-                      ground: "Subdivision or conversion to non-residential use",
-                      detail: "For example, converting an apartment building to condominiums (condominiumization) or to commercial use. Same notice and compensation rules apply. Right of first refusal may apply depending on the specific conversion.",
+                      ground: "Major renovations are not a ground",
+                      detail: "If work requires you to leave temporarily, your lease continues. The landlord must give notice at least 10 days before the work, or 3 months if you must leave for more than a week, and offer an indemnity for your reasonable expenses (arts. 1922 to 1925).",
                     },
                   ].map((item) => (
                     <div key={item.ground} className="bg-white border border-slate-100 rounded-xl p-4">
@@ -413,7 +413,7 @@ export default function QuebecTenantRightsPage() {
                   ))}
                 </div>
 
-                <h3 className="font-semibold text-slate-800 mb-3 text-sm">Required notice periods for non-renewal</h3>
+                <h3 className="font-semibold text-slate-800 mb-3 text-sm">Required notice periods for repossession or eviction (art. 1960)</h3>
                 <div className="overflow-x-auto">
                   <table className="w-full text-sm border-collapse">
                     <thead>
@@ -425,9 +425,9 @@ export default function QuebecTenantRightsPage() {
                     </thead>
                     <tbody>
                       {[
-                        ["12-month lease", "6 months before end of lease", "3 months' rent + moving costs"],
-                        ["Under 12 months", "3 months before end of lease", "3 months' rent + moving costs"],
-                        ["Month-to-month", "3 months' notice", "3 months' rent + moving costs"],
+                        ["Lease of more than 6 months", "6 months before end of lease", "Eviction: 1 month's rent per year (min. 3, max. 24) + moving; repossession: moving expenses if the TAL orders"],
+                        ["Lease of 6 months or less", "1 month before end of lease", "Same as above"],
+                        ["Indeterminate term", "6 months before the date", "Same as above"],
                       ].map(([type, notice, comp]) => (
                         <tr key={type} className="border-b border-slate-100">
                           <td className="p-3 text-slate-700 border border-slate-100">{type}</td>
@@ -484,14 +484,15 @@ export default function QuebecTenantRightsPage() {
                   </div>
 
                   <div className="bg-white border border-slate-100 rounded-xl p-5">
-                    <h3 className="font-semibold text-slate-800 mb-2">Right of First Refusal After Renovation (Civil Code art. 1959)</h3>
+                    <h3 className="font-semibold text-slate-800 mb-2">Temporary Vacating for Major Work (Civil Code arts. 1922 to 1925)</h3>
                     <p className="text-sm text-slate-700 leading-relaxed">
-                      If a tenant is evicted because the landlord needs to perform major renovations,
-                      the tenant has the right to return to the same dwelling after the renovations
-                      are completed — at the same rent that was in effect when they left (adjusted
-                      for the TAL guidelines during the intervening period). The landlord must
-                      notify the tenant when the work is complete and offer the unit back. If the
-                      landlord fails to do so, the tenant may have a claim at the TAL.
+                      Quebec has no eviction for renovations. If major improvements or repairs
+                      require you to leave temporarily, the landlord must give written notice
+                      describing the work, its start date and duration, and the indemnity offered:
+                      at least 10 days before it starts, or 3 months if you must leave for more than
+                      a week. You have 10 days to say whether you&apos;ll comply; if you refuse, the
+                      landlord must apply to the TAL. Your lease continues, and if the indemnity
+                      doesn&apos;t cover your reasonable expenses you can claim the difference.
                     </p>
                   </div>
 
@@ -556,7 +557,7 @@ export default function QuebecTenantRightsPage() {
                     { label: "Rent increase notice (12-mo lease)", value: "3–6 months before end" },
                     { label: "Tenant response window", value: "1 month after notice" },
                     { label: "Non-renewal notice (12-mo)", value: "6 months before end" },
-                    { label: "Non-renewal compensation", value: "3 months' rent + moving" },
+                    { label: "Eviction indemnity (art. 1965)", value: "1 month per year (min. 3, max. 24) + moving" },
                   ].map((item) => (
                     <div key={item.label} className="flex flex-col">
                       <span className="font-semibold text-slate-800">{item.label}</span>

@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -19,12 +20,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "The PEI Eviction Process: Notices & Your Rights | LeasePlain",
-  description: "An eviction notice in PEI isn't an automatic removal. The notice types, the 10-day pay-and-stay window for unpaid rent (Form 4A), and how to dispute through IRAC's Residential Tenancy Office.",
+  description: "An eviction notice in PEI isn't an automatic removal. The notice types, the 20-day unpaid-rent notice (Form 4(A)) with its 10-day window to pay or dispute, and how to dispute through IRAC's Residential Tenancy Office.",
   path: "/blog/pei-eviction-process",
-  ogDescription: "PEI eviction notice types, the Form 4A 10-day window, and the IRAC process.",
+  ogDescription: "PEI eviction notice types, the Form 4(A) 20-day notice and 10-day pay-or-dispute window, and the IRAC process.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/pei-eviction-process/opengraph-image.png",
   keywords: ["pei eviction process", "form 4a pei", "how to fight eviction pei", "residential tenancy office pei", "eviction prince edward island"],
 });
@@ -35,8 +36,8 @@ const faqItems = [
     a: "No. A landlord can serve a notice, but removing you over your objection goes through the Residential Tenancy Office (IRAC). Locking you out is illegal.",
   },
   {
-    q: "What is Form 4A in PEI?",
-    a: "Form 4A is the notice of eviction for non-payment of rent. It gives 10 days; you can void it by paying the overdue rent, and you have 10 days to dispute.",
+    q: "What is Form 4(A) in PEI?",
+    a: "Form 4(A) is the notice of termination for unpaid rent. Its end date must be at least 20 days after you receive it. Within 10 days you can pay the overdue rent, which cancels the notice, or dispute it (Residential Tenancy Act, s. 60).",
   },
   {
     q: "How do I fight an eviction in PEI?",
@@ -53,10 +54,10 @@ export default function PeiEvictionProcessPage() {
     <>
       <ArticleSchema
         headline={"The PEI Eviction Process: Notices, IRAC & Your Rights"}
-        description={"An eviction notice in PEI isn't an automatic removal. The notice types, the 10-day pay-and-stay window for unpaid rent (Form 4A), and how to dispute through IRAC's Residential Tenancy Office."}
+        description={"An eviction notice in PEI isn't an automatic removal. The notice types, the 20-day unpaid-rent notice (Form 4(A)) with its 10-day window to pay or dispute, and how to dispute through IRAC's Residential Tenancy Office."}
         url="https://leaseplain.com/blog/pei-eviction-process"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["pei eviction process", "form 4a pei", "how to fight eviction pei"]}
       />
       <BreadcrumbSchema items={[
@@ -117,13 +118,13 @@ export default function PeiEvictionProcessPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Removing you over your objection goes through the <strong>Residential Tenancy Office (IRAC)</strong>; lockouts are illegal.",
-                  "<strong>Form 4A</strong> is the non-payment eviction notice: 10 days, voidable by paying, with 10 days to dispute.",
+                  "<strong>Form 4(A)</strong> is the unpaid-rent notice: at least <strong>20 days</strong>, and within <strong>10 days</strong> you can pay (which cancels it) or dispute it.",
                   "Paying the overdue rent <strong>usually stops</strong> the eviction.",
                   "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence; appeals go to IRAC.",
                   "Residential tenancies are run by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -135,7 +136,7 @@ export default function PeiEvictionProcessPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent — Form 4A:</strong> a <strong>10-day</strong> notice; you can void it by paying within 10 days, and you have 10 days to dispute.</li>
+                    <li><strong>Unpaid rent — Form 4(A):</strong> the end date must be at least <strong>20 days</strong> after you get it; within <strong>10 days</strong> you can pay the overdue rent (which cancels it) or dispute it (s. 60).</li>
                     <li><strong>Other cause</strong> (breach, damage): set notice periods apply.</li>
                     <li><strong>Owner use, renovation, or sale:</strong> longer notice on the proper form.</li>
                   </ul>
@@ -191,6 +192,7 @@ export default function PeiEvictionProcessPage() {
             </div>
           </section>
           <TenantHelpCities province="PE" />
+          <ReviewedBy path="/blog/pei-eviction-process" />
         </main>
 
         <Footer />

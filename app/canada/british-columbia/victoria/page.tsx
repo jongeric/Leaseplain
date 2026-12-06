@@ -21,7 +21,7 @@ const victoriaRights = [
   "Annual rent increases are limited to the BC CPI-based cap — Victoria's tight market means some landlords try to increase above the limit.",
   "Security deposits are capped at 0.5x monthly rent; pet deposits add another 0.5x monthly rent maximum.",
   "UVic and Camosun College students have full RTA rights for off-campus housing.",
-  "Renoviction protections apply — Victoria landlords must provide 4 months notice and right of first refusal for any renovation-related eviction.",
+  "Renoviction protections apply — Victoria landlords need an RTB order to end a tenancy for renovations, effective at least 4 months after it's made, and tenants in 5+ unit buildings have a right of first refusal.",
   "In Victoria's tight market, tenants who receive end-of-tenancy notices should verify the reason is legally valid before vacating.",
 ];
 
@@ -50,7 +50,7 @@ const faqSchema = {
       name: "What are my rights if my Victoria landlord wants to renovate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Victoria landlords must provide at least 4 months written notice to end a tenancy for renovations, and they must give you the right of first refusal to re-occupy the unit at the same rent after renovations are complete. If a landlord proceeds with a renoviction without following this process, you may be entitled to 12 months' compensation and can apply to the RTB.",
+        text: "Victoria landlords can't end a tenancy for renovations by notice. They need the permits and must apply to the Residential Tenancy Branch for an order, which takes effect at least 4 months after it's made, and you get one month's rent. In buildings with 5 or more units, you can keep a right of first refusal by giving form RTB-28 before you move out; if the landlord then doesn't offer you the unit back properly, they must pay you 12 months' rent unless there were extenuating circumstances.",
       },
     },
     {

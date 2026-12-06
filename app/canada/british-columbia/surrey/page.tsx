@@ -22,12 +22,12 @@ const surreyRights = [
   "The Residential Tenancy Branch (RTB) is the dispute resolution body for all BC tenancies — Surrey tenants can file applications at a low filing fee.",
   "Security deposits are capped at half a month's rent; pet deposits are also capped at half a month's rent, and the two do not combine above one month's total.",
   "Annual rent increases are tied to the provincial CPI guideline — Surrey landlords cannot raise rent above this cap without an RTB order.",
-  "Landlords must provide four months' written notice (using Form RTB-32) before ending a tenancy for major renovations requiring vacant possession.",
+  "To end a tenancy for major renovations, a landlord needs the permits and an order from the Residential Tenancy Branch; the order takes effect at least four months after it's made, with one month's rent in compensation.",
   "Landlords cannot enter a unit without at least 24 hours' written notice except in a genuine emergency.",
 ];
 
 const surreyLeaseIssues = [
-  "\"Renoviction\" pressures — landlords evicting for renovations and then re-renting at higher rates; BC law requires Form RTB-32 with four months' notice and a tenant's right to return.",
+  "\"Renoviction\" pressures — landlords evicting for renovations and then re-renting at higher rates; BC law requires an RTB order for renovations, and tenants in buildings with 5+ units can keep a right to return with form RTB-28.",
   "Illegal upfront fees disguised as \"administration charges\" or \"application processing fees\" — these are not permitted under the BC RTA and cannot be collected.",
   "Basement suite safety code compliance issues used as leverage to pressure tenants; tenants retain full RTA rights regardless of suite registration status.",
   "Income screening exceeding what the BC Human Rights Code permits — a landlord cannot apply an arbitrary income-to-rent ratio as a blanket screening policy.",
@@ -136,12 +136,14 @@ export default function SurreyPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Surrey has seen growing use of "renoviction" — the practice of evicting tenants under
                   the guise of major renovations and then re-renting at a significantly higher rate. Under
-                  the BC RTA, a landlord must serve a Form RTB-32 (Four Month Notice to End Tenancy for
-                  Demolition, Conversion, or Renovation) with genuine intent to undertake substantial work
-                  requiring vacant possession. As a tenant, you have the right to return to the unit at
-                  your old rent once the work is complete. If the landlord re-rents within 12 months at a
-                  higher rate without genuine renovation having occurred, you may apply to the RTB for
-                  compensation of up to 12 months' rent. Document the condition of your unit in writing
+                  the BC RTA, a landlord can&apos;t end a tenancy for renovations by notice. They need all
+                  required permits and must apply to the Residential Tenancy Branch for an order, which is
+                  granted only if the work requires the unit to be vacant and ending the tenancy is the
+                  only reasonable way to get it. The order takes effect at least four months after it&apos;s
+                  made, and you get one month&apos;s rent in compensation. In buildings with 5 or more units,
+                  give the landlord form RTB-28 before you move out to keep your right to return; if the
+                  landlord doesn&apos;t then offer you the unit properly, they owe you 12 months&apos; rent
+                  unless there were extenuating circumstances. Document the condition of your unit in writing
                   and photographs before vacating.
                 </p>
               </div>

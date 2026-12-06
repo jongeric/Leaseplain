@@ -267,7 +267,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "No. Ontario landlords cannot charge late fees, interest, or penalties for rent paid late. A lease clause imposing a late fee is not enforceable under the Residential Tenancies Act.",
     blocks: [
-      { type: "p", text: "Persistent late payment can be a ground for the landlord to apply to end the tenancy (Form N8), but they still can't add monetary late-payment penalties. If you've been charged one, you can dispute it." },
+      { type: "p", text: "Persistent late payment can be a ground for the landlord to end the tenancy (Form N8, then an application to the LTB), but they still can't add monetary late-payment penalties. Since September 21, 2026, the LTB uses the definition in s. 8.1 of O. Reg. 516/06: rent paid more than seven days after the due date at least three times within a six-month period (a payment doesn't count as late just because the landlord applied it to other amounts you owed, such as arrears). The LTB may also find persistent late payment in other circumstances. If you've been charged one, you can dispute it." },
     ],
     related: [
       { label: "Got an N4? Non-payment explained", href: "/blog/n4-non-payment-rent-ontario" },
@@ -584,7 +584,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Only in limited cases. An individual landlord can repossess (reprise de logement) to house themselves or a close family member, with six months' notice for a lease over six months. You can refuse, and the landlord must then get the TAL's approval — and bad-faith repossession can lead to damages in your favour.",
     blocks: [
-      { type: "p", text: "Eviction to subdivide, demolish, enlarge, or change the use of a dwelling is separate and entitles you to compensation. Long-term senior tenants with modest income often have added protection from repossession and eviction." },
+      { type: "p", text: "Eviction to subdivide, substantially enlarge, or change the use of a dwelling is separate and entitles you to compensation. Long-term senior tenants with modest income often have added protection from repossession and eviction." },
     ],
     related: [
       { label: "Repossession & eviction in Quebec", href: "/blog/quebec-repossession-eviction" },

@@ -116,11 +116,12 @@ export const LTB_FORMS: LTBForm[] = [
   }),
   mk({
     code: "N8", name: "Notice to End your Tenancy at the End of the Term", group: "landlord-notice",
-    purpose: "A notice to end the tenancy at term's end — e.g. for persistent late payment.",
+    purpose: "A notice to end the tenancy at the end of a rental period or term — most often for persistent late payment.",
     detail: [
-      "An N8 is used to end a tenancy at the end of the term for reasons like persistently paying rent late, the unit no longer being your principal residence, or too many occupants. The landlord must prove the ground at the LTB.",
+      "An N8 ends a tenancy at the end of a rental period or fixed term for one of five reasons: persistently paying rent late; no longer qualifying for public or subsidized housing; employment that came with the unit has ended; a condominium purchase agreement that created the tenancy was terminated; or a care-home tenancy for rehabilitative or therapeutic care has reached its agreed end. The landlord must give at least 60 days' notice (28 days for a daily or weekly tenancy) and prove the reason at the LTB.",
+      "Since September 21, 2026, the LTB uses the definition in s. 8.1 of O. Reg. 516/06: rent paid more than seven days after the due date at least three times within a six-month period (a payment doesn't count as late just because the landlord applied it to other amounts the tenant owed, such as arrears). The LTB may also find persistent late payment in other circumstances.",
     ],
-    keyPoints: ["Ends the tenancy at the end of the term", "Common ground: persistent late payment", "Landlord must prove it"],
+    keyPoints: ["Ends the tenancy at the end of a rental period or term", "Persistent late: more than 7 days late, 3+ times in 6 months (since Sept. 21, 2026)", "At least 60 days' notice (28 for daily or weekly)", "Landlord must prove it"],
     relatedGuides: [
       { label: "How much notice to move out", href: "/blog/notice-to-move-out-ontario" },
       { label: "How to fight an illegal eviction", href: "/blog/how-to-fight-an-illegal-eviction-ontario" },

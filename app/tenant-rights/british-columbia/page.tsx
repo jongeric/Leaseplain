@@ -37,8 +37,8 @@ const rentIncreaseRules = [
 const noticeToEndTenancy = [
   { who: "Tenant", period: "1 month", reason: "Any reason, effective on the last day of a rental period" },
   { who: "Landlord", period: "3 months", reason: "Landlord or close family member will occupy the unit (RTB-32L form; reduced from 4 months effective June 18, 2025)" },
-  { who: "Landlord", period: "3 months", reason: "Sale of the property (buyer intends to occupy) (RTB-32 form; changed August 2024)" },
-  { who: "Landlord", period: "4 months", reason: "Major renovation or demolition (with permit)" },
+  { who: "Landlord", period: "3 months", reason: "Sale of the property (buyer intends to occupy) (RTB-32P form)" },
+  { who: "Landlord", period: "4 months", reason: "Demolition or conversion (with permits; Four Month Notice, RTB-29). Renovations need an RTB order that takes effect at least 4 months after it's made." },
   { who: "Landlord", period: "10 days", reason: "Non-payment of rent (can be disputed by tenant)" },
 ];
 
@@ -54,7 +54,7 @@ const faqItems = [
   { q: "How much can a BC landlord charge for a security deposit?", a: "BC landlords can charge a security deposit of up to half a month's rent, plus a separate pet damage deposit of up to half a month's rent. Both must be returned within 15 days of the tenancy ending, with interest." },
   { q: "How much can a BC landlord raise rent in 2026?", a: "The 2026 BC rent increase cap is 2.3% (down from 3.0% in 2025). Landlords must give at least 3 full months' written notice on the approved RTB form, and rent can only be raised once every 12 months. The cap is set each year by the BC government based on the Consumer Price Index." },
   { q: "What is the BC Residential Tenancy Branch?", a: "The Residential Tenancy Branch (RTB) is the provincial body that resolves disputes between landlords and tenants in BC. Tenants can apply for dispute resolution online, and most hearings are conducted by phone or video conference at low or no cost." },
-  { q: "How much notice must a BC landlord give to end a tenancy?", a: "It depends on the reason: 3 months for landlord's or buyer's use of the property, 4 months for major renovations or demolition, and 10 days for unpaid rent (which the tenant can dispute or pay to cancel)." },
+  { q: "How much notice must a BC landlord give to end a tenancy?", a: "It depends on the reason: 3 months for landlord's or buyer's use of the property, 4 months for demolition or conversion (renovations need an RTB order that takes effect at least 4 months after it's made), and 10 days for unpaid rent (which the tenant can dispute or pay to cancel)." },
   { q: "Can a BC landlord keep my deposit for normal wear and tear?", a: "No. Landlords can only deduct from a deposit for damage beyond normal wear and tear, unpaid rent, or other amounts owed under the tenancy agreement — and only with proper documentation, such as a move-in/move-out condition inspection report." },
 ];
 
@@ -66,7 +66,7 @@ export default function BritishColumbiaTenantRightsPage() {
         description="A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution."
         url="https://leaseplain.com/tenant-rights/british-columbia"
         datePublished="2026-05-06"
-        dateModified="2026-10-16"
+        dateModified="2026-12-06"
         keywords={["BC tenant rights", "Residential Tenancy Act BC", "British Columbia renter rights", "BC rent increase rules", "RTB British Columbia"]}
       />
       <BreadcrumbSchema items={[

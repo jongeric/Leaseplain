@@ -24,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Prince Edward Island, explained.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/pei-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["notice to end tenancy pei", "how much notice to move out pei", "notice to quit pei", "ending tenancy prince edward island", "one month notice pei"],
 });
@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice for unpaid rent in PEI?",
-    a: "A Form 4A notice gives 10 days; you can void it by paying the overdue rent within 10 days.",
+    a: "A Form 4(A) notice must give at least 20 days. Within 10 days of receiving it you can pay the overdue rent, which cancels the notice, or file a dispute (Residential Tenancy Act, s. 60).",
   },
   {
     q: "Do I have to move out when my fixed-term lease ends in PEI?",
@@ -56,7 +56,7 @@ export default function PeiNoticeToEndTenancyPage() {
         description={"How much notice you must give to move out of a PEI rental, and how much your landlord must give you. Month-to-month notice, fixed terms, and what makes a notice valid through IRAC."}
         url="https://leaseplain.com/blog/pei-notice-to-end-tenancy"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["notice to end tenancy pei", "how much notice to move out pei", "notice to quit pei"]}
       />
       <BreadcrumbSchema items={[
@@ -117,13 +117,13 @@ export default function PeiNoticeToEndTenancyPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Monthly tenants give at least <strong>one month's written notice</strong> before the end of a rental period, on the RTO form.",
-                  "Unpaid rent: a <strong>Form 4A gives 10 days</strong> — void it by paying the overdue rent within 10 days.",
+                  "Unpaid rent: a <strong>Form 4(A) gives at least 20 days</strong>; paying the overdue rent within 10 days cancels it, or you can dispute it within 10 days.",
                   "A fixed-term lease <strong>usually continues</strong> if you stay without a new agreement.",
                   "A landlord still needs a <strong>valid reason and proper notice</strong> to end the tenancy.",
                   "Disputes are decided by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -140,7 +140,7 @@ export default function PeiNoticeToEndTenancyPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">When the Landlord Ends a Tenancy</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">A landlord needs a valid reason and the right notice, for example:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> Form 4A — a <strong>10-day</strong> notice; you can void it by paying within 10 days.</li>
+                    <li><strong>Unpaid rent:</strong> Form 4(A) — the end date must be at least <strong>20 days</strong> after you get it; paying the overdue rent within <strong>10 days</strong> cancels it, or you can dispute it within 10 days (s. 60).</li>
                     <li><strong>Other grounds</strong> (owner use, renovation, sale): longer notice on the proper form.</li>
                     <li>Notices are filed through IRAC&apos;s Residential Tenancy Office.</li>
                   </ul>

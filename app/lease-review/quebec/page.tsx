@@ -27,7 +27,7 @@ const whatWeCheck = [
   "Security deposit demands — flagged as illegal, since Quebec's Civil Code (art. 1904) prohibits landlords from collecting any security, damage, or key deposit.",
   "Standard lease form (bail) compliance — checked against the mandatory TAL form, since custom leases cannot reduce tenant rights below the statutory minimum.",
   "Rent increase notice timing — verified against the required window (3 to 6 months before renewal for 12-month-plus leases; 1 to 2 months for shorter leases) and your right to refuse.",
-  "Right of first refusal language — clauses that try to waive your priority right to return to a unit after repossession or renovation are flagged.",
+  "Waiver language — clauses that try to waive your right to maintain occupancy or to contest a repossession or eviction are flagged.",
   "Lease assignment and subletting clauses — checked against the rule that a landlord generally cannot unreasonably refuse an assignment or sublease.",
   "Language requirements — leases must be available in French by default; an English-only lease with no French version available is flagged.",
 ];

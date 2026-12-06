@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -24,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "BC eviction notice types, RTB dispute deadlines, and how the eviction process actually works.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/bc-eviction-notices-rtb/opengraph-image.png",
   keywords: ["eviction notice bc", "how to fight eviction bc", "rtb dispute resolution", "10 day notice bc", "one month notice to end tenancy bc"],
 });
@@ -56,7 +57,7 @@ export default function BcEvictionNoticesRtbPage() {
         description={"Getting an eviction notice in BC doesn't mean you have to leave. The types of notice, how to dispute one at the Residential Tenancy Branch, the deadlines that matter, and how the process really ends."}
         url="https://leaseplain.com/blog/bc-eviction-notices-rtb"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["eviction notice bc", "how to fight eviction bc", "rtb dispute resolution"]}
       />
       <BreadcrumbSchema items={[
@@ -123,7 +124,7 @@ export default function BcEvictionNoticesRtbPage() {
                   "Free help: <strong>TRAC</strong> (Tenant Resource &amp; Advisory Centre), legal aid, and RTB application fee waivers.",
                 ]} />
                 <ContextCta variant="notice-check" province="BC" ctaId="blog_bc_eviction_notices_rtb_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -138,7 +139,7 @@ export default function BcEvictionNoticesRtbPage() {
                     <li><strong>10-Day Notice (unpaid rent or utilities):</strong> you can cancel it entirely by paying the full amount owing within <strong>5 days</strong>.</li>
                     <li><strong>One-Month Notice (for cause):</strong> for serious problems like repeated late rent, significant damage, or unreasonable disturbance — you have <strong>10 days</strong> to dispute.</li>
                     <li><strong>Three-Month Notice (landlord&apos;s or purchaser&apos;s use):</strong> for the landlord, a close family member, or a buyer to move in — form RTB-32L, with one month&apos;s compensation. Since June 18, 2025 this is three months (previously four).</li>
-                    <li><strong>Four-Month Notice (renovation or demolition):</strong> requires valid permits and one month&apos;s compensation, with a right of first refusal for major renovations.</li>
+                    <li><strong>Four-Month Notice (demolition or conversion, RTB-29):</strong> requires valid permits and one month&apos;s compensation; you have 30 days to dispute. <strong>Renovations</strong> aren&apos;t done by notice: the landlord must apply to the RTB for an order (effective at least four months after it&apos;s made, with one month&apos;s compensation), and in buildings with 5+ units you can keep a right of first refusal with form RTB-28.</li>
                   </ul>
                 </div>
 
@@ -198,6 +199,7 @@ export default function BcEvictionNoticesRtbPage() {
             </div>
           </section>
           <TenantHelpCities province="BC" />
+          <ReviewedBy path="/blog/bc-eviction-notices-rtb" />
         </main>
 
         <Footer />

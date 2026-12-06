@@ -20,11 +20,11 @@ export const metadata: Metadata = buildMetadata({
 
 const quebecProtections = [
   "Landlords must use the standard lease form (bail) provided by the Tribunal administratif du logement (TAL) for most residential tenancies.",
-  "Tenants have the right of first refusal — when a landlord wants to repossess a unit or substantially modify it, the tenant has priority to get it back.",
+  "A landlord can end your lease only to repossess it for personal or family use, or to subdivide, substantially enlarge or change its use, with 6 months' notice before a lease of more than 6 months ends. If you refuse, the landlord must prove the reason to the TAL.",
   "Rent increase notices must be sent in writing within a specific window: 3 to 6 months before lease end for fixed-term leases of 12 months or more; 1 to 2 months before lease end for leases under 12 months.",
   "Tenants have the right to refuse a rent increase — if refused, the landlord must apply to the TAL to have the increase authorized.",
   "Quebec has strong anti-eviction protections — a landlord cannot refuse to renew a lease without a valid reason recognized by law.",
-  "Tenants 70 years of age or older who have lived in a unit for at least 10 years benefit from additional protection against repossession.",
+  "Tenants (or their spouse) 65 or older who have lived in a unit for at least 10 years and have a modest income generally can't be repossessed or evicted (Civil Code art. 1959.1).",
   "The TAL handles lease disputes, rent determinations, and eviction proceedings — filing fees are low.",
   "Leases in Quebec automatically renew on the same terms unless a change notice is given within the required window.",
 ];
@@ -32,7 +32,7 @@ const quebecProtections = [
 const quebecLeaseIssues = [
   "Lease terms that deviate from the mandatory standard bail form without the tenant's informed agreement.",
   "Rent increase notices that do not comply with the prescribed format or are sent outside the required notice window — these may be invalid.",
-  "Clauses purporting to waive the tenant's right of first refusal on repossession.",
+  "Clauses purporting to waive the tenant's right to maintain occupancy or to contest a repossession.",
   "Informal \"handshake\" lease arrangements that omit key terms required by the Civil Code.",
   "Clauses in English-only leases — Quebec law requires leases to be in French; an English version may be provided but the French governs.",
 ];

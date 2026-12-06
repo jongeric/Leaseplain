@@ -158,7 +158,7 @@ const faqItems = [
   },
   {
     q: "Which province has the strongest tenant protections in Canada?",
-    a: "Quebec and British Columbia are generally considered to have the strongest tenant protections in Canada. Quebec prohibits security deposits entirely, gives tenants the right to refuse any rent increase and force the Tribunal administratif du logement to set a fair rent, and provides a right of first refusal if you are evicted for the landlord's personal use. BC applies rent control to all units (no new-unit exemptions), requires 3 months notice for rent increases, and has a well-resourced Residential Tenancy Branch. Ontario has strong procedural protections but the post-2018 new-unit exemption weakens rent control for a large share of the rental stock.",
+    a: "Quebec and British Columbia are generally considered to have the strongest tenant protections in Canada. Quebec prohibits security deposits entirely, gives tenants the right to refuse any rent increase and force the Tribunal administratif du logement to set a fair rent, and lets you refuse a repossession for the landlord's personal use, so the landlord must prove it to the TAL. BC applies rent control to all units (no new-unit exemptions), requires 3 months notice for rent increases, and has a well-resourced Residential Tenancy Branch. Ontario has strong procedural protections but the post-2018 new-unit exemption weakens rent control for a large share of the rental stock.",
   },
   {
     q: "How do I file a complaint against my landlord in Canada?",

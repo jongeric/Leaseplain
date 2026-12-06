@@ -44,7 +44,7 @@ const provinces = [
     href: "/canada/quebec",
     law: "Civil Code of Quebec",
     body: "Tribunal administratif du logement (TAL)",
-    highlights: ["Mandatory standard lease form (bail)", "July 1 moving day tradition", "Right of first refusal on renewal"],
+    highlights: ["Mandatory standard lease form (bail)", "July 1 moving day tradition", "Right to maintain occupancy at renewal"],
   },
   {
     name: "Manitoba",

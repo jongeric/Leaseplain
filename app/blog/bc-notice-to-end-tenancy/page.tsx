@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Tenant and landlord notice periods to end a tenancy in British Columbia, explained.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/bc-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["how much notice to move out bc", "notice to end tenancy bc", "one month notice bc", "landlord notice to end tenancy bc", "four month notice bc"],
 });
@@ -35,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice does my landlord have to give me in BC?",
-    a: "It depends on the reason: three months (plus one month's compensation) for the landlord's or a purchaser's own use; four months for renovations or demolition; one month for cause; and a 10-day notice for unpaid rent that you can cancel by paying within 5 days.",
+    a: "It depends on the reason: three months (plus one month's compensation) for the landlord's or a purchaser's own use; four months for demolition or conversion; for renovations, the landlord needs an RTB order that takes effect at least four months after it's made; one month for cause; and a 10-day notice for unpaid rent that you can cancel by paying within 5 days.",
   },
   {
     q: "Can my landlord evict me to move in a family member?",
@@ -55,7 +56,7 @@ export default function BcNoticeToEndTenancyPage() {
         description={"How much notice must you give to move out of a BC rental — and how much notice must your landlord give you? Tenant notice, landlord's use of property, the four-month notice, and what makes a notice invalid."}
         url="https://leaseplain.com/blog/bc-notice-to-end-tenancy"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["how much notice to move out bc", "notice to end tenancy bc", "one month notice bc"]}
       />
       <BreadcrumbSchema items={[
@@ -116,13 +117,13 @@ export default function BcNoticeToEndTenancyPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Month-to-month tenants give at least <strong>one full month's written notice</strong>, received before the day rent is due.",
-                  "Landlord notice depends on the reason: <strong>3 months</strong> (own/purchaser use, + 1 month compensation), <strong>4 months</strong> (renovation/demolition), 1 month for cause, 10 days for unpaid rent.",
+                  "Landlord notice depends on the reason: <strong>3 months</strong> (own/purchaser use, + 1 month compensation), <strong>4 months</strong> (demolition/conversion; renovations need an RTB order), 1 month for cause, 10 days for unpaid rent.",
                   "Own-use evictions need form <strong>RTB-32L</strong> and genuine intent to occupy for <strong>12 months</strong> — or you may be owed 12 months' rent.",
                   "A 10-day unpaid-rent notice is <strong>cancelled by paying within 5 days</strong>.",
                   "A fixed-term lease usually <strong>continues month-to-month</strong> after the end date — you can't be forced out just because the term ended.",
                 ]} />
                 <ContextCta variant="notice-check" province="BC" ctaId="blog_bc_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -133,12 +134,12 @@ export default function BcNoticeToEndTenancyPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Landlord&apos;s Notice for Their Own Use</h2>
-                  <p className="text-slate-700 leading-relaxed">If a landlord wants the unit for themselves or a close family member (or a buyer who will move in), they must give <strong>three months&apos; written notice</strong> — generated on form RTB-32L through the RTB portal since June 18, 2025 (previously four months) — and pay you <strong>one month&apos;s rent in compensation</strong>. You can dispute the notice at the RTB within 30 days, and move out earlier by giving 10 days&apos; notice. If the landlord doesn&apos;t actually use the unit for the stated purpose for at least 12 months, you may be owed <strong>12 months&apos; rent</strong> in compensation.</p>
+                  <p className="text-slate-700 leading-relaxed">If a landlord wants the unit for themselves or a close family member (or a buyer who will move in), they must give <strong>three months&apos; written notice</strong> — generated on form RTB-32L through the RTB portal since June 18, 2025 (previously four months) — and pay you <strong>one month&apos;s rent in compensation</strong>. You can dispute the notice at the RTB within 21 days, and move out earlier by giving 10 days&apos; notice. If the landlord doesn&apos;t actually use the unit for the stated purpose for at least 12 months, you may be owed <strong>12 months&apos; rent</strong> in compensation.</p>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The Four-Month Notice for Renovations or Demolition</h2>
-                  <p className="text-slate-700 leading-relaxed">To end a tenancy for major renovations, demolition, or converting the unit, the landlord must give <strong>four months&apos; notice</strong>, hold the necessary permits, and pay compensation. For significant renovations, you may have a <strong>right of first refusal</strong> to move back in at a rent set by the guideline — if you tell the landlord in writing that you want it.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Renovations, Demolition, or Conversion</h2>
+                  <p className="text-slate-700 leading-relaxed">For <strong>demolition or conversion</strong> (to strata, a co-op, caretaker or non-residential use), the landlord needs the permits and must give a <strong>Four Month Notice</strong> (RTB-29) and one month&apos;s rent in compensation; you have 30 days to dispute it. For <strong>renovations</strong>, a notice isn&apos;t enough: the landlord must apply to the RTB for an order, which takes effect at least four months after it&apos;s made, and pay one month&apos;s rent. In buildings with 5 or more units, you can keep a <strong>right of first refusal</strong> to move back in by giving the landlord form RTB-28 before you move out.</p>
                 </div>
 
                 <div>
@@ -195,6 +196,7 @@ export default function BcNoticeToEndTenancyPage() {
             </div>
           </section>
           <TenantHelpCities province="BC" />
+          <ReviewedBy path="/blog/bc-notice-to-end-tenancy" />
         </main>
 
         <Footer />

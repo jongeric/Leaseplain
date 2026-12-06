@@ -82,10 +82,10 @@ export const POSTS = [
         "In a **fixed-term lease**, you generally can't just give notice and leave early — you're committed until the end date. See [breaking a lease in BC](/blog/bc-breaking-a-lease) for your legal options.",
       ] },
       { h2: "Landlord's Notice for Their Own Use", paras: [
-        "If a landlord wants the unit for themselves or a close family member (or a buyer who will move in), they must give **three months' written notice** — generated on form RTB-32L through the RTB portal since June 18, 2025 (previously four months) — and pay you **one month's rent in compensation**. You can dispute the notice at the RTB within 30 days, and move out earlier by giving 10 days' notice. If the landlord doesn't actually use the unit for the stated purpose for at least 12 months, you may be owed **12 months' rent** in compensation.",
+        "If a landlord wants the unit for themselves or a close family member (or a buyer who will move in), they must give **three months' written notice** — generated on form RTB-32L through the RTB portal since June 18, 2025 (previously four months) — and pay you **one month's rent in compensation**. You can dispute the notice at the RTB within 21 days, and move out earlier by giving 10 days' notice. If the landlord doesn't actually use the unit for the stated purpose for at least 12 months, you may be owed **12 months' rent** in compensation.",
       ] },
-      { h2: "The Four-Month Notice for Renovations or Demolition", paras: [
-        "To end a tenancy for major renovations, demolition, or converting the unit, the landlord must give **four months' notice**, hold the necessary permits, and pay compensation. For significant renovations, you may have a **right of first refusal** to move back in at a rent set by the guideline — if you tell the landlord in writing that you want it.",
+      { h2: "Renovations, Demolition, or Conversion", paras: [
+        "For **demolition or conversion** (to strata, a co-op, caretaker or non-residential use), the landlord needs the permits and must give a **Four Month Notice** (RTB-29) and one month's rent in compensation; you have 30 days to dispute it. For **renovations**, a notice isn't enough: the landlord must apply to the RTB for an order, which takes effect at least four months after it's made, and pay one month's rent. In buildings with 5 or more units, you can keep a **right of first refusal** to move back in by giving the landlord form RTB-28 before you move out.",
       ] },
       { h2: "Ending for Non-Payment or Cause", paras: [
         "Different rules apply when there's a problem:",
@@ -100,7 +100,7 @@ export const POSTS = [
     ],
     faqs: [
       { q: "How much notice do I give to move out in BC?", a: "For a month-to-month tenancy, at least one full month's written notice, received before the day rent is due. To leave at the end of a month, give notice before the first day of the preceding month." },
-      { q: "How much notice does my landlord have to give me in BC?", a: "It depends on the reason: three months (plus one month's compensation) for the landlord's or a purchaser's own use; four months for renovations or demolition; one month for cause; and a 10-day notice for unpaid rent that you can cancel by paying within 5 days." },
+      { q: "How much notice does my landlord have to give me in BC?", a: "It depends on the reason: three months (plus one month's compensation) for the landlord's or a purchaser's own use; four months for demolition or conversion; for renovations, the landlord needs an RTB order that takes effect at least four months after it's made; one month for cause; and a 10-day notice for unpaid rent that you can cancel by paying within 5 days." },
       { q: "Can my landlord evict me to move in a family member?", a: "Yes, but only with a three-month written notice on form RTB-32L, one month's compensation, and a genuine intention to occupy the unit for at least 12 months. If they don't follow through, you may be entitled to 12 months' rent in compensation." },
       { q: "Do I have to leave when a fixed-term lease ends in BC?", a: "Usually no. Most fixed-term leases continue as month-to-month after the end date unless you and the landlord agree otherwise or a limited vacate clause applies. You can't be forced out just because the term ended." },
     ],
@@ -132,7 +132,7 @@ export const POSTS = [
         "**10-Day Notice (unpaid rent or utilities):** you can cancel it entirely by paying the full amount owing within **5 days**.",
         "**One-Month Notice (for cause):** for serious problems like repeated late rent, significant damage, or unreasonable disturbance — you have **10 days** to dispute.",
         "**Three-Month Notice (landlord's or purchaser's use):** for the landlord, a close family member, or a buyer to move in — form RTB-32L, with one month's compensation. Since June 18, 2025 this is three months (previously four).",
-        "**Four-Month Notice (renovation or demolition):** requires valid permits and one month's compensation, with a right of first refusal for major renovations.",
+        "**Four-Month Notice (demolition or conversion, RTB-29):** requires valid permits and one month's compensation; you have 30 days to dispute. **Renovations** aren't done by notice: the landlord must apply to the RTB for an order (effective at least four months after it's made, with one month's compensation), and in buildings with 5+ units you can keep a right of first refusal with form RTB-28.",
       ] },
       { h2: "Disputing a Notice at the RTB", paras: [
         "To fight a notice you apply for **dispute resolution** through the RTB, usually online, before your deadline. The RTB holds a hearing (often by phone) where both sides present evidence. If you miss the dispute deadline, you may be treated as having accepted the notice — so act fast.",
@@ -951,19 +951,19 @@ export const POSTS = [
     headline: "Repossession and Eviction in Quebec: Reprise de Logement Explained",
     h1: "Repossession &amp; Eviction in Quebec: Your Rights",
     crumb: "Repossession & Eviction in Quebec",
-    description: "In Quebec a landlord can repossess your unit for family use, or evict for major work — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work.",
+    description: "In Quebec a landlord can repossess your unit for family use, or evict to subdivide, enlarge or change the use — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work.",
     ogDescription: "Reprise de logement and eviction in Quebec: notice, compensation, and your right to refuse at the TAL.",
     keywords: ["repossession quebec", "reprise de logement", "eviction quebec tenant rights", "landlord wants unit back quebec", "quebec eviction notice"],
     lead: "Quebec tenants have some of Canada's strongest security of tenure. A landlord can take back your unit or evict you only in narrow situations — with long notice, compensation, and your right to fight it before the tribunal.",
     sections: [
       { h2: "Two Different Things: Repossession vs Eviction", paras: [
-        "Quebec law separates **repossession (reprise de logement)** — taking the unit back to house the landlord or close family — from **eviction** — ending the lease to **subdivide, demolish, enlarge, or change the use** of the dwelling. Each has its own rules, but both protect the tenant heavily.",
+        "Quebec law separates **repossession (reprise de logement)** — taking the unit back to house the landlord or close family — from **eviction** — ending the lease to **subdivide, substantially enlarge, or change the use** of the dwelling. Each has its own rules, but both protect the tenant heavily.",
       ] },
       { h2: "Who a Landlord Can Repossess For", paras: [
         "A landlord (who must be an individual, not a company) can repossess the unit only to house themselves or a **close family member** — a parent, child, or someone for whom they are the main support — or a former spouse they still support. They can't repossess simply to re-rent at a higher price.",
       ] },
       { h2: "The Notice and Compensation", paras: [
-        "For a lease with a fixed term of **more than six months**, the landlord must give **six months' notice** before the end of the lease. For eviction (major work), the tenant is entitled to **compensation** — generally the equivalent of three months' rent plus reasonable moving expenses, or more if the TAL orders it.",
+        "For a lease with a fixed term of **more than six months**, the landlord must give **six months' notice** before the end of the lease. For eviction (subdividing, enlarging or changing the use), the tenant is entitled to an indemnity of **one month's rent for each year** they've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965), and can ask the TAL for more. A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions. Major renovations aren't a ground for eviction: if you must leave temporarily, your lease continues (arts. 1922 to 1925).",
       ] },
       { h2: "You Can Refuse — and Make Them Prove It", paras: [
         "You don't have to simply accept a repossession notice. If you **don't consent**, the landlord must apply to the **TAL**, which decides whether the repossession is genuine and in good faith. Bad-faith repossession — taking the unit back and then re-renting it — can lead to **damages and penalties** in your favour.",
@@ -974,7 +974,7 @@ export const POSTS = [
     ],
     faqs: [
       { q: "Can a landlord take back my apartment in Quebec?", a: "Only in limited cases. An individual landlord can repossess (reprise de logement) to house themselves or a close family member, with six months' notice for a lease over six months. You can refuse, and the landlord must then get the TAL's approval." },
-      { q: "How much notice and compensation for eviction in Quebec?", a: "For eviction to subdivide, demolish, enlarge, or change the use of a dwelling, the landlord must give notice (six months for a lease over six months) and pay compensation — generally three months' rent plus moving expenses, or more if the TAL orders it." },
+      { q: "How much notice and compensation for eviction in Quebec?", a: "For eviction to subdivide, substantially enlarge, or change the use of a dwelling, the landlord must give notice (six months before the end of a lease over six months) and pay an indemnity of one month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965). A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions. Renovations alone aren't a ground for eviction in Quebec." },
       { q: "Can I fight a repossession in Quebec?", a: "Yes. If you don't consent, the landlord must apply to the Tribunal administratif du logement (TAL), which decides whether the repossession is genuine and in good faith. If a landlord repossesses in bad faith, you may be awarded damages and penalties." },
       { q: "Are older tenants protected in Quebec?", a: "Often, yes. Quebec gives added protection against eviction and repossession to certain tenants — for example, long-term senior tenants with modest income. If this may apply to you, get advice before agreeing to leave." },
     ],
@@ -1866,7 +1866,7 @@ export const POSTS = [
         "A **fixed-term lease** ends on its end date. **Year-to-year** tenancies require longer notice (typically a few months before the anniversary). If you stay past a fixed term without a new agreement, the tenancy usually continues.",
       ] },
       { h2: "When the Landlord Ends a Tenancy", paras: ["A landlord needs a valid reason and the right notice, for example:"], list: [
-        "**Unpaid rent:** Form 4A — a **10-day** notice; you can void it by paying within 10 days.",
+        "**Unpaid rent:** Form 4(A) — the end date must be at least **20 days** after you get it; paying the overdue rent within **10 days** cancels it, or you can dispute it within 10 days (s. 60).",
         "**Other grounds** (owner use, renovation, sale): longer notice on the proper form.",
         "Notices are filed through IRAC's Residential Tenancy Office.",
       ] },
@@ -1876,7 +1876,7 @@ export const POSTS = [
     ],
     faqs: [
       { q: "How much notice do I give to move out in PEI?", a: "For a month-to-month tenancy, at least one month's written notice before the end of a rental period, on the Residential Tenancy Office form." },
-      { q: "How much notice for unpaid rent in PEI?", a: "A Form 4A notice gives 10 days; you can void it by paying the overdue rent within 10 days." },
+      { q: "How much notice for unpaid rent in PEI?", a: "A Form 4(A) notice must give at least 20 days. Within 10 days of receiving it you can pay the overdue rent, which cancels the notice, or file a dispute (Residential Tenancy Act, s. 60)." },
       { q: "Do I have to move out when my fixed-term lease ends in PEI?", a: "Not necessarily — if you stay without a new agreement, the tenancy usually continues. The landlord still needs a valid reason and proper notice to end it." },
       { q: "Where are tenancy disputes decided in PEI?", a: "By the Residential Tenancy Office, part of the Island Regulatory and Appeals Commission (IRAC)." },
     ],
@@ -1896,8 +1896,8 @@ export const POSTS = [
     headline: "The PEI Eviction Process: Notices, IRAC & Your Rights",
     h1: "The PEI Eviction Process: Notices &amp; Your Rights",
     crumb: "PEI Eviction Process",
-    description: "An eviction notice in PEI isn't an automatic removal. The notice types, the 10-day pay-and-stay window for unpaid rent (Form 4A), and how to dispute through IRAC's Residential Tenancy Office.",
-    ogDescription: "PEI eviction notice types, the Form 4A 10-day window, and the IRAC process.",
+    description: "An eviction notice in PEI isn't an automatic removal. The notice types, the 20-day unpaid-rent notice (Form 4(A)) with its 10-day window to pay or dispute, and how to dispute through IRAC's Residential Tenancy Office.",
+    ogDescription: "PEI eviction notice types, the Form 4(A) 20-day notice and 10-day pay-or-dispute window, and the IRAC process.",
     keywords: ["pei eviction process", "form 4a pei", "how to fight eviction pei", "residential tenancy office pei", "eviction prince edward island"],
     lead: "A notice of eviction in PEI is the start of a process, not the end of your tenancy. Knowing the notice types and your right to pay or dispute can change the outcome.",
     sections: [
@@ -1905,7 +1905,7 @@ export const POSTS = [
         "In PEI, a landlord can serve a notice, but they **can't remove you themselves**. The **Residential Tenancy Office** (part of IRAC) decides disputes and issues orders. Only that process — not the landlord — can end your tenancy over your objection.",
       ] },
       { h2: "The Main Notice Types", paras: ["What you're facing depends on the notice:"], list: [
-        "**Unpaid rent — Form 4A:** a **10-day** notice; you can void it by paying within 10 days, and you have 10 days to dispute.",
+        "**Unpaid rent — Form 4(A):** the end date must be at least **20 days** after you get it; within **10 days** you can pay the overdue rent (which cancels it) or dispute it (s. 60).",
         "**Other cause** (breach, damage): set notice periods apply.",
         "**Owner use, renovation, or sale:** longer notice on the proper form.",
       ] },
@@ -1918,7 +1918,7 @@ export const POSTS = [
     ],
     faqs: [
       { q: "Can my landlord evict me without IRAC in PEI?", a: "No. A landlord can serve a notice, but removing you over your objection goes through the Residential Tenancy Office (IRAC). Locking you out is illegal." },
-      { q: "What is Form 4A in PEI?", a: "Form 4A is the notice of eviction for non-payment of rent. It gives 10 days; you can void it by paying the overdue rent, and you have 10 days to dispute." },
+      { q: "What is Form 4(A) in PEI?", a: "Form 4(A) is the notice of termination for unpaid rent. Its end date must be at least 20 days after you receive it. Within 10 days you can pay the overdue rent, which cancels the notice, or dispute it (Residential Tenancy Act, s. 60)." },
       { q: "How do I fight an eviction in PEI?", a: "Respond before the deadline and make your case to the Residential Tenancy Office, with your lease, payment records, and evidence. Appeals go to IRAC." },
       { q: "Who runs residential tenancies in PEI?", a: "The Residential Tenancy Office, part of the Island Regulatory and Appeals Commission (IRAC)." },
     ],

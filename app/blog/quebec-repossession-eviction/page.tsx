@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -18,12 +19,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Repossession & Eviction in Quebec: Your Rights | LeasePlain",
-  description: "In Quebec a landlord can repossess your unit for family use, or evict for major work — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work.",
+  description: "In Quebec a landlord can repossess your unit for family use, or evict to subdivide, enlarge or change the use — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work.",
   path: "/blog/quebec-repossession-eviction",
   ogDescription: "Reprise de logement and eviction in Quebec: notice, compensation, and your right to refuse at the TAL.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/quebec-repossession-eviction/opengraph-image.png",
   keywords: ["repossession quebec", "reprise de logement", "eviction quebec tenant rights", "landlord wants unit back quebec", "quebec eviction notice"],
 });
@@ -35,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice and compensation for eviction in Quebec?",
-    a: "For eviction to subdivide, demolish, enlarge, or change the use of a dwelling, the landlord must give notice (six months for a lease over six months) and pay compensation — generally three months' rent plus moving expenses, or more if the TAL orders it.",
+    a: "For eviction to subdivide, substantially enlarge, or change the use of a dwelling, the landlord must give notice (six months before the end of a lease over six months) and pay an indemnity of one month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965). A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions. Renovations alone aren't a ground for eviction in Quebec.",
   },
   {
     q: "Can I fight a repossession in Quebec?",
@@ -52,10 +53,10 @@ export default function QuebecRepossessionEvictionPage() {
     <>
       <ArticleSchema
         headline={"Repossession and Eviction in Quebec: Reprise de Logement Explained"}
-        description={"In Quebec a landlord can repossess your unit for family use, or evict for major work — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work."}
+        description={"In Quebec a landlord can repossess your unit for family use, or evict to subdivide, enlarge or change the use — but only with long notice, compensation, and your right to contest at the TAL. How reprise de logement and eviction really work."}
         url="https://leaseplain.com/blog/quebec-repossession-eviction"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-06"
         keywords={["repossession quebec", "reprise de logement", "eviction quebec tenant rights"]}
       />
       <BreadcrumbSchema items={[
@@ -116,18 +117,18 @@ export default function QuebecRepossessionEvictionPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "An individual landlord can <strong>repossess (reprise)</strong> only to house themselves or a close family member — 6 months' notice for a lease over 6 months.",
-                  "Eviction to subdivide, demolish, enlarge, or change use needs notice plus <strong>compensation</strong> — generally 3 months' rent + moving expenses, or more if the TAL orders.",
+                  "Eviction to subdivide, substantially enlarge, or change use needs notice plus <strong>1 month's rent per year</strong> lived there (min. 3, max. 24) + moving expenses; a 3-year moratorium has applied since June 6, 2024.",
                   "You can <strong>refuse</strong> — the landlord must then get the <strong>TAL's approval</strong>.",
                   "The TAL checks the claim is <strong>genuine and in good faith</strong>; bad-faith repossession can mean damages and penalties.",
                   "Certain tenants — e.g. long-term <strong>senior tenants with modest income</strong> — have added protection; get advice first.",
                 ]} />
                 <ContextCta variant="notice-check" province="QC" ctaId="blog_quebec_repossession_eviction_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Two Different Things: Repossession vs Eviction</h2>
-                  <p className="text-slate-700 leading-relaxed">Quebec law separates <strong>repossession (reprise de logement)</strong> — taking the unit back to house the landlord or close family — from <strong>eviction</strong> — ending the lease to <strong>subdivide, demolish, enlarge, or change the use</strong> of the dwelling. Each has its own rules, but both protect the tenant heavily.</p>
+                  <p className="text-slate-700 leading-relaxed">Quebec law separates <strong>repossession (reprise de logement)</strong> — taking the unit back to house the landlord or close family — from <strong>eviction</strong> — ending the lease to <strong>subdivide, substantially enlarge, or change the use</strong> of the dwelling. Each has its own rules, but both protect the tenant heavily.</p>
                 </div>
 
                 <div>
@@ -137,7 +138,7 @@ export default function QuebecRepossessionEvictionPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Notice and Compensation</h2>
-                  <p className="text-slate-700 leading-relaxed">For a lease with a fixed term of <strong>more than six months</strong>, the landlord must give <strong>six months&apos; notice</strong> before the end of the lease. For eviction (major work), the tenant is entitled to <strong>compensation</strong> — generally the equivalent of three months&apos; rent plus reasonable moving expenses, or more if the TAL orders it.</p>
+                  <p className="text-slate-700 leading-relaxed">For a lease with a fixed term of <strong>more than six months</strong>, the landlord must give <strong>six months&apos; notice</strong> before the end of the lease. For eviction (subdividing, enlarging or changing the use), the tenant is entitled to an indemnity of <strong>one month&apos;s rent for each year</strong> they&apos;ve lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965), and can ask the TAL for more. A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions. Major renovations aren&apos;t a ground for eviction: if you must leave temporarily, your lease continues (arts. 1922 to 1925).</p>
                 </div>
 
                 <div>
@@ -189,6 +190,7 @@ export default function QuebecRepossessionEvictionPage() {
             </div>
           </section>
           <TenantHelpCities province="QC" />
+          <ReviewedBy path="/blog/quebec-repossession-eviction" />
         </main>
 
         <Footer />

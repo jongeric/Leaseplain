@@ -268,25 +268,21 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                     way as Ontario. The new landlord inherits the tenancy and all its terms on closing.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    However, BC RTA s.49(5) allows a new landlord (or the purchaser, where applicable)
-                    to issue a Two Month Notice to End Tenancy if they or a close family member intend
-                    to occupy the unit. Key rules:
+                    However, if the buyer or a close family member intends to live in the unit, the
+                    buyer can ask the landlord to end the tenancy with a{" "}
+                    <strong>Three Month Notice to End Tenancy for Purchaser&apos;s Use</strong>. Key
+                    rules:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>The notice must be on the official RTB form and give at least two months notice.</li>
-                    <li>Compensation of one month&apos;s rent must be provided.</li>
-                    <li>The new landlord must be an individual — a corporation cannot use this notice.</li>
-                    <li>You can dispute the notice through RTB dispute resolution within 15 days.</li>
+                    <li>The notice must be generated on form RTB-32P through the RTB web portal and give at least three months&apos; notice.</li>
+                    <li>You&apos;re entitled to compensation equal to one month&apos;s rent.</li>
+                    <li>You can dispute the notice through RTB dispute resolution within 21 days.</li>
                   </ul>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    BC also has an additional protection: if a landlord ends your tenancy for personal
-                    use and then re-rents the unit within 12 months, you can apply to the RTB for
-                    compensation — typically 12 months rent. This is a meaningful deterrent against
-                    bad-faith evictions.
-                  </p>
                   <p className="text-slate-700 leading-relaxed">
-                    If the new owner is a corporation, the personal-use notice pathway is unavailable
-                    entirely and your lease simply continues.
+                    BC also has an additional protection: if the unit isn&apos;t used for the stated
+                    purpose for at least 12 months, you can apply to the RTB for compensation equal
+                    to 12 months&apos; rent, unless there were extenuating circumstances. This is a
+                    meaningful deterrent against bad-faith evictions.
                   </p>
                 </div>
 
@@ -327,7 +323,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                     </li>
                     <li>
                       <strong>Review any notice you receive carefully.</strong> If you receive an N12
-                      (Ontario) or Two Month Notice (BC), check the date, the form used, and whether
+                      (Ontario) or Three Month Notice (BC), check the date, the form used, and whether
                       compensation was or will be paid. Defective notices can be challenged.
                     </li>
                     <li>
@@ -406,7 +402,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">British Columbia</td>
-                          <td className="px-4 py-3 text-slate-700">Four Month Notice (RTB form)</td>
+                          <td className="px-4 py-3 text-slate-700">Four Month Notice (RTB-29, demolition/conversion)</td>
                           <td className="px-4 py-3 text-slate-600">4 months</td>
                           <td className="px-4 py-3 text-slate-600">1 month rent</td>
                         </tr>

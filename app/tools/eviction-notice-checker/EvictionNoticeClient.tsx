@@ -45,7 +45,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
       {
         label: "N8 – Persistent late payment of rent",
         requiredDays: 60,
-        note: "60 days' notice required. Used when a tenant repeatedly pays rent late, even if they eventually pay.",
+        note: "60 days' notice required (28 for daily or weekly tenancies). Since September 21, 2026, the LTB treats rent paid more than seven days late at least three times within six months as persistently late (O. Reg. 516/06, s. 8.1), even if it's eventually paid.",
       },
       {
         label: "N12 – Personal use by landlord or buyer",
@@ -70,14 +70,14 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
         note: "In BC, a non-payment notice requires only 10 days. The tenant can avoid eviction by paying all rent within 5 days of receiving the notice.",
       },
       {
-        label: "Two Month Notice – Landlord personal use",
-        requiredDays: 60,
-        note: "Two full rental months' notice required when landlord or a close family member intends to occupy the unit.",
+        label: "Three Month Notice – Landlord or purchaser use",
+        requiredDays: 90,
+        note: "Three months' notice (form RTB-32L or RTB-32P) and one month's rent in compensation when the landlord, a close family member, or a buyer intends to occupy the unit. You have 21 days to dispute.",
       },
       {
-        label: "Four Month Notice – Renovations",
+        label: "Four Month Notice – Demolition or conversion",
         requiredDays: 120,
-        note: "Four full rental months' notice required for renovations or repairs that require the unit to be vacant.",
+        note: "Four months' notice (form RTB-29) and one month's rent for demolition or conversion; you have 30 days to dispute. Renovations aren't done by notice: the landlord needs an RTB order, effective at least 4 months after it's made.",
       },
       {
         label: "One Month Notice – Cause (other breach)",

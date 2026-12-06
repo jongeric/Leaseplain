@@ -21,8 +21,8 @@ const montrealRights = [
   "Landlords must use the mandatory standard lease form (bail) produced by the TAL for most residential tenancies in Montreal.",
   "Leases renew automatically on the same terms unless a change notice is given within the prescribed window (3–6 months before end for fixed-term leases).",
   "Tenants can refuse a rent increase by notifying the landlord in writing — the landlord must then apply to the TAL.",
-  "Tenants have the right of first refusal if a landlord wishes to repossess the unit for personal or family occupancy.",
-  "Tenants 70 years of age or older who have occupied a Montreal unit for 10+ years have enhanced protection against repossession.",
+  "If a landlord wants to repossess the unit for personal or family occupancy, you can refuse, and the landlord must then prove it's genuine to the TAL.",
+  "Tenants (or their spouse) 65 or older who have occupied a Montreal unit for 10+ years and have a modest income generally can't be repossessed or evicted (Civil Code art. 1959.1).",
   "Discrimination in rental housing is prohibited under the Quebec Charter of Human Rights and Freedoms.",
   "The TAL provides a bilingual dispute process — hearings can be requested in French or English.",
 ];

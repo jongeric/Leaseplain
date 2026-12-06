@@ -95,17 +95,18 @@ const noticeDetails = [
   {
     form: "N8",
     name: "Notice to End your Tenancy at the End of the Term (Persistent Late Payment)",
-    noticePeriod: "60 days, ending on last day of rental period",
+    noticePeriod: "60 days (28 for daily or weekly tenancies), ending on the last day of a rental period or fixed term",
     voidable: false,
     voidMethod: null,
     ltbApplication: "L2 application",
     sections: ["RTA s. 58"],
     detail:
-      "Unlike the N4, this notice is not about a current arrears balance — it targets a pattern of late payments over time. A landlord can serve an N8 even if the tenant is fully caught up, as long as they have a documented history of consistently paying late. The LTB must weigh the history of late payments and may consider whether the pattern has been corrected.",
+      "Unlike the N4, this notice is not about a current arrears balance — it targets a pattern of late payments over time. A landlord can serve an N8 even if the tenant is fully caught up, as long as they have a documented history of paying late. Since September 21, 2026, the LTB uses the definition in s. 8.1 of O. Reg. 516/06: rent paid more than seven days after the due date at least three times within a six-month period (a payment doesn't count as late just because the landlord applied it to other amounts you owed, such as arrears). The LTB may also find persistent late payment in other circumstances. The LTB still weighs the history and may consider whether the pattern has been corrected.",
     keyPoints: [
       "Can be served even when rent is current — it targets the pattern, not the arrears.",
-      "60-day notice ending on the last day of a rental period.",
-      "LTB weighs: how often, how late, whether landlord gave informal warnings first.",
+      "Since Sept. 21, 2026: rent paid more than 7 days late, at least 3 times in 6 months, meets the LTB's definition (O. Reg. 516/06, s. 8.1).",
+      "At least 60 days' notice (28 for daily or weekly tenancies), ending on the last day of a rental period or fixed term.",
+      "The LTB can also find persistent late payment in other circumstances, and weighs how often and how late.",
       "Tenant can argue the pattern has changed (e.g., set up automatic payments).",
       "Less common than N4 but increasingly used for chronically late tenants.",
     ],
@@ -211,9 +212,10 @@ const provincialQuickRef = [
     province: "British Columbia",
     flag: "BC",
     forms: [
-      { name: "RTB-30", description: "One Month Notice to End Tenancy (landlord's use of property)", period: "1 month + 12 months compensation for eligible tenants" },
-      { name: "Two Month Notice", description: "Renovations requiring vacant possession", period: "2 months; right of first refusal applies" },
-      { name: "Four Month Notice", description: "Demolition or conversion", period: "4 months; compensation required" },
+      { name: "RTB-30", description: "10 Day Notice to End Tenancy for unpaid rent or utilities", period: "10 days; pay or dispute within 5 days" },
+      { name: "RTB-32L / RTB-32P", description: "Three Month Notice for landlord's or purchaser's use", period: "3 months + 1 month's rent; 21 days to dispute" },
+      { name: "RTB-29", description: "Four Month Notice for demolition or conversion", period: "4 months + 1 month's rent; 30 days to dispute" },
+      { name: "RTB order (s. 49.2)", description: "Renovations requiring vacant possession: the landlord must apply to the RTB", period: "Order effective at least 4 months after it's made + 1 month's rent; right of first refusal (RTB-28) in 5+ unit buildings" },
     ],
     note: "BC's Residential Tenancy Branch (RTB) adjudicates disputes; hearings are often by telephone.",
   },
@@ -298,7 +300,7 @@ export default function EvictionNoticesPage() {
         description="Learn about N4, N5, N12, and other eviction notices in Ontario. A notice alone does NOT evict you — understand your rights, the LTB process, and illegal eviction tactics."
         url="https://leaseplain.com/tenant-rights/eviction-notices"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-06"
         keywords={["eviction notices Ontario", "N4 notice Ontario", "N12 notice Ontario", "LTB eviction process", "tenant eviction rights Canada"]}
       />
       <BreadcrumbSchema items={[

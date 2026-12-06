@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
 
 const lavalRights = [
   "Quebec's Civil Code and Act Respecting the Rental of Immovables apply to all Laval residential rentals.",
-  "Laval tenants have the right to lease renewal unless the landlord has a valid legal reason (repossession, major work, subdivision).",
+  "Laval tenants have the right to lease renewal unless the landlord has a valid legal reason (repossession, or eviction to subdivide, enlarge or change the use).",
   "Rent increase proposals must be delivered in writing at least 3 months before lease renewal using the TAL's calculation method.",
   "Tenants who receive a renewal notice can refuse the proposed rent increase by responding in writing within 1 month.",
   "The standard Quebec bail (lease form) is mandatory for most residential rentals in Laval.",
@@ -42,7 +42,7 @@ const faqSchema = {
       name: "Can my Laval landlord refuse to renew my lease?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In most cases, no. Quebec law gives Laval tenants the right to have their lease renewed at the end of each term. A landlord can only refuse renewal for limited reasons: repossessing the unit for personal or family use, carrying out major renovations that require the unit to be vacant, or subdividing the property. The landlord must follow strict notice requirements and timelines or lose the right to refuse renewal.",
+        text: "In most cases, no. Quebec law gives Laval tenants the right to have their lease renewed at the end of each term. A landlord can only refuse renewal for limited reasons: repossessing the unit for personal or family use, or evicting to subdivide, substantially enlarge or change the use of the dwelling. Major renovations aren't a ground: if you must leave temporarily, your lease continues. The landlord must follow strict notice requirements and timelines or lose the right to refuse renewal.",
       },
     },
     {

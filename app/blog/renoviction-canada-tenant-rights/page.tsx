@@ -19,7 +19,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations | LeasePlain",
-  description: "Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
+  description: "Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and BC's renovation order process, how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
   path: "/blog/renoviction-canada-tenant-rights",
   image: "/blog/renoviction-canada-tenant-rights/opengraph-image.png",
   type: "article",
@@ -28,7 +28,7 @@ export const metadata: Metadata = buildMetadata({
   keywords: [
     "renoviction Canada",
     "N13 notice Ontario",
-    "four month notice BC",
+    "BC renoviction order of possession",
     "right of first refusal renovation",
     "fight renoviction",
   ],
@@ -41,15 +41,15 @@ const faqItems = [
   },
   {
     q: "Do I have to move out for my landlord's renovations?",
-    a: "Not automatically. In Ontario, you do not have to vacate until the Landlord and Tenant Board issues an eviction order. If you receive an N13, you can contest it at the LTB. In BC, you can similarly dispute a Four Month Notice at the Residential Tenancy Branch. Minor or cosmetic renovations that do not require vacant possession cannot justify an eviction notice.",
+    a: "Not automatically. In Ontario, you do not have to vacate until the Landlord and Tenant Board issues an eviction order. If you receive an N13, you can contest it at the LTB. In BC, a landlord can't end a tenancy for renovations with a notice at all: they must apply to the Residential Tenancy Branch, and you can oppose the application at the hearing. Minor or cosmetic renovations that do not require vacant possession cannot justify an eviction notice.",
   },
   {
     q: "What is the right of first refusal after a renovation eviction?",
-    a: "In Ontario, under RTA s.53, if you receive a valid N13 notice you have the right to return to your unit at the same rent once renovations are complete — but only if you notify your landlord IN WRITING before you vacate. If you leave without giving written notice, you permanently lose this right. In BC, you must apply in writing within 30 days of receiving the renovation notice to preserve this right.",
+    a: "In Ontario, under RTA s.53, if you receive a valid N13 notice you have the right to return to your unit at the same rent once renovations are complete — but only if you notify your landlord IN WRITING before you vacate. If you leave without giving written notice, you permanently lose this right. In BC, the right applies in buildings with 5 or more rental units: give your landlord form RTB-28 (Tenant Notice: Exercising Right of First Refusal) before you move out.",
   },
   {
     q: "How much notice does a BC landlord need to give for renovations?",
-    a: "A BC landlord must give 4 months notice using the RTB-30 form. The notice is only valid if the renovation requires a building permit and genuinely requires vacant possession. The landlord must pay 1 month's rent in compensation. If the landlord re-rents the unit within 12 months of the tenancy ending, the displaced tenant can apply for additional compensation.",
+    a: "A BC landlord can't serve a renovation notice. Since July 1, 2021, they must have all necessary permits and approvals and apply to the Residential Tenancy Branch for an order ending the tenancy (RTA s. 49.2). An arbitrator grants it only if the work requires the unit to be vacant, is needed to prolong or sustain the building's use, and ending the tenancy is the only reasonable way to get vacancy. The order of possession can't take effect earlier than 4 months after it's made, and you get compensation equal to 1 month's rent. (RTB-30 is the 10-day notice for unpaid rent, not a renovation form.)",
   },
   {
     q: "What compensation am I entitled to for a renovation eviction in Ontario?",
@@ -63,14 +63,14 @@ export default function RenovictionCanadaTenantRightsPage() {
     <>
       <ArticleSchema
         headline="Renoviction in Canada: How to Fight Back When Your Landlord Wants You Out for Renovations"
-        description="Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction."
+        description="Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and BC's renovation order process, how to preserve your right of first refusal, and when a renovation is a bad-faith eviction."
         url="https://leaseplain.com/blog/renoviction-canada-tenant-rights"
         datePublished="2026-06-03"
         dateModified="2026-12-06"
         keywords={[
           "renoviction Canada",
           "N13 notice Ontario",
-          "four month notice BC",
+          "BC renoviction order of possession",
           "right of first refusal renovation",
           "fight renoviction",
         ]}
@@ -149,7 +149,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                   "An Ontario <strong>N13</strong> (renovation/demolition) needs <strong>120 days' notice</strong>, a building permit, and genuine vacant possession.",
                   "Ontario N13 compensation is <strong>3 months' rent</strong> in buildings with 5+ units (<strong>1 month</strong> in smaller buildings).",
                   "<strong>Right of first refusal:</strong> in Ontario you must tell the landlord <strong>in writing before you vacate</strong> to keep your right to return (s.53).",
-                  "BC uses a <strong>4-month notice (RTB-30)</strong> with 1 month compensation; apply in writing within 30 days to protect your return right.",
+                  "BC landlords need an <strong>RTB order</strong> for renovations, effective at least <strong>4 months</strong> after it&apos;s made, plus 1 month&apos;s rent; in 5+ unit buildings, give form <strong>RTB-28</strong> before you move out to keep your right to return.",
                   "You never have to leave until the tribunal issues an <strong>order</strong> — cosmetic renovations can't justify eviction.",
                 ]} />
                 <ContextCta variant="notice-check" ctaId="blog_renoviction_canada_tenant_rights_after_takeaways" />
@@ -288,48 +288,51 @@ export default function RenovictionCanadaTenantRightsPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    British Columbia: Four Month Notice for Renovation
+                    British Columbia: Renovation Order of Possession
                   </h2>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     In BC, renovation evictions are governed by{" "}
-                    <strong>
-                      section 49(3) of the Residential Tenancy Act
-                    </strong>
-                    . A landlord can serve a tenant with a{" "}
-                    <strong>Four Month Notice to End Tenancy</strong> (using the{" "}
-                    <strong>RTB-30 form</strong>) if the unit needs major renovations that require
-                    a building permit and vacant possession.
+                    <strong>section 49.2 of the Residential Tenancy Act</strong>. Since July 1,
+                    2021, a landlord can&apos;t end a tenancy for renovations by serving a notice.
+                    They must apply to the <strong>Residential Tenancy Branch</strong> for an order
+                    ending the tenancy, and an arbitrator decides at a hearing.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    The key requirements in BC are similar to Ontario:
+                    The arbitrator grants the order only if all of these apply:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li>
-                      <strong>4 months notice</strong> using the RTB-30 form
+                      The landlord has <strong>all necessary permits and approvals</strong> and
+                      intends in good faith to do the work
                     </li>
                     <li>
-                      <strong>1 month&apos;s rent compensation</strong>
+                      The work <strong>requires the unit to be vacant</strong>
                     </li>
                     <li>
-                      A <strong>building permit</strong> must be required — cosmetic work does
-                      not qualify
+                      The work is <strong>necessary to prolong or sustain</strong> the use of the
+                      unit or building
                     </li>
                     <li>
-                      <strong>Vacant possession must be genuinely necessary</strong>
+                      Ending the tenancy is <strong>the only reasonable way</strong> to get the
+                      vacancy needed
                     </li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    BC has additional protections for displaced tenants. If your former landlord
-                    re-rents the unit within{" "}
-                    <strong>12 months</strong> of your tenancy ending, you may apply to the
-                    Residential Tenancy Branch for compensation — up to 12 months&apos; rent.
+                    The order can&apos;t end the tenancy earlier than <strong>4 months</strong>{" "}
+                    after it&apos;s made, and you&apos;re entitled to compensation equal to{" "}
+                    <strong>1 month&apos;s rent</strong>. A Four Month Notice (form RTB-29) is a
+                    different process, used for demolition or conversion to strata, a co-op or a
+                    non-residential use; you have 30 days to dispute that notice.
                   </p>
                   <p className="text-slate-700 leading-relaxed">
-                    For the <strong>right of first refusal</strong> in BC, you must apply in
-                    writing within{" "}
-                    <strong>30 days of receiving the renovation notice</strong>. Unlike Ontario,
-                    this deadline runs from the date you receive the notice — not from when you
-                    vacate — so act quickly.
+                    For the <strong>right of first refusal</strong> in BC, the rule applies in
+                    buildings with <strong>5 or more rental units</strong>. Give your landlord form{" "}
+                    <strong>RTB-28</strong> (Tenant Notice: Exercising Right of First Refusal){" "}
+                    <strong>before you move out</strong>. The landlord must then give you a 45 Day
+                    Notice of Availability (RTB-35) and a new tenancy agreement at least 45 days
+                    before the work is finished. If they don&apos;t, they must pay you{" "}
+                    <strong>12 months&apos; rent</strong>, unless there were extenuating
+                    circumstances.
                   </p>
                 </div>
 
@@ -378,7 +381,7 @@ export default function RenovictionCanadaTenantRightsPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    What To Do If You Receive an N13 or Four Month Notice
+                    What To Do If You Face a Renovation Eviction
                   </h2>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     Follow these steps carefully. The order matters.
@@ -386,14 +389,12 @@ export default function RenovictionCanadaTenantRightsPage() {
                   <ol className="list-decimal list-inside space-y-3 text-slate-700 leading-relaxed mb-3">
                     <li>
                       <strong>Do not leave voluntarily.</strong> In Ontario, you do not have to
-                      vacate until the LTB issues an eviction order. In BC, you do not have to
-                      vacate until the RTB confirms the notice. Leaving early may waive your rights.
+                      vacate until the LTB issues an eviction order. In BC, you do not have to vacate until the RTB grants an order of possession. Leaving early may waive your rights.
                     </li>
                     <li>
                       <strong>Give written notice of your right of first refusal.</strong> In
                       Ontario, send a letter to your landlord before you vacate stating that you
-                      intend to exercise your right to return under RTA s.53. In BC, apply in
-                      writing within 30 days of receiving the notice.
+                      intend to exercise your right to return under RTA s.53. In BC (buildings with 5 or more units), give the landlord form RTB-28 before you vacate.
                     </li>
                     <li>
                       <strong>Request proof of the building permit.</strong> Ask in writing. If
@@ -401,8 +402,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                     </li>
                     <li>
                       <strong>File a dispute if you believe it is in bad faith.</strong> In
-                      Ontario, file a T5 application or contest the L2 hearing at the LTB. In BC,
-                      dispute the notice at the Residential Tenancy Branch.
+                      Ontario, file a T5 application or contest the L2 hearing at the LTB. In BC, oppose the landlord&apos;s application at the Residential Tenancy Branch hearing.
                     </li>
                     <li>
                       <strong>Document everything.</strong> Keep every letter, email, and text.
@@ -435,15 +435,15 @@ export default function RenovictionCanadaTenantRightsPage() {
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">British Columbia</td>
-                          <td className="px-4 py-3 text-slate-700">4 months</td>
+                          <td className="px-4 py-3 text-slate-700">RTB order, effective at least 4 months after it&apos;s made</td>
                           <td className="px-4 py-3 text-slate-700">1 month&apos;s rent</td>
-                          <td className="px-4 py-3 text-slate-700">Yes — within 30 days of notice</td>
+                          <td className="px-4 py-3 text-slate-700">Yes, in 5+ unit buildings — form RTB-28 before vacating</td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Quebec</td>
-                          <td className="px-4 py-3 text-slate-700">6 months</td>
-                          <td className="px-4 py-3 text-slate-700">3 months&apos; rent</td>
-                          <td className="px-4 py-3 text-slate-700">Yes — Civil Code art. 1959</td>
+                          <td className="px-4 py-3 text-slate-700">No eviction for renovations; 10 days or 3 months for temporary vacating</td>
+                          <td className="px-4 py-3 text-slate-700">Indemnity for reasonable expenses of vacating (art. 1922)</td>
+                          <td className="px-4 py-3 text-slate-700">Not needed — the lease continues</td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Alberta</td>
@@ -455,12 +455,17 @@ export default function RenovictionCanadaTenantRightsPage() {
                     </table>
                   </div>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    <strong>Quebec</strong> provides among the strongest protections in Canada.
-                    Under article 1959 of the Civil Code, a landlord who needs the unit for major
-                    works must give 6 months&apos; notice and 3 months&apos; compensation. The
-                    tenant has an explicit right of first refusal to return. Any attempt to evict
-                    for purely cosmetic renovations can be challenged at the Tribunal administratif
-                    du logement (TAL).
+                    <strong>Quebec</strong> doesn&apos;t allow eviction for renovations. If major work
+                    needs you out temporarily, your lease continues: the landlord must give at
+                    least 10 days&apos; notice, or 3 months if you must leave for more than a week,
+                    and offer an indemnity for the reasonable expenses of moving out temporarily
+                    (Civil Code arts. 1922 to 1924). If you refuse to vacate, the landlord must
+                    ask the Tribunal administratif du logement (TAL) to rule on it (art. 1925). Eviction under article 1959 is only to
+                    subdivide, substantially enlarge or change the use of a dwelling. It requires
+                    6 months&apos; notice before a lease of more than 6 months ends, and an
+                    indemnity of 1 month&apos;s rent per year you&apos;ve lived there (minimum 3,
+                    maximum 24) plus moving expenses (art. 1965). A 3-year moratorium on those
+                    evictions has applied since June 6, 2024, with limited exceptions.
                   </p>
                   <p className="text-slate-700 leading-relaxed">
                     <strong>Alberta</strong> has no specific renoviction statute. Standard

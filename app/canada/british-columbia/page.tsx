@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
 const bcProtections = [
   "Security deposits are capped at one-half (0.5x) of one month's rent.",
   "Pet deposits are also capped at 0.5x one month's rent — and cannot be combined with the security deposit to exceed that amount.",
-  "Landlords must give one month's written notice to end a tenancy for most reasons; tenants must give one month's notice. Note: personal use (landlord or close family member) and purchaser occupancy evictions require 3 months' notice (RTB-32L/RTB-32 forms); renovations or demolitions requiring a permit require 4 months' notice.",
+  "Landlords must give one month's written notice to end a tenancy for most reasons; tenants must give one month's notice. Note: personal use (landlord or close family member) and purchaser occupancy evictions require 3 months' notice (RTB-32L/RTB-32P forms); demolition or conversion requires a Four Month Notice (RTB-29), and renovations need an RTB order that takes effect at least 4 months after it's made.",
   "Rent increases are limited to the annual allowable increase set by the province (tied to BC CPI). The allowable increase for 2026 is 2.3%, down from 3% in 2025.",
   "Landlords must give three months notice for rent increases tied to capital expenditures.",
   "Landlords must return security deposits within 15 days of tenancy end or the tenant's forwarding address being provided.",

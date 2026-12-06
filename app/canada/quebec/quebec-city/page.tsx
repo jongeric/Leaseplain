@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 const quebecCityRights = [
   "All residential rentals in Quebec City are governed by the Civil Code of Quebec and the Act Respecting the Rental of Immovables — not the Ontario RTA.",
   "Quebec leases (bail) are in French by default under the Charter of the French Language. Tenants may request an English version, but the French text governs.",
-  "You have the right to maintain your tenancy at renewal — a landlord in Quebec City cannot refuse renewal except for specific reasons (personal use, major work, subdivision).",
+  "You have the right to maintain your tenancy at renewal — a landlord in Quebec City cannot refuse renewal except for specific reasons (repossession for personal or family use, or eviction to subdivide, enlarge or change the use).",
   "Rent increases must be disclosed in the mandatory renewal notice using the TAL's prescribed calculation method; tenants can refuse a proposed increase.",
   "The Tribunal administratif du logement (TAL) handles all disputes in Quebec City — applications are filed online or in person.",
   "Université Laval students have the same rights under Quebec law as all other tenants.",

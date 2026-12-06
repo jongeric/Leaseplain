@@ -67,7 +67,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     notice_rent_increase: "3 full calendar months written notice",
     notice_entry: "24 hours written notice",
     notice_eviction_nonpayment: "10 days",
-    notice_landlord_end: "2 months (personal use), 4 months (renovations)",
+    notice_landlord_end: "3 months (landlord or purchaser use), 4 months (demolition or conversion); renovations need an RTB order",
     subletting: "Landlord must consent but cannot unreasonably withhold.",
     pets: "No-pet clauses generally enforceable in BC.",
     repairs: "Landlord must maintain the unit and comply with health/safety standards.",

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -123,6 +124,13 @@ export default function CashForKeysOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Cash for keys is <strong>legal</strong> — a voluntary offer to end your tenancy, usually on a Form N11; it's illegal only if coercive.",
+                  "You <strong>don't have to accept</strong> — you have security of tenure and can't be forced out without an LTB order.",
+                  "There's <strong>no fixed amount</strong> — weigh moving costs, the rent gap at today's market rates, and first/last on a new place.",
+                  "Tenants often negotiate <strong>several months' rent or more</strong>, especially in tight markets.",
+                  "Harassment or pressure after you decline can support a <strong>T2</strong> application.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

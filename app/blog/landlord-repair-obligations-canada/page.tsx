@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -169,6 +170,13 @@ export default function LandlordRepairObligationsCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "<strong>Don't withhold rent</strong> in Ontario — it isn't a recognized remedy and can trigger an N4; file a T6 instead.",
+                  "A <strong>T6</strong> can order repairs and a rent abatement — keep paying rent while it's processed.",
+                  "A <strong>rent abatement</strong> is a retroactive refund — often 5–25% for moderate issues, up to 100% for severe habitability problems.",
+                  "Document with <strong>dated photos and video</strong> and a written (emailed) repair request.",
+                  "No response in about 7–10 days? Contact <strong>bylaw enforcement or property standards</strong>.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

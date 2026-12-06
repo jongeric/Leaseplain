@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -123,6 +124,13 @@ export default function BedBugsPestsOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "The <strong>landlord is almost always responsible</strong> for pest infestations (bed bugs, roaches, mice) and pays for professional extermination.",
+                  "They <strong>can't charge you</strong> unless they prove at the LTB you deliberately or negligently caused it — a rarely-met bar.",
+                  "Blanket lease clauses making tenants pay for all pest control are <strong>not enforceable</strong>.",
+                  "Report in writing; if ignored, call <strong>municipal property standards</strong> to order treatment.",
+                  "File a <strong>T6</strong> at the LTB for a rent abatement and an order requiring treatment.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

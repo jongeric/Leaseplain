@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -220,6 +221,13 @@ export default function FirstApartmentChecklistCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "Always insist on a <strong>written lease</strong> — Ontario requires the Standard Lease for most tenancies.",
+                  "<strong>Photograph every room</strong> at move-in (timestamped and backed up) to protect your deposit.",
+                  "In Ontario the only permitted deposit is a <strong>last month's rent deposit</strong> — damage, pet, and extra key deposits are illegal.",
+                  "Do a <strong>move-in inspection</strong> and document existing damage, however minor.",
+                  "Know your province's <strong>tenancy board</strong> before you ever need it.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -163,6 +164,13 @@ export default function MonthToMonthVsFixedTermLeasePage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "In Ontario a fixed-term lease <strong>automatically becomes month-to-month</strong> at expiry (RTA s.38) — you can't be evicted just because it ended.",
+                  "<strong>Neither type is less secure</strong> — the RTA protects you from no-cause eviction either way.",
+                  "Month-to-month gives the tenant <strong>more flexibility to leave</strong>, with proper notice.",
+                  "When a fixed term converts, your <strong>rent stays the same</strong>.",
+                  "Any increase still needs <strong>90 days' notice</strong> and must follow the guideline for rent-controlled units.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function MouldInARentalOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "The <strong>landlord is almost always responsible</strong> for remediating mould, at their own cost.",
+                  "Report it <strong>in writing with photos</strong> and keep a copy.",
+                  "If ignored, call <strong>311 / municipal property standards</strong> and consider a public-health complaint.",
+                  "File a <strong>T6</strong> at the LTB for a remediation order plus a rent abatement.",
+                  "Mould alone isn't an automatic right to leave — <strong>get tenant-clinic advice</strong> before breaking the lease.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

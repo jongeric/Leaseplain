@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -120,6 +121,13 @@ export default function CosignerGuarantorPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A <strong>guarantor</strong> covers the tenant's obligations (unpaid rent, damage) if the tenant defaults — for the full amount, not a share.",
+                  "A <strong>co-tenant lives there</strong> with the right to occupy; a guarantor usually doesn't and only takes on financial liability.",
+                  "A guarantee can run <strong>beyond the first term</strong> — into renewals and month-to-month — unless the document limits it.",
+                  "Push to <strong>cap the guarantee</strong> to a specific term and amount, not open-ended.",
+                  "<strong>Read the exact wording</strong> before signing — the liability is entirely in the document.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian residential-tenancy & contract law" />
                 <TableOfContents />
 

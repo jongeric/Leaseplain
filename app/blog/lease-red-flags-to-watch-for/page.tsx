@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -214,6 +215,13 @@ export default function LeaseRedFlagsPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A clause is <strong>illegal (void) if it conflicts with your province's tenancy legislation</strong> — even if you signed it.",
+                  "Minimum tenancy rights <strong>can't be waived</strong> by a lease.",
+                  "A landlord <strong>can't enforce a void clause</strong>; refer it to your tribunal (LTB, RTB) for an order.",
+                  "Void clauses still signal a <strong>landlord's approach</strong> — try to get them removed before signing.",
+                  "At minimum, document that you <strong>signed under protest</strong>.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

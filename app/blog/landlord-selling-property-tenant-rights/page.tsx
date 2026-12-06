@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -155,6 +156,13 @@ export default function LandlordSellingPropertyTenantRightsPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A <strong>property sale doesn't end your tenancy</strong> — the lease continues on the same terms.",
+                  "A lease <strong>&ldquo;runs with the land&rdquo;</strong> in every province; the new owner inherits it and can't impose new terms.",
+                  "A <strong>purchaser N12</strong> (Ontario s.49) lets an individual buyer seek vacant possession for their or a close family member's use.",
+                  "It needs <strong>60 days' notice, one month's compensation</strong>, and the official Form N12 — and you can dispute it at the LTB.",
+                  "Rent can't change outside the <strong>normal rent-increase rules</strong>.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

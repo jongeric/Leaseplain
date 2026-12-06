@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -123,6 +124,13 @@ export default function IllegalBasementApartmentOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "You have <strong>full tenant rights in an illegal or unregistered unit</strong> — the RTA protects you regardless of zoning or code status.",
+                  "A landlord <strong>can't evict you just because the unit is illegal</strong>.",
+                  "If the city orders it closed, there are specific processes and you may be <strong>entitled to compensation</strong>.",
+                  "The real risks are <strong>safety</strong> (skipped fire, egress, and electrical standards) and disruption if the city acts.",
+                  "Your legal tenant protections <strong>stay intact either way</strong>.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

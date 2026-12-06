@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -165,6 +166,13 @@ export default function LandlordEntryNoticeCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
+                <KeyTakeaways items={[
+                  "A landlord can enter with <strong>valid written notice</strong> (Ontario: 24 hours under RTA s.27), during permitted hours — even if you're out.",
+                  "You can <strong>refuse entry if proper notice wasn't given</strong>, but you can't unreasonably refuse valid notice.",
+                  "<strong>Genuine emergencies</strong> (fire, flood, burst pipe, gas leak) allow entry without notice — a routine repair doesn't.",
+                  "Repeatedly refusing valid repair notice can lead to a landlord's <strong>s.26 right-to-enter order</strong>.",
+                  "A pattern of fake &ldquo;emergencies&rdquo; can be <strong>harassment</strong> (RTA s.22) — keep an entry log.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

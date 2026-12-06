@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -124,6 +125,13 @@ export default function LandlordHarassmentOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Harassment is any unwelcome <strong>course of conduct</strong> — repeated unannounced entries, threats, shutting off vital services, or pressure to move.",
+                  "It's a violation of the RTA: <strong>substantial interference</strong> with your reasonable enjoyment of the unit.",
+                  "<strong>Document everything</strong> — a dated log, texts, emails, voicemails, photos, and witness names.",
+                  "File a <strong>T2</strong> (Application About Tenant Rights) at the LTB.",
+                  "A T2 can bring a <strong>rent abatement, a fine, an order to stop</strong>, and compensation.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

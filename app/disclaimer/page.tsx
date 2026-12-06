@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { AlertTriangle } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 export const dynamic = "force-static";
 
 const schema = {
@@ -31,6 +32,7 @@ export default function DisclaimerPage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-3xl mx-auto">
+            <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "Legal Disclaimer" }]} />
             <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-amber-100">
               <AlertTriangle className="w-3.5 h-3.5" aria-hidden="true" />
               Legal Disclaimer

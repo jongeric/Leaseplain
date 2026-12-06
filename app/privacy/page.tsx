@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { buildMetadata } from "@/lib/seo";
 
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 export const dynamic = "force-static";
 
 const schema = {
@@ -31,6 +32,7 @@ export default function PrivacyPage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-3xl mx-auto">
+            <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "Privacy Policy" }]} />
             <h1 className="text-4xl font-bold text-slate-900 mb-3">Privacy Policy</h1>
             <p className="text-sm text-slate-400">Last updated: {lastUpdated}</p>
           </div>

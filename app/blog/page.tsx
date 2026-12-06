@@ -64,11 +64,11 @@ export default function BlogPage() {
       <main>
         <section className="bg-surface-2 border-b border-line py-16 px-4">
           <div className="max-w-5xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-brand mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-brand mb-4">
               <Link href="/" className="hover:underline">Home</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Blog</span>
-            </div>
+            </nav>
             <h1 className="text-4xl sm:text-5xl font-bold text-ink mb-5 leading-tight">
               Tenant Rights Blog
             </h1>

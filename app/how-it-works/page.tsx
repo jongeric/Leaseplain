@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import TrackedCtaLink from "@/components/TrackedCtaLink";
 import { LEASE_CHECK_PRIVACY } from "@/lib/cta";
 
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -126,6 +127,7 @@ export default function HowItWorksPage() {
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
+            <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "How It Works" }]} />
             <script
               type="application/ld+json"
               dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\\u003c") }}

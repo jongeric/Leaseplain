@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import TrackedCtaLink from "@/components/TrackedCtaLink";
 import { LEASE_CHECK_PRIVACY } from "@/lib/cta";
 
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 export const dynamic = "force-static";
 
 const schema = {
@@ -41,6 +42,7 @@ export default function ExampleReportPage() {
         {/* Header */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
+            <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "Example Report" }]} />
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               Example Report
             </div>

@@ -70,7 +70,7 @@ export default function MontrealPage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
               <Link href="/" className="hover:underline">Home</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/canada" className="hover:underline">Canada</Link>
@@ -78,7 +78,7 @@ export default function MontrealPage() {
               <Link href="/canada/quebec" className="hover:underline">Quebec</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Montreal</span>
-            </div>
+            </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
               Montreal, Quebec

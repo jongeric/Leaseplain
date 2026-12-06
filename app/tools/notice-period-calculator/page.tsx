@@ -3,6 +3,7 @@ import NoticePeriodClient from "./NoticePeriodClient";
 import ToolGuide from "@/components/ToolGuide";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -56,6 +57,7 @@ export default function NoticePeriodCalculatorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }} />
       <NoticePeriodClient>
         <ToolGuide tool="notice-period-calculator" />
+        <ReviewedBy path="/tools/notice-period-calculator" />
       </NoticePeriodClient>
     </>
   );

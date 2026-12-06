@@ -9,6 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -46,7 +47,7 @@ const faqItems = [
                   { q: "Is there rent control in New Brunswick?", a: "Yes. New Brunswick introduced a 3% annual rent increase cap effective February 1, 2025. Landlords may apply to the Residential Tenancies Tribunal (RTT) for up to 9% with demonstrated renovation justification. Landlords must give tenants 6 months written notice before any rent increase takes effect." },
                   { q: "What is the maximum security deposit in New Brunswick?", a: "New Brunswick caps security deposits at one month's rent. The landlord must remit the deposit to the Residential Tenancies Tribunal (RTT) within 15 days of collection — the landlord does not hold it. The deposit is returned within 7 days of the tenancy ending, minus any valid deductions." },
                   { q: "How do I resolve a landlord-tenant dispute in New Brunswick?", a: "File a complaint with the Residential Tenancies Tribunal (RTT), administered by Service New Brunswick. The RTT mediates and adjudicates disputes at little or no cost, with fully bilingual services in English and French." },
-                  { q: "Can a New Brunswick landlord evict a tenant without cause?", a: "Yes, with proper notice. A landlord can terminate a month-to-month tenancy by giving at least 3 months' written notice without needing a specific reason. Eviction for cause (e.g., non-payment) requires shorter notice." },
+                  { q: "Can a New Brunswick landlord evict a tenant without cause?", a: "Not without a listed reason. Under the Residential Tenancies Act (s. 24.12), a landlord can only serve a notice of termination for reasons such as the landlord or a close family member moving in for at least three months, or converting the unit to a non-residential use. For a month-to-month tenancy the notice must be served at least one month before the end of a month (s. 24(1)), and the tenant can ask a residential tenancies officer to review it within 15 days. Non-payment of rent uses a separate Notice to Vacate." },
                   { q: "Is New Brunswick's tenancy law available in French?", a: "Yes. New Brunswick is Canada's only officially bilingual province. The Residential Tenancies Act and government services are fully available in both English and French." }
 ];
 
@@ -253,6 +254,7 @@ export default function NewBrunswickPage() {
           </div>
         </section>
         <TenantHelpCities province="NB" />
+        <ReviewedBy path="/canada/new-brunswick" />
       </main>
 
       <Footer />

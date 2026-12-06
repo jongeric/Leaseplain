@@ -7,6 +7,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
+import ClusterRelated from "@/components/ClusterRelated";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
@@ -35,8 +36,10 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
+    // Merged from /answers/can-i-withhold-rent-if-my-landlord-wont-repair-ontario (P8), which now 301s here.
+    id: "can-i-withhold-rent",
     q: "Can I legally withhold rent in Ontario if my landlord won't make repairs?",
-    a: "No. Ontario has no general 'repair and deduct' or rent-withholding right. If you stop paying, your landlord can serve an N4 and start eviction for non-payment — even if the repair complaint is legitimate. The correct route is to keep paying and pursue the landlord through the LTB.",
+    a: "No. Ontario has no general 'repair and deduct' or rent-withholding right. If you stop paying, your landlord can serve an N4 and start eviction for non-payment — even if the repair complaint is legitimate. The correct route is to keep paying, request the repair in writing (a repair request letter is the ideal first step and key evidence), document the problem, and file a T6 with the LTB, which can order the repairs and a rent abatement without risking your tenancy.",
   },
   {
     q: "What is a T6 application?",
@@ -217,6 +220,8 @@ export default function WithholdingRentRepairsOntarioPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>
+
+                <ClusterRelated cluster="repairs" current="/blog/withholding-rent-repairs-ontario" />
               </div>
 
               <aside className="flex flex-col gap-5">

@@ -1,11 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ChevronDown } from "lucide-react";
 
 interface FAQItem {
   q: string;
   a: string;
+  /** Optional anchor id. A URL ending in #<id> scrolls to and opens this item
+   *  (used by 301s from merged /answers pages, SEO plan P8). */
+  id?: string;
 }
 
 interface FAQAccordionProps {
@@ -20,6 +23,22 @@ interface FAQAccordionProps {
 
 export default function FAQAccordion({ items, includeSchema = true }: FAQAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  // Open the item whose id matches the URL hash (on load and on hash change).
+  useEffect(() => {
+    if (!items.some((item) => item.id)) return;
+    const openFromHash = () => {
+      const hash = decodeURIComponent(window.location.hash.slice(1));
+      const index = hash ? items.findIndex((item) => item.id === hash) : -1;
+      if (index >= 0) setOpenIndex(index);
+    };
+    const frame = window.requestAnimationFrame(openFromHash);
+    window.addEventListener("hashchange", openFromHash);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener("hashchange", openFromHash);
+    };
+  }, [items]);
 
   const schema = {
     "@context": "https://schema.org",
@@ -44,7 +63,7 @@ export default function FAQAccordion({ items, includeSchema = true }: FAQAccordi
       )}
       <div className="divide-y divide-slate-100">
         {items.map((item, index) => (
-          <div key={index}>
+          <div key={index} id={item.id} className={item.id ? "scroll-mt-24" : undefined}>
             <button
               onClick={() => setOpenIndex(openIndex === index ? null : index)}
               className="w-full flex items-center justify-between gap-4 py-4 text-left"

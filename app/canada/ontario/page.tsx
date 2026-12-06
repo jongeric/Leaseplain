@@ -206,7 +206,7 @@ export default function OntarioPage() {
                     { label: "How to Dispute a Rent Increase", href: "/blog/how-to-dispute-a-rent-increase-ontario" },
                     { label: "Got an N4? Non-Payment Explained", href: "/blog/n4-non-payment-rent-ontario" },
                     { label: "N12: Landlord's Own Use Eviction", href: "/blog/n12-eviction-ontario" },
-                    { label: "How to Break a Lease in Ontario", href: "/blog/how-to-break-a-lease-ontario" },
+                    { label: "How to Break a Lease in Ontario", href: "/tenant-rights/breaking-a-lease" },
                     { label: "Last Month's Rent Deposit Rules", href: "/blog/last-months-rent-deposit-ontario" },
                     { label: "Landlord Harassment: How to Stop It", href: "/blog/landlord-harassment-ontario" },
                     { label: "Behind on Rent? Rent Banks & Help", href: "/blog/rent-bank-arrears-help-ontario" },

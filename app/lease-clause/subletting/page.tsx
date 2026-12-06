@@ -238,7 +238,7 @@ export default function SublettingPage() {
                     { label: "Subletting & Assignment in Ontario", href: "/blog/subletting-assignment-ontario" },
                     { label: "Lease Assignment & Sublet in Quebec", href: "/blog/quebec-lease-assignment-sublet" },
                     { label: "Breaking a Lease by Province", href: "/breaking-a-lease-canada" },
-                    { label: "How to Break a Lease in Ontario", href: "/blog/how-to-break-a-lease-ontario" },
+                    { label: "How to Break a Lease in Ontario", href: "/tenant-rights/breaking-a-lease" },
                     { label: "Early Termination Clause", href: "/lease-clause/early-termination" },
                     { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
                   ].map((l) => (

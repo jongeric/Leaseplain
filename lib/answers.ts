@@ -146,21 +146,6 @@ export const ANSWERS: AnswerDef[] = [
     keywords: ["landlord shut off utilities ontario", "no heat apartment ontario"],
   },
   {
-    slug: "can-i-withhold-rent-if-my-landlord-wont-repair-ontario",
-    question: "Can I withhold rent if my landlord won't make repairs in Ontario?",
-    category: "Repairs",
-    shortAnswer:
-      "No. Ontario has no rent-withholding right, and stopping payment can get you an N4 eviction notice. Instead, request repairs in writing and file a T6 with the LTB, which can order the repairs and a rent abatement — money back — without risking your tenancy.",
-    blocks: [
-      { type: "p", text: "Keep paying rent, document the problem, and build a paper trail. A repair request letter is the ideal first step and key evidence." },
-    ],
-    related: [
-      { label: "Can I withhold rent? Full guide", href: "/blog/withholding-rent-repairs-ontario" },
-      { label: "Repair request letter generator", href: "/letters/repair-request-letter" },
-    ],
-    keywords: ["withhold rent ontario repairs", "landlord wont fix ontario"],
-  },
-  {
     slug: "can-my-landlord-say-no-pets-in-ontario",
     question: "Can my landlord say no pets in Ontario?",
     category: "Rent",
@@ -248,21 +233,6 @@ export const ANSWERS: AnswerDef[] = [
       { label: "How to fight an illegal eviction", href: "/blog/how-to-fight-an-illegal-eviction-ontario" },
     ],
     keywords: ["how long does eviction take ontario", "ontario eviction timeline"],
-  },
-  {
-    slug: "can-my-landlord-charge-me-for-repairs-ontario",
-    question: "Can my landlord charge me for repairs in Ontario?",
-    category: "Repairs",
-    shortAnswer:
-      "Only for damage you (or your guests) caused deliberately or through negligence — not for normal wear and tear or for the landlord's own maintenance obligations. Routine repairs and upkeep are the landlord's responsibility and can't be billed to you.",
-    blocks: [
-      { type: "p", text: "If a landlord claims you owe for damage, they must be able to prove it. Faded paint, worn carpet, and minor marks are normal wear and tear, which you can never be charged for." },
-    ],
-    related: [
-      { label: "Landlord repair obligations", href: "/blog/landlord-repair-obligations-canada" },
-      { label: "Normal wear and tear vs damage", href: "/blog/normal-wear-and-tear-vs-damage-canada" },
-    ],
-    keywords: ["can landlord charge for repairs ontario", "who pays for repairs ontario"],
   },
   {
     slug: "can-my-landlord-charge-a-late-fee-ontario",
@@ -779,22 +749,6 @@ export const ANSWERS: AnswerDef[] = [
       { label: "Alberta tenant rights", href: "/canada/alberta" },
     ],
     keywords: ["can my landlord enter without notice alberta", "landlord entry notice alberta"],
-  },
-  {
-    slug: "whats-the-penalty-for-breaking-a-lease-canada",
-    question: "What's the penalty for breaking a lease in Canada?",
-    category: "Moving",
-    shortAnswer:
-      "No province imposes an automatic flat penalty. You're generally liable only for the landlord's actual loss — rent until the unit is re-rented plus reasonable re-renting costs — and the landlord has a legal duty to try to re-rent and reduce what you owe.",
-    blocks: [
-      { type: "p", text: "A fixed 'lease-break fee' is only enforceable if it's a genuine estimate of the landlord's costs, not a punishment. The strongest move is usually to assign or sublet rather than simply move out." },
-      { type: "p", text: "Many provinces also allow early termination for domestic or family violence, usually with shortened notice and supporting documentation." },
-    ],
-    related: [
-      { label: "Breaking a lease by province", href: "/breaking-a-lease-canada" },
-      { label: "Lease break cost calculator", href: "/tools/lease-break-calculator" },
-    ],
-    keywords: ["penalty for breaking a lease canada", "lease break fee", "cost to break a lease"],
   },
   {
     slug: "can-a-landlord-ask-for-my-sin-canada",

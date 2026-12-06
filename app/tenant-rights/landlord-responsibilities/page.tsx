@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ClusterRelated from "@/components/ClusterRelated";
 
 export const dynamic = "force-static";
 
@@ -484,6 +485,7 @@ export default function LandlordResponsibilitiesPage() {
                 <FAQAccordion items={faqItems} />
               </div>
 
+              <ClusterRelated cluster="repairs" current="/tenant-rights/landlord-responsibilities" />
             </div>
 
             <aside className="flex flex-col gap-5">

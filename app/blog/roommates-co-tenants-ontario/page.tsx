@@ -217,7 +217,7 @@ export default function RoommatesCoTenantsOntarioPage() {
                   <ul className="flex flex-col gap-2">
                     {[
                       { label: "Subletting & Assigning Your Lease", href: "/blog/subletting-assignment-ontario" },
-                      { label: "How to Break a Lease in Ontario", href: "/blog/how-to-break-a-lease-ontario" },
+                      { label: "How to Break a Lease in Ontario", href: "/tenant-rights/breaking-a-lease" },
                       { label: "Last Month's Rent Deposit Rules", href: "/blog/last-months-rent-deposit-ontario" },
                       { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
                     ].map((l) => (

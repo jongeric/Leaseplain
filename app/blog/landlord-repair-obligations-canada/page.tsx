@@ -13,6 +13,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
+import ClusterRelated from "@/components/ClusterRelated";
 
 export const dynamic = "force-static";
 
@@ -524,6 +525,7 @@ Sincerely,
                   </h2>
                   <FAQAccordion items={faqItems} />
                 </div>
+                <ClusterRelated cluster="repairs" current="/blog/landlord-repair-obligations-canada" />
               </div>
 
               <aside className="flex flex-col gap-5">

@@ -138,7 +138,7 @@ export default function OttawaPage() {
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed mt-3">
                   Signed a lease but need to leave before the term is up (a co-op term, a job change)? See{" "}
-                  <Link href="/blog/how-to-break-a-lease-ontario" className="font-semibold underline">how to break a lease in Ontario</Link>{" "}
+                  <Link href="/tenant-rights/breaking-a-lease" className="font-semibold underline">how to break a lease in Ontario</Link>{" "}
                   and the roommate rules in our{" "}
                   <Link href="/blog/roommates-co-tenants-ontario" className="font-semibold underline">co-tenant liability guide</Link>.
                 </p>

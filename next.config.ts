@@ -38,6 +38,11 @@ const nextConfig: NextConfig = {
       // SEO plan P7: AI lease review cluster consolidated onto /lease-analyzer
       { source: "/resources/ai-lease-review", destination: "/lease-analyzer", statusCode: 301 },
       { source: "/resources/what-is-ai-lease-analyzer", destination: "/lease-analyzer", statusCode: 301 },
+      // SEO plan P8: breaking-a-lease and repairs clusters de-duplicated
+      { source: "/blog/how-to-break-a-lease-ontario", destination: "/tenant-rights/breaking-a-lease", statusCode: 301 },
+      { source: "/answers/can-i-withhold-rent-if-my-landlord-wont-repair-ontario", destination: "/blog/withholding-rent-repairs-ontario#can-i-withhold-rent", statusCode: 301 },
+      { source: "/answers/can-my-landlord-charge-me-for-repairs-ontario", destination: "/blog/tenant-maintenance-duties-ontario#can-landlord-charge-for-repairs", statusCode: 301 },
+      { source: "/answers/whats-the-penalty-for-breaking-a-lease-canada", destination: "/breaking-a-lease-canada#lease-break-penalty", statusCode: 301 },
     ];
   },
   // Required for Cloudflare Pages deployment via OpenNext

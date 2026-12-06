@@ -5,8 +5,9 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
-import { DoorClosed, ChevronRight } from "lucide-react";
+import { DoorClosed } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ClusterRelated from "@/components/ClusterRelated";
 
 export const dynamic = "force-static";
 
@@ -21,7 +22,7 @@ export const metadata: Metadata = buildMetadata({
     "breaking a lease canada",
     "how to break a lease early",
     "lease break penalty by province",
-    "early termination lease canada",
+    "penalty for breaking a lease canada",
     "can i break my lease",
   ],
 });
@@ -36,7 +37,7 @@ const ROWS: Array<{
   owe: string;
   note: string;
 }> = [
-  { prov: "Ontario", href: "/blog/how-to-break-a-lease-ontario", route: "Assign or sublet; or agree to end (N11)", owe: "Rent until re-rented; no flat penalty", note: "A landlord can't unreasonably refuse an assignment. 'Lease-break fees' beyond actual loss are not enforceable; the landlord must try to re-rent." },
+  { prov: "Ontario", href: "/tenant-rights/breaking-a-lease", route: "Assign or sublet; or agree to end (N11)", owe: "Rent until re-rented; no flat penalty", note: "A landlord can't unreasonably refuse an assignment. 'Lease-break fees' beyond actual loss are not enforceable; the landlord must try to re-rent." },
   { prov: "British Columbia", href: "/blog/bc-breaking-a-lease", route: "Assign/sublet (consent not unreasonably withheld); mutual agreement", owe: "Landlord's actual re-rent loss; liquidated-damages clause only if a genuine estimate", note: "A flat 'one month penalty' is only enforceable if it's a genuine pre-estimate of costs, not a punishment." },
   { prov: "Alberta", href: "/blog/alberta-breaking-a-lease", route: "Assign/sublet; mutual agreement", owe: "Rent until re-rented + actual costs", note: "Fixed term is binding, but the landlord must make reasonable efforts to re-rent and reduce your loss." },
   { prov: "Quebec", href: "/blog/quebec-ending-your-lease", route: "Assign the lease (strongest option) or sublet", owe: "Usually nothing if you assign; landlord's reasonable expenses only", note: "On an assignment the landlord can only refuse for a serious reason and must reimburse your reasonable expenses. Special early-termination rights exist (senior care, safety, domestic violence)." },
@@ -54,8 +55,10 @@ const faqItems = [
     a: "Yes, but a fixed-term lease doesn't simply end when you leave. In almost every province the practical routes are: assign the lease, sublet, or reach a mutual agreement to end it. If you just move out, you can be liable for rent until the unit is re-rented — but the landlord has a legal duty to try to re-rent and reduce your loss.",
   },
   {
-    q: "What's the penalty for breaking a lease?",
-    a: "No Canadian province imposes an automatic flat penalty. You're generally liable only for the landlord's actual loss — rent until the unit is re-rented plus reasonable re-rent costs (advertising). A fixed 'lease-break fee' is only enforceable if it's a genuine estimate of those costs, not a punishment.",
+    // Merged from /answers/whats-the-penalty-for-breaking-a-lease-canada (P8), which now 301s here.
+    id: "lease-break-penalty",
+    q: "What's the penalty for breaking a lease in Canada?",
+    a: "No Canadian province imposes an automatic flat penalty. You're generally liable only for the landlord's actual loss — rent until the unit is re-rented plus reasonable re-renting costs (such as advertising) — and the landlord has a legal duty to try to re-rent and reduce what you owe. A fixed 'lease-break fee' is only enforceable if it's a genuine estimate of those costs, not a punishment. The strongest move is usually to assign or sublet rather than simply move out, and many provinces also allow early termination for domestic or family violence, usually with shortened notice and supporting documentation.",
   },
   {
     q: "Does my landlord have to try to re-rent?",
@@ -159,27 +162,14 @@ export default function BreakingALeaseCanadaPage() {
                 <FAQAccordion items={faqItems} />
               </div>
 
-              <div className="rounded-2xl bg-slate-50 border border-slate-100 p-6">
-                <h2 className="text-sm font-bold text-slate-900 mb-3">Break-a-lease guides &amp; tools</h2>
-                <ul className="grid sm:grid-cols-2 gap-2">
-                  {[
-                    { label: "How to break a lease in Ontario", href: "/blog/how-to-break-a-lease-ontario" },
-                    { label: "Breaking a lease in BC", href: "/blog/bc-breaking-a-lease" },
-                    { label: "Breaking a lease in Alberta", href: "/blog/alberta-breaking-a-lease" },
-                    { label: "Ending your lease in Quebec", href: "/blog/quebec-ending-your-lease" },
-                    { label: "Lease break cost calculator", href: "/tools/lease-break-calculator" },
-                    { label: "Subletting & assignment (Ontario)", href: "/blog/subletting-assignment-ontario" },
-                    { label: "Eviction notice periods by province", href: "/eviction-notice-periods-canada" },
-                  ].map((r) => (
-                    <li key={r.href}>
-                      <Link href={r.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">
-                        <ChevronRight className="w-3 h-3 flex-shrink-0" aria-hidden="true" />
-                        {r.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <ClusterRelated cluster="breaking-a-lease" current="/breaking-a-lease-canada" />
+
+              <p className="text-sm text-slate-600">
+                Also useful:{" "}
+                <Link href="/blog/subletting-assignment-ontario" className="text-blue-600 hover:underline">subletting vs. assigning a lease in Ontario</Link>
+                {" · "}
+                <Link href="/eviction-notice-periods-canada" className="text-blue-600 hover:underline">eviction notice periods by province</Link>
+              </p>
 
               <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-800">
                 <strong>General information, not legal advice.</strong> Early-termination rules vary by

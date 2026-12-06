@@ -7,6 +7,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
+import ClusterRelated from "@/components/ClusterRelated";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
@@ -36,6 +37,12 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const faqItems = [
+  {
+    // Merged from /answers/can-my-landlord-charge-me-for-repairs-ontario (P8), which now 301s here.
+    id: "can-landlord-charge-for-repairs",
+    q: "Can my landlord charge me for repairs in Ontario?",
+    a: "Only for damage caused by you, your guests or someone who lives with you — whether done on purpose or through carelessness. You can't be charged for normal wear and tear (faded paint, carpet worn after years of normal use, minor marks) or for the landlord's own duty to keep the unit in a good state of repair. If a landlord says you owe for damage, they must prove it: they can apply to the LTB, which can order you to pay the repair cost if it agrees you're responsible. Your last month's rent deposit can't be used to pay for repairs.",
+  },
   {
     q: "What does ordinarily clean mean under Ontario's RTA?",
     a: "Ontario's Residential Tenancies Act, s.33 requires tenants to maintain the unit 'in a state of ordinary cleanliness.' The LTB interprets this as the standard of cleanliness a reasonable person would maintain in an ordinary home — not spotless, but not neglected either. A unit with excessive garbage, severe grease buildup in a kitchen, heavy mould from inadequate ventilation, or a biohazardous condition would fail this standard. Normal dust accumulation, minor grease on a stovetop, or minor soap scum in a bathroom would not.",
@@ -424,6 +431,8 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>
+
+                <ClusterRelated cluster="repairs" current="/blog/tenant-maintenance-duties-ontario" />
               </div>
 
               <aside className="flex flex-col gap-5">

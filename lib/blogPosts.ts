@@ -515,14 +515,6 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Ontario",
   },
   {
-    href: "/blog/how-to-break-a-lease-ontario",
-    title: "How to Break a Lease in Ontario (Legally)",
-    excerpt:
-      "You can't just give notice and walk away from a fixed term. The real legal exits — assignment, subletting, an N11 agreement, and the landlord's duty to mitigate — plus what a lease break can actually cost you.",
-    date: "September 7, 2026",
-    category: "Ontario",
-  },
-  {
     href: "/blog/bed-bugs-pests-landlord-ontario",
     title: "Bed Bugs and Pests in a Rental: Who's Responsible in Ontario?",
     excerpt:

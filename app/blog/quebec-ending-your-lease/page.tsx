@@ -12,6 +12,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ClusterRelated from "@/components/ClusterRelated";
 
 export const dynamic = "force-static";
 
@@ -165,6 +166,7 @@ export default function QuebecEndingYourLeasePage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>
+                <ClusterRelated cluster="breaking-a-lease" current="/blog/quebec-ending-your-lease" />
               </div>
 
               <aside className="flex flex-col gap-5">

@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ClusterRelated from "@/components/ClusterRelated";
 
 export const dynamic = "force-static";
 
@@ -242,6 +243,7 @@ export default function RepairsClausePage() {
                 <ContextCta variant="lease-check" ctaId="lease_clause_repairs_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqs} />
+                <ClusterRelated cluster="repairs" current="/lease-clause/repairs" />
               </div>
 
             <aside className="flex flex-col gap-5">

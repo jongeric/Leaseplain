@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ClusterRelated from "@/components/ClusterRelated";
 
 export const dynamic = "force-static";
 
@@ -22,7 +23,7 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Early Termination Clause Explained – Breaking a Lease Legally | LeasePlain",
+  title: "Early Termination Clause in a Lease: What the Wording Means | LeasePlain",
   description: "Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable.",
   path: "/lease-clause/early-termination",
   keywords: ["early termination clause", "break a lease Ontario", "lease break fee Canada", "tenant rights early exit", "ending tenancy early Ontario"],
@@ -191,6 +192,7 @@ export default function EarlyTerminationPage() {
                 <ContextCta variant="lease-check" ctaId="lease_clause_early_termination_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqs} />
+                <ClusterRelated cluster="breaking-a-lease" current="/lease-clause/early-termination" />
               </div>
 
 

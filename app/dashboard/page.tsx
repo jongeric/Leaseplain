@@ -6,7 +6,6 @@ import Footer from "@/components/Footer";
 import DisclaimerBanner from "@/components/DisclaimerBanner";
 import { getServerSession } from "@/lib/auth";
 import { listAnalysesByUser } from "@/lib/db";
-import { MOCK_ANALYSIS } from "@/lib/mockAnalysis";
 import { LeaseAnalysis } from "@/lib/types";
 import {
   FileText, Plus, Clock, AlertTriangle, CheckCircle,
@@ -17,12 +16,10 @@ export default async function DashboardPage() {
 
   if (!session) redirect("/login?redirect=/dashboard");
 
-  // Load real analyses from D1, fall back to mock data in dev
-  let analyses: LeaseAnalysis[] = await listAnalysesByUser(session.user.id);
-  const isMock = analyses.length === 0;
-  if (isMock) {
-    analyses = [MOCK_ANALYSIS];
-  }
+  // Real analyses only. The sample report lives on /example-report and is never
+  // shown here as if it were the user's own history.
+  const analyses: LeaseAnalysis[] = await listAnalysesByUser(session.user.id);
+  const isEmpty = analyses.length === 0;
 
   const redFlagTotal = analyses.reduce((sum, a) => sum + a.redFlags.length, 0);
   const cleanCount = analyses.filter((a) => a.redFlags.length === 0).length;
@@ -59,9 +56,10 @@ export default async function DashboardPage() {
           </div>
 
           {/* Mock data notice */}
-          {isMock && (
+          {isEmpty && (
             <div className="mb-6 bg-blue-50 border border-blue-200 rounded-xl p-4 text-sm text-blue-700">
-              <strong>Demo data:</strong> These are sample analyses. Your real history will appear here after your first upload.
+              You haven&apos;t analyzed a lease yet. <Link href="/upload" className="font-semibold underline">Analyze your first lease</Link>{" "}
+              or see an <Link href="/example-report" className="font-semibold underline">example report</Link>.
             </div>
           )}
 

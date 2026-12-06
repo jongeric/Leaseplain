@@ -345,7 +345,22 @@ export default function LeaseUploadForm({
       {error && (
         <div className="mt-4 flex items-start gap-2 text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl p-3">
           <AlertCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
-          {error}
+          <div>
+            <p>{error}</p>
+            {mode === "upload" && (
+              <p className="mt-2 text-red-800">
+                No report was created. You can press <strong>Analyze My Lease</strong> to try again, choose a different PDF, or{" "}
+                <button
+                  type="button"
+                  className="underline font-semibold hover:text-red-900"
+                  onClick={() => { setMode("paste"); setFile(null); setExtractedText(null); setError(null); }}
+                >
+                  paste your lease text instead
+                </button>
+                .
+              </p>
+            )}
+          </div>
         </div>
       )}
 

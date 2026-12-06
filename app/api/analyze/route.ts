@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
 import { randomUUID } from "crypto";
-import { MOCK_ANALYSIS } from "@/lib/mockAnalysis";
 import { analyzeLeaseWithClaude, analyzeLeaseWithClaudePDF } from "@/lib/claude";
 import { analyzeLeaseRuleBased } from "@/lib/ruleBasedAnalysis";
 import { saveAnalysis } from "@/lib/db";
@@ -218,8 +217,16 @@ async function handlePOST(req: NextRequest): Promise<NextResponse> {
         analysisData = analyzeLeaseRuleBased(textForFallback);
         ruleBasedFallback = true;
       } else {
-        analysisData = { ...MOCK_ANALYSIS };
-        ruleBasedFallback = true;
+        // No AI available and no readable text: return an honest error. Never
+        // substitute the sample report (that lives only on /example-report).
+        return NextResponse.json(
+          {
+            error:
+              "We couldn't analyze this PDF. No text could be read from it and the AI service is unavailable right now, so no report was created. Please try again in a few minutes, upload a text-based PDF (not a scan or photo), or paste your lease text instead.",
+            retryable: true,
+          },
+          { status: 503 },
+        );
       }
     }
 

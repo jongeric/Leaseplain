@@ -1,0 +1,252 @@
+# LeasePlain — Full Index
+
+> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. This is the complete index of guides and pages, intended for AI agents and crawlers. For a curated overview, see https://leaseplain.com/llms.txt. All legal content is reviewed against the governing provincial/state statutes, and each guide opens with a "Key Takeaways" summary.
+
+## Lease Analysis
+- [Home](https://leaseplain.com/): Upload a lease for a plain-English risk breakdown
+- [Upload Your Lease](https://leaseplain.com/upload): Free AI lease analysis — PDF or pasted text
+- [Lease Analyzer](https://leaseplain.com/lease-analyzer): How the analyzer reads and flags clauses
+- [Example Report](https://leaseplain.com/example-report): A sample lease analysis
+- [How It Works](https://leaseplain.com/how-it-works)
+- [Methodology](https://leaseplain.com/methodology): How the analysis and legal review work
+
+## Tenant Rights — Canada (province hubs)
+- [All Canadian Provinces](https://leaseplain.com/canada)
+- [Ontario](https://leaseplain.com/canada/ontario)
+- [British Columbia](https://leaseplain.com/canada/british-columbia)
+- [Alberta](https://leaseplain.com/canada/alberta)
+- [Quebec](https://leaseplain.com/canada/quebec)
+- [Manitoba](https://leaseplain.com/canada/manitoba)
+- [Saskatchewan](https://leaseplain.com/canada/saskatchewan)
+- [Nova Scotia](https://leaseplain.com/canada/nova-scotia)
+- [New Brunswick](https://leaseplain.com/canada/new-brunswick)
+- [Prince Edward Island](https://leaseplain.com/canada/prince-edward-island)
+- [Newfoundland & Labrador](https://leaseplain.com/canada/newfoundland-and-labrador)
+
+## Tenant Rights — United States
+- [US Tenant Rights Hub](https://leaseplain.com/united-states): How US tenancy law works, state by state
+- [California](https://leaseplain.com/united-states/california): AB 1482, AB 12, just cause
+- [New York](https://leaseplain.com/united-states/new-york): HSTPA, rent stabilization, Good Cause
+- [Texas](https://leaseplain.com/united-states/texas): No rent control, Property Code Ch. 92
+- [Florida](https://leaseplain.com/united-states/florida): No rent control, Statutes Ch. 83
+- [Illinois](https://leaseplain.com/united-states/illinois): Preempted rent control, Chicago RLTO
+- [Washington](https://leaseplain.com/united-states/washington): HB 1217 rent cap, just cause
+- [Georgia](https://leaseplain.com/united-states/georgia): Safe at Home Act deposit cap
+- [Pennsylvania](https://leaseplain.com/united-states/pennsylvania): Landlord and Tenant Act of 1951
+- [Los Angeles](https://leaseplain.com/united-states/california/los-angeles): RSO, Ellis Act, just cause
+- [New York City](https://leaseplain.com/united-states/new-york/new-york-city): Rent stabilization, Good Cause, DHCR
+- [Miami](https://leaseplain.com/united-states/florida/miami): HB 1417 preemption, 3-day notice
+
+## Comparison Data Tables
+Canada, by province:
+- [Security Deposit Limits by Province](https://leaseplain.com/security-deposit-limits-canada)
+- [Rent Increase Rules by Province](https://leaseplain.com/rent-increase-rules-canada)
+- [Eviction Notice Periods by Province](https://leaseplain.com/eviction-notice-periods-canada)
+- [Landlord Entry Rules by Province](https://leaseplain.com/landlord-entry-rules-canada)
+- [Breaking a Lease by Province](https://leaseplain.com/breaking-a-lease-canada)
+- [Pet Rules by Province](https://leaseplain.com/pet-rules-by-province-canada)
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada)
+
+United States, by state:
+- [Security Deposit Limits by State](https://leaseplain.com/united-states/security-deposit-limits-by-state)
+- [Rent Control by State](https://leaseplain.com/united-states/rent-control-by-state)
+- [Eviction Notice Periods by State](https://leaseplain.com/united-states/eviction-notice-periods-by-state)
+- [Landlord Entry Rules by State](https://leaseplain.com/united-states/landlord-entry-rules-by-state)
+
+## Key Topic Guides
+- [Tenant Rights Overview](https://leaseplain.com/tenant-rights)
+- [Rent Increase Rules](https://leaseplain.com/tenant-rights/rent-increase-rules)
+- [Breaking a Lease](https://leaseplain.com/tenant-rights/breaking-a-lease)
+- [Eviction Notices](https://leaseplain.com/tenant-rights/eviction-notices)
+- [Landlord Responsibilities](https://leaseplain.com/tenant-rights/landlord-responsibilities)
+- [Repairs & Maintenance](https://leaseplain.com/tenant-rights/repairs-maintenance)
+
+## Lease Clause Guides
+- [All Lease Clauses](https://leaseplain.com/lease-clauses)
+- [Security Deposit Clause](https://leaseplain.com/lease-clause/security-deposit)
+- [Rent Increase Clause](https://leaseplain.com/lease-clause/rent-increase)
+- [Early Termination Clause](https://leaseplain.com/lease-clause/early-termination)
+- [Subletting Clause](https://leaseplain.com/lease-clause/subletting)
+- [Maintenance Clause](https://leaseplain.com/lease-clause/maintenance)
+- [Repairs Clause](https://leaseplain.com/lease-clause/repairs)
+- [Late Fees Clause](https://leaseplain.com/lease-clause/late-fees)
+- [Utilities Clause](https://leaseplain.com/lease-clause/utilities)
+- [Pets Clause](https://leaseplain.com/lease-clause/pets)
+- [Guests Clause](https://leaseplain.com/lease-clause/guests)
+
+## Free Tools
+- [All Free Tools](https://leaseplain.com/tools)
+- [Rent Increase Calculator](https://leaseplain.com/tools/rent-increase-calculator)
+- [Rent Increase Date Calculator](https://leaseplain.com/tools/rent-increase-date-calculator)
+- [Above-Guideline Increase Checker](https://leaseplain.com/tools/agi-checker)
+- [Deposit Calculator](https://leaseplain.com/tools/deposit-calculator)
+- [Deposit Interest Calculator](https://leaseplain.com/tools/deposit-interest-calculator)
+- [Notice Period Calculator](https://leaseplain.com/tools/notice-period-calculator)
+- [Move-Out Notice Calculator](https://leaseplain.com/tools/move-out-notice-calculator)
+- [Move-In Cost Calculator](https://leaseplain.com/tools/move-in-cost-calculator)
+- [Lease Break Calculator](https://leaseplain.com/tools/lease-break-calculator)
+- [Eviction Notice Checker](https://leaseplain.com/tools/eviction-notice-checker)
+- [Clause Red Flag Scanner](https://leaseplain.com/tools/clause-checker)
+- [Landlord Action Quiz](https://leaseplain.com/tools/landlord-quiz)
+- [Tenant Rights Lookup](https://leaseplain.com/tools/tenant-rights-lookup)
+
+## Guides & Resources
+- [All Resources](https://leaseplain.com/resources)
+- [How to Read a Lease](https://leaseplain.com/resources/how-to-read-a-lease)
+- [What Is a Lease Agreement?](https://leaseplain.com/resources/what-is-a-lease-agreement)
+- [Lease Red Flags](https://leaseplain.com/resources/lease-red-flags)
+- [What to Check Before Signing](https://leaseplain.com/resources/check-before-signing-lease)
+- [Questions to Ask Before Signing](https://leaseplain.com/resources/questions-before-signing)
+- [Hidden Lease Fees](https://leaseplain.com/resources/hidden-lease-fees)
+- [First-Time Renter Guide](https://leaseplain.com/resources/first-time-renter-guide)
+- [Student Lease Guide](https://leaseplain.com/resources/student-lease-guide)
+- [Ontario Standard Lease Guide](https://leaseplain.com/resources/ontario-standard-lease-guide)
+
+## Blog (100+ guides)
+### Blog — Canada
+
+- [Can You Be Evicted in Winter in Canada?](https://leaseplain.com/blog/can-you-be-evicted-in-winter-canada)
+- [Snow Removal: Is It the Landlord's or Tenant's Job?](https://leaseplain.com/blog/snow-removal-responsibility-canada)
+- [Can't Pay Rent This Winter? Your Options Before Eviction](https://leaseplain.com/blog/cant-pay-rent-this-winter-canada)
+- [Holiday Guests: How Long Can Visitors Stay?](https://leaseplain.com/blog/holiday-guests-how-long-can-visitors-stay-canada)
+- [How Much Does a Tenant Lawyer Cost in Canada?](https://leaseplain.com/blog/tenant-lawyer-cost-canada)
+- [Subletting Without the Landlord's Permission: Your Rights](https://leaseplain.com/blog/subletting-without-permission-canada)
+- [Can My Landlord Evict Me to Move In a Family Member? (By Province)](https://leaseplain.com/blog/n12-own-use-eviction-family-member-canada)
+- [Is My Landlord Required to Provide Heat? Minimum Temperatures in Canada](https://leaseplain.com/blog/landlord-must-provide-heat-canada)
+- [Quiet Enjoyment & Noise Complaints: Tenant Rights in Canada](https://leaseplain.com/blog/quiet-enjoyment-noise-complaints-canada)
+- [Co-signers & Guarantors on a Lease: Your Rights in Canada](https://leaseplain.com/blog/cosigner-guarantor-lease-rights-canada)
+- [How to Spot and Avoid Rental Scams in Canada](https://leaseplain.com/blog/how-to-avoid-rental-scams-canada)
+- [What Can a Landlord Legally Ask For on a Rental Application in Canada?](https://leaseplain.com/blog/rental-application-what-landlords-can-ask-canada)
+- [Your Right to Rent in Canada: When Can a Landlord Refuse You?](https://leaseplain.com/blog/right-to-rent-canada)
+- [Renting in Canada With No Credit History: A Guide for Newcomers and Students](https://leaseplain.com/blog/renting-without-credit-history-canada)
+- [What Is "Right to Rent"? UK Immigration Checks vs Canadian Tenant Rights](https://leaseplain.com/blog/right-to-rent-uk-vs-canada)
+- [What Repairs Are Tenants Responsible For in Canada?](https://leaseplain.com/blog/tenant-repair-responsibilities-canada)
+- [Normal Wear and Tear vs. Damage in Canadian Rentals: What Tenants Need to Know](https://leaseplain.com/blog/normal-wear-and-tear-vs-damage-canada)
+- [How to Get Your Landlord to Fix Something: Repair Rights Across Canada](https://leaseplain.com/blog/landlord-repair-obligations-canada)
+- [Month-to-Month vs Fixed-Term Lease in Canada: Key Differences and Tenant Rights](https://leaseplain.com/blog/month-to-month-vs-fixed-term-lease)
+- [Can a Landlord Enter Without Notice in Canada? Your Right to Privacy](https://leaseplain.com/blog/landlord-entry-notice-canada)
+- [First Apartment Checklist: 25 Things to Do Before and After Signing Your Lease](https://leaseplain.com/blog/first-apartment-checklist-canada)
+- [Landlord Selling the Property? Here's What Canadian Tenants Need to Know](https://leaseplain.com/blog/landlord-selling-property-tenant-rights)
+- [Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations](https://leaseplain.com/blog/renoviction-canada-tenant-rights)
+- [Security Deposit Rules by Province: What Can Your Landlord Actually Charge?](https://leaseplain.com/blog/security-deposit-rules-canada)
+
+### Blog — Ontario
+
+- [Ontario Rent Increase Guideline 2027: 1.9% Explained](https://leaseplain.com/blog/ontario-rent-increase-2027-guideline)
+- [Mould in a Rental in Ontario: Whose Problem Is It?](https://leaseplain.com/blog/mould-in-a-rental-ontario)
+- [No Written Lease in Ontario? You Still Have Full Rights](https://leaseplain.com/blog/no-written-lease-tenant-rights-ontario)
+- [Rooming House & Shared Housing Tenant Rights in Ontario](https://leaseplain.com/blog/rooming-house-tenant-rights-ontario)
+- [Behind on Rent in Ontario? Rent Banks & Arrears Help](https://leaseplain.com/blog/rent-bank-arrears-help-ontario)
+- [How to Dispute a Rent Increase in Ontario](https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario)
+- [Cash for Keys in Ontario: Should You Take the Deal?](https://leaseplain.com/blog/cash-for-keys-ontario)
+- [How to Break a Lease in Ontario (Legally)](https://leaseplain.com/blog/how-to-break-a-lease-ontario)
+- [Bed Bugs and Pests in a Rental: Who's Responsible in Ontario?](https://leaseplain.com/blog/bed-bugs-pests-landlord-ontario)
+- [Roommates and Co-Tenants in Ontario: Who's Liable for What?](https://leaseplain.com/blog/roommates-co-tenants-ontario)
+- [Renting an Illegal Basement Apartment in Ontario: What Are Your Rights?](https://leaseplain.com/blog/illegal-basement-apartment-ontario)
+- [Landlord Harassment in Ontario: What Counts and How to Stop It](https://leaseplain.com/blog/landlord-harassment-ontario)
+- [Is Tenant Insurance Mandatory in Ontario?](https://leaseplain.com/blog/tenant-insurance-ontario)
+- [Got an N4 in Ontario? Eviction for Non-Payment of Rent, Explained](https://leaseplain.com/blog/n4-non-payment-rent-ontario)
+- [Is Your Landlord Required to Provide Heat and Air Conditioning in Ontario?](https://leaseplain.com/blog/landlord-heat-air-conditioning-ontario)
+- [Why Isn't My Rent Capped? The Post-November 2018 Rent Control Exemption](https://leaseplain.com/blog/post-2018-rent-control-exemption-ontario)
+- [Can I Withhold Rent if My Landlord Won't Make Repairs in Ontario?](https://leaseplain.com/blog/withholding-rent-repairs-ontario)
+- [Bad-Faith N12: What If Your Landlord Didn't Actually Move In?](https://leaseplain.com/blog/bad-faith-n12-t5-compensation-ontario)
+- [How Long Does the LTB Take in 2026? The Backlog, Explained for Tenants](https://leaseplain.com/blog/ltb-wait-times-2026)
+- [How Much Notice Do You Have to Give to Move Out in Ontario?](https://leaseplain.com/blog/notice-to-move-out-ontario)
+- [Subletting and Assigning Your Lease in Ontario: A Tenant's Guide](https://leaseplain.com/blog/subletting-assignment-ontario)
+- [Can Your Landlord Say "No Pets" in Ontario? What the Law Actually Says](https://leaseplain.com/blog/no-pet-clause-ontario)
+- [Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back](https://leaseplain.com/blog/last-months-rent-deposit-ontario)
+- [Tenant Maintenance Duties in Ontario: What You Are Legally Required to Upkeep](https://leaseplain.com/blog/tenant-maintenance-duties-ontario)
+- [Ontario Standard Lease Explained: What Every Section of Form 2229E Actually Means](https://leaseplain.com/blog/ontario-standard-lease-explained)
+- [Above-Guideline Rent Increases in Ontario: What They Are and How to Fight One](https://leaseplain.com/blog/above-guideline-rent-increase-ontario)
+- [N12 Eviction in Ontario: Your Rights When a Landlord Wants Their Unit Back](https://leaseplain.com/blog/n12-eviction-ontario)
+- [Ontario Rent Increase Guideline 2026: What Tenants Need to Know](https://leaseplain.com/blog/ontario-rent-increase-guideline-2026)
+- [How to Fight an Illegal Eviction in Ontario](https://leaseplain.com/blog/how-to-fight-an-illegal-eviction-ontario)
+- [Moving Out in Ontario: Tenant Checklist for Getting Your Deposit Back](https://leaseplain.com/blog/moving-out-ontario-checklist)
+
+### Blog — British Columbia
+
+- [BC Security Deposit Rules: Damage Deposits & Getting It Back](https://leaseplain.com/blog/bc-security-deposit-rules)
+- [How Much Notice to End a Tenancy in BC?](https://leaseplain.com/blog/bc-notice-to-end-tenancy)
+- [Can My Landlord Evict Me in BC? Notices & the RTB Process](https://leaseplain.com/blog/bc-eviction-notices-rtb)
+- [BC Rent Increase Rules: Limits, Notice & Disputes](https://leaseplain.com/blog/bc-rent-increase-rules)
+- [Breaking a Lease in BC: How to End a Fixed Term Early](https://leaseplain.com/blog/bc-breaking-a-lease)
+- [Landlord Repairs & Maintenance in BC: Your Rights](https://leaseplain.com/blog/bc-landlord-repairs-maintenance)
+- [BC Rent Increase Limit 2026: Rules for BC Tenants](https://leaseplain.com/blog/bc-rent-increase-2026)
+
+### Blog — Alberta
+
+- [Alberta Security Deposit Rules: Damage Deposits & Refunds](https://leaseplain.com/blog/alberta-security-deposit-rules)
+- [Alberta Rent Increase Rules: No Cap, But Real Limits](https://leaseplain.com/blog/alberta-rent-increase-rules)
+- [How Much Notice to End a Tenancy in Alberta?](https://leaseplain.com/blog/alberta-notice-to-end-tenancy)
+- [The Alberta Eviction Process: Notices, RTDRS & Your Rights](https://leaseplain.com/blog/alberta-eviction-process)
+- [Breaking a Lease in Alberta: How to End a Fixed Term Early](https://leaseplain.com/blog/alberta-breaking-a-lease)
+- [Landlord Repairs & Maintenance in Alberta: Your Rights](https://leaseplain.com/blog/alberta-landlord-repairs-maintenance)
+
+### Blog — Quebec
+
+- [Can a Landlord Ask for a Deposit in Quebec? (No)](https://leaseplain.com/blog/quebec-security-deposit-rules)
+- [Quebec Rent Increase Rules: How to Refuse and Stay](https://leaseplain.com/blog/quebec-rent-increase-rules)
+- [Ending a Lease in Quebec: Renewal, Notice & Early Exit](https://leaseplain.com/blog/quebec-ending-your-lease)
+- [Repossession & Eviction in Quebec: Your Rights](https://leaseplain.com/blog/quebec-repossession-eviction)
+- [Assigning or Subletting Your Lease in Quebec](https://leaseplain.com/blog/quebec-lease-assignment-sublet)
+- [Landlord Repairs & Maintenance in Quebec: Your Rights](https://leaseplain.com/blog/quebec-landlord-repairs)
+
+### Blog — Manitoba
+
+- [Manitoba Security Deposit Rules: Half a Month & Getting It Back](https://leaseplain.com/blog/manitoba-security-deposit-rules)
+- [Manitoba Rent Increase Rules: The Guideline & Your Rights](https://leaseplain.com/blog/manitoba-rent-increase-rules)
+- [How Much Notice to End a Tenancy in Manitoba?](https://leaseplain.com/blog/manitoba-notice-to-end-tenancy)
+- [The Manitoba Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/manitoba-eviction-process)
+
+### Blog — Saskatchewan
+
+- [Saskatchewan Security Deposit Rules: Damage Deposits & Refunds](https://leaseplain.com/blog/saskatchewan-security-deposit-rules)
+- [Saskatchewan Rent Increase Rules: No Cap, But Real Limits](https://leaseplain.com/blog/saskatchewan-rent-increase-rules)
+- [How Much Notice to End a Tenancy in Saskatchewan?](https://leaseplain.com/blog/saskatchewan-notice-to-end-tenancy)
+- [The Saskatchewan Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/saskatchewan-eviction-process)
+
+### Blog — Nova Scotia
+
+- [Nova Scotia Security Deposit Rules: Half a Month & Refunds](https://leaseplain.com/blog/nova-scotia-security-deposit-rules)
+- [Nova Scotia Rent Increase Rules: The 5% Cap Explained](https://leaseplain.com/blog/nova-scotia-rent-increase-rules)
+- [How Much Notice to End a Tenancy in Nova Scotia?](https://leaseplain.com/blog/nova-scotia-notice-to-end-tenancy)
+- [The Nova Scotia Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/nova-scotia-eviction-process)
+
+### Blog — New Brunswick
+
+- [New Brunswick Security Deposit Rules: What a Landlord Can Charge](https://leaseplain.com/blog/new-brunswick-security-deposit-rules)
+- [New Brunswick Rent Increase Rules: Notice & How to Dispute](https://leaseplain.com/blog/new-brunswick-rent-increase-rules)
+- [How Much Notice to End a Tenancy in New Brunswick?](https://leaseplain.com/blog/new-brunswick-notice-to-end-tenancy)
+- [The New Brunswick Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/new-brunswick-eviction-process)
+
+### Blog — Prince Edward Island
+
+- [PEI Security Deposit Rules: Limits, Interest & Refunds](https://leaseplain.com/blog/pei-security-deposit-rules)
+- [PEI Rent Increase Rules: The IRAC Allowable Increase](https://leaseplain.com/blog/pei-rent-increase-rules)
+- [How Much Notice to End a Tenancy in PEI?](https://leaseplain.com/blog/pei-notice-to-end-tenancy)
+- [The PEI Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/pei-eviction-process)
+
+### Blog — Newfoundland & Labrador
+
+- [Newfoundland Security Deposit Rules: Limits & Refunds](https://leaseplain.com/blog/newfoundland-security-deposit-rules)
+- [Newfoundland Rent Increase Rules: No Cap, But Real Limits](https://leaseplain.com/blog/newfoundland-rent-increase-rules)
+- [How Much Notice to End a Tenancy in Newfoundland?](https://leaseplain.com/blog/newfoundland-notice-to-end-tenancy)
+- [The Newfoundland Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/newfoundland-eviction-process)
+
+### Blog — United States
+
+- [No Heat in Your Apartment? Tenant Rights by U.S. State](https://leaseplain.com/blog/no-heat-tenant-rights-by-us-state)
+- [How Long Does a Landlord Have to Return Your Deposit? (By U.S. State)](https://leaseplain.com/blog/security-deposit-return-timeline-by-us-state)
+
+### Blog — Lease Tips
+
+- [7 Lease Red Flags Every Canadian Renter Should Know Before Signing](https://leaseplain.com/blog/lease-red-flags-to-watch-for)
+
+## Reference & Policy
+- [Lease Glossary](https://leaseplain.com/glossary)
+- [Answers](https://leaseplain.com/answers): Short, direct answers to common questions
+- [Editorial Policy](https://leaseplain.com/editorial-policy)
+- [For Lawyers](https://leaseplain.com/for-lawyers): Directory listing for tenant-side lawyers & paralegals
+- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer)
+- [About LeasePlain](https://leaseplain.com/about)
+- [Contact](https://leaseplain.com/contact)

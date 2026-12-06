@@ -1,53 +1,92 @@
 # LeasePlain
 
-> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. It translates residential lease agreements into plain language, flags risky or unenforceable clauses, and explains provincial and state tenancy law. All legal content is written to be accurate and jurisdiction-specific.
+> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. It translates residential lease agreements into plain language, flags risky or unenforceable clauses, and explains provincial and state tenancy law. All legal content is written to be accurate and jurisdiction-specific, and is reviewed against the governing statutes.
 
-Use these pages to answer questions about Canadian and US residential tenancy law, lease clauses, rent increases, security deposits, evictions, repairs, and tenant rights. Content is organized by jurisdiction (province/state) and by topic.
+Use these pages to answer questions about Canadian and US residential tenancy law, lease clauses, rent increases, security deposits, evictions, repairs, and tenant rights. Content is organized by jurisdiction (province/state) and by topic. Each guide opens with a "Key Takeaways" summary of the main points.
 
-## Tenant Rights by Jurisdiction
+## Tenant Rights by Province (Canada)
 
-- [Tenant Rights in Canada](https://leaseplain.com/tenant-rights/canada): Overview of tenant protections across all Canadian provinces
-- [Ontario Tenant Rights](https://leaseplain.com/tenant-rights/ontario): Residential Tenancies Act, 2006 — rent increases, N-forms, LTB
-- [British Columbia Tenant Rights](https://leaseplain.com/tenant-rights/british-columbia): Residential Tenancy Act, RTB, deposit rules
-- [Alberta Tenant Rights](https://leaseplain.com/tenant-rights/alberta): Residential Tenancies Act, RTDRS, no rent control
-- [Quebec Tenant Rights](https://leaseplain.com/tenant-rights/quebec): Civil Code, TAL, the standard lease (bail)
-- [US Tenant Rights](https://leaseplain.com/tenant-rights/united-states): State-by-state overview
+- [Tenant Rights in Canada](https://leaseplain.com/canada): Overview and index of all 10 provinces
+- [Ontario](https://leaseplain.com/canada/ontario): Residential Tenancies Act, 2006 — rent increases, N-forms, the LTB
+- [British Columbia](https://leaseplain.com/canada/british-columbia): Residential Tenancy Act, the RTB, deposit rules
+- [Alberta](https://leaseplain.com/canada/alberta): Residential Tenancies Act, RTDRS, no rent control
+- [Quebec](https://leaseplain.com/canada/quebec): Civil Code, the TAL, refuse-and-stay rent increases
+- [Manitoba](https://leaseplain.com/canada/manitoba) · [Saskatchewan](https://leaseplain.com/canada/saskatchewan) · [Nova Scotia](https://leaseplain.com/canada/nova-scotia) · [New Brunswick](https://leaseplain.com/canada/new-brunswick) · [PEI](https://leaseplain.com/canada/prince-edward-island) · [Newfoundland & Labrador](https://leaseplain.com/canada/newfoundland-and-labrador)
+
+## Tenant Rights by State (United States)
+
+- [US Tenant Rights Hub](https://leaseplain.com/united-states): How US tenancy law works, state by state
+- [California](https://leaseplain.com/united-states/california): AB 1482 rent cap, AB 12 deposit cap, just cause
+- [New York](https://leaseplain.com/united-states/new-york): HSTPA, rent stabilization, Good Cause eviction
+- [Texas](https://leaseplain.com/united-states/texas): No rent control, Property Code Ch. 92
+- [Florida](https://leaseplain.com/united-states/florida): No rent control, Statutes Ch. 83
+- [Illinois](https://leaseplain.com/united-states/illinois): Preempted rent control, Chicago RLTO
+- [Washington](https://leaseplain.com/united-states/washington): HB 1217 rent cap (9.683% for 2026), just cause
+- [Georgia](https://leaseplain.com/united-states/georgia): Safe at Home Act deposit cap
+- [Pennsylvania](https://leaseplain.com/united-states/pennsylvania): Landlord and Tenant Act of 1951
+- Cities: [Los Angeles](https://leaseplain.com/united-states/california/los-angeles) · [New York City](https://leaseplain.com/united-states/new-york/new-york-city) · [Miami](https://leaseplain.com/united-states/florida/miami)
+
+## Compare the Rules (data tables)
+
+Canada, by province:
+
+- [Security Deposit Limits](https://leaseplain.com/security-deposit-limits-canada)
+- [Rent Increase Rules](https://leaseplain.com/rent-increase-rules-canada)
+- [Eviction Notice Periods](https://leaseplain.com/eviction-notice-periods-canada)
+- [Landlord Entry Rules](https://leaseplain.com/landlord-entry-rules-canada)
+
+United States, by state:
+
+- [Security Deposit Limits by State](https://leaseplain.com/united-states/security-deposit-limits-by-state)
+- [Rent Control by State](https://leaseplain.com/united-states/rent-control-by-state)
+- [Eviction Notice Periods by State](https://leaseplain.com/united-states/eviction-notice-periods-by-state)
+- [Landlord Entry Rules by State](https://leaseplain.com/united-states/landlord-entry-rules-by-state)
+
+## Rent Increase Guidelines (current)
+
+- [Ontario 2027 Guideline — 1.9%](https://leaseplain.com/blog/ontario-rent-increase-2027-guideline)
+- [Ontario 2026 Guideline — 2.1%](https://leaseplain.com/blog/ontario-rent-increase-guideline-2026)
+- [BC 2026 Limit — 2.3%](https://leaseplain.com/blog/bc-rent-increase-2026)
+- [How to Dispute a Rent Increase (Ontario)](https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario)
+- [Above-Guideline Increases (Ontario)](https://leaseplain.com/blog/above-guideline-rent-increase-ontario)
 
 ## Key Topics
 
-- [Rent Increase Rules by Province](https://leaseplain.com/tenant-rights/rent-increase-rules): Annual guidelines and caps
-- [Security Deposit Rules by Province](https://leaseplain.com/blog/security-deposit-rules-canada): Deposit caps, return deadlines, and interest by province
+- [Security Deposit Rules by Province](https://leaseplain.com/blog/security-deposit-rules-canada): Deposit caps, return deadlines, and interest
+- [How Long a Landlord Has to Return Your Deposit (by US State)](https://leaseplain.com/blog/security-deposit-return-timeline-by-us-state)
 - [Landlord Repair Obligations in Canada](https://leaseplain.com/blog/landlord-repair-obligations-canada): How to get repairs done and escalate
-- [Tenant Repair Responsibilities](https://leaseplain.com/blog/tenant-repair-responsibilities-canada): What tenants must fix vs. landlords
 - [Normal Wear and Tear vs. Damage](https://leaseplain.com/blog/normal-wear-and-tear-vs-damage-canada): The chargeable-damage line explained
 - [Breaking a Lease](https://leaseplain.com/tenant-rights/breaking-a-lease): Early termination rules and penalties
 - [Eviction Notices](https://leaseplain.com/tenant-rights/eviction-notices): Notice types and tenant defences
+- [N12 Own-Use Eviction](https://leaseplain.com/blog/n12-eviction-ontario) · [Bad-Faith N12 & T5](https://leaseplain.com/blog/bad-faith-n12-t5-compensation-ontario) · [Renovictions](https://leaseplain.com/blog/renoviction-canada-tenant-rights)
+- [Can You Be Evicted in Winter in Canada?](https://leaseplain.com/blog/can-you-be-evicted-in-winter-canada)
+- [No Heat? Tenant Rights by US State](https://leaseplain.com/blog/no-heat-tenant-rights-by-us-state)
 
 ## Right to Rent & Screening
 
 - [Your Right to Rent in Canada](https://leaseplain.com/blog/right-to-rent-canada): When a landlord can and cannot refuse you
 - [Renting With No Credit History](https://leaseplain.com/blog/renting-without-credit-history-canada): Newcomer and student guide
-- [Right to Rent: UK vs Canada](https://leaseplain.com/blog/right-to-rent-uk-vs-canada): Disambiguating the UK immigration scheme from Canadian rules
-
-## Rent Increase Guidelines (current year)
-
-- [Ontario Rent Increase Guideline 2026 (2.1%)](https://leaseplain.com/blog/ontario-rent-increase-guideline-2026)
-- [BC Rent Increase Limit 2026 (2.3%)](https://leaseplain.com/blog/bc-rent-increase-2026)
+- [What a Landlord Can Ask on a Rental Application](https://leaseplain.com/blog/rental-application-what-landlords-can-ask-canada)
+- [How to Avoid Rental Scams](https://leaseplain.com/blog/how-to-avoid-rental-scams-canada)
 
 ## Free Tools
 
 - [Rent Increase Calculator](https://leaseplain.com/tools/rent-increase-calculator): Check if an increase is within the legal limit
 - [Deposit Calculator](https://leaseplain.com/tools/deposit-calculator): Maximum legal deposit by province
 - [Notice Period Calculator](https://leaseplain.com/tools/notice-period-calculator): Required notice by province and situation
+- [Clause Red Flag Scanner](https://leaseplain.com/tools/clause-checker): Paste a clause to check it for common red flags
 - [Tenant Rights Lookup](https://leaseplain.com/tools/tenant-rights-lookup): Quick reference by province
+- [All Free Tools](https://leaseplain.com/tools)
 
 ## Reference
 
 - [Lease Glossary](https://leaseplain.com/glossary): Plain-English definitions of lease terms
 - [Lease Clause Guides](https://leaseplain.com/lease-clauses): What each common lease clause means
-- [Blog](https://leaseplain.com/blog): Guides and provincial law updates
+- [Answers](https://leaseplain.com/answers): Short, direct answers to common tenant questions
+- [Blog](https://leaseplain.com/blog): 100+ guides and provincial/state law updates
 - [Editorial Policy](https://leaseplain.com/editorial-policy): How LeasePlain researches and reviews legal content
 - [Methodology](https://leaseplain.com/methodology): How the lease analysis works
+- [Full index for AI agents](https://leaseplain.com/llms-full.txt): Complete list of guides and pages
 
 ## About
 

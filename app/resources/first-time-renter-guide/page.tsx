@@ -48,7 +48,7 @@ export default function FirstTimeRenterGuidePage() {
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
-        { name: "Tenant Guides", href: "https://leaseplain.com/resources/tenant-guides" },
+        { name: "Tenant Guides", href: "https://leaseplain.com/resources#tenant-guides" },
         { name: "First-Time Renter Guide", href: "https://leaseplain.com/resources/first-time-renter-guide" },
       ]} />
       <script
@@ -76,7 +76,7 @@ export default function FirstTimeRenterGuidePage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link href="/resources/tenant-guides" className="hover:underline">Tenant Guides</Link>
+              <Link href="/resources#tenant-guides" className="hover:underline">Tenant Guides</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>First-Time Renter</span>
             </div>

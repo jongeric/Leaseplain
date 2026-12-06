@@ -10,6 +10,7 @@ import { ChevronRight, Check, Info } from "lucide-react";
 import { LTB_FORMS, GROUP_LABEL, getForm } from "@/lib/ltbForms";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta, { type ContextCtaVariant } from "@/components/ContextCta";
+import { glossaryState, linkGlossary } from "@/components/GlossaryText";
 
 export const dynamic = "force-static";
 
@@ -125,9 +126,12 @@ export default async function LTBFormPage({
               <div className="mb-8"><ReviewedByline updated="August 2026" /></div>
 
               <div className="space-y-4 mb-8">
-                {f.detail.map((p, i) => (
-                  <p key={i} className="text-ink leading-relaxed">{p}</p>
-                ))}
+                {(() => {
+                  const gl = glossaryState(3);
+                  return f.detail.map((p, i) => (
+                    <p key={i} className="text-ink leading-relaxed">{linkGlossary(p, gl)}</p>
+                  ));
+                })()}
               </div>
 
               <div className="rounded-2xl border border-line bg-surface-2 p-6 mb-8">

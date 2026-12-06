@@ -43,6 +43,9 @@ const nextConfig: NextConfig = {
       { source: "/answers/can-i-withhold-rent-if-my-landlord-wont-repair-ontario", destination: "/blog/withholding-rent-repairs-ontario#can-i-withhold-rent", statusCode: 301 },
       { source: "/answers/can-my-landlord-charge-me-for-repairs-ontario", destination: "/blog/tenant-maintenance-duties-ontario#can-landlord-charge-for-repairs", statusCode: 301 },
       { source: "/answers/whats-the-penalty-for-breaking-a-lease-canada", destination: "/breaking-a-lease-canada#lease-break-penalty", statusCode: 301 },
+      // SEO plan P13: thin resource sub-hubs merged into /resources
+      { source: "/resources/lease-basics", destination: "/resources#lease-basics", statusCode: 301 },
+      { source: "/resources/tenant-guides", destination: "/resources#tenant-guides", statusCode: 301 },
     ];
   },
   // Required for Cloudflare Pages deployment via OpenNext

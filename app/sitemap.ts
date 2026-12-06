@@ -303,7 +303,6 @@ const LAST_MODIFIED: Record<string, string> = {
   "/tenant-rights/eviction-notices": "2026-06-16T19:28:11+00:00",
   "/tenant-rights/repairs-maintenance": "2026-06-12T14:30:34+00:00",
   "/resources": "2026-06-07T03:28:25+00:00",
-  "/resources/lease-basics": "2026-06-16T19:28:11+00:00",
   "/resources/what-is-a-lease-agreement": "2026-05-28T19:33:29+00:00",
   "/resources/how-to-read-a-lease": "2026-05-28T19:33:29+00:00",
   "/resources/lease-agreement-explained": "2026-06-16T19:28:11+00:00",
@@ -318,7 +317,6 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/is-ai-lease-review-accurate": "2026-06-16T19:28:11+00:00",
   "/resources/leaseplain-vs-chatgpt": "2026-06-16T19:28:11+00:00",
   "/resources/upload-lease-for-review": "2026-06-16T19:28:11+00:00",
-  "/resources/tenant-guides": "2026-06-16T19:28:11+00:00",
   "/resources/first-time-renter-guide": "2026-05-28T19:33:29+00:00",
   "/resources/student-lease-guide": "2026-05-28T19:33:29+00:00",
   "/resources/condo-lease-guide": "2026-05-28T19:33:29+00:00",
@@ -786,7 +784,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // ── Resources ─────────────────────────────────────────────────────────────
     url("/resources",                                   0.9, "weekly"),
-    url("/resources/lease-basics",                      0.8, "monthly"),
     url("/resources/what-is-a-lease-agreement",         0.8, "monthly"),
     url("/resources/how-to-read-a-lease",               0.8, "monthly"),
     url("/resources/lease-agreement-explained",         0.8, "monthly"),
@@ -801,7 +798,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url("/resources/is-ai-lease-review-accurate",       0.7, "monthly"),
     url("/resources/leaseplain-vs-chatgpt",             0.7, "monthly"),
     url("/resources/upload-lease-for-review",           0.7, "monthly"),
-    url("/resources/tenant-guides",                     0.8, "monthly"),
     url("/resources/first-time-renter-guide",           0.7, "monthly"),
     url("/resources/student-lease-guide",               0.7, "monthly"),
     url("/resources/condo-lease-guide",                 0.7, "monthly"),

@@ -17,7 +17,7 @@ export default function RelatedLinks({ clauses, glossary, rights, resources }: R
   const sections = [
     { title: "Related Lease Clauses", items: clauses, icon: FileText, color: "text-indigo-600" },
     { title: "Glossary Terms", items: glossary, icon: BookOpen, color: "text-blue-600" },
-    { title: "Tenant Rights", items: rights, icon: Scale, color: "text-green-600" },
+    { title: "Related Guides", items: rights, icon: Scale, color: "text-green-600" },
     { title: "Resources", items: resources, icon: HelpCircle, color: "text-amber-600" },
   ].filter((s) => s.items && s.items.length > 0);
 

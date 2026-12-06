@@ -9,6 +9,7 @@ import { ChevronRight } from "lucide-react";
 import { ANSWERS, getAnswer } from "@/lib/answers";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta, { type ContextCtaVariant } from "@/components/ContextCta";
+import { glossaryState, linkGlossary } from "@/components/GlossaryText";
 
 export const dynamic = "force-static";
 
@@ -84,6 +85,8 @@ export default async function AnswerPage({
   const ctaProvince = answerProvince(a.slug);
   const [ctaFirst, ctaSecond] = answerCtas(a.category);
 
+  const gl = glossaryState(3);
+
   const others = ANSWERS.filter((o) => o.category === a.category && o.slug !== a.slug).slice(0, 4);
 
   return (
@@ -135,10 +138,10 @@ export default async function AnswerPage({
                 {a.blocks.map((b, i) =>
                   b.type === "list" ? (
                     <ul key={i} className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                      {b.items?.map((it, j) => <li key={j}>{it}</li>)}
+                      {b.items?.map((it, j) => <li key={j}>{linkGlossary(it, gl)}</li>)}
                     </ul>
                   ) : (
-                    <p key={i} className="text-slate-700 leading-relaxed">{b.text}</p>
+                    <p key={i} className="text-slate-700 leading-relaxed">{b.text ? linkGlossary(b.text, gl) : null}</p>
                   )
                 )}
               </div>
@@ -146,7 +149,7 @@ export default async function AnswerPage({
               {a.rule && (
                 <div className="mb-8">
                   <h2 className="text-xl font-bold text-slate-900 mb-3">The rule</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">{a.rule.text}</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">{linkGlossary(a.rule.text, gl)}</p>
                   <p className="text-sm text-slate-500">
                     Official sources:{" "}
                     {a.rule.sources.map((src, i) => (
@@ -163,7 +166,7 @@ export default async function AnswerPage({
                 <div className="mb-8">
                   <h2 className="text-xl font-bold text-slate-900 mb-3">Exceptions and details</h2>
                   <ul className="list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">
-                    {a.exceptions.map((e, i) => <li key={i}>{e}</li>)}
+                    {a.exceptions.map((e, i) => <li key={i}>{linkGlossary(e, gl)}</li>)}
                   </ul>
                 </div>
               )}
@@ -190,7 +193,7 @@ export default async function AnswerPage({
               {a.example && (
                 <div className="mb-8 rounded-2xl bg-amber-50/60 border border-amber-100 p-6">
                   <h2 className="text-base font-bold text-slate-900 mb-2">Example</h2>
-                  <p className="text-slate-700 leading-relaxed">{a.example}</p>
+                  <p className="text-slate-700 leading-relaxed">{linkGlossary(a.example, gl)}</p>
                 </div>
               )}
 

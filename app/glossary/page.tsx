@@ -8,6 +8,7 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import GlossarySearch from "@/components/GlossarySearch";
 import { BookOpen, AlertTriangle, CheckCircle, TrendingDown } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { GLOSSARY_DATA } from "@/lib/glossary";
 
 export const dynamic = "force-static";
 
@@ -91,18 +92,34 @@ const faqs = [
   },
 ];
 
+// SEO plan P13: one-sentence definition per term, from the term pages' data.
+const firstSentence = (t: string) => {
+  const m = t.match(/^.*?[.!?](\s|$)/);
+  return (m ? m[0] : t).trim();
+};
+const defined = terms
+  .filter((t) => GLOSSARY_DATA[t.slug])
+  .map((t) => ({ ...t, definition: firstSentence(GLOSSARY_DATA[t.slug].definition) }))
+  .sort((a, b) => a.term.localeCompare(b.term));
+const byLetter = defined.reduce<Record<string, typeof defined>>((acc, t) => {
+  const l = t.term[0].toUpperCase();
+  (acc[l] ||= []).push(t);
+  return acc;
+}, {});
+
 const itemListSchema = {
   "@context": "https://schema.org",
-  "@type": "ItemList",
+  "@type": "DefinedTermSet",
+  "@id": "https://leaseplain.com/glossary",
   name: "LeasePlain Lease Glossary",
   description: "Plain-English definitions of common residential lease terms",
   url: "https://leaseplain.com/glossary",
-  numberOfItems: terms.length,
-  itemListElement: terms.map((t, i) => ({
-    "@type": "ListItem",
-    position: i + 1,
+  hasDefinedTerm: defined.map((t) => ({
+    "@type": "DefinedTerm",
     name: t.term,
+    description: t.definition,
     url: `https://leaseplain.com/glossary/${t.slug}`,
+    inDefinedTermSet: "https://leaseplain.com/glossary",
   })),
 };
 
@@ -223,18 +240,28 @@ export default function GlossaryPage() {
             );
           })}
 
-          {/* A-Z Quick Index */}
+          {/* A-Z Index with definitions (SEO plan P13) */}
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <h2 className="text-xl font-bold text-slate-900 mb-5">A–Z Index</h2>
-            <div className="columns-2 sm:columns-3 gap-4">
-              {[...terms].sort((a, b) => a.term.localeCompare(b.term)).map((term) => (
-                <div key={term.slug} className="mb-2 break-inside-avoid">
-                  <Link
-                    href={`/glossary/${term.slug}`}
-                    className="text-sm text-indigo-600 hover:text-indigo-800 hover:underline"
-                  >
-                    {term.term}
-                  </Link>
+            <div className="space-y-6">
+              {Object.entries(byLetter).map(([letter, list]) => (
+                <div key={letter}>
+                  <h3 className="text-sm font-bold text-indigo-600 mb-2">{letter}</h3>
+                  <dl className="space-y-3">
+                    {list.map((term) => (
+                      <div key={term.slug}>
+                        <dt>
+                          <Link
+                            href={`/glossary/${term.slug}`}
+                            className="font-semibold text-slate-900 hover:text-indigo-700 hover:underline"
+                          >
+                            {term.term}
+                          </Link>
+                        </dt>
+                        <dd className="text-sm text-slate-600 leading-relaxed">{term.definition}</dd>
+                      </div>
+                    ))}
+                  </dl>
                 </div>
               ))}
             </div>

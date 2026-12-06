@@ -28,7 +28,8 @@ export const metadata: Metadata = buildMetadata({
 const categories = [
   {
     title: "Lease Basics",
-    href: "/resources/lease-basics",
+    href: "/resources#lease-basics",
+    id: "lease-basics",
     icon: BookOpen,
     description: "Master the fundamentals of lease agreements",
     links: [
@@ -68,7 +69,8 @@ const categories = [
   },
   {
     title: "Tenant Guides",
-    href: "/resources/tenant-guides",
+    href: "/resources#tenant-guides",
+    id: "tenant-guides",
     icon: Users,
     description: "Guides for every type of renter",
     links: [
@@ -201,7 +203,8 @@ export default function ResourcesPage() {
                 return (
                   <div
                     key={cat.href}
-                    className="bg-white border border-slate-100 rounded-2xl shadow-sm p-6 flex flex-col gap-4 hover:border-blue-200 hover:shadow-md transition-all"
+                    id={"id" in cat ? cat.id : undefined}
+                    className="scroll-mt-24 bg-white border border-slate-100 rounded-2xl shadow-sm p-6 flex flex-col gap-4 hover:border-blue-200 hover:shadow-md transition-all"
                   >
                     <div className="flex items-start gap-4">
                       <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0">

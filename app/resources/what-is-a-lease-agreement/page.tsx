@@ -31,7 +31,7 @@ export default function WhatIsALeaseAgreementPage() {
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
-        { name: "Lease Basics", href: "https://leaseplain.com/resources/lease-basics" },
+        { name: "Lease Basics", href: "https://leaseplain.com/resources#lease-basics" },
         { name: "What Is a Lease Agreement?", href: "https://leaseplain.com/resources/what-is-a-lease-agreement" },
       ]} />
       <script
@@ -59,7 +59,7 @@ export default function WhatIsALeaseAgreementPage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link href="/resources/lease-basics" className="hover:underline">Lease Basics</Link>
+              <Link href="/resources#lease-basics" className="hover:underline">Lease Basics</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>What Is a Lease Agreement?</span>
             </div>

@@ -31,7 +31,7 @@ export default function CondoLeaseGuidePage() {
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
-        { name: "Tenant Guides", href: "https://leaseplain.com/resources/tenant-guides" },
+        { name: "Tenant Guides", href: "https://leaseplain.com/resources#tenant-guides" },
         { name: "Condo Lease Guide", href: "https://leaseplain.com/resources/condo-lease-guide" },
       ]} />
       <script
@@ -59,7 +59,7 @@ export default function CondoLeaseGuidePage() {
               <ChevronRight className="w-3 h-3" />
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" />
-              <Link href="/resources/tenant-guides" className="hover:underline">Tenant Guides</Link>
+              <Link href="/resources#tenant-guides" className="hover:underline">Tenant Guides</Link>
               <ChevronRight className="w-3 h-3" />
               <span>Condo Lease Guide</span>
             </div>

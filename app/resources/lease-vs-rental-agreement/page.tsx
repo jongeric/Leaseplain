@@ -39,7 +39,7 @@ export default function LeaseVsRentalAgreementPage() {
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
-        { name: "Lease Basics", href: "https://leaseplain.com/resources/lease-basics" },
+        { name: "Lease Basics", href: "https://leaseplain.com/resources#lease-basics" },
         { name: "Lease vs Rental Agreement", href: "https://leaseplain.com/resources/lease-vs-rental-agreement" },
       ]} />
       <script
@@ -67,7 +67,7 @@ export default function LeaseVsRentalAgreementPage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link href="/resources/lease-basics" className="hover:underline">Lease Basics</Link>
+              <Link href="/resources#lease-basics" className="hover:underline">Lease Basics</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Lease vs Rental Agreement</span>
             </div>

@@ -143,7 +143,7 @@ const NAV_TENANT_RIGHTS = {
 const NAV_RESOURCES = [
   {
     heading: "Lease Basics",
-    hub: "/resources/lease-basics",
+    hub: "/resources#lease-basics",
     links: [
       { label: "What Is a Lease?", href: "/resources/what-is-a-lease-agreement" },
       { label: "How to Read a Lease", href: "/resources/how-to-read-a-lease" },
@@ -174,7 +174,7 @@ const NAV_RESOURCES = [
   },
   {
     heading: "Tenant Guides",
-    hub: "/resources/tenant-guides",
+    hub: "/resources#tenant-guides",
     links: [
       { label: "First-Time Renter Guide", href: "/resources/first-time-renter-guide" },
       { label: "Student Lease Guide", href: "/resources/student-lease-guide" },

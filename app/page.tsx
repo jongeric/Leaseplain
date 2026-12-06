@@ -257,8 +257,8 @@ export default function HomePage() {
 
               <p className="mt-4 text-sm" style={{ color: "color-mix(in srgb, var(--brand-fg) 75%, transparent)" }}>
                 New to LeasePlain?{" "}
-                <Link href="/how-it-works" className="font-semibold underline underline-offset-2 hover:text-accent transition-colors">
-                  See how it works
+                <Link href="/lease-analyzer" className="font-semibold underline underline-offset-2 hover:text-accent transition-colors">
+                  How the AI review works
                 </Link>
               </p>
 

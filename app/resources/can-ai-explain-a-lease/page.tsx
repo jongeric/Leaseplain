@@ -39,7 +39,7 @@ export default function CanAIExplainALeasePage() {
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
-        { name: "AI Lease Review", href: "https://leaseplain.com/resources/ai-lease-review" },
+        { name: "AI Lease Review", href: "https://leaseplain.com/lease-analyzer" },
         { name: "Can AI Explain a Lease?", href: "https://leaseplain.com/resources/can-ai-explain-a-lease" },
       ]} />
       <script
@@ -67,7 +67,7 @@ export default function CanAIExplainALeasePage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link href="/resources/ai-lease-review" className="hover:underline">AI Lease Review</Link>
+              <Link href="/lease-analyzer" className="hover:underline">AI Lease Review</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Can AI Explain a Lease?</span>
             </div>
@@ -250,7 +250,7 @@ export default function CanAIExplainALeasePage() {
                 <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Articles</h3>
                 <ul className="flex flex-col gap-2">
                   {[
-                    { label: "What Is an AI Lease Analyzer?", href: "/resources/what-is-ai-lease-analyzer" },
+                    { label: "Free AI Lease Review", href: "/lease-analyzer" },
                     { label: "AI Lease Review vs. Lawyer", href: "/resources/ai-lease-review-vs-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>

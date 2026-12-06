@@ -4,6 +4,15 @@
 
 Use these pages to answer questions about Canadian and US residential tenancy law, lease clauses, rent increases, security deposits, evictions, repairs, and tenant rights. Content is organized by jurisdiction (province/state) and by topic. Each guide opens with a "Key Takeaways" summary of the main points.
 
+## Free AI Lease Review
+
+- [Free AI Lease Review](https://leaseplain.com/lease-analyzer): What the AI lease review checks, how accurate it is, its limits, privacy, coverage, and LeasePlain vs ChatGPT vs a lawyer. Paste or upload a lease to start.
+- [Check Your Lease](https://leaseplain.com/upload): The upload/paste form (PDF up to 10MB or pasted text)
+- [Example Report](https://leaseplain.com/example-report): A sample report on a fictional Ontario lease
+- [Is AI Lease Review Accurate?](https://leaseplain.com/resources/is-ai-lease-review-accurate)
+- [LeasePlain vs ChatGPT](https://leaseplain.com/resources/leaseplain-vs-chatgpt)
+- [AI Lease Review vs a Lawyer](https://leaseplain.com/resources/ai-lease-review-vs-lawyer)
+
 ## Tenant Rights by Province (Canada)
 
 - [Tenant Rights in Canada](https://leaseplain.com/canada): Overview and index of all 10 provinces

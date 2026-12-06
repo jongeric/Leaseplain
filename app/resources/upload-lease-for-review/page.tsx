@@ -39,7 +39,7 @@ export default function UploadLeaseForReviewPage() {
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
         { name: "Resources", href: "https://leaseplain.com/resources" },
-        { name: "AI Lease Review", href: "https://leaseplain.com/resources/ai-lease-review" },
+        { name: "AI Lease Review", href: "https://leaseplain.com/lease-analyzer" },
         { name: "Upload Lease for Review", href: "https://leaseplain.com/resources/upload-lease-for-review" },
       ]} />
       <script
@@ -67,7 +67,7 @@ export default function UploadLeaseForReviewPage() {
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
-              <Link href="/resources/ai-lease-review" className="hover:underline">AI Lease Review</Link>
+              <Link href="/lease-analyzer" className="hover:underline">AI Lease Review</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Upload Lease for Review</span>
             </div>
@@ -263,8 +263,7 @@ export default function UploadLeaseForReviewPage() {
                 <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Articles</h3>
                 <ul className="flex flex-col gap-2">
                   {[
-                    { label: "What Is an AI Lease Analyzer?", href: "/resources/what-is-ai-lease-analyzer" },
-                    { label: "Try the Lease Analyzer", href: "/lease-analyzer" },
+                    { label: "Free AI Lease Review", href: "/lease-analyzer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

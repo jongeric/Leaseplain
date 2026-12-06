@@ -156,7 +156,11 @@ export default function IsAILeaseReviewAccuratePage() {
             <h1 className="text-4xl font-bold mb-4">Is AI Lease Review Accurate?</h1>
             <p className="text-xl text-slate-300 max-w-2xl speakable-summary">
               An honest assessment of what AI can and can&apos;t catch in a residential lease — and
-              when you should still consult a human professional.
+              when you should still consult a human professional. Want to see for yourself? Try our{" "}
+              <Link href="/lease-analyzer" className="text-white underline underline-offset-2 hover:text-indigo-200">
+                free AI lease review
+              </Link>
+              .
             </p>
           </div>
         </div>

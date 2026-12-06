@@ -52,11 +52,11 @@ const categories = [
   },
   {
     title: "AI Lease Review",
-    href: "/resources/ai-lease-review",
+    href: "/lease-analyzer",
     icon: Zap,
     description: "How AI can help you understand your lease",
     links: [
-      { label: "What Is AI Analyzer?", href: "/resources/what-is-ai-lease-analyzer" },
+      { label: "Free AI Lease Review", href: "/lease-analyzer" },
       { label: "AI vs Lawyer", href: "/resources/ai-lease-review-vs-lawyer" },
       { label: "Can AI Explain a Lease?", href: "/resources/can-ai-explain-a-lease" },
       { label: "Is AI Lease Review Accurate?", href: "/resources/is-ai-lease-review-accurate" },

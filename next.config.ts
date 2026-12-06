@@ -35,6 +35,9 @@ const nextConfig: NextConfig = {
       cityToProvince("new-brunswick", "saint-john"),
       cityToProvince("nova-scotia", "halifax"),
       cityToProvince("saskatchewan", "regina"),
+      // SEO plan P7: AI lease review cluster consolidated onto /lease-analyzer
+      { source: "/resources/ai-lease-review", destination: "/lease-analyzer", statusCode: 301 },
+      { source: "/resources/what-is-ai-lease-analyzer", destination: "/lease-analyzer", statusCode: 301 },
     ];
   },
   // Required for Cloudflare Pages deployment via OpenNext

@@ -7,8 +7,8 @@ const BASE = "https://leaseplain.com";
 // the lastmod signal meaningless and can waste crawl budget on unchanged pages.
 const LAST_MODIFIED: Record<string, string> = {
   "/": "2026-12-05T00:00:00+00:00",
-  "/upload": "2026-05-19T19:31:53+00:00",
-  "/lease-analyzer": "2026-05-25T18:55:52+00:00",
+  "/upload": "2026-12-05T00:00:00+00:00",
+  "/lease-analyzer": "2026-12-05T00:00:00+00:00",
   "/how-it-works": "2026-05-19T19:31:53+00:00",
   "/pricing": "2026-05-19T19:31:53+00:00",
   "/example-report": "2026-05-25T18:55:52+00:00",
@@ -316,8 +316,6 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/lease-red-flags": "2026-05-28T19:33:29+00:00",
   "/resources/questions-before-signing": "2026-05-28T19:33:29+00:00",
   "/resources/hidden-lease-fees": "2026-05-28T19:33:29+00:00",
-  "/resources/ai-lease-review": "2026-05-28T19:33:29+00:00",
-  "/resources/what-is-ai-lease-analyzer": "2026-06-16T19:28:11+00:00",
   "/resources/ai-lease-review-vs-lawyer": "2026-06-16T19:28:11+00:00",
   "/resources/can-ai-explain-a-lease": "2026-06-16T19:28:11+00:00",
   "/resources/is-ai-lease-review-accurate": "2026-06-16T19:28:11+00:00",
@@ -805,8 +803,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url("/resources/lease-red-flags",                   0.8, "monthly"),
     url("/resources/questions-before-signing",          0.7, "monthly"),
     url("/resources/hidden-lease-fees",                 0.7, "monthly"),
-    url("/resources/ai-lease-review",                   0.8, "monthly"),
-    url("/resources/what-is-ai-lease-analyzer",         0.7, "monthly"),
     url("/resources/ai-lease-review-vs-lawyer",         0.7, "monthly"),
     url("/resources/can-ai-explain-a-lease",            0.7, "monthly"),
     url("/resources/is-ai-lease-review-accurate",       0.7, "monthly"),

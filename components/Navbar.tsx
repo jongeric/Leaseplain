@@ -163,9 +163,9 @@ const NAV_RESOURCES = [
   },
   {
     heading: "AI Lease Review",
-    hub: "/resources/ai-lease-review",
+    hub: "/lease-analyzer",
     links: [
-      { label: "What Is AI Lease Analyzer?", href: "/resources/what-is-ai-lease-analyzer" },
+      { label: "Free AI Lease Review", href: "/lease-analyzer" },
       { label: "AI vs Lawyer", href: "/resources/ai-lease-review-vs-lawyer" },
       { label: "Can AI Explain a Lease?", href: "/resources/can-ai-explain-a-lease" },
       { label: "Is AI Lease Review Accurate?", href: "/resources/is-ai-lease-review-accurate" },

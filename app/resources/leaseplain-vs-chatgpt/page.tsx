@@ -153,7 +153,12 @@ export default function LeasePlainVsChatGPTPage() {
             <h1 className="text-4xl font-bold mb-4">LeasePlain vs ChatGPT for Lease Review</h1>
             <p className="text-xl text-slate-300 max-w-2xl speakable-summary">
               Both are AI tools. One is purpose-built for lease analysis; the other is a
-              general-purpose chatbot. Here&apos;s what that difference actually means for renters.
+              general-purpose chatbot. Here&apos;s what that difference actually means for renters,
+              or skip ahead and run a{" "}
+              <Link href="/lease-analyzer" className="text-white underline underline-offset-2 hover:text-indigo-200">
+                free AI lease review
+              </Link>
+              .
             </p>
           </div>
         </div>

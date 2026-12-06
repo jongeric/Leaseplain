@@ -5,7 +5,9 @@
 ## Lease Analysis
 - [Home](https://leaseplain.com/): Upload a lease for a plain-English risk breakdown
 - [Upload Your Lease](https://leaseplain.com/upload): Free AI lease analysis — PDF or pasted text
-- [Lease Analyzer](https://leaseplain.com/lease-analyzer): How the analyzer reads and flags clauses
+- [Free AI Lease Review](https://leaseplain.com/lease-analyzer): The main AI lease review page: what you get, accuracy and limits, privacy, coverage, comparison with ChatGPT and lawyers
+- [Is AI Lease Review Accurate?](https://leaseplain.com/resources/is-ai-lease-review-accurate)
+- [LeasePlain vs ChatGPT](https://leaseplain.com/resources/leaseplain-vs-chatgpt)
 - [Example Report](https://leaseplain.com/example-report): A sample lease analysis
 - [How It Works](https://leaseplain.com/how-it-works)
 - [Methodology](https://leaseplain.com/methodology): How the analysis and legal review work

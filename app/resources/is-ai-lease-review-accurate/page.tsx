@@ -74,7 +74,7 @@ const aiWeaknesses = [
     category: "Scanned document quality",
     limitation: "Variable",
     detail:
-      "Poorly scanned or handwritten documents can introduce OCR errors that cascade into analysis errors. The garbage-in-garbage-out principle applies.",
+      "Poorly scanned or handwritten documents may not be read correctly, and reading errors carry through into the analysis. The garbage-in-garbage-out principle applies.",
   },
   {
     category: "Recent legislative changes",
@@ -120,7 +120,7 @@ export default function IsAILeaseReviewAccuratePage() {
         headline="Is AI Lease Review Accurate?"
         description="How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment."
         url="https://leaseplain.com/resources/is-ai-lease-review-accurate"
-        datePublished="2025-01-15"
+        datePublished="2026-05-07"
         dateModified="2026-05-15"
         keywords={["is ai lease review accurate", "ai lease analysis accuracy", "ai vs lawyer lease review", "how accurate is leaseplain", "ai lease review limitations"]}
       />

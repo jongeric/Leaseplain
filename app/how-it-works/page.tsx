@@ -102,7 +102,7 @@ const faqs = [
   },
   {
     q: "What file formats are supported?",
-    a: "We support PDF uploads and plain-text paste. For best results, use a digital PDF (not a scanned image). OCR support for scanned documents is on our roadmap.",
+    a: "We support PDF uploads and plain-text paste. For best results, use a digital PDF (not a scanned image). LeasePlain doesn't run its own OCR, so scanned or photographed PDFs may not be readable; if so, paste the lease text instead.",
   },
   {
     q: "Is my lease document kept private?",

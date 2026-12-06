@@ -338,7 +338,7 @@ export default function MethodologyPage() {
             <div className="space-y-3">
               {[
                 "The AI cannot account for recent legislative changes after its training cutoff date.",
-                "OCR errors in scanned documents can cause misreading of key terms.",
+                "Scanned or photographed PDFs may not be readable. LeasePlain doesn't run its own OCR (text recognition): if no text can be read, the PDF is sent to the AI as a file, which may misread key terms, or the analysis may fail.",
                 "The AI may miss context that spans multiple sections of a long lease.",
                 "Risk scoring reflects general patterns and cannot replace jurisdiction-specific legal advice.",
                 "The AI does not know your personal circumstances, rental history, or specific housing situation.",

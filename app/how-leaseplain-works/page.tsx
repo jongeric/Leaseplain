@@ -21,7 +21,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "How LeasePlain Works | AI Lease Analysis Explained",
-  description: "Understand exactly how LeasePlain analyzes your lease: OCR text extraction, AI clause detection, plain-English interpretation, risk scoring, and what the tool can and cannot do.",
+  description: "Understand exactly how LeasePlain analyzes your lease: text extraction, AI clause detection, plain-English interpretation, risk scoring, and what the tool can and cannot do.",
   path: "/how-it-works",
 });
 
@@ -36,9 +36,9 @@ const steps = [
   {
     icon: ScanText,
     number: "02",
-    title: "OCR text extraction",
+    title: "Text extraction",
     description:
-      "For scanned PDFs and image-based documents, our OCR (Optical Character Recognition) engine converts your document into machine-readable text. Native PDFs and Word documents are parsed directly without OCR. This step preserves paragraph structure, headings, and section numbering — all of which help the AI understand clause context.",
+      "For a text-based PDF, your browser reads the text out of the file before it is sent. LeasePlain doesn't run its own OCR (text recognition), so scanned or photographed PDFs may not be readable: if no text can be read, the PDF is sent to the AI as a file, which may read it less reliably, or the analysis may fail. Word documents and image files aren't supported.",
   },
   {
     icon: Brain,
@@ -117,7 +117,7 @@ const faqs = [
   },
   {
     q: "Can LeasePlain read handwritten leases?",
-    a: "Partially. Our OCR performs poorly on handwritten documents. Typed or digitally generated leases will produce significantly more accurate results. If your lease is handwritten, we recommend transcribing it to a Word document first.",
+    a: "Not reliably. LeasePlain doesn't run its own OCR, and handwritten or scanned pages may not be readable. Typed or digitally generated leases work best. If your lease is handwritten, type it out and paste the text instead.",
   },
   {
     q: "What does LeasePlain not analyze?",

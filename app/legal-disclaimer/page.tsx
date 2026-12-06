@@ -144,8 +144,7 @@ export default function LegalDisclaimerPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-1.5 h-1.5 bg-slate-400 rounded-full mt-1.5 flex-shrink-0" />
-                  OCR processing of scanned documents may introduce reading errors that affect
-                  analysis accuracy.
+                  Scanned or photographed documents may not be readable, because LeasePlain doesn&apos;t run its own OCR (text recognition); if the AI reads a scanned PDF directly, it may misread terms.
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-1.5 h-1.5 bg-slate-400 rounded-full mt-1.5 flex-shrink-0" />

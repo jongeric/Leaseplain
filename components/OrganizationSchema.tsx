@@ -1,4 +1,7 @@
+import { AREA_SERVED, FOUNDER, FOUNDING_DATE, brandSameAs } from "@/lib/brand";
+
 export default function OrganizationSchema() {
+  const sameAs = brandSameAs();
   const schema = [
     {
       "@context": "https://schema.org",
@@ -14,9 +17,13 @@ export default function OrganizationSchema() {
       },
       description:
         "LeasePlain is an AI-powered lease analysis tool that translates complex rental agreements into plain English, helping tenants understand what they're signing.",
-      sameAs: [
-        "https://twitter.com/leaseplain",
-      ],
+      ...(sameAs.length ? { sameAs } : {}),
+      ...(FOUNDING_DATE ? { foundingDate: FOUNDING_DATE } : {}),
+      ...(FOUNDER
+        ? { founder: { "@type": "Person", name: FOUNDER.name, ...(FOUNDER.url ? { sameAs: [FOUNDER.url] } : {}) } }
+        : {}),
+      areaServed: AREA_SERVED.map((name) => ({ "@type": "Country", name })),
+      publishingPrinciples: "https://leaseplain.com/editorial-policy",
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer support",

@@ -21,6 +21,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { AREA_SERVED, FOUNDER, FOUNDING_DATE, brandSameAs } from "@/lib/brand";
 
 export const dynamic = "force-static";
 
@@ -48,7 +49,6 @@ const schema = {
       "@id": "https://leaseplain.com/#organization",
       name: "LeasePlain",
       url: "https://leaseplain.com",
-      foundingDate: "2024",
       logo: {
         "@type": "ImageObject",
         url: "https://leaseplain.com/logo.png",
@@ -65,8 +65,10 @@ const schema = {
         "Canadian Tenancy Law",
         "US Residential Tenancy",
       ],
-      areaServed: ["Canada", "United States"],
-      sameAs: ["https://twitter.com/leaseplain"],
+      areaServed: AREA_SERVED.map((name) => ({ "@type": "Country", name })),
+      ...(brandSameAs().length ? { sameAs: brandSameAs() } : {}),
+      ...(FOUNDING_DATE ? { foundingDate: FOUNDING_DATE } : {}),
+      ...(FOUNDER ? { founder: { "@type": "Person", name: FOUNDER.name, ...(FOUNDER.url ? { sameAs: [FOUNDER.url] } : {}) } } : {}),
       publishingPrinciples: "https://leaseplain.com/editorial-policy",
       contactPoint: {
         "@type": "ContactPoint",
@@ -485,6 +487,56 @@ export default function AboutPage() {
                 Tenant rights database integrated directly into clause explanations
               </li>
             </ul>
+          </section>
+
+          {/* Founder: renders only when real data is set in lib/brand.ts */}
+          {FOUNDER && (
+            <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8" id="founder">
+              <h2 className="text-2xl font-bold text-slate-900 mb-4">Who Built LeasePlain</h2>
+              <p className="text-slate-600 leading-relaxed">
+                <strong>{FOUNDER.name}</strong>, {FOUNDER.role}. {FOUNDER.bio}
+              </p>
+            </section>
+          )}
+
+          {/* How the AI works */}
+          <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8" id="how-the-ai-works">
+            <h2 className="text-2xl font-bold text-slate-900 mb-4">How the AI Works</h2>
+            <ul className="space-y-3 text-slate-600 leading-relaxed list-disc pl-5">
+              <li>
+                You paste your lease text or upload a PDF. LeasePlain sends it to{" "}
+                <strong>Anthropic&apos;s Claude</strong>, a large language model, with instructions to explain the
+                lease in plain English for clarity only, not to give legal advice.
+              </li>
+              <li>
+                The report has the same sections every time: a summary, financial terms, red flags, unclear
+                clauses, questions to ask your landlord, and negotiation suggestions.
+              </li>
+              <li>
+                The analysis is based on the text of your lease. It is not a lawyer&apos;s review, and it does
+                not check your lease against a database of statutes or court decisions. Our{" "}
+                <Link href="/tenant-rights" className="text-blue-600 hover:underline">tenant rights guides</Link>{" "}
+                explain tenancy rules by province, with links to official sources.
+              </li>
+              <li>
+                If the AI service is unavailable, LeasePlain may fall back to a simpler rule-based check of
+                common lease terms.
+              </li>
+            </ul>
+          </section>
+
+          {/* Privacy and contact */}
+          <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8" id="privacy-and-contact">
+            <h2 className="text-2xl font-bold text-slate-900 mb-4">Privacy &amp; Contact</h2>
+            <p className="text-slate-600 leading-relaxed mb-3">
+              Lease content you submit is processed through Anthropic&apos;s API to generate your report. Our{" "}
+              <Link href="/privacy" className="text-blue-600 hover:underline">privacy policy</Link> explains what we
+              collect, how long we keep it, and how to ask us to delete your data.
+            </p>
+            <p className="text-slate-600 leading-relaxed">
+              Questions, corrections or press:{" "}
+              <Link href="/contact" className="text-blue-600 hover:underline">contact us</Link>.
+            </p>
           </section>
 
           {/* Editorial Standards & Accountability */}

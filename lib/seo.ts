@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://leaseplain.com";
 export const SITE_NAME = "LeasePlain";
-export const TWITTER_SITE = "@leaseplain";
+import { X_HANDLE } from "./brand";
+
+// twitter:site is only emitted when a real handle is set in lib/brand.ts.
+export const TWITTER_SITE: string | undefined = X_HANDLE ? `@${X_HANDLE.replace(/^@/, "")}` : undefined;
 
 export interface SeoImage {
   url: string;
@@ -99,7 +102,7 @@ export function buildMetadata({
         : { ...common, type: "website" },
     twitter: {
       card: "summary_large_image",
-      site: TWITTER_SITE,
+      ...(TWITTER_SITE ? { site: TWITTER_SITE } : {}),
       title: socialTitle,
       description: socialDescription,
       images: [img.alt ? { url: img.url, alt: img.alt } : img.url],

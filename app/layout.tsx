@@ -3,7 +3,7 @@ import { Inter, Fraunces } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import OrganizationSchema from "@/components/OrganizationSchema";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, TWITTER_SITE } from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    site: "@leaseplain",
+    ...(TWITTER_SITE ? { site: TWITTER_SITE } : {}),
     images: [DEFAULT_OG_IMAGE.url],
   },
 };

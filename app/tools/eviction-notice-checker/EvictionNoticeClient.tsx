@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Shield, CheckCircle, XCircle, AlertTriangle } from "lucide-react";
@@ -206,6 +207,7 @@ export default function EvictionNoticeClient() {
       noticeNote: notice.note,
       secondaryNote: notice.secondaryNote,
     });
+    trackToolUsed("eviction_notice_checker", { province, result: status });
   };
 
   const isReady = province && noticeIndex !== "" && daysGiven;

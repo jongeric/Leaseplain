@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Percent, CheckCircle, AlertTriangle } from "lucide-react";
@@ -45,6 +46,7 @@ export default function DepositInterestCalculatorClient() {
     }
     const totalInterest = balance - base;
     setResult({ rows, totalInterest, finalBalance: balance });
+    trackToolUsed("deposit_interest_calculator");
   };
 
   const years = [];

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { AlertTriangle, CheckCircle, ChevronRight, Sparkles } from "lucide-react";
+import { track } from "@/lib/analytics";
 
 /**
  * Compact live clause scanner for the homepage hero. Uses the same real
@@ -50,10 +51,10 @@ const RISK: Record<RiskLevel, { dot: string; chip: string; label: string }> = {
   low: { dot: "bg-sky-500", chip: "bg-sky-100 text-sky-700", label: "Info" },
 };
 
-const EXAMPLES: { label: string; text: string }[] = [
-  { label: "Entry clause", text: "The landlord may enter the premises at any time to inspect the property or make repairs." },
-  { label: "Deposit clause", text: "Tenant shall pay first and last and security deposit. All deposits are non-refundable." },
-  { label: "Repairs clause", text: "The tenant is responsible for all repairs and maintenance, and the landlord is not responsible for any damage." },
+const EXAMPLES: { label: string; id: string; text: string }[] = [
+  { label: "Entry clause", id: "example_entry", text: "The landlord may enter the premises at any time to inspect the property or make repairs." },
+  { label: "Deposit clause", id: "example_deposit", text: "Tenant shall pay first and last and security deposit. All deposits are non-refundable." },
+  { label: "Repairs clause", id: "example_repairs", text: "The tenant is responsible for all repairs and maintenance, and the landlord is not responsible for any damage." },
 ];
 
 function scanText(text: string): MatchedFlag[] {
@@ -72,12 +73,17 @@ export default function HeroClauseScanner() {
   const scan = (value?: string) => {
     const t = (value ?? text).trim();
     if (!t) return;
-    setResults(scanText(t));
+    const matched = scanText(t);
+    setResults(matched);
+    // clause_type is the source of the clause, never the text itself.
+    track("clause_scan_used", { clause_type: "custom", flags_found: matched.length });
   };
 
-  const useExample = (ex: string) => {
-    setText(ex);
-    setResults(scanText(ex));
+  const applyExample = (ex: { id: string; text: string }) => {
+    setText(ex.text);
+    const matched = scanText(ex.text);
+    setResults(matched);
+    track("clause_scan_used", { clause_type: ex.id, flags_found: matched.length });
   };
 
   const highCount = results?.filter((r) => r.risk === "high").length ?? 0;
@@ -107,7 +113,7 @@ export default function HeroClauseScanner() {
           <button
             key={ex.label}
             type="button"
-            onClick={() => useExample(ex.text)}
+            onClick={() => applyExample(ex)}
             className="text-xs font-medium px-2.5 py-1 rounded-full border border-line text-muted hover:border-accent hover:text-accent hover:bg-accent-soft transition-colors"
           >
             {ex.label}

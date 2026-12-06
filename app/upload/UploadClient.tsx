@@ -8,10 +8,11 @@ import DisclaimerBanner from "@/components/DisclaimerBanner";
 import { Upload, FileText, Type, AlertCircle, Loader2, X, CheckCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import FAQAccordion from "@/components/FAQAccordion";
+import { track, setPendingAnalysisCompleted } from "@/lib/analytics";
 
 type InputMode = "paste" | "upload";
 
-async function extractTextFromPDF(file: File): Promise<string | null> {
+async function extractTextFromPDF(file: File): Promise<{ text: string | null; pageCount: number | null }> {
   try {
     const pdfjsLib = await import("pdfjs-dist");
     // Use the local worker copied to /public — avoids CDN version mismatches
@@ -32,10 +33,10 @@ async function extractTextFromPDF(file: File): Promise<string | null> {
     }
 
     const text = pages.join("\n").trim();
-    return text.length > 100 ? text : null;
+    return { text: text.length > 100 ? text : null, pageCount: pdf.numPages };
   } catch (err) {
     console.warn("[upload] PDF text extraction failed:", err);
-    return null;
+    return { text: null, pageCount: null };
   }
 }
 
@@ -50,21 +51,36 @@ export default function UploadClient() {
   const [extracting, setExtracting] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // Analytics: page count of the chosen PDF (if readable) and whether the
+  // paste-start event has already been sent for this page visit.
+  const pageCountRef = useRef<number | null>(null);
+  const textStartTrackedRef = useRef(false);
+
+  const trackTextStarted = () => {
+    if (textStartTrackedRef.current) return;
+    textStartTrackedRef.current = true;
+    track("lease_upload_started", { method: "text" });
+  };
 
   const processFile = async (selected: File) => {
     if (selected.type !== "application/pdf") {
       setError("Only PDF files are supported.");
+      track("lease_analysis_failed", { error_type: "invalid_file_type" });
       return;
     }
     if (selected.size > 10 * 1024 * 1024) {
       setError("File too large. Maximum size is 10MB.");
+      track("lease_analysis_failed", { error_type: "file_too_large" });
       return;
     }
+    track("lease_upload_started", { method: "pdf" });
+    pageCountRef.current = null;
     setFile(selected);
     setError(null);
     setExtractedText(null);
     setExtracting(true);
-    const text = await extractTextFromPDF(selected);
+    const { text, pageCount } = await extractTextFromPDF(selected);
+    pageCountRef.current = pageCount;
     setExtractedText(text);
     setExtracting(false);
     if (!text) {
@@ -102,6 +118,11 @@ export default function UploadClient() {
     }
 
     setLoading(true);
+    const startedAt = Date.now();
+    const method = mode === "paste" ? "text" : "pdf";
+    // Set when the failure is an HTTP error so the catch block can report a
+    // coarse error_type (never the message text itself).
+    let errorType = "network_error";
 
     try {
       const formData = new FormData();
@@ -124,6 +145,11 @@ export default function UploadClient() {
       });
 
       if (!res.ok) {
+        errorType =
+          res.status === 504 || res.status === 524 ? "timeout"
+          : res.status === 429 ? "rate_limited"
+          : res.status >= 500 ? "server_error"
+          : "bad_request";
         const data = await res.json().catch(() => null);
         const msg = data?.error ||
           (res.status === 524 || res.status === 504 ? "Analysis timed out. Please try again — it's usually faster on the second attempt." : null) ||
@@ -131,7 +157,16 @@ export default function UploadClient() {
         throw new Error(msg);
       }
 
+      errorType = "invalid_response";
       const data = await res.json();
+      if (data?.id) {
+        const completedParams: Record<string, string | number> = {
+          method,
+          duration_ms: Date.now() - startedAt,
+        };
+        if (method === "pdf" && pageCountRef.current) completedParams.page_count = pageCountRef.current;
+        setPendingAnalysisCompleted(data.id, completedParams);
+      }
       if (data.analysis) {
         sessionStorage.setItem(
           `lp_analysis_${data.id}`,
@@ -140,6 +175,7 @@ export default function UploadClient() {
       }
       router.push(`/analysis/${data.id}${data.teaser ? "?teaser=1" : ""}`);
     } catch (err) {
+      track("lease_analysis_failed", { error_type: errorType, method });
       setError(err instanceof Error ? err.message : "Something went wrong.");
       setLoading(false);
     }
@@ -200,7 +236,15 @@ export default function UploadClient() {
                 </label>
                 <textarea
                   value={leaseText}
-                  onChange={(e) => { setLeaseText(e.target.value); setError(null); }}
+                  onChange={(e) => {
+                    setLeaseText(e.target.value);
+                    setError(null);
+                    // Typed (not pasted) text counts once it reaches the 100-char minimum.
+                    if (e.target.value.trim().length >= 100) trackTextStarted();
+                  }}
+                  onPaste={(e) => {
+                    if (e.clipboardData.getData("text").trim().length > 0) trackTextStarted();
+                  }}
                   placeholder="Paste the full text of your residential lease agreement here. The more complete the text, the better the analysis..."
                   rows={14}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-300 focus:border-indigo-400 resize-none leading-relaxed"

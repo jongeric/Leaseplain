@@ -3,6 +3,7 @@
 import { useState, useMemo } from "react";
 import { Copy, Check, Printer } from "lucide-react";
 import { getLetter } from "@/lib/letters";
+import { track } from "@/lib/analytics";
 
 export default function LetterGenerator({ slug }: { slug: string }) {
   const def = getLetter(slug);
@@ -18,6 +19,7 @@ export default function LetterGenerator({ slug }: { slug: string }) {
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(output);
+      track("letter_generated", { letter_type: slug, output_method: "copy" });
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -28,6 +30,7 @@ export default function LetterGenerator({ slug }: { slug: string }) {
   const print = () => {
     const w = window.open("", "_blank", "width=800,height=900");
     if (!w) return;
+    track("letter_generated", { letter_type: slug, output_method: "print" });
     const safe = output.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c] as string));
     w.document.write(
       `<html><head><title>${def.h1}</title><style>body{font-family:Georgia,serif;white-space:pre-wrap;line-height:1.6;padding:48px;max-width:720px;margin:0 auto;color:#111}</style></head><body>${safe}</body></html>`

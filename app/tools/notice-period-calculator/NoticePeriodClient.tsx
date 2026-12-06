@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Clock, Info } from "lucide-react";
@@ -377,6 +378,12 @@ export default function NoticePeriodClient() {
 
   const result =
     province && noticeType ? NOTICE_DATA[province]?.[noticeType] ?? null : null;
+
+  useTrackToolResult(
+    "notice_period_calculator",
+    result ? `${province}:${noticeType}` : null,
+    { province, notice_type: noticeType }
+  );
 
   return (
     <div className="flex flex-col min-h-full">

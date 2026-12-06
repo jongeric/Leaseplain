@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Home, Info } from "lucide-react";
@@ -155,6 +156,9 @@ export default function MoveInCostClient() {
   const petAmount =
     showResult && hasPet && data.petDepositCap !== null ? rent * data.petDepositCap : 0;
   const total = firstMonthAmount + lastMonthAmount + securityAmount + petAmount;
+
+  // Fires when a result first appears (not on every keystroke in the rent field).
+  useTrackToolResult("move_in_cost_calculator", showResult ? "shown" : null, { province });
 
   return (
     <div className="flex flex-col min-h-full">

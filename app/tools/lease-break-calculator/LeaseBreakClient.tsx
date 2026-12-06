@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { FileX, CheckCircle, Info } from "lucide-react";
@@ -194,6 +195,7 @@ export default function LeaseBreakClient() {
 
     const maxExposure = rent * months;
     setResult({ maxExposure, realisticExposure: rule.realisticExposure, rule });
+    trackToolUsed("lease_break_calculator", { province });
   };
 
   const reset = () => {

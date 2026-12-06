@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import { LeaseAnalysis } from "@/lib/types";
 import { computeRiskScore } from "@/lib/riskScore";
+import { consumePendingAnalysisCompleted } from "@/lib/analytics";
 
 const riskLevelColors = {
   Low: "text-green-700 bg-green-50 border-green-200",
@@ -115,6 +116,13 @@ export default function AnalysisContent({
       })
       .finally(() => setLoading(false));
   }, [id]);
+
+  // Analytics: fire lease_analysis_completed once, when the result first
+  // renders after a fresh upload (the upload page leaves a pending marker; it
+  // is consumed here, so revisits/reloads and StrictMode re-runs don't re-fire).
+  useEffect(() => {
+    if (analysis) consumePendingAnalysisCompleted(id);
+  }, [analysis, id]);
 
   if (loading) {
     return (

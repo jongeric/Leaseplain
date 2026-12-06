@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { HelpCircle, ChevronLeft, CheckCircle, XCircle, AlertCircle } from "lucide-react";
@@ -311,6 +312,12 @@ export default function LandlordQuizClient() {
 
   const result =
     selectedScenario && province ? selectedScenario.results[province] : null;
+
+  useTrackToolResult(
+    "landlord_quiz",
+    result && selectedScenario ? `${selectedScenario.id}:${province}` : null,
+    { province, scenario_id: selectedScenario ? String(selectedScenario.id) : "" }
+  );
 
   const reset = () => {
     setSelectedScenario(null);

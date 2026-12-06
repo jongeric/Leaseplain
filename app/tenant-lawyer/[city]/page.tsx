@@ -174,7 +174,7 @@ export default async function TenantLawyerCityPage({
                 <>
                   <p className="text-muted mb-6">Verified paralegals and lawyers who take tenant matters in {c.name}.</p>
                   <div className="grid sm:grid-cols-2 gap-5">
-                    {listings.map((l) => <LawyerCard key={l.name} listing={l} />)}
+                    {listings.map((l) => <LawyerCard key={l.name} listing={l} city={c.slug} />)}
                   </div>
                 </>
               ) : (

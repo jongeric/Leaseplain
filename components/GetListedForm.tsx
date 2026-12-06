@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
 import { submitForm } from "@/lib/submitForm";
+import { track } from "@/lib/analytics";
 
 export default function GetListedForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -15,6 +16,8 @@ export default function GetListedForm() {
     const data = new FormData(form);
     const result = await submitForm(data, { subject: "New tenant-lawyer directory listing request" });
     if (result.ok) {
+      // No form field values are sent — only where the form was submitted.
+      track("lawyer_application_submitted", { page_path: window.location.pathname });
       setStatus("sent");
       form.reset();
     } else {

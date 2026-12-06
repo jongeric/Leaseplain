@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { CalendarCheck, CheckCircle, AlertTriangle } from "lucide-react";
@@ -40,6 +41,7 @@ export default function MoveOutNoticeClient() {
     const giveBy = new Date(target);
     giveBy.setMonth(giveBy.getMonth() - months);
     setResult({ giveBy: fmt(giveBy), note: p.note, months });
+    trackToolUsed("move_out_notice_calculator", { province });
   };
 
   return (

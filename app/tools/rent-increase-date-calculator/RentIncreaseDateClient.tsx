@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { CalendarClock, CheckCircle, AlertTriangle } from "lucide-react";
@@ -40,6 +41,7 @@ export default function RentIncreaseDateClient() {
     const earliest = addMonths(start, 12);
     const noticeBy = p.noticeDays ? addDays(earliest, -p.noticeDays) : addMonths(earliest, -(p.noticeMonths ?? 3));
     setResult({ earliest: fmt(earliest), noticeBy: fmt(noticeBy), note: p.note });
+    trackToolUsed("rent_increase_date_calculator", { province });
   };
 
   return (

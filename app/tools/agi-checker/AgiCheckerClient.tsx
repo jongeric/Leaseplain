@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Scale, CheckCircle, AlertTriangle, XCircle } from "lucide-react";
@@ -49,6 +50,7 @@ export default function AgiCheckerClient() {
       verdict = "within";
     }
     setResult({ verdict, increasePct, guideline, dollarIncrease });
+    trackToolUsed("agi_checker", { result: verdict });
   };
 
   return (

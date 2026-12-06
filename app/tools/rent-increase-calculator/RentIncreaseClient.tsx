@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { TrendingUp, AlertTriangle, CheckCircle, Info } from "lucide-react";
@@ -33,6 +34,8 @@ export default function RentIncreaseClient() {
 
     const pct = ((next - current) / current) * 100;
     const prov = PROVINCE_LIMITS[province];
+    // Every branch below produces a result.
+    trackToolUsed("rent_increase_calculator", province ? { province } : {});
 
     if (!prov) {
       setResult({ pct, overLimit: null, limitPct: null, note: "Select a province to see if this increase is within legal limits." });

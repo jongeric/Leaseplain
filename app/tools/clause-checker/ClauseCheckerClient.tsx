@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { AlertTriangle, CheckCircle } from "lucide-react";
@@ -202,6 +203,7 @@ export default function ClauseCheckerClient() {
       }
     }
     setResults(matched);
+    trackToolUsed("clause_checker", { flags_found: matched.length });
   };
 
   return (

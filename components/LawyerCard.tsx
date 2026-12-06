@@ -1,10 +1,15 @@
 import { Star, BadgeCheck, ExternalLink, MapPin } from "lucide-react";
 import type { DirectoryListing } from "@/lib/legalHelp";
 import { DIRECTORY_CITIES } from "@/lib/legalHelp";
+import TrackedLawyerContactLink from "@/components/TrackedLawyerContactLink";
 
 const cityName = (slug: string) => DIRECTORY_CITIES.find((c) => c.slug === slug)?.name ?? slug;
 
-export default function LawyerCard({ listing }: { listing: DirectoryListing }) {
+/**
+ * `city` is the slug of the /tenant-lawyer/[city] page the card is shown on;
+ * it is sent with the lawyer_contact_click analytics event.
+ */
+export default function LawyerCard({ listing, city }: { listing: DirectoryListing; city: string }) {
   return (
     <div className={`rounded-2xl p-6 shadow-sm ${listing.featured ? "border-2 border-brand bg-card" : "border border-line bg-card"}`}>
       <div className="flex items-start justify-between gap-3 mb-2">
@@ -31,14 +36,15 @@ export default function LawyerCard({ listing }: { listing: DirectoryListing }) {
         ))}
       </div>
       {listing.contactUrl && (
-        <a
+        <TrackedLawyerContactLink
           href={listing.contactUrl}
+          city={city}
           target="_blank"
           rel="noopener noreferrer nofollow"
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
         >
           Contact <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-        </a>
+        </TrackedLawyerContactLink>
       )}
     </div>
   );

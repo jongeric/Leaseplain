@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolUsed } from "@/lib/analytics";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { DollarSign, CheckCircle, AlertTriangle } from "lucide-react";
@@ -54,6 +55,7 @@ export default function DepositCalculatorClient() {
     }
 
     setResult({ shouldReturn, months, returnDeadlineDays, returnNote, warning });
+    trackToolUsed("deposit_calculator", province ? { province } : {});
   };
 
   return (

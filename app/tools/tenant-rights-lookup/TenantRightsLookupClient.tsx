@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTrackToolResult } from "@/lib/useTrackToolResult";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { BookOpen, ExternalLink } from "lucide-react";
@@ -258,6 +259,8 @@ function InfoRow({ label, value }: { label: string; value: string }) {
 export default function TenantRightsLookupClient() {
   const [province, setProvince] = useState("");
   const data = province ? PROVINCES[province] : null;
+
+  useTrackToolResult("tenant_rights_lookup", data ? province : null, { province });
 
   return (
     <div className="flex flex-col min-h-full">

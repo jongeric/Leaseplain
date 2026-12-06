@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -155,6 +156,13 @@ export default function OntarioRentIncrease2026Page() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Ontario's <strong>2026 rent-increase guideline is 2.1%</strong> for rent-controlled units.",
+                  "The <strong>2027 guideline is 1.9%</strong> — the lowest since the 2021 rent freeze.",
+                  "A landlord must give at least <strong>90 days' written notice on Form N1</strong>.",
+                  "Rent can rise only <strong>once every 12 months</strong>.",
+                  "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> from the guideline (notice and frequency rules still apply).",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

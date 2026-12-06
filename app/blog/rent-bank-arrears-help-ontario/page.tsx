@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function RentBankArrearsHelpOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "A <strong>rent bank</strong> gives grants or interest-free loans to cover arrears for tenants at risk of eviction.",
+                  "Find yours through your <strong>municipality or 211 Ontario</strong> — eligibility and amounts vary by area.",
+                  "Other help: the <strong>Canada-Ontario Housing Benefit</strong>, Ontario Works/ODSP emergency assistance, and utility-arrears programs.",
+                  "A missed month isn't automatic eviction — an <strong>N4 can be voided by paying</strong> within the notice period.",
+                  "<strong>Act early</strong>, before an N4 becomes an eviction order, for the most options.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

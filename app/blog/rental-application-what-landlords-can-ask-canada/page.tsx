@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -121,6 +122,13 @@ export default function RentalApplicationRightsPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "You can <strong>decline to give your SIN</strong> — a credit check only needs your name, date of birth, and address.",
+                  "A landlord <strong>needs your consent</strong> to pull a credit report; you can offer references or proof of income instead.",
+                  "For income, provide a <strong>letter of employment or pay stubs</strong> — you can redact account and transaction details.",
+                  "You don't have to hand over <strong>full, unredacted bank statements</strong>.",
+                  "Thin or no credit history? Offer <strong>references, proof of income, or a guarantor</strong>.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian privacy & human-rights law" />
                 <TableOfContents />
 

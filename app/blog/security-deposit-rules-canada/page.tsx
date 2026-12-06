@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -163,6 +164,13 @@ export default function SecurityDepositRulesCanadaPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Deposit rules <strong>vary sharply by province</strong> — there's no single Canada-wide rule.",
+                  "<strong>Ontario</strong>: only a last month's rent deposit — a separate damage deposit is illegal.",
+                  "<strong>Quebec</strong>: no deposit at all beyond the first month's rent.",
+                  "Most other provinces cap deposits at <strong>half to one month's rent</strong>, with set return deadlines.",
+                  "Dispute a wrongful hold at your provincial tribunal (Ontario T1/LTB, BC RTB, Alberta RTDRS).",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

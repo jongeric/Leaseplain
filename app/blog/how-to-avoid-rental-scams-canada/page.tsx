@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -132,6 +133,13 @@ export default function RentalScamsPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Biggest red flags: a <strong>below-market price</strong>, no in-person or video tour, and pressure to pay before you've seen or signed anything.",
+                  "Be wary of <strong>e-transfer, wire, gift-card, or crypto</strong> requests and a &ldquo;landlord&rdquo; who's conveniently out of the country.",
+                  "<strong>Reverse-image-search</strong> the photos and verify the address to catch copied listings.",
+                  "<strong>Never send money</strong> before seeing the unit and signing a written lease.",
+                  "In Ontario, the only lawful upfront money is a <strong>last month's rent deposit and a key deposit</strong>.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian Anti-Fraud Centre guidance" />
                 <TableOfContents />
 

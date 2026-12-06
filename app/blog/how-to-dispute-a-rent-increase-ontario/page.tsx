@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -115,6 +116,13 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "An increase is <strong>invalid</strong> without Form N1 and 90 days' notice, if it happens more than once in 12 months, or if it exceeds the guideline without LTB approval.",
+                  "Put your <strong>objection in writing</strong> and keep paying your lawful rent.",
+                  "Don't pay the <strong>above-guideline portion</strong> until the LTB orders it.",
+                  "Participate in the <strong>LTB hearing</strong> for any above-guideline (AGI) application.",
+                  "If you already overpaid an invalid increase, file a <strong>T1</strong> to recover it.",
+                ]} />
                 <ReviewedByline updated="September 2026" />
                 <TableOfContents />
 

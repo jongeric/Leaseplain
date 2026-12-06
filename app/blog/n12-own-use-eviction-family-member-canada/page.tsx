@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -124,6 +125,13 @@ export default function OwnUseEvictionPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "In every province a landlord can end a tenancy for <strong>own use or a close family member</strong> — only in good faith, with notice and (often) compensation.",
+                  "Which family members qualify, and the notice period, <strong>vary by province</strong>.",
+                  "Ontario: <strong>Form N12, 60 days' notice, one month's compensation</strong>, and genuine intent to live there for 12 months (affidavit required).",
+                  "Bad faith (never moves in, or re-rents higher) can mean <strong>substantial compensation</strong> — Ontario T5; BC up to 12 months' rent.",
+                  "Keep evidence like <strong>new rental listings</strong> if you suspect bad faith.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="provincial residential-tenancy law" />
                 <TableOfContents />
 

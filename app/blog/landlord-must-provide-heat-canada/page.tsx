@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -126,6 +127,13 @@ export default function LandlordHeatPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Heat is a <strong>&ldquo;vital service&rdquo;</strong> across Canada — a landlord can't shut it off or fail to maintain it, even if you owe rent.",
+                  "Minimum temperatures are set by <strong>municipal bylaw</strong>: Toronto 21&deg;C, Ottawa 20&deg;C day / 16.7&deg;C night, Vancouver 22&deg;C.",
+                  "Ontario's regulation sets a <strong>20&deg;C floor</strong> and treats heat as vital from September 1 to June 15.",
+                  "If it's too cold, tell the landlord <strong>in writing</strong> and keep a dated log with thermometer readings.",
+                  "Escalate to <strong>municipal property standards</strong> (which can fine) or your tenancy board (for an order and rent abatement).",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="municipal property-standards bylaws" />
                 <TableOfContents />
 

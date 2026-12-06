@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -152,6 +153,13 @@ export default function BCRentIncrease2026Page() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "BC's <strong>2026 allowable rent increase is 2.3%</strong>, tied to BC CPI (the old CPI + 2% formula was scrapped in 2018).",
+                  "BC has <strong>no new-building exemption</strong> — every tenancy under the Residential Tenancy Act is subject to the cap.",
+                  "Notice must use the official <strong>RTB-7 form</strong> — a letter or verbal notice isn't valid.",
+                  "Rent can rise only <strong>once every 12 months</strong>, with three full months' notice.",
+                  "Above-cap increases are allowed only if the <strong>RTB approves</strong> them.",
+                ]} />
                 <ReviewedByline updated="August 2026" />
                 <TableOfContents />
 

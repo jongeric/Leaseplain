@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -120,6 +121,13 @@ export default function Ontario2027GuidelinePage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "Ontario's <strong>2027 rent-increase guideline is 1.9%</strong> — down from 2.1% in 2026.",
+                  "It's the maximum increase on a <strong>rent-controlled unit</strong> without LTB approval, for increases taking effect in 2027.",
+                  "The guideline tracks the Ontario CPI and is <strong>capped at 2.5%</strong> by law.",
+                  "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> (no percentage cap) — but still need notice and once-per-12-months.",
+                  "Any increase still requires <strong>Form N1 and 90 days' written notice</strong>.",
+                ]} />
                 <ReviewedByline updated="October 2026" />
                 <TableOfContents />
 

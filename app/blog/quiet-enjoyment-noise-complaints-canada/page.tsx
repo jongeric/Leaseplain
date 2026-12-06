@@ -9,6 +9,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
 
 export const dynamic = "force-static";
 
@@ -116,6 +117,13 @@ export default function QuietEnjoymentPage() {
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
+                <KeyTakeaways items={[
+                  "<strong>Quiet enjoyment</strong> is your right to use your home without unreasonable interference — not literal silence.",
+                  "It's an <strong>implied term of every tenancy</strong> in Canada, covering peace, privacy, and freedom from harassment.",
+                  "For noisy neighbours, <strong>document it and report in writing</strong> — the landlord must address disturbances by tenants they control.",
+                  "Persistent, serious noise can be <strong>grounds for the disruptive tenant's eviction</strong>.",
+                  "A tenancy board can order a <strong>rent abatement</strong> where the landlord fails to act or causes the disturbance.",
+                ]} />
                 <ReviewedByline updated="October 2026" jurisdiction="Canadian residential-tenancy law" />
                 <TableOfContents />
 

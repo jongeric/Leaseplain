@@ -7,7 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import CTASection from "@/components/CTASection";
 import RelatedLinks from "@/components/RelatedLinks";
 import { AlertTriangle, CheckCircle, TrendingDown } from "lucide-react";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, metaDescription } from "@/lib/seo";
 import { GLOSSARY_DATA, GLOSSARY_MENTIONS } from "@/lib/glossary";
 import { BLOG_POSTS } from "@/lib/blogPosts";
 import { ANSWERS } from "@/lib/answers";
@@ -51,7 +51,9 @@ export async function generateMetadata({
   if (!entry) return { title: "Term Not Found | LeasePlain" };
   return buildMetadata({
     title: `${entry.term} | Lease Glossary | LeasePlain`,
-    description: `${entry.definition} Plain-English explanation, examples, common mistakes, and what it means for you as a tenant.`,
+    description: entry.definition.length <= 100
+      ? `${entry.definition} Plain-English explanation and what it means for you as a tenant.`
+      : metaDescription(entry.definition),
     path: `/glossary/${entry.slug}`,
   });
 }

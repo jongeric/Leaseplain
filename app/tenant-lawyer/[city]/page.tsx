@@ -38,7 +38,7 @@ export async function generateMetadata({
   const title = c.province === "ON"
     ? `Tenant Lawyers & Paralegals in ${c.name} | LeasePlain`
     : `Tenant Lawyers & Legal Help in ${c.name} | LeasePlain`;
-  const description = `How to get tenant legal help in ${c.name}, ${p.name} — free legal clinics, advocates, and lawyers who can help you with a rent increase, eviction, or repair dispute at the ${p.tribunalFull} (${p.tribunal}).`;
+  const description = `Tenant legal help in ${c.name}, ${p.name}: free legal clinics, advocates and lawyers for rent increase, eviction and repair disputes at the ${p.tribunal}.`;
   return buildMetadata({
     title,
     description,

@@ -109,3 +109,24 @@ export function buildMetadata({
     },
   };
 }
+
+/**
+ * Shortens long text for a meta description: keeps whole sentences up to `max`
+ * characters; if the first sentence is already longer, cuts at a word boundary
+ * and adds an ellipsis. Short text is returned unchanged.
+ */
+export function metaDescription(text: string, max = 160): string {
+  const t = text.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? [];
+  let out = "";
+  for (const s of sentences) {
+    const next = (out + s).trim();
+    if (next.length > max) break;
+    out = next + " ";
+  }
+  out = out.trim();
+  if (out.length >= 70) return out;
+  const cut = t.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,;:—–-]+$/, "") + "…";
+}

@@ -13,7 +13,8 @@
     "check:city-similarity": "node scripts/check-city-similarity.mjs",
     "check:llms": "node scripts/check-llms.mjs",
     "indexnow": "node scripts/indexnow.mjs",
-    "audit:seo": "node scripts/audit-seo.mjs"
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.94.0",

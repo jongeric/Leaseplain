@@ -22,8 +22,8 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/security-deposit-rules-canada",
   ogDescription: "Quebec bans deposits entirely. Ontario only allows last month's rent. Alberta allows one month. Here's exactly what landlords can charge in every Canadian province.",
   type: "article",
-  publishedTime: "2026-03-01T00:00:00Z",
-  modifiedTime: "2026-03-01T00:00:00Z",
+  publishedTime: "2026-05-19T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/security-deposit-rules-canada/opengraph-image.png",
   keywords: [
     "security deposit Canada",
@@ -78,7 +78,7 @@ export default function SecurityDepositRulesCanadaPage() {
         headline="Security Deposit Rules by Province: What Can Your Landlord Actually Charge?"
         description="Deposit rules vary dramatically across Canada — from no deposits at all in Quebec to one month's rent in Alberta. Here's a province-by-province breakdown of what landlords can and cannot charge."
         url="https://leaseplain.com/blog/security-deposit-rules-canada"
-        datePublished="2026-03-01"
+        datePublished="2026-05-19"
         dateModified="2026-06-05"
         keywords={[
           "security deposit Canada",
@@ -127,7 +127,7 @@ export default function SecurityDepositRulesCanadaPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  March 1, 2026
+                  May 19, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

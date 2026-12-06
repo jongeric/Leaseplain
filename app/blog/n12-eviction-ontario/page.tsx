@@ -23,8 +23,8 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/n12-eviction-ontario",
   image: "/blog/n12-eviction-ontario/opengraph-image.png",
   type: "article",
-  publishedTime: "2026-04-15T00:00:00Z",
-  modifiedTime: "2026-06-01T00:00:00Z",
+  publishedTime: "2026-06-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   keywords: [
     "n12 eviction Ontario",
     "landlord personal use eviction",
@@ -65,8 +65,8 @@ export default function N12EvictionOntarioPage() {
         headline="N12 Eviction in Ontario: Your Rights When a Landlord Wants Their Unit Back (2026 Guide)"
         description="Received an N12 notice in Ontario? Learn your rights — including one month's compensation, the right to dispute at the LTB, and how to spot bad-faith evictions."
         url="https://leaseplain.com/blog/n12-eviction-ontario"
-        datePublished="2026-04-15"
-        dateModified="2026-06-01"
+        datePublished="2026-06-03"
+        dateModified="2026-12-06"
         keywords={[
           "n12 eviction Ontario",
           "landlord personal use eviction",
@@ -116,7 +116,7 @@ export default function N12EvictionOntarioPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  April 15, 2026
+                  June 3, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

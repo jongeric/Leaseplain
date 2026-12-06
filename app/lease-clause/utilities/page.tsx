@@ -65,7 +65,7 @@ export default function UtilitiesClausePage() {
         headline="Utilities Clause in a Lease: Who Pays for What?"
         description="Understand what a utilities clause covers in an Ontario rental lease — hydro, gas, water, heat, and internet — and your rights when utilities are included in rent."
         url="https://leaseplain.com/lease-clause/utilities"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["utilities clause lease Ontario", "who pays utilities rental Canada", "hydro included rent Ontario", "vital services landlord RTA", "utilities rental agreement"]}
       />

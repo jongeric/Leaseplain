@@ -95,7 +95,7 @@ export default function LeaseAgreementExplainedPage() {
         headline="Lease Agreement Explained: Every Section Decoded"
         description="A plain-English explanation of every standard section in a residential lease agreement — what each clause means, and what to watch for."
         url="https://leaseplain.com/resources/lease-agreement-explained"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["lease agreement explained", "lease sections decoded", "residential lease clauses", "lease terms plain English", "understanding a lease"]}
       />

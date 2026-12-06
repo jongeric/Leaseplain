@@ -47,7 +47,7 @@ export default function UnitedStatesTenantRightsPage() {
         headline="US Tenant Rights by State: California, New York, Florida"
         description="Comprehensive guide to US tenant rights by state — federal protections, California AB 1482, New York rent stabilization, Florida landlord-tenant law, and where to file complaints."
         url="https://leaseplain.com/tenant-rights/united-states"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-29"
         keywords={["US tenant rights by state", "American renter rights", "tenant protection United States", "California tenant rights", "New York tenant rights", "Florida tenant rights"]}
       />

@@ -83,7 +83,7 @@ export default function QuebecTenantRightsPage() {
         headline="Quebec Tenant Rights: Civil Code, TAL, Rent Increases, and Deposits"
         description="A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules."
         url="https://leaseplain.com/tenant-rights/quebec"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-29"
         keywords={["Quebec tenant rights", "TAL tribunal logement", "Quebec bail lease", "Quebec rent increase", "renter rights Quebec Canada"]}
       />

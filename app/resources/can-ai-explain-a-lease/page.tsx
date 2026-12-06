@@ -32,7 +32,7 @@ export default function CanAIExplainALeasePage() {
         headline="Can AI Explain a Lease Agreement? What to Expect"
         description="Discover what AI does well when explaining lease agreements, where it struggles, and how to use AI lease explanations effectively."
         url="https://leaseplain.com/resources/can-ai-explain-a-lease"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["AI explain lease", "AI lease explanation", "understand lease agreement", "lease plain English", "AI lease tool"]}
       />

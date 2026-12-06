@@ -67,7 +67,7 @@ export default function GuestsClausePage() {
         headline="Guest Clause in a Lease: How Long Can Guests Stay?"
         description="What does a guest clause in a lease mean? Learn the difference between guests and occupants in Ontario, whether guest restrictions are enforceable, and what red flags to avoid."
         url="https://leaseplain.com/lease-clause/guests"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["guest clause lease", "how long can guests stay rental", "guest vs occupant Ontario", "tenant guest rights Canada", "overnight guest lease rules"]}
       />

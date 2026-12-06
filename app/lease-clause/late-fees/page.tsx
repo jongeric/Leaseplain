@@ -81,7 +81,7 @@ export default function LateFeesPage() {
         headline="Late Fee Clause Explained – Are Late Fees Legal in Ontario?"
         description="Understand late fee clauses in your lease. Learn whether your landlord can legally charge late fees in Ontario and what the law actually allows."
         url="https://leaseplain.com/lease-clause/late-fees"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["late fee clause lease", "are late fees legal Ontario", "late rent fee Canada", "RTA late payment rules", "landlord late fee enforceable"]}
       />

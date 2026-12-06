@@ -167,7 +167,7 @@ export default function CanChatGPTReviewALeasePage() {
         headline="Can ChatGPT Review a Lease? Honest Answer for Canadian Renters"
         description="ChatGPT can explain lease language, but it doesn't know Canadian provincial law. Here's what it can and can't do — and what to use instead."
         url="https://leaseplain.com/resources/can-chatgpt-review-a-lease"
-        datePublished="2026-03-15"
+        datePublished="2026-05-19"
         dateModified="2026-12-06"
         keywords={["can chatgpt review a lease", "chatgpt lease review Canada", "AI lease review Ontario", "chatgpt vs leaseplain", "chatgpt Canadian tenancy law"]}
       />

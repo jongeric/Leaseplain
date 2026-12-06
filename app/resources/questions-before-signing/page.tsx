@@ -24,7 +24,7 @@ export default function QuestionsBeforeSigningPage() {
         headline="20 Questions to Ask Before Signing a Lease"
         description="The questions every renter should ask before signing a lease in Ontario — about the unit, lease terms, the landlord, and fees."
         url="https://leaseplain.com/resources/questions-before-signing"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["questions to ask before signing a lease", "lease signing checklist", "what to ask landlord", "renter questions Ontario", "before you sign a lease"]}
       />

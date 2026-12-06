@@ -94,7 +94,7 @@ export default function TorontoTenantRightsPage() {
         headline="Tenant Rights in Toronto – Local Resources & What You Need to Know"
         description="Tenant rights guide for Toronto renters. Ontario RTA applies city-wide, plus Toronto-specific protections: RentSafeTO, stricter heat rules, rooming houses, and condo rentals."
         url="https://leaseplain.com/tenant-rights/toronto"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["tenant rights Toronto", "Toronto housing help", "Toronto tenant legal clinic", "RentSafeTO", "renting in Toronto", "Ontario RTA Toronto"]}
       />

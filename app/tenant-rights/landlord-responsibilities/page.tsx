@@ -75,7 +75,7 @@ export default function LandlordResponsibilitiesPage() {
         headline="Landlord Responsibilities in Ontario – What They Must Do by Law"
         description="A complete guide to landlord responsibilities in Ontario. Maintenance, entry notice, heat, pests, harassment, and what to do if your landlord fails their duties."
         url="https://leaseplain.com/tenant-rights/landlord-responsibilities"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["landlord responsibilities Ontario", "landlord obligations Canada", "landlord maintenance duty", "landlord entry notice Ontario", "landlord RTA requirements"]}
       />

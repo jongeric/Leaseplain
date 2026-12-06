@@ -22,8 +22,8 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/moving-out-ontario-checklist",
   ogDescription: "Serve notice correctly, document the unit, and know your rights around last month's rent. A step-by-step Ontario move-out checklist.",
   type: "article",
-  publishedTime: "2026-04-01T00:00:00Z",
-  modifiedTime: "2026-04-01T00:00:00Z",
+  publishedTime: "2026-05-19T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/moving-out-ontario-checklist/opengraph-image.png",
   keywords: [
     "moving out Ontario tenant checklist",
@@ -109,7 +109,7 @@ export default function MovingOutOntarioChecklistPage() {
         headline="Moving Out in Ontario: Tenant Checklist for Getting Your Deposit Back"
         description="Moving out in Ontario involves more steps than most tenants realize. Follow this checklist to serve proper notice, document the unit, and protect your last month's rent deposit."
         url="https://leaseplain.com/blog/moving-out-ontario-checklist"
-        datePublished="2026-04-01"
+        datePublished="2026-05-19"
         dateModified="2026-06-05"
         keywords={[
           "moving out Ontario tenant checklist",
@@ -200,7 +200,7 @@ export default function MovingOutOntarioChecklistPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  April 1, 2026
+                  May 19, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

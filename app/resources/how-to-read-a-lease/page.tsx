@@ -125,7 +125,7 @@ export default function HowToReadALeasePage() {
         headline="How to Read a Lease Agreement: A Step-by-Step Guide"
         description="Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing."
         url="https://leaseplain.com/resources/how-to-read-a-lease"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["how to read a lease", "lease agreement guide", "understanding lease clauses", "lease review steps", "residential lease explained"]}
       />

@@ -22,7 +22,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/bc-rent-increase-2026",
   ogDescription: "BC's 2026 rent increase cap is 2.3%, based on BC CPI only. Learn the notice requirements and what to do if your landlord charges more.",
   type: "article",
-  publishedTime: "2026-02-01T00:00:00Z",
+  publishedTime: "2026-05-19T00:00:00Z",
   modifiedTime: "2026-07-08T00:00:00Z",
   image: "/blog/bc-rent-increase-2026/opengraph-image.png",
   keywords: [
@@ -65,7 +65,7 @@ export default function BCRentIncrease2026Page() {
         headline="BC Rent Increase Limit 2026: Rules for BC Tenants"
         description="BC's 2026 rent increase cap is 2.3%, based on BC CPI only. Learn the notice requirements, how the Residential Tenancy Branch enforces limits, and what to do if your landlord charges more."
         url="https://leaseplain.com/blog/bc-rent-increase-2026"
-        datePublished="2026-02-01"
+        datePublished="2026-05-19"
         dateModified="2026-07-08"
         keywords={[
           "bc rent increase 2026",
@@ -116,7 +116,7 @@ export default function BCRentIncrease2026Page() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  February 1, 2026
+                  May 19, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

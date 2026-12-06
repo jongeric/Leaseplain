@@ -24,7 +24,7 @@ export default function HiddenLeaseFeesPage() {
         headline="How to Spot Hidden Fees in Your Lease Agreement"
         description="Learn which hidden fees landlords add to leases, which are illegal in Ontario, and how to negotiate their removal."
         url="https://leaseplain.com/resources/hidden-lease-fees"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["hidden lease fees", "illegal lease fees Ontario", "lease fee negotiation", "rental hidden costs", "landlord fees"]}
       />

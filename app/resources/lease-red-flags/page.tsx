@@ -140,7 +140,7 @@ export default function LeaseRedFlagsPage() {
         headline="15 Lease Red Flags Every Tenant Should Know"
         description="The most common lease red flags in residential leases — what each means, whether it's enforceable, and what to do if you see it."
         url="https://leaseplain.com/resources/lease-red-flags"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["lease red flags", "bad lease clauses", "lease warning signs", "tenant lease risks"]}
       />

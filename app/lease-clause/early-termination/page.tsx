@@ -70,7 +70,7 @@ export default function EarlyTerminationPage() {
         headline="Early Termination Clause Explained – Breaking a Lease Legally"
         description="Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable."
         url="https://leaseplain.com/lease-clause/early-termination"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["early termination clause", "break a lease Ontario", "lease break fee Canada", "tenant rights early exit", "ending tenancy early Ontario"]}
       />

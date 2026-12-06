@@ -67,7 +67,7 @@ export default function LandlordLeaseMistakesPage() {
         headline="Common Landlord Lease Mistakes (and How to Avoid Them)"
         description="The most frequent lease drafting errors that create legal exposure for Canadian landlords — and what to do instead. Avoid these mistakes before your next tenancy."
         url="https://leaseplain.com/resources/landlord-lease-mistakes"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["landlord lease mistakes", "lease drafting errors Canada", "illegal lease clauses landlord", "landlord mistakes Ontario", "lease compliance landlord"]}
       />

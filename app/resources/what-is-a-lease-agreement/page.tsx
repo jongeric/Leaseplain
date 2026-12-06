@@ -24,7 +24,7 @@ export default function WhatIsALeaseAgreementPage() {
         headline="What Is a Lease Agreement? A Plain-English Explanation"
         description="Learn what a lease agreement is, what it must include, and how it becomes legally binding in Ontario. A plain-English guide for renters."
         url="https://leaseplain.com/resources/what-is-a-lease-agreement"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["what is a lease agreement", "lease agreement explained", "rental contract Ontario", "legally binding lease", "lease basics Canada"]}
       />

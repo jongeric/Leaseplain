@@ -32,7 +32,7 @@ export default function LeaseVsRentalAgreementPage() {
         headline="Lease vs Rental Agreement: What's the Difference?"
         description="Learn the key differences between a fixed-term lease and a month-to-month rental agreement in Ontario — and which is better for tenants."
         url="https://leaseplain.com/resources/lease-vs-rental-agreement"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["lease vs rental agreement", "fixed-term lease", "month-to-month tenancy", "lease difference Ontario", "rental agreement types Canada"]}
       />

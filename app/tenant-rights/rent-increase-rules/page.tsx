@@ -162,7 +162,7 @@ export default function RentIncreaseRulesPage() {
         headline="Rent Increase Rules in Canada and the US – Province-by-Province Guide"
         description="Complete guide to rent increase rules across Canada and key US states. Ontario, BC, Alberta, Quebec, Manitoba, and more — guidelines, notice periods, dispute processes, and tenant rights."
         url="https://leaseplain.com/tenant-rights/rent-increase-rules"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-10-16"
         keywords={[
           "Ontario rent increase rules",

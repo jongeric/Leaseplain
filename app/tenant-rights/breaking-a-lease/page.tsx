@@ -232,7 +232,7 @@ export default function BreakingALeasePage() {
         headline="How to Break a Lease in Ontario: Your Legal Options"
         description="You can't end an Ontario fixed-term lease early just by giving notice. The legal exits — assignment, an N11 agreement, an N15 for violence, an LTB order — and what a landlord can recover if you leave."
         url="https://leaseplain.com/tenant-rights/breaking-a-lease"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-12-05"
         keywords={["how to break a lease ontario", "breaking a lease early ontario", "assign lease ontario", "N11 agreement to end tenancy", "N15 ontario"]}
       />

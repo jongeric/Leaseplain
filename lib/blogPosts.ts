@@ -310,7 +310,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/manitoba-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Manitoba?",
     excerpt:
-      "One month if you're leaving; 3 to 5 months for owner-occupation, depending on the vacancy rate; about five days for unpaid rent. Tenant and landlord notice periods and what makes a notice valid in Manitoba.",
+      "One month if you're leaving; 3 to 5 months for owner-occupation, depending on the vacancy rate; an unpaid-rent notice once rent is three days overdue. Tenant and landlord notice periods and what makes a notice valid in Manitoba.",
     date: "September 13, 2026",
     category: "Manitoba",
   },
@@ -735,7 +735,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Landlord Selling the Property? Here's What Canadian Tenants Need to Know",
     excerpt:
       "Your lease survives a property sale in almost every Canadian province. Here's exactly what your rights are in Ontario, BC, and Alberta when your landlord sells.",
-    date: "May 1, 2026",
+    date: "June 3, 2026",
     category: "Canada",
   },
   {
@@ -743,7 +743,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "N12 Eviction in Ontario: Your Rights When a Landlord Wants Their Unit Back",
     excerpt:
       "Received an N12 notice? You are entitled to one month's compensation, 60 days notice, and the right to dispute at the LTB. Here's everything you need to know.",
-    date: "April 15, 2026",
+    date: "June 3, 2026",
     category: "Ontario",
   },
   {
@@ -751,7 +751,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations",
     excerpt:
       "N13 notices (Ontario) and Four Month Notices (BC) can be challenged. Learn your right of first refusal, what makes a renoviction valid, and how to spot bad-faith evictions.",
-    date: "April 20, 2026",
+    date: "June 3, 2026",
     category: "Canada",
   },
   {
@@ -759,7 +759,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Ontario Rent Increase Guideline 2026: What Tenants Need to Know",
     excerpt:
       "Ontario's rent increase guideline for 2026 is 2.1%. Here's what that means for your rent, who is exempt from rent control, and what to do if your landlord exceeds the limit.",
-    date: "January 15, 2026",
+    date: "May 19, 2026",
     category: "Ontario",
   },
   {
@@ -767,7 +767,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "BC Rent Increase Limit 2026: Rules for BC Tenants",
     excerpt:
       "BC's 2026 allowable rent increase is 2.3%. Learn the rules, the required 3-month notice period using RTB-7, and how the Residential Tenancy Branch enforces limits.",
-    date: "February 1, 2026",
+    date: "May 19, 2026",
     category: "British Columbia",
   },
   {
@@ -775,7 +775,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "How to Fight an Illegal Eviction in Ontario",
     excerpt:
       "Not every eviction notice in Ontario is valid. Learn what makes a notice invalid, what your rights are at the LTB, and how to file a T2 application for bad-faith eviction.",
-    date: "February 15, 2026",
+    date: "May 19, 2026",
     category: "Ontario",
   },
   {
@@ -783,7 +783,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Security Deposit Rules by Province: What Can Your Landlord Actually Charge?",
     excerpt:
       "Deposit rules vary dramatically across Canada — from no deposits at all in Quebec to one month's rent in Alberta. Here's a province-by-province breakdown of what landlords can and cannot charge.",
-    date: "March 1, 2026",
+    date: "May 19, 2026",
     category: "Canada",
   },
   {
@@ -791,7 +791,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "7 Lease Red Flags Every Canadian Renter Should Know Before Signing",
     excerpt:
       "Some lease clauses look official but are actually unenforceable — or even illegal. Here are seven red flags to spot before you put pen to paper.",
-    date: "March 15, 2026",
+    date: "May 19, 2026",
     category: "Lease Tips",
   },
   {
@@ -799,7 +799,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Moving Out in Ontario: Tenant Checklist for Getting Your Deposit Back",
     excerpt:
       "Moving out in Ontario involves more steps than most tenants realize. Follow this checklist to serve proper notice, document the unit, and protect your last month's rent deposit.",
-    date: "April 1, 2026",
+    date: "May 19, 2026",
     category: "Ontario",
   },
 ];

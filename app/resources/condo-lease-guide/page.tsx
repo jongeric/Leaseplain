@@ -24,7 +24,7 @@ export default function CondoLeaseGuidePage() {
         headline="Condo Lease Guide: What's Different About Renting a Condo"
         description="Renting a condo is different from renting in a purpose-built building. Learn about condo rules, investor landlords, your rights if the unit is sold, and what to watch for in a condo lease."
         url="https://leaseplain.com/resources/condo-lease-guide"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["condo lease guide", "renting a condo", "condo tenant rights", "investor landlord lease", "condo corporation rules"]}
       />

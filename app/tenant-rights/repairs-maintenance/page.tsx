@@ -129,7 +129,7 @@ export default function RepairsMaintenancePage() {
         headline="Tenant Rights for Repairs and Maintenance in Ontario"
         description="Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues."
         url="https://leaseplain.com/tenant-rights/repairs-maintenance"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-12-06"
         keywords={["tenant repair rights Ontario", "landlord repair obligations", "rent abatement Ontario", "T6 application LTB", "maintenance rights renter Canada"]}
       />

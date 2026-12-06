@@ -66,7 +66,7 @@ export default function SublettingPage() {
         headline="Subletting Clause Explained – Your Rights to Sublet in Ontario"
         description="Understand subletting and assignment clauses in your lease. Learn when your landlord can and cannot refuse a sublet request in Ontario."
         url="https://leaseplain.com/lease-clause/subletting"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-10-16"
         keywords={["subletting clause Ontario", "tenant right to sublet Canada", "lease assignment Ontario", "landlord refuse sublet RTA", "sublease agreement Ontario"]}
       />

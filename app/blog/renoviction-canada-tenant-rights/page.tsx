@@ -22,8 +22,8 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/renoviction-canada-tenant-rights",
   image: "/blog/renoviction-canada-tenant-rights/opengraph-image.png",
   type: "article",
-  publishedTime: "2026-04-20T00:00:00Z",
-  modifiedTime: "2026-06-01T00:00:00Z",
+  publishedTime: "2026-06-03T00:00:00Z",
+  modifiedTime: "2026-12-05T00:00:00Z",
   keywords: [
     "renoviction Canada",
     "N13 notice Ontario",
@@ -64,8 +64,8 @@ export default function RenovictionCanadaTenantRightsPage() {
         headline="Renoviction in Canada: How to Fight Back When Your Landlord Wants You Out for Renovations"
         description="Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction."
         url="https://leaseplain.com/blog/renoviction-canada-tenant-rights"
-        datePublished="2026-04-20"
-        dateModified="2026-06-01"
+        datePublished="2026-06-03"
+        dateModified="2026-12-05"
         keywords={[
           "renoviction Canada",
           "N13 notice Ontario",
@@ -121,7 +121,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  April 20, 2026
+                  June 3, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

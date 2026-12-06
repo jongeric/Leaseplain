@@ -47,7 +47,7 @@ export default function LandlordGuidesPage() {
         headline="Landlord Guides: Lease Resources for Property Owners"
         description="Practical lease guides for landlords — avoid common mistakes, create airtight leases, and understand your obligations under Canadian landlord-tenant law."
         url="https://leaseplain.com/resources/landlord-guides"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["landlord lease guide", "landlord obligations Canada", "residential lease tips landlord", "property owner lease help"]}
       />

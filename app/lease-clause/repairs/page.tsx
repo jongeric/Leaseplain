@@ -82,7 +82,7 @@ export default function RepairsClausePage() {
         headline="Repairs Clause in a Lease: Landlord vs. Tenant Responsibilities"
         description="Who is responsible for repairs in a rental unit in Ontario? Learn what the RTA says about your landlord's duty to repair and what red flags to watch for in repair clauses."
         url="https://leaseplain.com/lease-clause/repairs"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["repairs clause lease Ontario", "landlord duty to repair Canada", "tenant repair rights RTA", "who pays repairs rental", "T6 application LTB repairs"]}
       />

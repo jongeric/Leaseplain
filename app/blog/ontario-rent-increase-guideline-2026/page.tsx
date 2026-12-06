@@ -23,7 +23,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/ontario-rent-increase-guideline-2026",
   ogDescription: "Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, and what to do if your landlord goes over.",
   type: "article",
-  publishedTime: "2026-01-15T00:00:00Z",
+  publishedTime: "2026-05-19T00:00:00Z",
   modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/ontario-rent-increase-guideline-2026/opengraph-image.png",
   keywords: [
@@ -70,7 +70,7 @@ export default function OntarioRentIncrease2026Page() {
         headline="Ontario Rent Increase Guideline 2026: What Tenants Need to Know"
         description="Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, what Form N1 means, and what to do if your landlord exceeds the guideline."
         url="https://leaseplain.com/blog/ontario-rent-increase-guideline-2026"
-        datePublished="2026-01-15"
+        datePublished="2026-05-19"
         dateModified="2026-12-06"
         keywords={[
           "ontario rent increase 2026",
@@ -121,7 +121,7 @@ export default function OntarioRentIncrease2026Page() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  January 15, 2026
+                  May 19, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

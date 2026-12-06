@@ -93,7 +93,7 @@ export default function CheckBeforeSigningPage() {
         headline="What to Check Before Signing a Lease"
         description="A practical checklist of everything to verify before signing a residential lease — the unit, the landlord, the terms, and your rights."
         url="https://leaseplain.com/resources/check-before-signing-lease"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["lease checklist", "before signing a lease", "what to check in a lease", "tenant checklist", "lease review tips"]}
       />

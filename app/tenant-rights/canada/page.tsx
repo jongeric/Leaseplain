@@ -181,7 +181,7 @@ export default function CanadaTenantRightsPage() {
         headline="Tenant Rights in Canada: A Province-by-Province Guide"
         description="Tenancy law in Canada is provincially regulated. Explore tenant rights in Ontario, BC, Alberta, Quebec, Manitoba, and more — security deposits, rent control, eviction rules, dispute tribunals, and more."
         url="https://leaseplain.com/tenant-rights/canada"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-12-06"
         keywords={["tenant rights Canada", "Canadian tenant law", "province tenant rights", "rent control Canada", "eviction rules Canada"]}
       />

@@ -23,8 +23,8 @@ export const metadata: Metadata = buildMetadata({
   image: "/blog/lease-red-flags-to-watch-for/opengraph-image.png",
   ogDescription: "Clauses waiving LTB rights, unlimited rent increases, and illegal fees all appear in real Canadian leases. Know what to look for before you sign.",
   type: "article",
-  publishedTime: "2026-03-15T00:00:00Z",
-  modifiedTime: "2026-03-15T00:00:00Z",
+  publishedTime: "2026-05-19T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   keywords: [
     "lease red flags Canada",
     "illegal lease clauses Ontario",
@@ -131,7 +131,7 @@ export default function LeaseRedFlagsPage() {
         headline="7 Lease Red Flags Every Canadian Renter Should Know Before Signing"
         description="Some lease clauses look official but are actually unenforceable — or even illegal under Canadian provincial law. Here are 7 red flags to spot before you sign."
         url="https://leaseplain.com/blog/lease-red-flags-to-watch-for"
-        datePublished="2026-03-15"
+        datePublished="2026-05-19"
         dateModified="2026-06-05"
         keywords={[
           "lease red flags Canada",
@@ -179,7 +179,7 @@ export default function LeaseRedFlagsPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  March 15, 2026
+                  May 19, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

@@ -41,7 +41,7 @@ export default function FirstTimeRenterGuidePage() {
         headline="First-Time Renter Guide: How to Read and Sign a Lease"
         description="Everything a first-time renter needs to know — budgeting, understanding lease terms, the signing process, move-in checklist, and your rights in Ontario."
         url="https://leaseplain.com/resources/first-time-renter-guide"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["first-time renter guide", "renting for the first time", "how to sign a lease", "tenant rights Ontario", "lease guide beginners"]}
       />

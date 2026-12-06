@@ -51,7 +51,7 @@ export default function BeforeYouSignPage() {
         headline="Before You Sign a Lease: Complete Checklist for Renters"
         description="Know what to look for before committing to a rental. Guides covering what to check, red flags to watch for, questions to ask, and hidden fees."
         url="https://leaseplain.com/resources/before-you-sign"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["before signing a lease", "lease checklist renters", "lease red flags", "questions to ask landlord", "hidden lease fees"]}
       />

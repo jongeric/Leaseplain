@@ -59,7 +59,7 @@ export default function SaskatchewanPage() {
         headline="Saskatchewan Tenant Rights: Lease Help Under the Residential Tenancies Act"
         description="Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan."
         url="https://leaseplain.com/canada/saskatchewan"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-05-28"
         keywords={["Saskatchewan tenant rights", "Residential Tenancies Act Saskatchewan", "ORT Saskatchewan", "Saskatchewan lease", "Saskatchewan security deposit"]}
       />

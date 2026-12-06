@@ -295,7 +295,7 @@ export default function EvictionNoticesPage() {
         headline="Eviction Notices in Ontario: What Landlords Can and Cannot Do"
         description="Learn about N4, N5, N12, and other eviction notices in Ontario. A notice alone does NOT evict you — understand your rights, the LTB process, and illegal eviction tactics."
         url="https://leaseplain.com/tenant-rights/eviction-notices"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["eviction notices Ontario", "N4 notice Ontario", "N12 notice Ontario", "LTB eviction process", "tenant eviction rights Canada"]}
       />

@@ -59,7 +59,7 @@ export default function SecurityDepositPage() {
         headline="Security Deposit Clause Explained – What Tenants Need to Know"
         description="Understand what a security deposit clause means, how much your landlord can legally charge, and when you're entitled to get it back — with interest."
         url="https://leaseplain.com/lease-clause/security-deposit"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["security deposit clause", "rental deposit rules Ontario", "last month rent Ontario", "deposit return Canada", "damage deposit illegal Ontario"]}
       />

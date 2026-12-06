@@ -13,7 +13,7 @@ export default async function TenantRightsLayout({ children }: { children: React
         headline="Tenant Rights in Canada | LeasePlain"
         description="Plain-English guides to tenant rights across Canadian provinces — Ontario, BC, Alberta, Quebec, and more."
         url={url || "https://leaseplain.com/tenant-rights"}
-        datePublished="2025-01-01"
+        datePublished="2026-05-15"
         dateModified="2026-05-15"
         keywords={["tenant rights Canada", "Ontario tenant rights", "BC tenant rights", "renter rights", "residential tenancies"]}
       />

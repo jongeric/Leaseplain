@@ -67,7 +67,7 @@ export default function RentIncreasePage() {
         headline="Rent Increase Clause Explained – Rules, Notice & Your Rights"
         description="Learn how rent increase clauses work in Ontario. Understand the annual guideline, how much notice is required, and when a rent increase is illegal."
         url="https://leaseplain.com/lease-clause/rent-increase"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["rent increase clause Ontario", "rent increase guideline Canada", "how much notice rent increase", "above guideline increase LTB", "illegal rent increase Ontario"]}
       />

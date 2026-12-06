@@ -24,7 +24,7 @@ export default function ApartmentLeaseGuidePage() {
         headline="Apartment Lease Guide: What to Know Before Renting"
         description="Types of apartment rentals, standard lease clauses explained, and how to vet a landlord before signing. A complete guide for apartment renters in Canada and the US."
         url="https://leaseplain.com/resources/apartment-lease-guide"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["apartment lease guide", "renting an apartment", "apartment lease clauses", "tenant guide Canada"]}
       />

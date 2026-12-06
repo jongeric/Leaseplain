@@ -63,7 +63,7 @@ export default function OntarioTenantRightsPage() {
         headline="Tenant Rights in Ontario – Complete Guide (RTA 2006)"
         description="A plain-English guide to tenant rights in Ontario under the Residential Tenancies Act. Covers rent, maintenance, eviction, entry, deposits, and more."
         url="https://leaseplain.com/tenant-rights/ontario"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-12-06"
         keywords={["tenant rights Ontario", "Ontario RTA", "residential tenancies act Ontario", "LTB Ontario", "eviction rights Ontario"]}
       />

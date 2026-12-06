@@ -32,7 +32,7 @@ export default function AILeaseReviewVsLawyerPage() {
         headline="AI Lease Review vs. a Lawyer: Which Do You Need?"
         description="Compare AI lease review and hiring a lawyer — speed, cost, and when each is appropriate. Make the right choice before signing your lease."
         url="https://leaseplain.com/resources/ai-lease-review-vs-lawyer"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["AI lease review vs lawyer", "lease review cost", "tenant legal advice", "AI vs lawyer lease"]}
       />

@@ -13,7 +13,7 @@ export default async function ResourcesLayout({ children }: { children: React.Re
         headline="Tenant Resources | LeasePlain"
         description="Plain-English guides for Canadian renters — lease red flags, hidden fees, tenant rights, and more."
         url={url || "https://leaseplain.com/resources"}
-        datePublished="2025-01-01"
+        datePublished="2026-05-15"
         dateModified="2026-05-15"
         keywords={["lease guide", "tenant rights", "rental agreement Canada", "lease red flags"]}
       />

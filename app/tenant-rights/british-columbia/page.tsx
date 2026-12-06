@@ -65,7 +65,7 @@ export default function BritishColumbiaTenantRightsPage() {
         headline="BC Tenant Rights: Guide to the Residential Tenancy Act"
         description="A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution."
         url="https://leaseplain.com/tenant-rights/british-columbia"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-10-16"
         keywords={["BC tenant rights", "Residential Tenancy Act BC", "British Columbia renter rights", "BC rent increase rules", "RTB British Columbia"]}
       />

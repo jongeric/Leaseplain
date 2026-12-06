@@ -24,7 +24,7 @@ export default function StudentLeaseGuidePage() {
         headline="Student Lease Guide: Renting Near Campus in Ontario"
         description="How leases work for students in Ontario — roommates, joint tenancy, subletting over summer, student housing, and lease red flags to watch for."
         url="https://leaseplain.com/resources/student-lease-guide"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["student lease guide", "renting near campus Ontario", "student tenant rights", "joint tenancy students", "subletting over summer"]}
       />

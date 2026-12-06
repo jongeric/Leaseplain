@@ -96,7 +96,7 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
         headline="Should You Pay a Lawyer to Review Your Lease?"
         description="Is it worth paying a lawyer to review your lease? Decision framework covering when AI suffices, when a lawyer is worth it, typical costs, and how to decide for your situation."
         url="https://leaseplain.com/resources/should-you-pay-lawyer-review-lease"
-        datePublished="2025-01-15"
+        datePublished="2026-05-07"
         dateModified="2026-05-15"
         keywords={["should I pay a lawyer to review my lease", "lawyer lease review cost", "is it worth getting a lawyer to review a lease", "residential lease legal review", "tenant lawyer cost canada"]}
       />

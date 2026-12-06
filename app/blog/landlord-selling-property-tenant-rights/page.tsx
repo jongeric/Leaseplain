@@ -23,8 +23,8 @@ export const metadata: Metadata = buildMetadata({
   path: "/blog/landlord-selling-property-tenant-rights",
   image: "/blog/landlord-selling-property-tenant-rights/opengraph-image.png",
   type: "article",
-  publishedTime: "2026-05-01T00:00:00Z",
-  modifiedTime: "2026-06-01T00:00:00Z",
+  publishedTime: "2026-06-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   keywords: [
     "landlord selling property tenant rights",
     "does lease survive sale Ontario",
@@ -64,8 +64,8 @@ export default function LandlordSellingPropertyTenantRightsPage() {
         headline="What Happens to Your Lease When Your Landlord Sells? Tenant Rights in Canada"
         description="Your landlord just told you they're selling. Do you have to leave? In most cases, no. Your lease survives the sale. Here's exactly what your rights are in Ontario, BC, and Alberta."
         url="https://leaseplain.com/blog/landlord-selling-property-tenant-rights"
-        datePublished="2026-05-01"
-        dateModified="2026-06-01"
+        datePublished="2026-06-03"
+        dateModified="2026-12-06"
         keywords={[
           "landlord selling property tenant rights",
           "does lease survive sale Ontario",
@@ -117,7 +117,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  May 1, 2026
+                  June 3, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

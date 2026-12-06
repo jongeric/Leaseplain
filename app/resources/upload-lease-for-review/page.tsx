@@ -32,7 +32,7 @@ export default function UploadLeaseForReviewPage() {
         headline="Upload Your Lease for AI Review: How It Works"
         description="Step-by-step guide to uploading your lease on LeasePlain. Learn what formats are supported, how your data is kept secure, and what the AI report shows."
         url="https://leaseplain.com/resources/upload-lease-for-review"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["upload lease for review", "AI lease review how it works", "lease PDF upload", "lease analysis tool", "LeasePlain how to use"]}
       />

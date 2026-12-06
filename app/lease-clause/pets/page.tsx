@@ -73,7 +73,7 @@ export default function PetsClausePage() {
         headline="Pet Clause in a Lease: Can a Landlord Refuse Pets in Ontario?"
         description="Ontario law makes 'no pets' clauses void. Learn what landlords can and cannot require around pets in a lease, and what red flags to watch for in pet clauses."
         url="https://leaseplain.com/lease-clause/pets"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["pet clause lease Ontario", "no pets clause void RTA", "landlord refuse pets Canada", "pet deposit illegal Ontario", "tenant pet rights Ontario"]}
       />

@@ -89,7 +89,7 @@ export default function LandlordLeaseChecklistPage() {
         headline="Landlord Lease Checklist: What Every Residential Lease Must Include"
         description="A complete checklist for landlords creating or reviewing a residential lease — clauses, disclosures, and legal requirements you can't afford to miss in Canada."
         url="https://leaseplain.com/resources/landlord-lease-checklist"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-15"
         keywords={["landlord lease checklist", "residential lease requirements Canada", "lease drafting checklist", "what to include in a lease", "landlord legal requirements"]}
       />

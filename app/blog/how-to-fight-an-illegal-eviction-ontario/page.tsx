@@ -24,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   image: "/blog/how-to-fight-an-illegal-eviction-ontario/opengraph-image.png",
   ogDescription: "Learn what makes an Ontario eviction notice invalid, how to file a T2 at the LTB, and what bad-faith eviction means for tenants.",
   type: "article",
-  publishedTime: "2026-02-15T00:00:00Z",
+  publishedTime: "2026-05-19T00:00:00Z",
   modifiedTime: "2026-12-06T00:00:00Z",
   keywords: [
     "illegal eviction ontario",
@@ -67,7 +67,7 @@ export default function FightIllegalEvictionOntarioPage() {
         headline="How to Fight an Illegal Eviction in Ontario"
         description="Learn what makes an eviction notice invalid in Ontario, what N4/N12/N13 notices mean, how to file a T2 application at the LTB, and what bad-faith eviction means for tenants."
         url="https://leaseplain.com/blog/how-to-fight-an-illegal-eviction-ontario"
-        datePublished="2026-02-15"
+        datePublished="2026-05-19"
         dateModified="2026-12-06"
         keywords={[
           "illegal eviction ontario",
@@ -117,7 +117,7 @@ export default function FightIllegalEvictionOntarioPage() {
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Calendar className="w-3 h-3" aria-hidden="true" />
-                  February 15, 2026
+                  May 19, 2026
                 </span>
                 <span className="flex items-center gap-1 text-xs text-slate-400">
                   <Clock className="w-3 h-3" aria-hidden="true" />

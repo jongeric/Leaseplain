@@ -77,7 +77,7 @@ export default function MaintenancePage() {
         headline="Maintenance Responsibilities Clause Explained"
         description="Understand who is responsible for repairs and maintenance in your lease. Learn what your landlord must fix, what you're responsible for, and your rights when repairs are ignored."
         url="https://leaseplain.com/lease-clause/maintenance"
-        datePublished="2025-01-01"
+        datePublished="2026-05-06"
         dateModified="2026-06-16"
         keywords={["maintenance clause lease", "landlord maintenance obligations Ontario", "tenant repair responsibilities Canada", "who fixes repairs rental unit", "RTA maintenance duties"]}
       />

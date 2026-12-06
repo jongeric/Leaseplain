@@ -79,7 +79,7 @@ export default function AlbertaTenantRightsPage() {
         headline="Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent"
         description="Complete guide to Alberta tenant rights — the Residential Tenancies Act (RSA 2000), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained."
         url="https://leaseplain.com/tenant-rights/alberta"
-        datePublished="2025-01-15"
+        datePublished="2026-05-06"
         dateModified="2026-05-29"
         keywords={["Alberta tenant rights", "Residential Tenancies Act Alberta", "RTDRS Alberta", "Alberta rent increase rules", "Alberta security deposit"]}
       />

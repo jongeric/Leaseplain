@@ -558,7 +558,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/n4-non-payment-rent-ontario",
     title: "Got an N4 in Ontario? Eviction for Non-Payment of Rent, Explained",
     excerpt:
-      "An N4 is not an eviction — and it doesn't mean you have to leave. How the 14-day window works, how to void the notice, your 'pay and stay' right, and how to ask for a payment plan at the LTB.",
+      "An N4 is not an eviction — and it doesn't mean you have to leave. How the 7-day window works, how to void the notice, your 'pay and stay' right, and how to ask for a payment plan at the LTB.",
     date: "August 3, 2026",
     category: "Ontario",
   },

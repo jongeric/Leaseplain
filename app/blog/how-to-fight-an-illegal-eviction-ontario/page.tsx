@@ -15,6 +15,7 @@ import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -160,7 +161,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   <p className="text-slate-700 leading-relaxed mb-3">Common reasons a notice can be invalid:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
                     <li><strong>Wrong form:</strong> Each reason for eviction has a specific LTB form. Using the wrong form or a plain letter renders the notice invalid.</li>
-                    <li><strong>Wrong notice period:</strong> Different notice types require different minimum notice periods. An N4 for non-payment requires 14 days; an N12 for personal use requires 60 days.</li>
+                    <li><strong>Wrong notice period:</strong> Different notice types require different minimum notice periods. An N4 for non-payment requires at least 7 days (for N4s given on or after September 21, 2026); an N12 for personal use requires 60 days.</li>
                     <li><strong>Wrong reason:</strong> The stated reason must be a valid ground under the RTA. A landlord cannot evict you for complaining about repairs or demanding your rights.</li>
                     <li><strong>Incorrect information:</strong> The notice must correctly state the address, the tenant's name, the termination date, and the reason. Material errors can void the notice.</li>
                   </ul>
@@ -179,8 +180,7 @@ export default function FightIllegalEvictionOntarioPage() {
                     <div className="bg-white border border-slate-100 rounded-xl p-4 shadow-sm">
                       <h3 className="font-semibold text-slate-900 mb-1">N4 — Non-Payment of Rent</h3>
                       <p className="text-sm text-slate-700 leading-relaxed">
-                        Issued when a tenant has not paid rent. Gives 14 days to pay the full outstanding
-                        amount. If you pay within that window, the notice becomes void. Landlords must
+                        Issued when a tenant has not paid rent. Gives at least 7 days to pay the full outstanding amount. If you pay by the termination date, the notice becomes void. Landlords must
                         apply to the LTB for an eviction order — they cannot remove you themselves.
                       </p>
                     </div>
@@ -243,7 +243,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   </ul>
                   <p className="text-slate-700 leading-relaxed">
                     If you were evicted under an N12 and discover the landlord never moved in (or moved
-                    in only briefly), you can file a T5 application within one year of the eviction.
+                    in only briefly), you can file a T5 application within one year after you moved out. Since September 21, 2026, if no one named in a landlord&apos;s own-use N12 moves in within 60 days, bad faith is presumed.
                     For more detail on your overall rights as an Ontario tenant, see our{" "}
                     <Link href="/tenant-rights/ontario" className="text-blue-600 hover:underline">
                       Ontario tenant rights guide
@@ -296,6 +296,7 @@ export default function FightIllegalEvictionOntarioPage() {
             </div>
           </section>
           <TenantHelpCities province="ON" />
+          <ReviewedBy path="/blog/how-to-fight-an-illegal-eviction-ontario" />
         </main>
 
         <Footer />

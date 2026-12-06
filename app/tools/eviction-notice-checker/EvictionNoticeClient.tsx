@@ -29,8 +29,8 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     notices: [
       {
         label: "N4 – Non-payment of rent",
-        requiredDays: 14,
-        note: "Landlord must give 14 days' notice. Tenant can void the notice by paying all arrears within 14 days of receiving it.",
+        requiredDays: 7,
+        note: "For N4s given on or after September 21, 2026, the termination date must be at least 7 days after the notice is given (it was 14 days for monthly tenancies before that). Tenant can void the notice by paying all arrears by the termination date.",
       },
       {
         label: "N5 – Damage or disturbance (first notice)",

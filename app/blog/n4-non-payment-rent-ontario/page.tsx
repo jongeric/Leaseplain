@@ -13,17 +13,18 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Got an N4 in Ontario? Eviction for Non-Payment of Rent, Explained | LeasePlain",
-  description: "An N4 notice is not an eviction. Learn how the 14-day period works, how to void the notice by paying, your right to 'pay and stay' up to the last minute, and what happens at the LTB.",
+  description: "An N4 notice is not an eviction. Learn how the 7-day period works, how to void the notice by paying, your right to 'pay and stay' up to the last minute, and what happens at the LTB.",
   path: "/blog/n4-non-payment-rent-ontario",
-  ogDescription: "An N4 is not an eviction. How the 14-day period works, how to void it, and your 'pay and stay' rights in Ontario.",
+  ogDescription: "An N4 is not an eviction. How the 7-day period works, how to void it, and your 'pay and stay' rights in Ontario.",
   type: "article",
   publishedTime: "2026-08-03T00:00:00Z",
-  modifiedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/n4-non-payment-rent-ontario/opengraph-image.png",
   keywords: [
     "N4 ontario",
@@ -41,7 +42,7 @@ const faqItems = [
   },
   {
     q: "How long do I have to pay after getting an N4?",
-    a: "For a monthly or yearly tenancy, the N4 must give you 14 days to pay the full amount owed. For a daily or weekly tenancy, it's 7 days. If you pay everything owed by the deadline, the N4 is void and the tenancy continues as if it was never given.",
+    a: "For an N4 given on or after September 21, 2026, the termination date must be at least 7 days after you get the notice, whatever your rent period (it used to be 14 days for monthly or yearly tenancies). The landlord adds 5 days if they mail it. If you pay everything owed by the deadline, the N4 is void and the tenancy continues as if it was never given.",
   },
   {
     q: "Can I still stay if I pay after the deadline passes?",
@@ -62,10 +63,10 @@ export default function N4NonPaymentRentOntarioPage() {
     <>
       <ArticleSchema
         headline="Got an N4 in Ontario? Eviction for Non-Payment of Rent, Explained"
-        description="An N4 notice is not an eviction. Learn how the 14-day period works, how to void the notice by paying, your right to 'pay and stay' up to the last minute, and what happens at the LTB."
+        description="An N4 notice is not an eviction. Learn how the 7-day period works, how to void the notice by paying, your right to 'pay and stay' up to the last minute, and what happens at the LTB."
         url="https://leaseplain.com/blog/n4-non-payment-rent-ontario"
         datePublished="2026-08-03"
-        dateModified="2026-08-03"
+        dateModified="2026-12-06"
         keywords={[
           "N4 ontario",
           "eviction non payment rent ontario",
@@ -134,13 +135,13 @@ export default function N4NonPaymentRentOntarioPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "An N4 is a <strong>notice, not an eviction</strong> — only an LTB order (enforced by the Sheriff) can remove you.",
-                  "You get <strong>14 days to pay</strong> (7 for weekly/daily tenancies); paying the full amount <strong>voids the N4</strong>.",
+                  "You get <strong>at least 7 days to pay</strong> (for N4s given on or after September 21, 2026); paying the full amount <strong>voids the N4</strong>.",
                   "&ldquo;Pay and stay&rdquo;: you can usually stop the eviction by paying all rent owed plus costs <strong>up until the Sheriff enforces</strong>.",
                   "An N4 with the <strong>wrong amount or dates</strong> can be found defective — bring your own payment records.",
                   "At the hearing you can propose a <strong>repayment plan</strong> instead of eviction.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_n4_non_payment_rent_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -160,10 +161,9 @@ export default function N4NonPaymentRentOntarioPage() {
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The 14-Day Window — and How to Void the Notice</h2>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The 7-Day Window — and How to Void the Notice</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    An N4 for a monthly or yearly tenancy must give you at least <strong>14 days</strong> to
-                    pay (7 days for a weekly or daily tenancy). Here is the key: if you pay the{" "}
+                    For an N4 given on or after September 21, 2026, the termination date must be at least <strong>7 days</strong> after you receive it, for any rent period (older N4s gave 14 days for monthly or yearly tenancies). Here is the key: if you pay the{" "}
                     <strong>full amount owed by the deadline, the N4 is automatically void</strong> — it&apos;s
                     as if it was never served, and your tenancy simply continues.
                   </p>
@@ -270,6 +270,7 @@ export default function N4NonPaymentRentOntarioPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/n4-non-payment-rent-ontario" />
         </main>
 
         <Footer />

@@ -82,9 +82,9 @@ export const ANSWERS: AnswerDef[] = [
     question: "What happens if I can't pay my rent in Ontario?",
     category: "Eviction",
     shortAnswer:
-      "Your landlord can serve an N4 notice giving you 14 days to pay. If you pay everything owed by the deadline, the notice is void and you stay. Even after that, you can generally 'pay and stay' by clearing the arrears plus costs before the Sheriff enforces an eviction order.",
+      "Your landlord can serve an N4 notice giving you at least 7 days to pay (for N4s given on or after September 21, 2026). If you pay everything owed by the deadline, the notice is void and you stay. Even after that, you can generally 'pay and stay' by clearing the arrears plus costs before the Sheriff enforces an eviction order.",
     blocks: [
-      { type: "p", text: "An N4 is only the first step — not an eviction. After the 14 days, the landlord must file with the LTB and wait for a hearing, where you can propose a payment plan." },
+      { type: "p", text: "An N4 is only the first step — not an eviction. After the termination date, the landlord must file with the LTB and wait for a hearing, where you can propose a payment plan." },
       { type: "p", text: "Don't move out just because you received an N4, and don't ignore it either. Get advice from a community legal clinic if you can't catch up." },
     ],
     related: [
@@ -923,7 +923,7 @@ export const ANSWERS: AnswerDef[] = [
       "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with at least 60 days' notice and one month's rent, unless a landlord's own-use notice gives 120 days or more; in BC it's 3 months' notice and one month's rent.",
     blocks: [
       { type: "p", text: "The person moving in must genuinely intend to live there — in Ontario and BC, for at least 12 months. If they never move in, or the unit is re-rented at a higher price soon after, that's bad faith." },
-      { type: "p", text: "For a bad-faith own-use eviction you can claim substantial compensation — a T5 application in Ontario, and up to 12 months' rent in BC. Keep evidence like new listings." },
+      { type: "p", text: "For a bad-faith own-use eviction you can claim substantial compensation — a T5 application in Ontario (filed within one year after you move out; since September 21, 2026, bad faith is presumed if no one named in a landlord's own-use N12 moves in within 60 days), and up to 12 months' rent in BC. Keep evidence like new listings." },
     ],
     related: [
       { label: "Own-use eviction by province", href: "/blog/n12-own-use-eviction-family-member-canada" },

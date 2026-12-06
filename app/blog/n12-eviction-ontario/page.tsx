@@ -46,7 +46,7 @@ const faqItems = [
   },
   {
     q: "What happens if my landlord doesn't move in after an N12?",
-    a: "If you vacate based on an N12 and the landlord does not actually move in — or re-rents the unit within 12 months of your termination date — you can file a T5 application (Tenant's Application for Compensation) with the LTB. You must file within one year of the termination date. The LTB can award up to 12 months' rent in compensation, plus any reasonable moving and storage expenses you incurred.",
+    a: "If you vacate based on an N12 and the landlord does not actually move in — or advertises or re-rents the unit within a year after you move out — you can file a T5 application (Tenant's Application for Compensation) with the LTB. You must file within one year after you moved out. Since September 21, 2026, if the person named in a landlord's own-use N12 doesn't move in within 60 days after the termination date (or after you moved out, if that was later), the LTB presumes the notice was given in bad faith when you file a T5. The landlord can try to prove good faith at the hearing. This presumption doesn't apply to a purchaser's N12. The LTB can award up to 12 months' rent in compensation, plus any reasonable moving and storage expenses you incurred.",
   },
   {
     q: "Can I dispute an N12 if I think it's in bad faith?",
@@ -147,6 +147,7 @@ export default function N12EvictionOntarioPage() {
                   "You're usually owed <strong>one month's rent</strong> in compensation, paid on or before the termination date — but not if your landlord's own-use notice gives <strong>120 days or more</strong> (notices from September 21, 2026).",
                   "You don't have to leave on an N12 alone — only an <strong>LTB order</strong> (enforced by the Sheriff) can evict you.",
                   "If the person never moves in (bad faith), you can file a <strong>T5</strong> for up to 12 months' rent plus costs.",
+                  "Since September 21, 2026, if no one named in a landlord's own-use N12 moves in within <strong>60 days</strong>, the LTB presumes <strong>bad faith</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_n12_eviction_ontario_after_takeaways" />
                 <ReviewedByline updated="December 2026" />
@@ -196,7 +197,7 @@ export default function N12EvictionOntarioPage() {
                     </li>
                     <li className="flex gap-3 text-slate-700">
                       <span className="mt-1 flex-shrink-0 w-5 h-5 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs font-bold">4</span>
-                      <span><strong>Right to dispute.</strong> You can contest the N12 at the LTB. If you have already vacated and later discover the eviction was in bad faith, you can file a T5 application within one year of the termination date.</span>
+                      <span><strong>Right to dispute.</strong> You can contest the N12 at the LTB. If you have already vacated and later discover the eviction was in bad faith, you can file a T5 application within one year after you moved out.</span>
                     </li>
                   </ul>
                 </div>
@@ -267,12 +268,13 @@ export default function N12EvictionOntarioPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Bad Faith Evictions: The T5 Application</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     Even if you leave based on the N12, you are not without recourse. If the landlord
-                    never moves in — or re-rents the unit within 12 months of your termination date —
+                    never moves in — or advertises or re-rents the unit within a year after you move out —
                     you can file a <strong>T5 application</strong> (Tenant&apos;s Application for
                     Compensation for Landlord&apos;s Bad Faith) with the LTB.
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>The T5 must be filed within <strong>one year</strong> of the termination date stated in the N12.</li>
+                    <li>The T5 must be filed within <strong>one year</strong> after you moved out.</li>
+                    <li>Since September 21, 2026, if the person named in a landlord&apos;s own-use N12 doesn&apos;t move in within 60 days after the termination date (or after you moved out, if that was later), the LTB presumes the notice was given in bad faith when you file a T5. The landlord can try to prove good faith at the hearing. This presumption doesn&apos;t apply to a purchaser&apos;s N12.</li>
                     <li>Remedies the LTB can order include up to <strong>12 months&apos; rent</strong> in compensation.</li>
                     <li>The Board can also order the landlord to reimburse your <strong>moving and storage expenses</strong>.</li>
                     <li>If the unit is re-rented at a higher rent than you were paying, that fact alone can be evidence of bad faith.</li>
@@ -325,7 +327,7 @@ export default function N12EvictionOntarioPage() {
                         {[
                           { feature: "Reason", n12: "Landlord, family, or purchaser needs the unit", n13: "Demolition, conversion, or major renovation requiring vacant possession" },
                           { feature: "Notice period", n12: "60 days minimum", n13: "120 days minimum" },
-                          { feature: "Compensation", n12: "1 month's rent (none for a landlord's own-use notice with 120+ days)", n13: "3 months' rent" },
+                          { feature: "Compensation", n12: "1 month's rent (none for a landlord's own-use notice with 120+ days)", n13: "3 months' rent (5+ units) or 1 month's rent (under 5 units)" },
                           { feature: "Right of first refusal", n12: "Not applicable", n13: "Tenant has right of first refusal to return at same rent (if renovation)" },
                           { feature: "Relevant RTA section", n12: "s.48 / s.49", n13: "s.50" },
                         ].map((row) => (

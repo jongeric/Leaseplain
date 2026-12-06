@@ -13,6 +13,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   image: "/blog/renoviction-canada-tenant-rights/opengraph-image.png",
   type: "article",
   publishedTime: "2026-06-03T00:00:00Z",
-  modifiedTime: "2026-12-05T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   keywords: [
     "renoviction Canada",
     "N13 notice Ontario",
@@ -36,7 +37,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "What is an N13 notice in Ontario?",
-    a: "An N13 is a formal notice to end a tenancy because the landlord wants to demolish the unit, carry out extensive renovations or repairs that require vacant possession, or convert the unit to non-residential use. It requires 120 days notice and entitles the tenant to 3 months compensation. The landlord must have a building permit and genuinely require vacant possession for the notice to be valid.",
+    a: "An N13 is a formal notice to end a tenancy because the landlord wants to demolish the unit, carry out extensive renovations or repairs that require vacant possession, or convert the unit to non-residential use. It requires 120 days' notice and entitles the tenant to compensation: 3 months' rent in a building with 5 or more units, or 1 month's rent in a smaller building. The landlord must have a building permit and genuinely require vacant possession for the notice to be valid.",
   },
   {
     q: "Do I have to move out for my landlord's renovations?",
@@ -52,7 +53,7 @@ const faqItems = [
   },
   {
     q: "What compensation am I entitled to for a renovation eviction in Ontario?",
-    a: "Ontario tenants who receive a valid N13 are entitled to 3 months' rent as compensation — significantly more than the 1 month required for an N12 (own use) eviction. This compensation is owed regardless of how long you have lived in the unit. You are also entitled to your right of first refusal if you give written notice before vacating.",
+    a: "In a building with 5 or more units, an N13 entitles you to 3 months' rent; in a building with fewer than 5 units, it's 1 month's rent (or the landlord can offer another acceptable unit). If you move back in after repairs or renovations, it's the lesser of that amount and the rent for the time the work takes. This compensation is owed regardless of how long you have lived in the unit. You are also entitled to your right of first refusal if you give written notice before vacating.",
   },
 ];
 
@@ -65,7 +66,7 @@ export default function RenovictionCanadaTenantRightsPage() {
         description="Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and Four Month Notices (BC), how to preserve your right of first refusal, and when a renovation is a bad-faith eviction."
         url="https://leaseplain.com/blog/renoviction-canada-tenant-rights"
         datePublished="2026-06-03"
-        dateModified="2026-12-05"
+        dateModified="2026-12-06"
         keywords={[
           "renoviction Canada",
           "N13 notice Ontario",
@@ -146,13 +147,13 @@ export default function RenovictionCanadaTenantRightsPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "An Ontario <strong>N13</strong> (renovation/demolition) needs <strong>120 days' notice</strong>, a building permit, and genuine vacant possession.",
-                  "Ontario N13 compensation is <strong>3 months' rent</strong> — far more than the 1 month for an own-use N12.",
+                  "Ontario N13 compensation is <strong>3 months' rent</strong> in buildings with 5+ units (<strong>1 month</strong> in smaller buildings).",
                   "<strong>Right of first refusal:</strong> in Ontario you must tell the landlord <strong>in writing before you vacate</strong> to keep your right to return (s.53).",
                   "BC uses a <strong>4-month notice (RTB-30)</strong> with 1 month compensation; apply in writing within 30 days to protect your return right.",
                   "You never have to leave until the tribunal issues an <strong>order</strong> — cosmetic renovations can't justify eviction.",
                 ]} />
                 <ContextCta variant="notice-check" ctaId="blog_renoviction_canada_tenant_rights_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -216,7 +217,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                       <strong>120 days notice</strong> — not 60 days like an N12 (own-use) notice
                     </li>
                     <li>
-                      <strong>3 months&apos; rent compensation</strong> — not 1 month like an N12
+                      <strong>Compensation</strong> — 3 months&apos; rent with 5+ units, or 1 month&apos;s rent in a smaller building
                     </li>
                     <li>
                       <strong>A building permit is required</strong> — if no permit exists or has
@@ -429,7 +430,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Ontario</td>
                           <td className="px-4 py-3 text-slate-700">120 days</td>
-                          <td className="px-4 py-3 text-slate-700">3 months&apos; rent</td>
+                          <td className="px-4 py-3 text-slate-700">3 months&apos; rent (5+ units); 1 month (under 5)</td>
                           <td className="px-4 py-3 text-slate-700">Yes — written notice before vacating</td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
@@ -536,6 +537,7 @@ export default function RenovictionCanadaTenantRightsPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/renoviction-canada-tenant-rights" />
         </main>
 
         <Footer />

@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -320,7 +321,7 @@ export default function TorontoTenantRightsPage() {
                   {[
                     "Give written notice to the landlord before vacating that you intend to exercise your right of first refusal to return.",
                     "The landlord must give you at least 120 days' notice for renovation eviction (Form N13).",
-                    "You are entitled to compensation equal to 3 months' rent while displaced.",
+                    "You are entitled to compensation: 3 months' rent in a building with 5 or more units, or 1 month's rent in a smaller one (or the rent for the repair period, if that's less and you're moving back).",
                     "If the landlord refuses to let you return, file a T5 application at the LTB.",
                   ].map((item) => (
                     <li key={item} className="text-xs text-blue-800 leading-relaxed flex items-start gap-2">
@@ -474,6 +475,7 @@ export default function TorontoTenantRightsPage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/tenant-rights/toronto" />
       </main>
 
       <Footer />

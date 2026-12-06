@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { Scale, ChevronRight, AlertTriangle } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
@@ -37,22 +38,22 @@ const ROWS: Array<{
   payStay: string;
   body: string;
 }> = [
-  { prov: "Ontario", href: "/blog/n4-non-payment-rent-ontario", notice: "N4 — 14 days", payStay: "Pay in full to void the notice (and often later, 'pay and stay')", body: "Landlord and Tenant Board (LTB)" },
+  { prov: "Ontario", href: "/blog/n4-non-payment-rent-ontario", notice: "N4 — 7 days", payStay: "Pay in full to void the notice (and often later, 'pay and stay')", body: "Landlord and Tenant Board (LTB)" },
   { prov: "British Columbia", href: "/blog/bc-eviction-notices-rtb", notice: "10-Day Notice", payStay: "Pay within 5 days to cancel it", body: "Residential Tenancy Branch (RTB)" },
   { prov: "Alberta", href: "/blog/alberta-eviction-process", notice: "14-day notice", payStay: "Pay the arrears before the termination date", body: "RTDRS or Provincial Court" },
   { prov: "Quebec", href: "/blog/quebec-repossession-eviction", notice: "No fixed notice — landlord applies once rent is 3+ weeks late", payStay: "Pay what's owed (with costs) to stop termination", body: "Tribunal administratif du logement (TAL)" },
-  { prov: "Manitoba", href: "/blog/manitoba-eviction-process", notice: "About 5 days", payStay: "Pay the overdue rent to stop it", body: "Residential Tenancies Branch" },
+  { prov: "Manitoba", href: "/blog/manitoba-eviction-process", notice: "Notice once rent is 3 days late; move-out date set in the notice", payStay: "Pay the total in the notice by the move-out date to stop it", body: "Residential Tenancies Branch" },
   { prov: "Saskatchewan", notice: "Notice once rent is 15 days late", payStay: "Pay the arrears to remedy", body: "Office of Residential Tenancies (ORT)" },
-  { prov: "Nova Scotia", notice: "Form D — 15 days", payStay: "Pay the overdue amount within 15 days to stay", body: "Residential Tenancies Program" },
+  { prov: "Nova Scotia", notice: "Form D — 10 days (once rent is 3 days late)", payStay: "Pay in full within 10 days to void the notice", body: "Residential Tenancies Program" },
   { prov: "New Brunswick", notice: "Notice to Vacate — at least 15 days", payStay: "Pay within 7 days to cancel", body: "Residential Tenancies Tribunal (Service NB)" },
-  { prov: "Prince Edward Island", notice: "Form 4A — 10 days", payStay: "Pay within 10 days to void the notice", body: "Residential Tenancy Office (IRAC)" },
+  { prov: "Prince Edward Island", notice: "Form 4(A) — at least 20 days", payStay: "Pay within 10 days to void the notice", body: "PEI Rental Office (Director of Residential Tenancy)" },
   { prov: "Newfoundland & Labrador", notice: "10-day notice (after rent is 5 days late)", payStay: "Pay the arrears to stop the eviction", body: "Residential Tenancies (Service NL)" },
 ];
 
 const faqItems = [
   {
     q: "How much notice does a landlord need to evict for non-payment in Canada?",
-    a: "It varies by province: Ontario's N4 gives 14 days, BC a 10-day notice, Alberta and Nova Scotia around 14–15 days, PEI 10 days, and Manitoba about 5 days. In every province you can usually stop the eviction by paying what you owe within the stated window.",
+    a: "It varies by province: Ontario's N4 gives at least 7 days (for N4s given on or after September 21, 2026), BC a 10-day notice, Alberta 14 days, Nova Scotia 10 days once rent is 3 days late, and PEI at least 20 days (with 10 days to pay). In Manitoba the notice can be given once rent is 3 days late and sets its own move-out date. In most provinces you can stop the eviction by paying what you owe within the stated window.",
   },
   {
     q: "Can I stop an eviction by paying the rent I owe?",
@@ -103,7 +104,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="September 2026" />
+              <ReviewedByline updated="December 2026" />
 
               <div className="rounded-xl bg-blue-50 border border-blue-100 p-5 flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
@@ -201,6 +202,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
               </div>
             </div>
           </section>
+          <ReviewedBy path="/eviction-notice-periods-canada" />
         </main>
         <Footer />
       </div>

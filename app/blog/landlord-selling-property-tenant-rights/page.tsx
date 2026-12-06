@@ -147,7 +147,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                   "Rent can't change outside the <strong>normal rent-increase rules</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" ctaId="blog_landlord_selling_property_tenant_rights_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 {/* Section 1 */}
@@ -402,7 +402,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                           <td className="px-4 py-3 font-medium text-slate-900">Ontario</td>
                           <td className="px-4 py-3 text-slate-700">Form N13 (demolition/conversion)</td>
                           <td className="px-4 py-3 text-slate-600">120 days</td>
-                          <td className="px-4 py-3 text-slate-600">3 months rent</td>
+                          <td className="px-4 py-3 text-slate-600">3 months&apos; rent (5+ units); 1 month (under 5)</td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">British Columbia</td>

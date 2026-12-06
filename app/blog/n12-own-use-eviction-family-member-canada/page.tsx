@@ -24,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Own-use eviction rules by province — notice, compensation, and what to do if your landlord is acting in bad faith.",
   type: "article",
   publishedTime: "2026-10-03T00:00:00Z",
-  modifiedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/n12-own-use-eviction-family-member-canada/opengraph-image.png",
   keywords: ["landlord own use eviction", "n12 eviction family member", "evict tenant to move in", "landlord use eviction canada", "own use eviction by province"],
 });
@@ -64,7 +64,7 @@ export default function OwnUseEvictionPage() {
         description={"Landlords can end a tenancy for their own use or a close family member's — but the notice, compensation, and good-faith rules differ by province. Ontario N12, BC's 3-month notice, Quebec repossession, and more."}
         url="https://leaseplain.com/blog/n12-own-use-eviction-family-member-canada"
         datePublished="2026-10-03"
-        dateModified="2026-10-03"
+        dateModified="2026-12-06"
         keywords={["landlord own use eviction", "n12 eviction family member", "evict tenant to move in"]}
       />
       <BreadcrumbSchema items={[
@@ -132,7 +132,7 @@ export default function OwnUseEvictionPage() {
                   "Keep evidence like <strong>new rental listings</strong> if you suspect bad faith.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_n12_own_use_eviction_family_member_canada_after_takeaways" />
-                <ReviewedByline updated="October 2026" jurisdiction="provincial residential-tenancy law" />
+                <ReviewedByline updated="December 2026" jurisdiction="provincial residential-tenancy law" />
                 <TableOfContents />
 
                 <div>
@@ -168,7 +168,7 @@ export default function OwnUseEvictionPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Bad-Faith Evictions: Your Remedy</h2>
-                  <p className="text-slate-700 leading-relaxed">If the landlord or family member never moves in, or the unit is re-listed shortly after at a higher rent, that&apos;s bad faith and it&apos;s expensive for the landlord. In Ontario you can file a <Link href="/blog/bad-faith-n12-t5-compensation-ontario" className="text-blue-600 hover:underline">T5 application</Link> for up to 12 months&apos; rent plus costs; in BC the tenant can be owed <strong>up to 12 months&apos; rent</strong>. Save evidence: new rental ads, listing screenshots, and the names on the notice.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord or family member never moves in, or the unit is re-listed shortly after at a higher rent, that&apos;s bad faith and it&apos;s expensive for the landlord. In Ontario you can file a <Link href="/blog/bad-faith-n12-t5-compensation-ontario" className="text-blue-600 hover:underline">T5 application</Link> for up to 12 months&apos; rent plus costs (since September 21, 2026, bad faith is presumed if no one named in a landlord&apos;s own-use N12 moves in within 60 days); in BC the tenant can be owed <strong>up to 12 months&apos; rent</strong>. Save evidence: new rental ads, listing screenshots, and the names on the notice.</p>
                 </div>
 
                 <div>

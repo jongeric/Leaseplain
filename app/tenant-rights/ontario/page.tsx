@@ -32,7 +32,7 @@ const coreRights = [
 
 const evictionProcess = [
   "Landlord serves written Notice (N-form) for a specific reason (non-payment, misconduct, etc.)",
-  "Tenant has a window to remedy the issue (e.g., 14 days to pay overdue rent on N4)",
+  "Tenant has a window to remedy the issue (e.g., at least 7 days to pay overdue rent on an N4)",
   "If not resolved, landlord files an L-series application with the LTB",
   "LTB schedules a hearing — both parties can attend and present evidence",
   "If eviction order issued, tenant can request a review or appeal",
@@ -152,7 +152,7 @@ export default function OntarioTenantRightsPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">Form N12: Owner's Own Use Evictions</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  If a landlord wants to move into your unit (or have a close family member move in), they must serve you a Form N12 with at least 60 days&apos; notice and pay one month&apos;s rent as compensation or offer another acceptable unit. Since September 21, 2026, no compensation is owed if the landlord&apos;s own-use notice gives at least 120 days&apos; notice (RTA s. 48.1(2)); a purchaser&apos;s N12 still requires it. If the landlord does not genuinely occupy the unit within a reasonable time, you may have grounds for a bad-faith eviction claim at the LTB.
+                  If a landlord wants to move into your unit (or have a close family member move in), they must serve you a Form N12 with at least 60 days&apos; notice and pay one month&apos;s rent as compensation or offer another acceptable unit. Since September 21, 2026, no compensation is owed if the landlord&apos;s own-use notice gives at least 120 days&apos; notice (RTA s. 48.1(2)); a purchaser&apos;s N12 still requires it. If the landlord does not genuinely occupy the unit within a reasonable time, you may have grounds for a bad-faith eviction claim at the LTB. For own-use notices, if no one named moves in within 60 days of the termination date (or of your move-out, if later), bad faith is presumed (since September 21, 2026).
                 </p>
               </div>
 

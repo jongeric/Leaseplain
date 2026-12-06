@@ -24,16 +24,16 @@ const noticeDetails = [
   {
     form: "N4",
     name: "Notice to End a Tenancy Early for Non-payment of Rent",
-    noticePeriod: "14 days",
+    noticePeriod: "7 days (N4s given on or after Sept 21, 2026)",
     voidable: true,
-    voidMethod: "Pay full arrears within 14 days OR before the LTB hearing date",
-    ltbApplication: "L1 application — filed after the 14-day period expires",
+    voidMethod: "Pay full arrears by the termination date in the notice OR before the LTB hearing date",
+    ltbApplication: "L1 application — filed after the termination date passes",
     sections: ["RTA s. 59"],
     detail:
-      "Issued when a tenant has not paid rent. Even a single dollar in arrears is sufficient — there is no minimum threshold. Once served, the tenant has 14 days to pay the entire amount owing. If the tenant pays in full within that period, the N4 is void and the eviction cannot proceed. Even after the landlord files an L1 with the LTB, a tenant can still void the process by paying in full before the hearing.",
+      "Issued when a tenant has not paid rent. Even a single dollar in arrears is sufficient — there is no minimum threshold. Once served, the tenant has until the termination date (at least 7 days for N4s given on or after September 21, 2026; previously 14 days for monthly tenancies) to pay the entire amount owing. If the tenant pays in full within that period, the N4 is void and the eviction cannot proceed. Even after the landlord files an L1 with the LTB, a tenant can still void the process by paying in full before the hearing.",
     keyPoints: [
       "Minimum arrears to serve: any amount (even $1) — no minimum under the RTA.",
-      "Voiding: pay ALL rent owing within 14 days of receiving the N4, and the notice is void.",
+      "Voiding: pay ALL rent owing by the termination date in the N4, and the notice is void.",
       "If not paid, landlord files L1 application with the LTB.",
       "At the LTB hearing, tenant can still void by paying all arrears plus any LTB filing fee.",
       "LTB may grant a conditional order: tenant stays if payments made on schedule.",
@@ -124,7 +124,8 @@ const noticeDetails = [
       "Who qualifies: landlord, landlord's spouse, parent, child — or a purchaser under certain conditions.",
       "Genuine intention to occupy is required — the landlord cannot use N12 as a pretext to remove a tenant.",
       "Compensation: one month's rent (RTA s. 48.1), paid on or before the termination date. Not required for a landlord's own-use notice given on or after September 21, 2026 with at least 120 days' notice (s. 48.1(2)); a purchaser's notice always requires it.",
-      "If landlord does not move in (or moves out quickly), tenant can file a T5 application for bad faith.",
+      "If landlord does not move in (or moves out quickly), tenant can file a T5 application for bad faith within one year after moving out.",
+      "Since September 21, 2026, if the person named in a landlord's own-use N12 doesn't move in within 60 days after the termination date (or after you moved out, if that was later), the LTB presumes the notice was given in bad faith when you file a T5. The landlord can try to prove good faith at the hearing. This presumption doesn't apply to a purchaser's N12.",
       "Bad faith penalty: up to 12 months' rent awarded to the tenant.",
       "Tenant can dispute at LTB — the LTB will scrutinize whether the landlord truly intends to occupy.",
       "Notice must expire on the last day of a rental period, not mid-month.",
@@ -142,7 +143,7 @@ const noticeDetails = [
       "Used for demolition, conversion of the unit to a non-residential use, or major renovations requiring a building permit and the unit to be vacant. This is the notice with the longest required period — 120 days — and carries significant protections for the tenant, including compensation and the right to return after renovations.",
     keyPoints: [
       "120-day notice period — the longest of all N-forms.",
-      "Compensation: 3 months' rent (demolition or conversion) OR the right to return after renovation.",
+      "Compensation: 3 months' rent if the building has 5 or more units, or 1 month's rent if it has fewer than 5 (or another acceptable unit). If you move back in after repairs, it's the lesser of that amount and the rent for the repair period.",
       "Right of first refusal: if the unit will be re-rented after renovation, the tenant has the right to return at the same rent — BUT the tenant must notify the landlord IN WRITING before vacating to preserve this right.",
       "For renovations: landlord must have a building permit and the work must genuinely require vacancy.",
       "If the landlord does not proceed with the renovations, tenant can file a T5 for bad faith.",
@@ -158,7 +159,7 @@ const evictionSteps = [
   },
   {
     step: "Remedy period (where applicable)",
-    detail: "For N4: 14 days to pay all arrears. For N5 (first): 7 days to stop the behaviour or fix the damage. If the tenant fully remedies, the notice is void and the tenancy continues.",
+    detail: "For N4: at least 7 days to pay all arrears. For N5 (first): 7 days to stop the behaviour or fix the damage. If the tenant fully remedies, the notice is void and the tenancy continues.",
   },
   {
     step: "Landlord files L-series application with LTB",
@@ -323,7 +324,7 @@ export default function EvictionNoticesPage() {
           "step": [
             { "@type": "HowToStep", "position": 1, "name": "Read the notice and identify the form", "text": "Determine which N-form you received (e.g., N4 for non-payment, N5 for damage or disturbance, N12 for landlord's own use). Each form has different grounds, notice periods, and voiding rights. Do not move out based on the notice alone — it is not an eviction order." },
             { "@type": "HowToStep", "position": 2, "name": "Verify the notice is valid", "text": "Check that the correct form was used, that it was delivered properly (in person, by mail, or under the door), and that the termination date is legally valid (must end on the last day of a rental period for most notices). A defective notice can be challenged at the LTB." },
-            { "@type": "HowToStep", "position": 3, "name": "Act within the remedy period if applicable", "text": "For an N4 (non-payment): pay all rent owing within 14 days to void the notice. For a first N5 (damage or disturbance): resolve the issue within the first 7 days of the 20-day period. Voiding the notice stops the eviction process entirely." },
+            { "@type": "HowToStep", "position": 3, "name": "Act within the remedy period if applicable", "text": "For an N4 (non-payment): pay all rent owing by the termination date (at least 7 days) to void the notice. For a first N5 (damage or disturbance): resolve the issue within the first 7 days of the 20-day period. Voiding the notice stops the eviction process entirely." },
             { "@type": "HowToStep", "position": 4, "name": "Wait for the LTB application and hearing notice", "text": "If you do not void the notice, the landlord must file an L1 or L2 application with the LTB. You will then receive a Notice of Hearing. You are not required to vacate until the LTB issues a signed eviction order — receiving a notice does not obligate you to leave." },
             { "@type": "HowToStep", "position": 5, "name": "Prepare your response and attend the hearing", "text": "Gather documents, photos, receipts, and any other evidence to support your position. You can dispute the grounds, challenge the validity of the notice, propose a payment plan (for N4 hearings), or raise a landlord's failure to maintain the unit. Attend the hearing — duty counsel lawyers are often available for free at LTB locations." },
             { "@type": "HowToStep", "position": 6, "name": "Request relief from eviction if needed", "text": "Even if the LTB finds grounds for eviction, ask the adjudicator to delay or refuse the eviction order based on hardship or other circumstances under RTA s. 83. If an order is made against you, you may request a review by a senior LTB adjudicator within 30 days." },
@@ -474,7 +475,7 @@ export default function EvictionNoticesPage() {
                       {
                         right: "Right to void the notice (where applicable)",
                         detail:
-                          "For N4 notices: pay all rent owing within 14 days and the notice is void. For a first N5: resolve the issue within the first 7 days of the 20-day period. Voiding is permanent — the eviction cannot proceed on that notice.",
+                          "For N4 notices: pay all rent owing by the termination date (at least 7 days) and the notice is void. For a first N5: resolve the issue within the first 7 days of the 20-day period. Voiding is permanent — the eviction cannot proceed on that notice.",
                       },
                       {
                         right: "Right to attend the LTB hearing",
@@ -629,7 +630,7 @@ export default function EvictionNoticesPage() {
                       { ref: "s. 66", desc: "N7 — serious safety impairment" },
                       { ref: "s. 58", desc: "N8 — persistent late payment" },
                       { ref: "s. 48/48.1", desc: "N12 — landlord/family use; 1-month compensation unless 120+ days' notice (own use)" },
-                      { ref: "s. 50/52-54", desc: "N13 — demolition/renovation; 3-month compensation" },
+                      { ref: "s. 50/52-54", desc: "N13 — demolition/renovation; 3 months' rent (5+ units) or 1 month (under 5)" },
                       { ref: "s. 83", desc: "Relief from eviction — hardship discretion" },
                       { ref: "s. 21", desc: "Illegal service shutoffs" },
                       { ref: "s. 23", desc: "Harassment prohibition" },

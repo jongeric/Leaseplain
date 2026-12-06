@@ -64,10 +64,10 @@ export const LTB_FORMS: LTBForm[] = [
     code: "N4", name: "Notice to End your Tenancy Early for Non-payment of Rent", group: "landlord-notice",
     purpose: "A notice that rent is overdue — not an eviction, and you can void it by paying.",
     detail: [
-      "An N4 gives you 14 days (7 for weekly tenancies) to pay everything owed. Pay in full by the deadline and the notice is void — the tenancy simply continues.",
+      "An N4 given on or after September 21, 2026 gives you at least 7 days to pay everything owed (older N4s gave 14 days for monthly tenancies). Pay in full by the termination date and the notice is void — the tenancy simply continues.",
       "An N4 is only the first step. Your landlord still has to apply to the LTB (Form L1) and get an order before you can be evicted, and you can generally 'pay and stay' right up until the Sheriff enforces it.",
     ],
-    keyPoints: ["14 days to pay (7 if weekly)", "Paying in full voids the notice", "Not an eviction on its own"],
+    keyPoints: ["At least 7 days to pay (N4s from Sept 21, 2026)", "Paying in full voids the notice", "Not an eviction on its own"],
     relatedGuides: [
       { label: "Got an N4? Full guide", href: "/blog/n4-non-payment-rent-ontario" },
       { label: "Find a tenant lawyer", href: "/tenant-lawyer" },
@@ -132,7 +132,7 @@ export const LTB_FORMS: LTBForm[] = [
     purpose: "A notice ending your tenancy so the landlord, a buyer, or family can move in.",
     detail: [
       "An N12 requires 60 days' notice ending on the last day of a rental period, one month's rent in compensation (unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice), and a genuine intention for the named person to move in for at least a year.",
-      "If the person never moves in — the unit is re-rented or sold shortly after — that may be a bad-faith eviction, and you can file a T5 for compensation within a year of moving out.",
+      "If the person never moves in — the unit is re-rented or sold shortly after — that may be a bad-faith eviction, and you can file a T5 for compensation within a year of moving out. Since September 21, 2026, if the person named in a landlord's own-use N12 doesn't move in within 60 days after the termination date (or after you moved out, if that was later), the LTB presumes the notice was given in bad faith when you file a T5. The landlord can try to prove good faith at the hearing. This presumption doesn't apply to a purchaser's N12.",
     ],
     keyPoints: ["60 days' notice + one month's compensation (none if own use with 120+ days' notice)", "Person must intend to live there ≥ 1 year", "Bad faith → T5 compensation"],
     relatedGuides: [
@@ -198,9 +198,9 @@ export const LTB_FORMS: LTBForm[] = [
     code: "T5", name: "Landlord Gave a Notice of Termination in Bad Faith", group: "tenant-application",
     purpose: "Claim compensation when an 'own use' (N12) or renoviction (N13) eviction was in bad faith.",
     detail: [
-      "If you moved out because of an N12 or N13 and the landlord didn't really need the unit — they re-rented it, sold it, or left it empty — a T5 can recover your rent difference, moving costs, and more. File within one year of moving out.",
+      "If you moved out because of an N12 or N13 and the landlord didn't really need the unit — they re-rented it, sold it, or left it empty — a T5 can recover your rent difference, moving costs, and more. File within one year of moving out (for an N13 right-to-return claim, two years after moving out or six months after the work is finished, whichever is later).",
     ],
-    keyPoints: ["For bad-faith N12 / N13 evictions", "File within one year of moving out", "Can recover rent difference + costs + fine"],
+    keyPoints: ["For bad-faith N12 / N13 evictions", "File within one year of moving out (N13 return claims: longer)", "Can recover rent difference + costs + fine"],
     relatedGuides: [
       { label: "Bad-faith N12 & T5 compensation", href: "/blog/bad-faith-n12-t5-compensation-ontario" },
       { label: "Renoviction tenant rights", href: "/blog/renoviction-canada-tenant-rights" },

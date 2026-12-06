@@ -56,7 +56,7 @@ const faqItems = [
   { q: "How much can a landlord charge for a security deposit in Ontario?", a: "Ontario landlords may only collect a rent deposit equal to the last month's rent. They cannot charge a separate damage deposit. The deposit must earn interest at the annual rent-increase guideline rate." },
   { q: "What is Ontario's rent increase guideline?", a: "Each year the Ontario government sets a rent-increase guideline — the maximum a landlord can raise rent for most sitting tenants without LTB approval. Units first occupied after November 15, 2018 are exempt from rent control." },
   { q: "How do I file a complaint with the Ontario Landlord and Tenant Board?", a: "Applications are filed at ontario.ca/LTB or in person at an LTB office. Most tenant applications cost $53 (or $48 through the Tribunals Ontario Portal), and landlord eviction applications cost $201 (or $186 through the portal); fee waivers are available for low-income applicants. Common applications include T2 (rights interference), T6 (maintenance), and T3 (vital services)." },
-  { q: "What notice must an Ontario landlord give to end a tenancy?", a: "The required notice depends on the reason: 60 days for landlord's own use, 60 days for purchaser's own use, or the prescribed notice for non-payment of rent (N4) plus the right to void the notice by paying within 14 days." },
+  { q: "What notice must an Ontario landlord give to end a tenancy?", a: "The required notice depends on the reason: 60 days for landlord's own use, 60 days for purchaser's own use, or the prescribed notice for non-payment of rent (N4) plus the right to void the notice by paying by its termination date (at least 7 days after it is given, for N4s from September 21, 2026)." },
 ];
 
 const speakableSchema = {

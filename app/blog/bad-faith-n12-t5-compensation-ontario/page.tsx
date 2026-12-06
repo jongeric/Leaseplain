@@ -23,7 +23,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "If your landlord evicted you for 'own use' and then re-rented, a T5 application can win compensation. How the one-year rule and bad-faith presumption work.",
   type: "article",
   publishedTime: "2026-08-03T00:00:00Z",
-  modifiedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/bad-faith-n12-t5-compensation-ontario/opengraph-image.png",
   keywords: [
     "bad faith N12 ontario",
@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "How long do I have to file a T5?",
-    a: "Generally within one year of the date you moved out because of the notice. Don't wait — gather your evidence (rental ads, who's living there now, the timeline) and file within that window.",
+    a: "Within one year after you moved out because of an N12 or N13. If you're claiming that the landlord denied your right to move back in after N13 repairs or renovations, the deadline is two years after you moved out or six months after the work was finished, whichever is later. Don't wait — gather your evidence (rental ads, who's living there now, the timeline) and file within that window.",
   },
   {
     q: "What is the one-year occupancy rule?",
@@ -65,7 +65,7 @@ export default function BadFaithN12T5OntarioPage() {
         description="Evicted for a landlord's 'own use' but they re-rented the unit instead? Ontario lets you file a T5 for bad-faith eviction — recovering rent differences, moving costs, and more. Here's how the one-year rule and T5 work."
         url="https://leaseplain.com/blog/bad-faith-n12-t5-compensation-ontario"
         datePublished="2026-08-03"
-        dateModified="2026-08-03"
+        dateModified="2026-12-06"
         keywords={[
           "bad faith N12 ontario",
           "T5 application ontario",
@@ -137,11 +137,11 @@ export default function BadFaithN12T5OntarioPage() {
                   "A <strong>bad-faith N12</strong> is where the stated own-use intention wasn't genuine — the unit is re-rented, sold, or left empty after.",
                   "File a <strong>T5</strong> at the LTB — it can order compensation and an administrative fine on the landlord.",
                   "Deadline: generally <strong>within one year</strong> of moving out because of the notice.",
-                  "The <strong>one-year occupancy rule</strong>: if the unit is re-rented or sold soon after, the LTB may presume bad faith.",
+                  "<strong>Presumed bad faith:</strong> if the unit is advertised, re-rented or listed for sale within a year after you move out, or (since September 21, 2026) no one named in a landlord's own-use N12 moves in within <strong>60 days</strong>, the LTB presumes bad faith.",
                   "Remedies can include the <strong>rent difference</strong> (up to a year), moving/storage, and other costs — on top of any one month's N12 compensation.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_bad_faith_n12_t5_compensation_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -199,7 +199,7 @@ export default function BadFaithN12T5OntarioPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Filing a T5 — and What You Can Recover</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     The <strong>T5 — Tenant Application</strong> is how you bring a bad-faith N12 (or N13) to
-                    the LTB. File it <strong>within one year</strong> of moving out. If you succeed, the Board
+                    the LTB. File it <strong>within one year</strong> of moving out. Since September 21, 2026, if the person named in a landlord&apos;s own-use N12 doesn&apos;t move in within 60 days after the termination date (or after you moved out, if that was later), the LTB presumes the notice was given in bad faith when you file a T5. The landlord can try to prove good faith at the hearing. This presumption doesn&apos;t apply to a purchaser&apos;s N12. If you succeed, the Board
                     can order:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">

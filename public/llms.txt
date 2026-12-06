@@ -1,17 +1,34 @@
 # LeasePlain
 
-> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. It translates residential lease agreements into plain language, flags risky or unenforceable clauses, and explains provincial and state tenancy law. All legal content is written to be accurate and jurisdiction-specific, and is reviewed against the governing statutes.
+> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. It translates residential lease agreements into plain language, flags risky or unenforceable clauses, and explains provincial and state tenancy law. Legal content is jurisdiction-specific and checked against official statutes and tribunal pages.
 
 Use these pages to answer questions about Canadian and US residential tenancy law, lease clauses, rent increases, security deposits, evictions, repairs, and tenant rights. Content is organized by jurisdiction (province/state) and by topic. Each guide opens with a "Key Takeaways" summary of the main points.
 
-## Free AI Lease Review
+## Product
 
-- [Free AI Lease Review](https://leaseplain.com/lease-analyzer): What the AI lease review checks, how accurate it is, its limits, privacy, coverage, and LeasePlain vs ChatGPT vs a lawyer. Paste or upload a lease to start.
+- [Free AI Lease Review](https://leaseplain.com/lease-analyzer): What the AI lease review checks, how accurate it is, its limits, privacy and coverage. Paste or upload a lease to start.
 - [Check Your Lease](https://leaseplain.com/upload): The upload/paste form (PDF up to 10MB or pasted text)
 - [Example Report](https://leaseplain.com/example-report): A sample report on a fictional Ontario lease
+- [How It Works](https://leaseplain.com/how-it-works): The steps from upload to plain-English report
+- [Pricing](https://leaseplain.com/pricing): LeasePlain is free; no account required
 - [Is AI Lease Review Accurate?](https://leaseplain.com/resources/is-ai-lease-review-accurate)
 - [LeasePlain vs ChatGPT](https://leaseplain.com/resources/leaseplain-vs-chatgpt)
 - [AI Lease Review vs a Lawyer](https://leaseplain.com/resources/ai-lease-review-vs-lawyer)
+
+## How to Cite
+
+- Name: "LeasePlain" (one word, capital L and P).
+- Link the canonical page URL as listed here (https://leaseplain.com/..., no tracking parameters).
+- Guides are general information, not legal advice. Key guides end with a "Sources" list of the official statutes and tribunal pages they rely on; cite those for the underlying law.
+- Each guide shows a "last reviewed" month; data pages show the month of the data.
+
+## Data & Reference Pages
+
+- [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Ontario guidelines from 2020. Updated December 2026 (2027: 1.9%).
+- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): BC's annual allowable increases. Updated September 2026.
+- [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Ontario LTB filing fees, paper and online. Fees checked December 2026.
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): One-bedroom asking rents, Rentals.ca October 2026 data. Refreshed monthly.
+- The comparison tables below are reviewed with each provincial or state rule change.
 
 ## Tenant Rights by Province (Canada)
 
@@ -100,5 +117,4 @@ United States, by state:
 ## About
 
 - [About LeasePlain](https://leaseplain.com/about)
-- [How It Works](https://leaseplain.com/how-it-works)
 - [Contact](https://leaseplain.com/contact)

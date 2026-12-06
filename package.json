@@ -10,7 +10,9 @@
     "start": "next start",
     "lint": "eslint",
     "check:jsonld": "node scripts/check-jsonld.mjs",
-    "check:city-similarity": "node scripts/check-city-similarity.mjs"
+    "check:city-similarity": "node scripts/check-city-similarity.mjs",
+    "check:llms": "node scripts/check-llms.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.94.0",

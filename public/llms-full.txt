@@ -1,8 +1,8 @@
 # LeasePlain — Full Index
 
-> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. This is the complete index of guides and pages, intended for AI agents and crawlers. For a curated overview, see https://leaseplain.com/llms.txt. All legal content is reviewed against the governing provincial/state statutes, and each guide opens with a "Key Takeaways" summary.
+> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. This is the complete index of guides and pages, intended for AI agents and crawlers. For a curated overview, see https://leaseplain.com/llms.txt. Legal content is checked against official statutes and tribunal pages, key guides end with a "Sources" list, and each guide opens with a "Key Takeaways" summary. Cite as "LeasePlain" with the canonical URL.
 
-## Lease Analysis
+## Product
 - [Home](https://leaseplain.com/): Upload a lease for a plain-English risk breakdown
 - [Upload Your Lease](https://leaseplain.com/upload): Free AI lease analysis — PDF or pasted text
 - [Free AI Lease Review](https://leaseplain.com/lease-analyzer): The main AI lease review page: what you get, accuracy and limits, privacy, coverage, comparison with ChatGPT and lawyers
@@ -11,6 +11,7 @@
 - [Example Report](https://leaseplain.com/example-report): A sample lease analysis
 - [How It Works](https://leaseplain.com/how-it-works)
 - [Methodology](https://leaseplain.com/methodology): How the analysis and legal review work
+- [Pricing](https://leaseplain.com/pricing): LeasePlain is free; no account required
 
 ## Tenant Rights — Canada (province hubs)
 - [All Canadian Provinces](https://leaseplain.com/canada)
@@ -47,7 +48,10 @@ Canada, by province:
 - [Landlord Entry Rules by Province](https://leaseplain.com/landlord-entry-rules-canada)
 - [Breaking a Lease by Province](https://leaseplain.com/breaking-a-lease-canada)
 - [Pet Rules by Province](https://leaseplain.com/pet-rules-by-province-canada)
-- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada)
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): Rentals.ca October 2026 data, refreshed monthly
+- [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Updated December 2026
+- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): Updated September 2026
+- [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Fees checked December 2026
 
 United States, by state:
 - [Security Deposit Limits by State](https://leaseplain.com/united-states/security-deposit-limits-by-state)

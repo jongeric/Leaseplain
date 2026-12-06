@@ -294,7 +294,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "What is the Ontario rent increase guideline for 2027?",
     category: "Rent",
     shortAnswer:
-      "The 2027 rent increase guideline is 1.9% — the lowest since the 2021 freeze. It's the most a landlord can raise rent on most rent-controlled units in 2027 without LTB approval, with 90 days' written notice and only once every 12 months.",
+      "The 2027 rent increase guideline is 1.9% — the lowest since 2022 (1.2%). It's the most a landlord can raise rent on most rent-controlled units in 2027 without LTB approval, with 90 days' written notice and only once every 12 months.",
     blocks: [
       { type: "p", text: "Units first occupied after November 15, 2018 are exempt from the guideline, so there's no percentage cap on them — but the 90-day notice and once-a-year rules still apply." },
     ],

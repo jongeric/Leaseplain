@@ -78,7 +78,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/ontario-rent-increase-2027-guideline",
     title: "Ontario Rent Increase Guideline 2027: 1.9% Explained",
     excerpt:
-      "Ontario's 2027 rent increase guideline is 1.9% — the lowest since the 2021 freeze. What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal.",
+      "Ontario's 2027 rent increase guideline is 1.9% — the lowest since 2022 (1.2%). What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal.",
     date: "October 3, 2026",
     category: "Ontario",
   },

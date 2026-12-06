@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -52,7 +53,7 @@ const requestSteps = [
   {
     step: "Step 5: File a T6 application with the LTB",
     detail:
-      "Form T6 (Tenant Application about Maintenance) is the primary remedy. You have up to one year from when you first learned of the issue to file. The LTB can order repairs, award a rent abatement, and compensate you for out-of-pocket costs. Filing fee is $186 online ($201 in person).",
+      "Form T6 (Tenant Application about Maintenance) is the primary remedy. You have up to one year from when you first learned of the issue to file. The LTB can order repairs, award a rent abatement, and compensate you for out-of-pocket costs. Filing fee is $53, or $48 through the Tribunals Ontario Portal.",
   },
 ];
 
@@ -109,7 +110,7 @@ const faqItems = [
   },
   {
     q: "What is a T6 application and how do I file one?",
-    a: "Form T6 (Tenant Application about Maintenance) is the LTB form you use when your landlord fails to maintain the unit. You can file online at tribunalsontario.ca/ltb for $186 (or $201 by mail/in person). The LTB can order the landlord to make repairs, award a rent abatement of up to 100% of rent for the period of the breach, and order compensation for out-of-pocket costs. You have one year from when you first became aware of the issue to file.",
+    a: "Form T6 (Tenant Application about Maintenance) is the LTB form you use when your landlord fails to maintain the unit. You can file online through the Tribunals Ontario Portal for $48 (or $53 by mail, email or in person). The LTB can order the landlord to make repairs, award a rent abatement of up to 100% of rent for the period of the breach, and order compensation for out-of-pocket costs. You have one year from when you first became aware of the issue to file.",
   },
   {
     q: "Who is responsible for pest control in a rental?",
@@ -129,7 +130,7 @@ export default function RepairsMaintenancePage() {
         description="Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues."
         url="https://leaseplain.com/tenant-rights/repairs-maintenance"
         datePublished="2025-01-15"
-        dateModified="2026-10-16"
+        dateModified="2026-12-06"
         keywords={["tenant repair rights Ontario", "landlord repair obligations", "rent abatement Ontario", "T6 application LTB", "maintenance rights renter Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -296,7 +297,7 @@ export default function RepairsMaintenancePage() {
                   <div className="grid sm:grid-cols-3 gap-4">
                     <div>
                       <p className="text-xs text-slate-500 mb-1">Filing Fee</p>
-                      <p className="font-semibold text-slate-900 text-sm">$186 online / $201 in person</p>
+                      <p className="font-semibold text-slate-900 text-sm">$48 online / $53 by paper</p>
                     </div>
                     <div>
                       <p className="text-xs text-slate-500 mb-1">Time Limit</p>
@@ -537,7 +538,7 @@ export default function RepairsMaintenancePage() {
                 <p className="text-xs text-slate-500 leading-relaxed">
                   <strong>Form T6</strong> — Tenant Application about Maintenance
                   <br /><br />
-                  Available at <strong>tribunalsontario.ca/ltb</strong>. File online ($186) or in person ($201).
+                  Available at <strong>tribunalsontario.ca/ltb</strong>. File online ($48) or by paper ($53).
                   <br /><br />
                   <strong>Form T2</strong> — Application About Tenant Rights (for illegal entry,
                   harassment, utility shutoffs, and interference with reasonable enjoyment).
@@ -561,6 +562,7 @@ export default function RepairsMaintenancePage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/tenant-rights/repairs-maintenance" />
       </main>
 
       <Footer />

@@ -7,18 +7,9 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { Building2, ChevronRight, AlertTriangle } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { CITIES, NATIONAL_1BR, NATIONAL_2BR, SNAPSHOT, TEMPORAL_COVERAGE, UPDATED } from "@/lib/data/averageRent";
 
 export const dynamic = "force-static";
-
-// Monthly refresh: copy the latest Rentals.ca National Rent Report figures
-// (all property types), then update SNAPSHOT (the data month the report covers),
-// UPDATED (the month this page was refreshed, shown in the title),
-// TEMPORAL_COVERAGE, the sitemap lastmod, and every number below together.
-const SNAPSHOT = "October 2026";
-const UPDATED = "December 2026";
-const TEMPORAL_COVERAGE = "2026-10";
-const NATIONAL_1BR = 1755;
-const NATIONAL_2BR = 2138;
 
 export const metadata: Metadata = buildMetadata({
   title: `Average Rent in Canada by City (Updated ${UPDATED}) | LeasePlain`,
@@ -35,22 +26,6 @@ export const metadata: Metadata = buildMetadata({
     "average rent canada 2026",
   ],
 });
-
-// Approximate average ASKING rent for a one-bedroom (all property types),
-// rounded to the nearest $10, listed from most to least expensive.
-// Source: Rentals.ca National Rent Report, November 2026 edition (October 2026
-// data, published 2026-11-05): https://rentals.ca/national-rent-report
-// Figures are a point-in-time snapshot and change monthly.
-const CITIES: Array<{ city: string; prov: string; href?: string; oneBed: number }> = [
-  { city: "Vancouver", prov: "BC", href: "/canada/british-columbia/vancouver", oneBed: 2380 },
-  { city: "Toronto", prov: "ON", href: "/canada/ontario/toronto", oneBed: 2230 },
-  { city: "Halifax", prov: "NS", oneBed: 2060 },
-  { city: "Ottawa", prov: "ON", href: "/canada/ontario/ottawa", oneBed: 1960 },
-  { city: "Montreal", prov: "QC", href: "/canada/quebec/montreal", oneBed: 1720 },
-  { city: "Calgary", prov: "AB", href: "/canada/alberta/calgary", oneBed: 1500 },
-  { city: "Winnipeg", prov: "MB", oneBed: 1420 },
-  { city: "Edmonton", prov: "AB", href: "/canada/alberta/edmonton", oneBed: 1270 },
-];
 
 function delta(v: number) {
   const pct = Math.round(((v - NATIONAL_1BR) / NATIONAL_1BR) * 100);

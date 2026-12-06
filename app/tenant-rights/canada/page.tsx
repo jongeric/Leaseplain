@@ -97,15 +97,15 @@ const provinces = [
 ];
 
 const tribunalTable = [
-  { province: "Ontario", tribunal: "Landlord and Tenant Board (LTB)", fee: "$186–$201", website: "tribunalsontario.ca/ltb" },
+  { province: "Ontario", tribunal: "Landlord and Tenant Board (LTB)", fee: "$53 ($48 online)", website: "tribunalsontario.ca/ltb" },
   { province: "British Columbia", tribunal: "Residential Tenancy Branch (RTB)", fee: "$100", website: "gov.bc.ca/tenants" },
-  { province: "Alberta", tribunal: "RTDRS", fee: "$75–$100", website: "rtdrs.alberta.ca" },
+  { province: "Alberta", tribunal: "RTDRS", fee: "$75–$150", website: "rtdrs.alberta.ca" },
   { province: "Quebec", tribunal: "Tribunal administratif du logement (TAL)", fee: "Varies", website: "tal.gouv.qc.ca" },
-  { province: "Manitoba", tribunal: "Residential Tenancies Branch", fee: "Free for tenants", website: "manitoba.ca/rtb" },
+  { province: "Manitoba", tribunal: "Residential Tenancies Branch", fee: "$50 (compensation claim)", website: "manitoba.ca/rtb" },
   { province: "Saskatchewan", tribunal: "Office of Residential Tenancies (ORT)", fee: "$50", website: "saskatchewan.ca/ort" },
-  { province: "New Brunswick", tribunal: "Residential Tenancy Tribunal (RTT)", fee: "Free", website: "snb.ca/rtt" },
-  { province: "Nova Scotia", tribunal: "Residential Tenancies Program", fee: "Free", website: "novascotia.ca/tenancies" },
-  { province: "PEI", tribunal: "Director of Residential Tenancy (IRAC)", fee: "Free", website: "irac.pe.ca" },
+  { province: "New Brunswick", tribunal: "Residential Tenancy Tribunal (RTT)", fee: "Confirm with the RTT", website: "snb.ca/rtt" },
+  { province: "Nova Scotia", tribunal: "Residential Tenancies Program", fee: "$31.15", website: "novascotia.ca/tenancies" },
+  { province: "PEI", tribunal: "Director of Residential Tenancy (IRAC)", fee: "Confirm with IRAC", website: "irac.pe.ca" },
 ];
 
 const depositTable = [
@@ -182,7 +182,7 @@ export default function CanadaTenantRightsPage() {
         description="Tenancy law in Canada is provincially regulated. Explore tenant rights in Ontario, BC, Alberta, Quebec, Manitoba, and more — security deposits, rent control, eviction rules, dispute tribunals, and more."
         url="https://leaseplain.com/tenant-rights/canada"
         datePublished="2025-01-15"
-        dateModified="2026-05-15"
+        dateModified="2026-12-06"
         keywords={["tenant rights Canada", "Canadian tenant law", "province tenant rights", "rent control Canada", "eviction rules Canada"]}
       />
       <BreadcrumbSchema items={[

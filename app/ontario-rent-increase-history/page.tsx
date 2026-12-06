@@ -30,7 +30,7 @@ export const metadata: Metadata = buildMetadata({
 // law; 2021 was a legislated freeze. Figures match LeasePlain's published
 // coverage of the guideline.
 const GUIDELINE_HISTORY: Array<{ year: string; pct: string; note: string }> = [
-  { year: "2027", pct: "1.9%", note: "Set from CPI; the lowest since the 2021 freeze." },
+  { year: "2027", pct: "1.9%", note: "Set from CPI; the lowest since 2022 (1.2%)." },
   { year: "2026", pct: "2.1%", note: "Set from CPI; below the 2.5% cap." },
   { year: "2025", pct: "2.5%", note: "Held at the legal maximum." },
   { year: "2024", pct: "2.5%", note: "Held at the legal maximum." },
@@ -43,7 +43,7 @@ const GUIDELINE_HISTORY: Array<{ year: string; pct: string; note: string }> = [
 const faqItems = [
   {
     q: "What is the Ontario rent increase guideline for 2027?",
-    a: "The 2027 guideline is 1.9% — the lowest since the 2021 rent freeze. It applies to rent increases that take effect in 2027 for most units covered by rent control.",
+    a: "The 2027 guideline is 1.9% — the lowest since 2022 (1.2%). It applies to rent increases that take effect in 2027 for most units covered by rent control.",
   },
   {
     q: "What is the Ontario rent increase guideline for 2026?",
@@ -98,7 +98,7 @@ export default function OntarioRentIncreaseHistoryPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-4xl mx-auto space-y-10">
-              <ReviewedByline updated="August 2026" />
+              <ReviewedByline updated="December 2026" />
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white">
                   <thead>
@@ -174,6 +174,7 @@ export default function OntarioRentIncreaseHistoryPage() {
                 <h2 className="text-sm font-bold text-slate-900 mb-3">Related</h2>
                 <ul className="flex flex-col gap-2">
                   {[
+                    { label: "2027 rent increase guideline (1.9%) explained", href: "/blog/ontario-rent-increase-2027-guideline" },
                     { label: "2026 rent increase guideline explained", href: "/blog/ontario-rent-increase-guideline-2026" },
                     { label: "Why isn't my rent capped? (post-2018)", href: "/blog/post-2018-rent-control-exemption-ontario" },
                     { label: "Above-guideline increases", href: "/blog/above-guideline-rent-increase-ontario" },

@@ -14,6 +14,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -23,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, and what to do if your landlord goes over.",
   type: "article",
   publishedTime: "2026-01-15T00:00:00Z",
-  modifiedTime: "2026-01-15T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/ontario-rent-increase-guideline-2026/opengraph-image.png",
   keywords: [
     "ontario rent increase 2026",
@@ -41,7 +42,7 @@ const faqItems = [
   },
   {
     q: "What is Ontario's rent increase guideline for 2027?",
-    a: "Ontario has announced a 2027 rent increase guideline of 1.9% — the lowest since the 2021 rent freeze. It applies to increases that take effect in 2027, subject to the usual 90-day notice and once-every-12-months rules.",
+    a: "Ontario has announced a 2027 rent increase guideline of 1.9% — the lowest since 2022 (1.2%). It applies to increases that take effect in 2027, subject to the usual 90-day notice and once-every-12-months rules.",
   },
   {
     q: "How much notice must a landlord give before raising rent in Ontario?",
@@ -70,7 +71,7 @@ export default function OntarioRentIncrease2026Page() {
         description="Ontario's 2026 rent increase guideline is 2.1%. Learn who is exempt, how to check if your increase is valid, what Form N1 means, and what to do if your landlord exceeds the guideline."
         url="https://leaseplain.com/blog/ontario-rent-increase-guideline-2026"
         datePublished="2026-01-15"
-        dateModified="2026-06-05"
+        dateModified="2026-12-06"
         keywords={[
           "ontario rent increase 2026",
           "ontario rent guideline 2026",
@@ -143,13 +144,13 @@ export default function OntarioRentIncrease2026Page() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Ontario's <strong>2026 rent-increase guideline is 2.1%</strong> for rent-controlled units.",
-                  "The <strong>2027 guideline is 1.9%</strong> — the lowest since the 2021 rent freeze.",
+                  "The <strong>2027 guideline is 1.9%</strong> — the lowest since 2022 (1.2%).",
                   "A landlord must give at least <strong>90 days' written notice on Form N1</strong>.",
                   "Rent can rise only <strong>once every 12 months</strong>.",
                   "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> from the guideline (notice and frequency rules still apply).",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_ontario_rent_increase_guideline_2026_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -171,8 +172,9 @@ export default function OntarioRentIncrease2026Page() {
                     <Tag className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
                     <p className="text-sm text-blue-900">
                       <strong>Looking ahead to 2027:</strong> Ontario has announced a{" "}
-                      <strong>1.9%</strong> guideline for 2027 — the lowest since the 2021 freeze. It
-                      applies to increases that take effect in 2027. See the full{" "}
+                      <strong>1.9%</strong> guideline for 2027 — the lowest since 2022 (1.2%). It
+                      applies to increases that take effect in 2027. Read the{" "}
+                      <Link href="/blog/ontario-rent-increase-2027-guideline" className="font-semibold underline">2027 guideline guide</Link> or the full{" "}
                       <Link href="/ontario-rent-increase-history" className="font-semibold underline">guideline history</Link>.
                     </p>
                   </div>
@@ -327,6 +329,7 @@ export default function OntarioRentIncrease2026Page() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/ontario-rent-increase-guideline-2026" />
         </main>
 
         <Footer />

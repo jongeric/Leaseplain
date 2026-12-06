@@ -14,16 +14,17 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Ontario Rent Increase Guideline 2027: 1.9% Explained | LeasePlain",
-  description: "Ontario's 2027 rent increase guideline is 1.9% — the lowest since the 2021 freeze. What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal.",
+  description: "Ontario's 2027 rent increase guideline is 1.9% — the lowest since 2022 (1.2%). What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal.",
   path: "/blog/ontario-rent-increase-2027-guideline",
   ogDescription: "The 2027 Ontario rent increase guideline is 1.9%. Who it applies to, who's exempt, and how to check your increase.",
   type: "article",
   publishedTime: "2026-10-03T00:00:00Z",
-  modifiedTime: "2026-10-03T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   image: "/blog/ontario-rent-increase-2027-guideline/opengraph-image.png",
   keywords: ["ontario rent increase 2027", "2027 rent increase guideline", "ontario rent increase 1.9", "how much can rent go up 2027 ontario", "rent increase guideline ontario"],
 });
@@ -39,7 +40,7 @@ const faqItems = [
   },
   {
     q: "Does the 1.9% guideline apply to my unit?",
-    a: "Only to rent-controlled units. Units first occupied for residential use on or after November 15, 2018 are exempt from the guideline, so there's no percentage cap on their increase — though the once-every-12-months rule and 90-day written notice still apply.",
+    a: "Only to rent-controlled units. New buildings, additions and most new basement apartments first occupied for residential purposes after November 15, 2018 are exempt from the guideline, so there's no percentage cap on their increase — though the once-every-12-months rule and 90-day written notice still apply.",
   },
   {
     q: "How much notice does my landlord need to give for a 2027 increase?",
@@ -56,10 +57,10 @@ export default function Ontario2027GuidelinePage() {
     <>
       <ArticleSchema
         headline={"Ontario Rent Increase Guideline 2027: 1.9% Explained"}
-        description={"Ontario's 2027 rent increase guideline is 1.9% — the lowest since the 2021 freeze. What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal."}
+        description={"Ontario's 2027 rent increase guideline is 1.9% — the lowest since 2022 (1.2%). What it means, who's exempt, the 90-day notice rule, and how to check your increase is legal."}
         url="https://leaseplain.com/blog/ontario-rent-increase-2027-guideline"
         datePublished="2026-10-03"
-        dateModified="2026-10-03"
+        dateModified="2026-12-06"
         keywords={["ontario rent increase 2027", "2027 rent increase guideline", "ontario rent increase 1.9"]}
       />
       <BreadcrumbSchema items={[
@@ -109,8 +110,8 @@ export default function Ontario2027GuidelinePage() {
                 Ontario Rent Increase Guideline 2027: 1.9%
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Ontario&apos;s 2027 rent increase guideline is <strong>1.9%</strong> — the lowest since the
-                2021 rent freeze. Here&apos;s what it means for your rent, who&apos;s exempt, and how to
+                Ontario&apos;s 2027 rent increase guideline is <strong>1.9%</strong> — the lowest since
+                2022 (1.2%). Here&apos;s what it means for your rent, who&apos;s exempt, and how to
                 make sure any increase you get is actually legal.
               </p>
             </div>
@@ -123,23 +124,24 @@ export default function Ontario2027GuidelinePage() {
                   "Ontario's <strong>2027 rent-increase guideline is 1.9%</strong> — down from 2.1% in 2026.",
                   "It's the maximum increase on a <strong>rent-controlled unit</strong> without LTB approval, for increases taking effect in 2027.",
                   "The guideline tracks the Ontario CPI and is <strong>capped at 2.5%</strong> by law.",
-                  "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> (no percentage cap) — but still need notice and once-per-12-months.",
+                  "Units first occupied <strong>after Nov 15, 2018 are exempt</strong> (no percentage cap) — but still need notice and once-per-12-months.",
                   "Any increase still requires <strong>Form N1 and 90 days' written notice</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_ontario_rent_increase_2027_guideline_after_takeaways" />
-                <ReviewedByline updated="October 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">What the 1.9% Guideline Means</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">The guideline is the <strong>maximum a landlord can raise rent</strong> on a rent-controlled unit in 2027 without applying to the Landlord and Tenant Board. On $2,000/month rent, 1.9% is an increase of <strong>$38</strong>, to $2,038.</p>
-                  <p className="text-slate-700 leading-relaxed">It&apos;s set from the Ontario Consumer Price Index and is <strong>capped at 2.5% by law</strong>. The drop from 2.1% in 2026 to 1.9% in 2027 reflects cooling inflation.</p>
+                  <p className="text-slate-700 leading-relaxed">It&apos;s set from the Ontario Consumer Price Index and is <strong>capped at 2.5% by law</strong>. The guideline uses Ontario CPI data from June to May, so the 2027 figure is based on prices from June 2025 to May 2026. It dropped from 2.1% in 2026 to 1.9% in 2027.</p>
+                  <p className="text-slate-700 leading-relaxed mt-3"><strong>When it was announced:</strong> Ontario published the 2027 guideline on its residential rent increases page on June 23, 2026. The Minister of Municipal Affairs and Housing&apos;s formal notice is dated July 13, 2026 and appeared in the <em>Ontario Gazette</em> on July 25, 2026. It applies to rent increases that take effect between January 1 and December 31, 2027.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Recent Guideline History</h2>
                   <ul className="list-disc list-inside space-y-1.5 text-slate-700 leading-relaxed">
-                    <li><strong>2027: 1.9%</strong> (lowest since the freeze)</li>
+                    <li><strong>2027: 1.9%</strong> (lowest since 2022)</li>
                     <li>2026: 2.1%</li>
                     <li>2023–2025: 2.5% (held at the legal cap)</li>
                     <li>2021: 0% (legislated freeze)</li>
@@ -149,7 +151,7 @@ export default function Ontario2027GuidelinePage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Who&apos;s Exempt: The Post-2018 Rule</h2>
-                  <p className="text-slate-700 leading-relaxed">Units <strong>first occupied for residential use on or after November 15, 2018</strong> are exempt from the guideline — there&apos;s no percentage cap on their increase. The once-every-12-months rule and 90-day notice still apply. Not sure if this is you? Read our guide to the <Link href="/blog/post-2018-rent-control-exemption-ontario" className="text-blue-600 hover:underline">post-2018 rent control exemption</Link>.</p>
+                  <p className="text-slate-700 leading-relaxed">New buildings, additions and most new basement apartments <strong>first occupied for residential purposes after November 15, 2018</strong> are exempt from the guideline — there&apos;s no percentage cap on their increase. The once-every-12-months rule and 90-day notice still apply. Not sure if this is you? Read our guide to the <Link href="/blog/post-2018-rent-control-exemption-ontario" className="text-blue-600 hover:underline">post-2018 rent control exemption</Link>.</p>
                 </div>
 
                 <div>
@@ -206,6 +208,7 @@ export default function Ontario2027GuidelinePage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/ontario-rent-increase-2027-guideline" />
         </main>
         <Footer />
       </div>

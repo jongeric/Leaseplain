@@ -26,6 +26,7 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
     sources: [ON_RENT, LTB_GUIDE, ON_RTA],
     guides: [
       { label: "Above-guideline rent increases in Ontario", href: "/blog/above-guideline-rent-increase-ontario" },
+      { label: "Ontario 2027 guideline (1.9%)", href: "/blog/ontario-rent-increase-2027-guideline" },
       { label: "Ontario rent increase history", href: "/ontario-rent-increase-history" },
     ],
   },

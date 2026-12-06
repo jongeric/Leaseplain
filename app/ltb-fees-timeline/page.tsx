@@ -7,7 +7,9 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
 import { Scale, ChevronRight, Clock } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { FEES_CHECKED, LTB_FEES, LTB_FEES_SOURCE, feeLabel } from "@/lib/data/ltbFees";
 
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -26,23 +28,10 @@ export const metadata: Metadata = buildMetadata({
   ],
 });
 
-// Ontario LTB filing fees. Fees are set by regulation and can change; these
-// reflect the standard tenant and landlord application fees. Always confirm the
-// current amount on Tribunals Ontario before filing.
-const FEES: Array<{ code: string; name: string; who: string; fee: string; slug?: string }> = [
-  { code: "T1", name: "Recover money the landlord owes (e.g. illegal charges, deposit)", who: "Tenant", fee: "$53" },
-  { code: "T2", name: "About tenant rights (harassment, illegal entry, interference)", who: "Tenant", fee: "$53", slug: "t2" },
-  { code: "T5", name: "Landlord gave a notice in bad faith", who: "Tenant", fee: "$53", slug: "t5" },
-  { code: "T6", name: "Maintenance and repairs", who: "Tenant", fee: "$53" },
-  { code: "T3", name: "Rent reduction (e.g. reduced services)", who: "Tenant", fee: "$53" },
-  { code: "L1", name: "Evict for non-payment and collect rent", who: "Landlord", fee: "$186" },
-  { code: "L2", name: "Evict for other reasons / end tenancy", who: "Landlord", fee: "$186" },
-];
-
 const faqItems = [
   {
     q: "How much does it cost to file a tenant application with the LTB?",
-    a: "Most tenant applications (T1, T2, T3, T5, T6) cost $53 to file. Landlord applications like L1 and L2 cost $186. Fees are set by regulation and can change, so confirm the current amount on Tribunals Ontario before you file.",
+    a: "Most tenant applications (T1, T2, T3, T5, T6) cost $53 to file, and T1, T2, T5 and T6 cost $48 through the Tribunals Ontario Portal. Landlord applications like L1 and L2 cost $201, or $186 through the portal. Fees can change, so confirm the current amount on Tribunals Ontario before you file.",
   },
   {
     q: "Can I get the LTB fee waived if I can't afford it?",
@@ -82,7 +71,7 @@ export default function LtbFeesTimelinePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-4xl mx-auto space-y-10">
-              <ReviewedByline updated="September 2026" />
+              <ReviewedByline updated="December 2026" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Filing fees by application</h2>
@@ -97,7 +86,7 @@ export default function LtbFeesTimelinePage() {
                       </tr>
                     </thead>
                     <tbody>
-                      {FEES.map((row) => (
+                      {LTB_FEES.map((row) => (
                         <tr key={row.code} className="border-b border-slate-100 last:border-0">
                           <td className="px-5 py-3 font-semibold text-slate-900">
                             {row.slug ? (
@@ -106,15 +95,18 @@ export default function LtbFeesTimelinePage() {
                           </td>
                           <td className="px-5 py-3 text-sm text-slate-600">{row.name}</td>
                           <td className="px-5 py-3 text-sm text-slate-600">{row.who}</td>
-                          <td className="px-5 py-3 font-bold text-indigo-700">{row.fee}</td>
+                          <td className="px-5 py-3 font-bold text-indigo-700">{feeLabel(row)}</td>
                         </tr>
                       ))}
                     </tbody>
                   </table>
                 </div>
                 <p className="text-sm text-slate-400 mt-2">
-                  Fees are set by regulation and can change. Confirm the current amount on Tribunals Ontario
-                  before filing. Responding to an application filed against you is always free.
+                  Fees checked against{" "}
+                  <a href={LTB_FEES_SOURCE.url} className="underline" rel="noopener" target="_blank">Tribunals Ontario</a>{" "}
+                  in {FEES_CHECKED}. &quot;Online&quot; means filing through the Tribunals Ontario Portal. Fees can
+                  change, so confirm the current amount before filing. Responding to an application filed against
+                  you is always free.
                 </p>
               </div>
 
@@ -175,6 +167,7 @@ export default function LtbFeesTimelinePage() {
               </div>
             </div>
           </section>
+          <ReviewedBy path="/ltb-fees-timeline" />
         </main>
         <Footer />
       </div>

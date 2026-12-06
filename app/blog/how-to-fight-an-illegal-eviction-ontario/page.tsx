@@ -25,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Learn what makes an Ontario eviction notice invalid, how to file a T2 at the LTB, and what bad-faith eviction means for tenants.",
   type: "article",
   publishedTime: "2026-02-15T00:00:00Z",
-  modifiedTime: "2026-02-15T00:00:00Z",
+  modifiedTime: "2026-12-06T00:00:00Z",
   keywords: [
     "illegal eviction ontario",
     "fight eviction ontario",
@@ -68,7 +68,7 @@ export default function FightIllegalEvictionOntarioPage() {
         description="Learn what makes an eviction notice invalid in Ontario, what N4/N12/N13 notices mean, how to file a T2 application at the LTB, and what bad-faith eviction means for tenants."
         url="https://leaseplain.com/blog/how-to-fight-an-illegal-eviction-ontario"
         datePublished="2026-02-15"
-        dateModified="2026-06-05"
+        dateModified="2026-12-06"
         keywords={[
           "illegal eviction ontario",
           "fight eviction ontario",
@@ -146,7 +146,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   "Free help: <strong>community legal clinics</strong> and Tenant Duty Counsel at the LTB (1-888-332-3234).",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_how_to_fight_an_illegal_eviction_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -219,7 +219,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   <ol className="list-decimal list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li>Download Form T2 from the LTB website (tribunalsontario.ca/ltb).</li>
                     <li>Complete the form with specific details of the landlord&apos;s conduct and the remedy you are seeking.</li>
-                    <li>Pay the filing fee (currently $186 when filed online through the Tribunals Ontario Portal, or $201 by paper/in-person; fee waivers available for financial hardship).</li>
+                    <li>Pay the filing fee (currently $53, or $48 when filed online through the Tribunals Ontario Portal; fee waivers are available for low-income applicants).</li>
                     <li>File online through the Tribunals Ontario Portal or in person at an LTB service location.</li>
                     <li>Serve a copy of the application on your landlord according to the LTB&apos;s service rules.</li>
                   </ol>

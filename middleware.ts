@@ -6,12 +6,14 @@ import type { NextRequest } from "next/server";
 // countries is effectively zero. Cloudflare sets the `cf-ipcountry` request
 // header (ISO-3166 alpha-2) on every request reaching the Worker.
 //
-// This is a defense-in-depth backstop that lives in the repo. The primary
-// control should be a Cloudflare WAF rule / Bot Fight Mode at the edge, which
-// blocks before the Worker is invoked.
+// NOTE: This uses the `middleware` convention (not Next 16's `proxy`) on
+// purpose: @opennextjs/cloudflare only supports Edge-runtime middleware, and
+// `proxy` is locked to the Node.js runtime, which the Cloudflare build rejects.
+// This is an in-repo backstop to a Cloudflare WAF / Bot Fight Mode rule at the
+// edge (which blocks before the Worker is invoked).
 const BLOCKED_COUNTRIES = new Set<string>(["CN"]); // add "HK", "RU" etc. if abuse continues
 
-export function proxy(request: NextRequest) {
+export function middleware(request: NextRequest) {
   const country = request.headers.get("cf-ipcountry")?.toUpperCase() ?? "";
 
   if (BLOCKED_COUNTRIES.has(country)) {

@@ -11,7 +11,7 @@ import type { NextRequest } from "next/server";
 // `proxy` is locked to the Node.js runtime, which the Cloudflare build rejects.
 // This is an in-repo backstop to a Cloudflare WAF / Bot Fight Mode rule at the
 // edge (which blocks before the Worker is invoked).
-const BLOCKED_COUNTRIES = new Set<string>(["CN"]); // add "HK", "RU" etc. if abuse continues
+const BLOCKED_COUNTRIES = new Set<string>(["CN", "HK", "RU"]);
 
 export function middleware(request: NextRequest) {
   const country = request.headers.get("cf-ipcountry")?.toUpperCase() ?? "";

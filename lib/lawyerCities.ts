@@ -421,3 +421,96 @@ export const PROVINCE_HUB: Record<Province, string> = {
   MB: "/canada/manitoba", NS: "/canada/nova-scotia", SK: "/canada/saskatchewan", NB: "/canada/new-brunswick",
   PE: "/canada/prince-edward-island", NL: "/canada/newfoundland-and-labrador",
 };
+
+// Batch 6: city by-laws and municipal programs that change what renters can do
+// locally. Each entry paraphrases the city's own page (checked December 14,
+// 2026). Cities without a verified local rental rule are simply left out.
+export interface CityRule {
+  title: string;
+  text: string;
+  href: string;
+  source: string;
+}
+
+export const CITY_RULES: Record<string, CityRule[]> = {
+  toronto: [
+    {
+      title: "RentSafeTO: Apartment Building Standards",
+      text: "Toronto's RentSafeTO program is a by-law enforcement program for apartment buildings with three or more storeys and 10 or more units. Every such rental building must register with the program, and the City publishes building evaluation results on an interactive map you can check before you rent.",
+      href: "https://www.toronto.ca/community-people/housing-shelter/rental-housing-rights-information/housing-property-standards/apartment-building-standards/rentsafeto-for-tenants/",
+      source: "City of Toronto: RentSafeTO for Tenants",
+    },
+  ],
+  ottawa: [
+    {
+      title: "Rental Housing Property Management By-law (No. 2020-255)",
+      text: "Ottawa landlords must have a process for tenants to make service requests verbally, in writing and by electronic text, and must keep a record of those requests for City by-law officers. The City's tenant guide says to report a request to the City if the landlord hasn't responded within 24 hours for urgent repairs or 7 days for non-urgent repairs.",
+      href: "https://ottawa.ca/en/living-ottawa/rental-housing/tenants-rights-and-responsibilities/requesting-repairs-or-other-services",
+      source: "City of Ottawa: Requesting repairs or other services",
+    },
+  ],
+  mississauga: [
+    {
+      title: "Rental Standards Program (Rental Apartment Buildings By-law 0089-2022)",
+      text: "Mississauga's Rental Standards Program, launched in July 2022, enforces maintenance standards in purpose-built rental apartment buildings, which must register with the City every year. If your landlord isn't fixing a maintenance problem in your apartment building, the City says you can report it to the program.",
+      href: "https://www.mississauga.ca/city-of-mississauga-news/news/report-maintenance-issues-with-your-rental-apartment/",
+      source: "City of Mississauga: Report maintenance issues with your rental apartment",
+    },
+  ],
+  brampton: [
+    {
+      title: "Residential Rental Licensing (RRL) Pilot Program",
+      text: "Since January 1, 2026, owners of rental properties with one to four units anywhere in Brampton need a Residential Rental Licence, renewed every year, before they advertise, collect rent or let anyone move in. Additional Residential Units (such as basement apartments) must also be registered with the City. The pilot runs until December 31, 2028.",
+      href: "https://www.brampton.ca/EN/Business/Licensing/Residential-Rental-Licensing",
+      source: "City of Brampton: Residential Rental Licensing Pilot Program",
+    },
+  ],
+  hamilton: [
+    {
+      title: "Renovation Licence and Relocation By-law 24-055",
+      text: "In effect since January 1, 2025, Hamilton's by-law applies when a landlord serves an N13 for renovations that require the tenant to move out. The landlord must apply for a City renovation licence within seven days of serving the N13, and work can't start until the licence is issued. Tenants who use their right of first refusal (in writing, within 120 days of the N13) are entitled to temporary accommodation or compensation under the by-law. N13 disputes still go to the LTB.",
+      href: "https://www.hamilton.ca/build-invest-grow/starting-small-business/business-licences/renovation-licence-and-relocation-by",
+      source: "City of Hamilton: Renovation Licence and Relocation By-law",
+    },
+  ],
+  london: [
+    {
+      title: "Residential Rental Unit Licensing By-law (CP-19)",
+      text: "London requires a licence for rental properties of four units or less; units in apartment buildings, stacked townhouses and townhouses are exempt. A licence is valid for one year, and the City's Property Inquiry System lets you check whether a property has an active rental licence.",
+      href: "https://london.ca/business-development/business-licences/residential-rental-unit-licences",
+      source: "City of London: Residential rental unit licences",
+    },
+  ],
+  waterloo: [
+    {
+      title: "Rental Housing Licensing By-law",
+      text: "In Waterloo, units rented for more than 30 days in buildings under three storeys need a long-term rental licence (apartment buildings don't). Licensed landlords must give tenants a copy of the licence and the City's Tenant and Landlord Rights and Obligations Information Package, including before ending a tenancy or filing at the LTB. You can check online whether a rental is licensed; new requirements started July 1, 2026.",
+      href: "https://www.waterloo.ca/building-and-renovating/residential-rental-licences/",
+      source: "City of Waterloo: Residential rental licences",
+    },
+  ],
+  oshawa: [
+    {
+      title: "Residential Rental Housing Licence (Licensing By-law, Schedule P)",
+      text: "Rental properties in the area around Durham College and Ontario Tech University need a City licence. Licensed rentals must meet the Fire Code, Electrical Code, Building Code and the City's zoning and property standards by-laws. Owner-occupied homes renting no more than two bedrooms are exempt.",
+      href: "https://www.oshawa.ca/business-development/housing-permits-and-licences/residential-rental-housing/",
+      source: "City of Oshawa: Residential Rental Housing",
+    },
+  ],
+  halifax: [
+    {
+      title: "Residential Rental Registry (By-law R-400) and By-law M-200",
+      text: "Owners of residential rental properties in the Halifax Regional Municipality must register them with the municipality under By-law R-400 (registration is not a permit and doesn't confirm legal use). Minimum standards for rental housing are set by By-law M-200, Respecting Standards for Residential Occupancies.",
+      href: "https://www.halifax.ca/business/doing-business-halifax/residential-rental-registry",
+      source: "Halifax: Residential Rental Registry",
+    },
+  ],
+  dartmouth: [
+    {
+      title: "Residential Rental Registry (By-law R-400) and By-law M-200",
+      text: "Dartmouth is part of the Halifax Regional Municipality, so rental properties here must be registered with the municipality under By-law R-400 (registration is not a permit and doesn't confirm legal use), and By-law M-200 sets minimum standards for residential occupancies.",
+      href: "https://www.halifax.ca/business/doing-business-halifax/residential-rental-registry",
+      source: "Halifax: Residential Rental Registry",
+    },
+  ],
+};

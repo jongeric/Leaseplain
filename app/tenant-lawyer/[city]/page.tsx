@@ -11,7 +11,7 @@ import LeadRequestForm from "@/components/LeadRequestForm";
 import { ChevronRight, Scale, Phone, Info, Star, Users } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS_BY_PROVINCE, PROVINCE_META, getCity, getListingsByCity } from "@/lib/legalHelp";
 import { buildMetadata } from "@/lib/seo";
-import { CITY_LOCAL, TRIBUNAL_INFO, PROVINCE_HUB } from "@/lib/lawyerCities";
+import { CITY_LOCAL, CITY_RULES, TRIBUNAL_INFO, PROVINCE_HUB } from "@/lib/lawyerCities";
 import { MapPin, ExternalLink } from "lucide-react";
 
 export const dynamic = "force-static";
@@ -139,6 +139,7 @@ export default async function TenantLawyerCityPage({
     : `Tenant Lawyers & Legal Help in ${c.name}`;
   const local = CITY_LOCAL[c.slug];
   const tribunal = TRIBUNAL_INFO[c.province];
+  const rules = CITY_RULES[c.slug];
   const hub = PROVINCE_HUB[c.province];
   const cityGuide = CITY_GUIDES.has(c.slug) ? `${hub}/${c.slug}` : null;
   const faqs = [...(local?.faqs ?? []), ...cityFaqs(c.name, c.province)];
@@ -276,6 +277,23 @@ export default async function TenantLawyerCityPage({
                       ))}
                     </ul>
                     <p className="text-xs text-slate-500 mt-3">Listed for information, not endorsement. Contact details checked on each organization&apos;s website in December 2026.</p>
+                  </div>
+                )}
+
+                {rules && rules.length > 0 && (
+                  <div>
+                    <h2 className="text-2xl font-bold text-slate-900 mb-2">City rules that affect {c.name} renters</h2>
+                    <ul className="space-y-3">
+                      {rules.map((r) => (
+                        <li key={r.title} className="rounded-xl border border-slate-200 bg-white p-5">
+                          <h3 className="font-semibold text-slate-900">{r.title}</h3>
+                          <p className="text-sm text-slate-700 mt-1 leading-relaxed">{r.text}</p>
+                          <a href={r.href} target="_blank" rel="noopener noreferrer" className="text-xs text-indigo-700 hover:underline inline-flex items-center gap-1 mt-2">
+                            Source: {r.source} <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 )}
 

@@ -80,6 +80,7 @@ const S = {
   NB_DEPOSITS: { label: "GNB: Security deposits", href: "https://www.gnb.ca/en/topic/family-home-community/renting/deposits.html" },
   NB_ENTRY: { label: "GNB: Landlord entry into a rental unit", href: "https://www.gnb.ca/en/topic/family-home-community/renting/landlord-entry.html" },
   NB_EVICT: { label: "GNB: Evictions", href: "https://www.gnb.ca/en/topic/family-home-community/renting/evictions.html" },
+  NB_LEASE: { label: "GNB: Leases (changing and ending a lease)", href: "https://www.gnb.ca/en/topic/family-home-community/renting/lease.html" },
   NB_INCREASE: { label: "GNB: Rent increases and the rent cap", href: "https://www.gnb.ca/en/topic/family-home-community/renting/increase.html" },
   QC_TAL_PCT: { label: "TAL: Percentages applicable to rent-setting criteria", href: "https://www.tal.gouv.qc.ca/fr/reconduction-du-bail-et-fixation-de-loyer/pourcentages-applicables-aux-criteres-de-fixation-de-loyer" },
   ON_RENT_2027: { label: "Ontario.ca: Residential rent increases (2027 guideline 1.9%)", href: "https://www.ontario.ca/page/residential-rent-increases" },
@@ -88,6 +89,8 @@ const S = {
 const CANADA = [S.ON_RTA, S.BC_RTA, S.AB_RTA, S.QC_CCQ, S.MB_RTA, S.NS_RTA, S.NB_RTA, S.NL_RTA];
 
 export const PAGE_SOURCES: Record<string, Source[]> = {
+  "/resources/how-to-read-a-lease": [{ label: "Ontario.ca: Guide to Ontario's standard lease", href: "https://www.ontario.ca/page/guide-ontarios-standard-lease" }, S.NB_LEASE, S.NB_DEPOSITS],
+  "/resources/ontario-standard-lease-guide": [{ label: "Ontario.ca: Guide to Ontario's standard lease", href: "https://www.ontario.ca/page/guide-ontarios-standard-lease" }, S.ON_RTA],
   "/blog/how-to-dispute-a-rent-increase-ontario": [S.ON_RTA, S.ON_RENT, S.ON_LTB_FORMS],
   "/blog/bc-rent-increase-2026": [S.BC_RENT, S.BC_NEWS_2027],
   "/blog/quebec-rent-increase-rules": [S.QC_TAL, S.QC_TAL_PCT, S.QC_CCQ],
@@ -124,12 +127,12 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/manitoba-rent-increase-rules": [S.MB_RTA, S.MB_GUIDELINE_2027, S.MB_RENT_FAQ, S.MB_RTB],
   "/blog/landlord-harassment-ontario": [S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ltb-wait-times-2026": [S.ON_LTB, S.ON_LTB_FORMS],
-  "/blog/new-brunswick-notice-to-end-tenancy": [S.NB_RTA, S.NB_RENT],
+  "/blog/new-brunswick-notice-to-end-tenancy": [S.NB_RTA, S.NB_LEASE, S.NB_EVICT, S.NB_INCREASE],
   "/blog/newfoundland-rent-increase-rules": [S.NL_RTA, S.NL_RT],
   "/blog/pei-notice-to-end-tenancy": [S.PE_RTA, S.PE_RO, S.PE_FORMS],
   "/blog/saskatchewan-rent-increase-rules": [S.SK_RENT_INC, S.SK_RENT, S.SK_DISPUTE],
   "/letters/notice-to-end-tenancy-letter": [S.ON_RTA, S.ON_LTB_FORMS, S.BC_RTB],
-  "/blog/new-brunswick-eviction-process": [S.NB_RTA, S.NB_SOLVE],
+  "/blog/new-brunswick-eviction-process": [S.NB_RTA, S.NB_EVICT, S.NB_LEASE],
   "/blog/new-brunswick-security-deposit-rules": [S.NB_RTA, S.NB_RENT],
   "/blog/newfoundland-notice-to-end-tenancy": [S.NL_RTA, S.NL_GUIDE, S.NL_ACT_PAGE],
   "/canadian-lease-laws": CANADA,

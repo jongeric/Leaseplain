@@ -142,7 +142,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/new-brunswick-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in New Brunswick?",
     excerpt:
-      "One month if you're leaving month-to-month; 15-day Notice to Vacate (7 days to pay) for unpaid rent. Tenant and landlord notice periods in New Brunswick.",
+      "One full month for month-to-month, one week for week-to-week, three months for year-to-year; fixed terms end automatically. What a notice must include and the reasons a landlord can use.",
     date: "September 14, 2026",
     category: "New Brunswick",
   },
@@ -150,7 +150,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/new-brunswick-eviction-process",
     title: "The New Brunswick Eviction Process: Notices & Your Rights",
     excerpt:
-      "An eviction notice isn't an eviction. The notice types, the 15-day/7-day pay window, and how the Residential Tenancies Tribunal decides disputes.",
+      "Only a Residential Tenancies Officer or a judge can evict. How the Tenant and Landlord Relations Office handles eviction applications, the 7-day Notice to Vacate and the 15-day Final Notice.",
     date: "September 14, 2026",
     category: "New Brunswick",
   },

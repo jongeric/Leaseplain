@@ -97,7 +97,7 @@ export default function WhatIsALeaseAgreementPage() {
                 <p className="text-slate-700 leading-relaxed mb-4">
                   A lease agreement is a legally binding contract between a tenant and a landlord.
                   It sets out the terms under which the tenant can occupy the rental unit — including
-                  how much rent is owed, when it's due, how long the tenancy lasts, and the rules
+                  how much rent is owed, when it&apos;s due, how long the tenancy lasts, and the rules
                   both parties must follow.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
@@ -107,7 +107,7 @@ export default function WhatIsALeaseAgreementPage() {
                   notice process.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
-                  In plain terms: it's the rulebook for your tenancy, and both sides have agreed
+                  In plain terms: it&apos;s the rulebook for your tenancy, and both sides have agreed
                   to follow it.
                 </p>
               </div>
@@ -222,6 +222,9 @@ export default function WhatIsALeaseAgreementPage() {
                     the rest of the lease remains valid.
                   </p>
                 </div>
+              </div>
+              <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">
+                <p className="font-semibold text-slate-900 mb-1">Next steps</p>Ready to check a real lease? Follow <Link href="/resources/how-to-read-a-lease" className="text-blue-600 hover:underline">how to read a lease</Link>, look up clauses in <Link href="/resources/lease-agreement-explained" className="text-blue-600 hover:underline">lease agreement explained</Link>, or, in Ontario, the <Link href="/resources/ontario-standard-lease-guide" className="text-blue-600 hover:underline">Ontario standard lease guide</Link>.
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

@@ -143,7 +143,7 @@ export default function LeaseAgreementExplainedPage() {
               Lease Agreement Explained: Every Section Decoded
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              What does your lease actually say — and what does it mean? Here's every standard
+              What does your lease actually say — and what does it mean? Here&apos;s every standard
               section of a residential lease, translated from legalese into plain English.
             </p>
           </div>
@@ -172,6 +172,9 @@ export default function LeaseAgreementExplainedPage() {
               ))}
             </div>
 
+              <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">
+                <p className="font-semibold text-slate-900 mb-1">Which guide do you need?</p>This page explains what each common lease clause means. For a step-by-step method to check a lease before signing, see <Link href="/resources/how-to-read-a-lease" className="text-blue-600 hover:underline">how to read a lease</Link>. In Ontario, most leases must use the government form: see the <Link href="/resources/ontario-standard-lease-guide" className="text-blue-600 hover:underline">Ontario standard lease guide</Link>.
+              </div>
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

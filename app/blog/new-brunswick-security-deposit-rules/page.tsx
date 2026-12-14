@@ -40,11 +40,11 @@ const faqItems = [
   },
   {
     q: "How do I get my deposit back in New Brunswick?",
-    a: "Apply to Service New Brunswick for your refund. The landlord then has about 7 days to file a claim; if they don't, the deposit is returned to you. Deductions are only for unpaid rent or damage beyond normal wear and tear, and the Tribunal decides any dispute.",
+    a: "Apply to Service New Brunswick for your refund. The landlord then has about 7 days to file a claim; if they don't, the deposit is returned to you. Deductions are only for unpaid rent or damage beyond normal wear and tear, and if you disagree, you tell the Tenant and Landlord Relations Office.",
   },
   {
     q: "Can my landlord keep my deposit for cleaning?",
-    a: "No — not for routine cleaning or normal wear and tear. Only genuine damage or unpaid rent can be claimed, and the Tribunal decides disputes.",
+    a: "No — not for routine cleaning or normal wear and tear. Only genuine damage or unpaid rent can be claimed, and if you disagree, you tell the Tenant and Landlord Relations Office.",
   },
 ];
 
@@ -120,7 +120,7 @@ export default function NewBrunswickSecurityDepositRulesPage() {
                   "The landlord must send it to the <strong>Tenant and Landlord Relations Office (Service NB) within 15 days</strong> — they can't hold it themselves.",
                   "Interest earned on deposits held by the province is paid to the Crown, not to the tenant (Residential Tenancies Act, s. 8.1).",
                   "To get it back, apply to Service NB; the landlord then has about <strong>7 days to file a claim</strong> or it's returned.",
-                  "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — the Tribunal decides disputes.",
+                  "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — if you disagree, you tell the Tenant and Landlord Relations Office.",
                 ]} />
                 <ContextCta variant="deposit" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_after_takeaways" />
                 <ReviewedByline jurisdiction="New Brunswick's Residential Tenancies Act" updated="September 2026" />
@@ -138,12 +138,12 @@ export default function NewBrunswickSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Getting It Back</h2>
-                  <p className="text-slate-700 leading-relaxed">At the end of the tenancy you apply to Service New Brunswick for your refund. The <strong>landlord then has about 7 days to file a claim</strong> against the deposit — if they don&apos;t, the money is returned to you. A landlord can only claim it for unpaid rent or damage beyond normal wear and tear, and the Residential Tenancies Tribunal decides any dispute.</p>
+                  <p className="text-slate-700 leading-relaxed">At the end of the tenancy you apply to Service New Brunswick for your refund. The <strong>landlord then has about 7 days to file a claim</strong> against the deposit — if they don&apos;t, the money is returned to you. A landlord can only claim it for unpaid rent or damage beyond normal wear and tear, and if you disagree with a claim, you tell the Tenant and Landlord Relations Office.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If There&apos;s a Dispute</h2>
-                  <p className="text-slate-700 leading-relaxed">Because the money is held by the government, a landlord can&apos;t simply keep it. If you disagree with a claim, the <strong>Residential Tenancies Tribunal</strong> decides. Move-in and move-out photos are your strongest evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">Because the money is held by the government, a landlord can&apos;t simply keep it. If you disagree with a claim, tell the <strong>Tenant and Landlord Relations Office</strong> and be ready to explain why and provide evidence. Move-in and move-out photos are your strongest evidence.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_before_faq" />

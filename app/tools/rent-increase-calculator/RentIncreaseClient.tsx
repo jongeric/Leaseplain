@@ -19,7 +19,7 @@ const PROVINCE_LIMITS: Record<string, { year: number; limit: number | null; note
   MB: { year: 2025, limit: null, note: "Manitoba: increases must be reasonable; guideline varies annually" },
   SK: { year: 2025, limit: null, note: "Saskatchewan has no provincial cap on rent increases" },
   NS: { year: 2025, limit: 5.0, note: "Nova Scotia has a 5% annual rent increase cap, extended through 2027" },
-  NB: { year: 2025, limit: 3.0, note: "New Brunswick has a 3% annual rent increase cap (effective Feb 1, 2025), up to 9% with Tribunal approval for renovations" },
+  NB: { year: 2025, limit: 3.0, note: "New Brunswick has a 3% annual rent increase cap (effective Feb 1, 2025), up to 9% with approval from the Tenant and Landlord Relations Office for renovations" },
   PE: { year: 2026, limit: 2.0, note: "PEI's maximum allowable rent increase for 2026 is 2%, set by the Director of Residential Tenancy" },
   NL: { year: 2025, limit: null, note: "Newfoundland & Labrador has no rent increase cap" },
 };

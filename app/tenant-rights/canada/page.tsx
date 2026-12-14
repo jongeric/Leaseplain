@@ -103,7 +103,7 @@ const tribunalTable = [
   { province: "Quebec", tribunal: "Tribunal administratif du logement (TAL)", fee: "Varies", website: "tal.gouv.qc.ca" },
   { province: "Manitoba", tribunal: "Residential Tenancies Branch", fee: "$50 (compensation claim)", website: "manitoba.ca/rtb" },
   { province: "Saskatchewan", tribunal: "Office of Residential Tenancies (ORT)", fee: "$50", website: "saskatchewan.ca/ort" },
-  { province: "New Brunswick", tribunal: "Tenant and Landlord Relations Office / Residential Tenancies Tribunal", fee: "No fee for a rent-increase review", website: "gnb.ca/renting" },
+  { province: "New Brunswick", tribunal: "Tenant and Landlord Relations Office", fee: "No fee for a rent-increase review", website: "gnb.ca/renting" },
   { province: "Nova Scotia", tribunal: "Residential Tenancies Program", fee: "$31.15", website: "novascotia.ca/tenancies" },
   { province: "PEI", tribunal: "Director of Residential Tenancy (IRAC)", fee: "Confirm with IRAC", website: "irac.pe.ca" },
 ];

@@ -192,7 +192,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     tribunal: "Tenant and Landlord Relations Office",
     tribunal_url: "gnb.ca/en/topic/family-home-community/renting.html",
     deposit: "Security deposit: max 1x monthly rent.",
-    rent_control: "3% annual cap (effective Feb 1, 2025), up to 9% with Tribunal approval for renovations.",
+    rent_control: "3% annual cap (effective Feb 1, 2025), up to 9% with approval from the Tenant and Landlord Relations Office for renovations.",
     notice_rent_increase: "3 months written notice",
     notice_entry: "24 hours written notice",
     notice_eviction_nonpayment: "15 days",

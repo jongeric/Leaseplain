@@ -559,7 +559,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
       who: "Free plain-language legal information",
       cost: "Free",
       detail:
-        "The Public Legal Education and Information Service of New Brunswick (PLEIS-NB) publishes clear guides on tenant rights and the Tribunal process, in English and French.",
+        "The Public Legal Education and Information Service of New Brunswick (PLEIS-NB) publishes clear guides on tenant rights and the tenancy process, in English and French.",
     },
     {
       title: "Legal Aid New Brunswick",

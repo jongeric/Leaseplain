@@ -18,15 +18,15 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Notice to End Tenancy 2026: Tenant & Landlord Rules | LeasePlain",
-  description: "Alberta tenants must give one full tenancy month's written notice to end a monthly tenancy. Landlord notice periods, fixed-term rules and valid notices.",
+  title: "Alberta Notice to Vacate: Tenant & Landlord Rules (2026) | LeasePlain",
+  description: "Monthly tenants give one tenancy month's written notice; landlords need 3 tenancy months, or a year for major renovations. Fixed terms end without notice.",
   path: "/blog/alberta-notice-to-end-tenancy",
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Alberta, explained simply.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/alberta-notice-to-end-tenancy/opengraph-image.png",
-  keywords: ["how much notice to move out alberta", "notice to end tenancy alberta", "one month notice alberta", "landlord notice alberta", "ending periodic tenancy alberta"],
+  keywords: ["notice to vacate alberta", "how much notice to move out alberta", "notice to end tenancy alberta", "landlord notice alberta", "ending periodic tenancy alberta"],
 });
 
 const faqItems = [
@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice does my landlord have to give in Alberta?",
-    a: "For landlord reasons like moving in, major renovation, or sale to an occupying buyer, usually 90 days' written notice. For unpaid rent or a substantial breach, a 14-day notice; for serious cases, as little as 24 hours.",
+    a: "To end a monthly periodic tenancy for a reason the Act allows (the landlord or a relative moving in, a completed sale where the buyer asks in writing, demolition), at least three tenancy months' written notice. Major renovations that need the unit empty, or a condo conversion, need one year's notice. For unpaid rent or a substantial breach, a 14-day notice; for serious damage or an assault or threat, as little as 24 hours. A fixed-term lease ends on its end date without any notice.",
   },
   {
     q: "Do I have to give notice when my fixed-term lease ends in Alberta?",
@@ -56,7 +56,7 @@ export default function AlbertaNoticeToEndTenancyPage() {
         description={"How much notice you must give to move out of an Alberta rental, and how much your landlord must give you. Periodic tenancy notice, landlord reasons, fixed-term rules, and what makes a notice valid."}
         url="https://leaseplain.com/blog/alberta-notice-to-end-tenancy"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-14"
         keywords={["how much notice to move out alberta", "notice to end tenancy alberta", "one month notice alberta"]}
       />
       <BreadcrumbSchema items={[
@@ -107,7 +107,7 @@ export default function AlbertaNoticeToEndTenancyPage() {
                 How Much Notice to End a Tenancy in Alberta?
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Ending a tenancy in Alberta depends on the type of tenancy and who&apos;s ending it. Give the wrong amount of notice, or time it wrong, and the notice may not count. Here&apos;s how to do it right.
+                In Alberta, a monthly tenant must give one full tenancy month&apos;s written notice to move out. A landlord needs at least three tenancy months&apos; notice to end a monthly tenancy, and only for a reason the law allows, or one year for major renovations. A fixed-term lease ends on its end date with no notice needed.
               </p>
             </div>
           </section>
@@ -118,13 +118,35 @@ export default function AlbertaNoticeToEndTenancyPage() {
                 <KeyTakeaways items={[
                   "Monthly tenants give <strong>one full tenancy month's</strong> written notice, before the first day of that month (one week for weekly).",
                   "A <strong>fixed-term lease ends automatically</strong> on its last day — usually no notice needed, but check your agreement.",
-                  "Landlord reasons (own use, major renovation, sale to an occupying buyer) generally need <strong>90 days' notice</strong>.",
+                  "Landlord reasons on a monthly tenancy (moving in, a completed sale, demolition) need <strong>three tenancy months' notice</strong>; major renovations or a condo conversion need <strong>one year</strong>.",
                   "Unpaid rent or a substantial breach is a <strong>14-day notice</strong>; serious safety or damage cases as little as 24 hours.",
                   "You can only be physically removed by an <strong>order and a civil enforcement bailiff</strong> — never by the landlord.",
                 ]} />
                 <ContextCta variant="notice-check" province="AB" ctaId="blog_alberta_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Alberta Notice Periods at a Glance</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">People often call it a &ldquo;notice to vacate&rdquo;; the <em>Residential Tenancies Act</em> calls it a notice to terminate. Every notice must be in writing. These are the minimums Alberta sets:</p>
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-sm border border-slate-200 rounded-xl">
+                      <thead className="bg-slate-50 text-left text-slate-900">
+                        <tr><th className="p-3 font-semibold">Type of tenancy</th><th className="p-3 font-semibold">Tenant gives</th><th className="p-3 font-semibold">Landlord gives</th></tr>
+                      </thead>
+                      <tbody className="text-slate-700 divide-y divide-slate-200">
+                        <tr><td className="p-3">Weekly</td><td className="p-3">One tenancy week</td><td className="p-3">One tenancy week</td></tr>
+                        <tr><td className="p-3">Monthly</td><td className="p-3">One tenancy month</td><td className="p-3">Three tenancy months, for a reason the Act allows</td></tr>
+                        <tr><td className="p-3">Yearly</td><td className="p-3">60 days before the end of a tenancy year</td><td className="p-3">90 days before the end of a tenancy year</td></tr>
+                        <tr><td className="p-3">Periodic: major renovation needing the unit empty, or condo conversion</td><td className="p-3">n/a</td><td className="p-3">One year</td></tr>
+                        <tr><td className="p-3">Fixed term</td><td className="p-3">None: it ends on its end date</td><td className="p-3">None: it ends on its end date</td></tr>
+                        <tr><td className="p-3">Unpaid rent or substantial breach</td><td className="p-3">n/a</td><td className="p-3">14 clear days</td></tr>
+                        <tr><td className="p-3">Significant damage, or an assault or threat</td><td className="p-3">n/a</td><td className="p-3">24 hours</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="text-slate-600 text-sm leading-relaxed mt-3">A late notice doesn&apos;t fail outright. On a monthly tenancy it ends the tenancy on the last day of the next complete tenancy month instead. For example, a tenant who gives notice on June 2 to leave June 30 is on the hook until July 31. Source: Alberta.ca, Ending a tenancy.</p>
+                </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If You Want to Move Out (Periodic Tenancy)</h2>
@@ -140,8 +162,8 @@ export default function AlbertaNoticeToEndTenancyPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">When the Landlord Ends a Periodic Tenancy</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">A landlord can end a periodic tenancy for specific reasons with set notice, such as:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Landlord or family moving in, major renovations, sale to a buyer who&apos;ll occupy, or conversion:</strong> typically 90 days&apos; written notice.</li>
-                    <li><strong>Certain condominium conversions:</strong> longer notice applies.</li>
+                    <li><strong>The landlord or a relative moving in, a sale where all conditions are met and the buyer asks in writing, demolition, or a change to non-residential use:</strong> at least three tenancy months&apos; written notice on a monthly tenancy.</li>
+                    <li><strong>Major renovations that need the unit empty, or conversion to a condo:</strong> one year&apos;s notice. Painting, new flooring and routine maintenance don&apos;t count as major renovations.</li>
                     <li>The notice must be in writing, signed, dated, state the reason, and give the correct effective date.</li>
                   </ul>
                 </div>

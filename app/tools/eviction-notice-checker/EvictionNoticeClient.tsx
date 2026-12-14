@@ -100,9 +100,14 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
         note: "14 days' notice for substantial breach of the lease (e.g. damage, disturbance, illegal activity).",
       },
       {
-        label: "3-Month Notice – End of fixed-term tenancy",
+                label: "3-Month Notice – Landlord ends a monthly periodic tenancy",
         requiredDays: 90,
-        note: "3 months' notice required to end a periodic tenancy or to not renew a fixed-term lease.",
+        note: "At least 3 tenancy months' written notice to end a monthly periodic tenancy, and only for a reason the Act allows (e.g. landlord or relative moving in, a completed sale where the buyer asks in writing, demolition). A fixed-term lease ends on its end date without notice.",
+      },
+      {
+        label: "1-Year Notice – Major renovation or condo conversion",
+        requiredDays: 365,
+        note: "One year's notice to end a periodic tenancy for major renovations that require the unit to be vacant, or for conversion to a condominium. Painting, new flooring and routine maintenance don't count.",
       },
     ],
   },

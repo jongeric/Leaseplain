@@ -46,6 +46,7 @@ const S = {
   BC_RTB: { label: "BC Residential Tenancy Branch", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies" },
   BC_EVICT: { label: "Gov. of BC: Types of evictions (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/evictions/types-of-evictions" },
   BC_GL2B: { label: "BC RTB Policy Guideline 2B: Ending a tenancy to demolish, renovate, or convert", href: "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/policy-guidelines/gl02b.pdf" },
+    BC_TA: { label: "Gov. of BC: Tenancy agreements (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/tenancy-agreements" },
   NS_RTA: { label: "Residential Tenancies Act (Nova Scotia Legislature, PDF)", href: "https://www.nslegislature.ca/sites/default/files/legc/statutes/residential%20tenancies.pdf" },
 } satisfies Record<string, Source>;
 
@@ -83,6 +84,8 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/newfoundland-notice-to-end-tenancy": [S.NL_RTA, S.NL_RT],
   "/canadian-lease-laws": CANADA,
   "/blog/alberta-notice-to-end-tenancy": [S.AB_RTA, S.AB_ENDING],
+  "/blog/alberta-eviction-process": [S.AB_RTA, S.AB_ENDING],
+  "/resources/what-is-a-lease-agreement": [S.ON_RTA, S.ON_LEASE, S.ON_RIGHTS, S.BC_TA],
   "/blog/can-you-be-evicted-in-winter-canada": CANADA,
   "/blog/cosigner-guarantor-lease-rights-canada": [S.ON_RTA, S.BC_RTA, S.NS_RTA],
   "/blog/manitoba-notice-to-end-tenancy": [S.MB_RTA, S.MB_REG, S.MB_GUIDE],

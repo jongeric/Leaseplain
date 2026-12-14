@@ -523,7 +523,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me without a reason in Alberta?",
     category: "Eviction",
     shortAnswer:
-      "For a periodic tenancy, a landlord can end it for specified reasons (like moving in, major renovation, or sale to an occupying buyer) with the required notice — usually 90 days. For non-payment or a substantial breach, shorter notice applies. Only a court order and a bailiff can actually remove you.",
+      "For a monthly periodic tenancy, a landlord can end it only for reasons the Act allows (like the landlord or a relative moving in, or a completed sale where the buyer asks in writing), with at least three tenancy months' notice, or one year for major renovations that need the unit empty. For non-payment or a substantial breach, shorter notice applies. Only a court order and a bailiff can actually remove you.",
     blocks: [
       { type: "p", text: "A fixed-term lease simply ends on its last day. In all cases, a landlord can't lock you out or remove your belongings without an order from the RTDRS or the Court." },
     ],

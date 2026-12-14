@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: `Average Rent in Canada by City (Updated ${UPDATED}) | LeasePlain`,
-  description: `Average one-bedroom asking rent in Canada was about $${NATIONAL_1BR.toLocaleString("en-CA")} in ${SNAPSHOT}. Compare Vancouver, Toronto, Halifax, Ottawa, Montreal, Calgary and more.`,
+  description: `Average asking rent in Canada was about $${NATIONAL_1BR.toLocaleString("en-CA")} for a one-bedroom and $${NATIONAL_2BR.toLocaleString("en-CA")} for a two-bedroom in ${SNAPSHOT}. Compare major cities.`,
   path: "/average-rent-by-city-canada",
   ogDescription: "Approximate average one-bedroom rent across major Canadian cities, and how each compares to the national average.",
   type: "article",

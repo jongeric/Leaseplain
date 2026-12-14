@@ -15,6 +15,7 @@ import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -24,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Alberta eviction notice types, the RTDRS and court process, and how eviction actually works.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/alberta-eviction-process/opengraph-image.png",
   keywords: ["alberta eviction process", "eviction notice alberta", "rtdrs alberta", "14 day eviction notice alberta", "how to fight eviction alberta"],
 });
@@ -56,7 +57,7 @@ export default function AlbertaEvictionProcessPage() {
         description={"An eviction notice in Alberta isn't an automatic removal. The notice types, how to respond, the RTDRS and court process, and why only a bailiff — never the landlord — can actually remove you."}
         url="https://leaseplain.com/blog/alberta-eviction-process"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-14"
         keywords={["alberta eviction process", "eviction notice alberta", "rtdrs alberta"]}
       />
       <BreadcrumbSchema items={[
@@ -123,7 +124,7 @@ export default function AlbertaEvictionProcessPage() {
                   "Only after an order is granted can a bailiff schedule the <strong>actual removal</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="AB" ctaId="blog_alberta_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -138,7 +139,7 @@ export default function AlbertaEvictionProcessPage() {
                     <li><strong>14-day notice for unpaid rent:</strong> you can usually stop it by paying the overdue rent before the termination date.</li>
                     <li><strong>14-day notice for a substantial breach:</strong> for serious or repeated problems; you can dispute it.</li>
                     <li><strong>24-hour notice:</strong> only for the most serious situations, like major damage or a threat to safety.</li>
-                    <li><strong>90-day notice:</strong> for landlord reasons such as moving in, major renovation, or a sale to an occupying buyer.</li>
+                    <li><strong>Three-month notice:</strong> to end a monthly tenancy for landlord reasons such as the landlord or a relative moving in, or a completed sale where the buyer asks in writing. Major renovations that need the unit empty, or a condo conversion, need <strong>one year&apos;s</strong> notice.</li>
                   </ul>
                 </div>
 
@@ -197,6 +198,7 @@ export default function AlbertaEvictionProcessPage() {
             </div>
           </section>
           <TenantHelpCities province="AB" />
+          <ReviewedBy path="/blog/alberta-eviction-process" />
         </main>
 
         <Footer />

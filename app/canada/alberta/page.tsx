@@ -20,13 +20,13 @@ export const metadata: Metadata = buildMetadata({
 
 const albertaProtections = [
   "Security deposits are capped at one month's rent — this is the maximum regardless of lease length.",
-  "Landlords must provide a statement of account within 10 days of tenancy end. The final statement of account must be delivered within 30 days of possession being given up.",
-  "For a fixed-term lease, landlords must give at least 3 months notice if they do not intend to renew.",
-  "Month-to-month tenants must receive at least 3 months notice to vacate; week-to-week tenants require one week's notice.",
+  "Within 10 days of the tenant giving up possession, the landlord must return the deposit plus interest, or return the balance with a statement of account (or an estimate of deductions). Any final statement and money owing are due within 30 days after the tenancy ends.",
+  "A fixed-term lease ends on its end date without notice from either side, unless you both agree to continue.",
+  "To end a month-to-month tenancy, a landlord needs a reason the Act allows and at least 3 tenancy months' written notice (one year for major renovations or a condo conversion); week-to-week tenancies need one week's notice.",
   "Alberta has no province-wide rent control — landlords can raise rent by any amount, but only once per year and with 3 months written notice.",
   "Tenants can apply to the Residential Tenancy Dispute Resolution Service (RTDRS) for most tenancy disputes.",
   "Landlords cannot enter a unit without proper notice — at least 24 hours for most purposes.",
-  "Tenants can withhold rent into an interest-bearing account (rent escrow) under specific conditions when a landlord fails to maintain the unit.",
+  "Tenants can't withhold rent over repairs. If a landlord fails to maintain the unit, your options include reporting it to public health and applying to the RTDRS or court.",
 ];
 
 const albertaLeaseIssues = [

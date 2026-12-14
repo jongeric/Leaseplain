@@ -478,7 +478,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/alberta-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Alberta?",
     excerpt:
-      "How much notice you must give to move out, and how much your landlord must give you. Periodic notice, the 90-day landlord notice, fixed-term rules, and what makes a notice valid in Alberta.",
+      "How much notice you must give to move out, and how much your landlord must give you. Periodic notice, the three-month and one-year landlord notices, fixed-term rules, and what makes a notice valid in Alberta.",
     date: "September 11, 2026",
     category: "Alberta",
   },

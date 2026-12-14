@@ -70,7 +70,7 @@ const canadaProvinces = [
     name: "New Brunswick",
     href: "/canada/new-brunswick",
     law: "Residential Tenancies Act",
-    highlight: "3% annual rent cap, Residential Tenancies Tribunal disputes",
+    highlight: "3% annual rent cap, disputes handled by the Tenant and Landlord Relations Office",
   },
   {
     name: "Saskatchewan",

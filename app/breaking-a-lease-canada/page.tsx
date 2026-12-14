@@ -44,7 +44,7 @@ const ROWS: Array<{
   { prov: "Manitoba", route: "Assign/sublet (consent not unreasonably withheld); mutual agreement", owe: "Rent until re-rented", note: "Landlord must take reasonable steps to re-rent; you're liable only for the actual shortfall." },
   { prov: "Saskatchewan", route: "Assign/sublet; mutual agreement", owe: "Rent until re-rented", note: "Duty to mitigate applies. Early-termination allowed for domestic violence with a certificate." },
   { prov: "Nova Scotia", route: "Assign/sublet (consent not unreasonably withheld); mutual agreement", owe: "Rent until re-rented", note: "Early termination allowed in set situations (safety, domestic violence, care facility)." },
-  { prov: "New Brunswick", route: "Mutual agreement; Residential Tenancies Tribunal", owe: "Varies — tribunal can set terms", note: "The Tribunal can end a lease early and decide what, if anything, is owed." },
+  { prov: "New Brunswick", route: "Mutual agreement; written notice under the Residential Tenancies Act", owe: "Check with the Tenant and Landlord Relations Office", note: "Fixed-term leases end automatically at the end of the term. Contact the Tenant and Landlord Relations Office (1-888-762-8600) about ending a lease early." },
   { prov: "Prince Edward Island", route: "Assign/sublet; mutual agreement", owe: "Rent until re-rented", note: "Landlord must mitigate; early termination for domestic violence is available." },
   { prov: "Newfoundland & Labrador", route: "Mutual agreement; assign/sublet", owe: "Rent until re-rented", note: "Liability is limited by the landlord's duty to re-rent the unit." },
 ];

@@ -264,7 +264,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "landlord-entry": {
       period: "24 hours",
       legalBasis: "Residential Tenancies Act (New Brunswick) — 24 hours' notice (written for repairs); entry for repairs only between 8 a.m. and 8 p.m., not on Sundays or holidays (gnb.ca).",
-      nonComplianceNote: "Unauthorized entry may be raised as a complaint with the Residential Tenancies Tribunal.",
+      nonComplianceNote: "Unauthorized entry may be raised as a complaint with the Tenant and Landlord Relations Office.",
     },
     "tenant-ending": {
       period: "1 month (month-to-month); 3 months (year-to-year)",
@@ -279,7 +279,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "eviction-nonpayment": {
       period: "7 days to pay (15 days for a repeat notice)",
       legalBasis: "Residential Tenancies Act (New Brunswick) — a Notice to Vacate for unpaid rent; paying within 7 days cancels it. A repeat Final Notice to Vacate gives at least 15 days (gnb.ca).",
-      nonComplianceNote: "Tenant may apply to the Residential Tenancies Tribunal to dispute. Physical eviction requires a formal order.",
+      nonComplianceNote: "The tenant may dispute the notice with the Tenant and Landlord Relations Office. Only a Residential Tenancies Officer or a Court of King's Bench judge can evict a tenant.",
     },
     "eviction-cause": {
       period: "Set by a residential tenancies officer",

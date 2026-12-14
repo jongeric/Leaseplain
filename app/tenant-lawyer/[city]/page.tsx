@@ -80,7 +80,7 @@ function cityFaqs(name: string, province: "ON" | "BC" | "AB" | "QC" | "MB" | "NS
     : province === "SK"
     ? "You don't need a lawyer for the Office of Residential Tenancies (ORT) — it's built to be accessible, and free clinics can help you prepare."
     : province === "NB"
-    ? "You don't need a lawyer for the Residential Tenancies Tribunal — it's designed to be accessible, and PLEIS-NB and community services can help you prepare."
+    ? "You don't need a lawyer to deal with the Tenant and Landlord Relations Office — the process is designed to be accessible, and PLEIS-NB and community services can help you prepare."
     : province === "PE"
     ? "You don't need a lawyer for the Residential Tenancy Office (IRAC) — it's designed to be accessible, and community legal information can help you prepare."
     : province === "NL"
@@ -97,7 +97,7 @@ function cityFaqs(name: string, province: "ON" | "BC" | "AB" | "QC" | "MB" | "NS
     : province === "SK"
     ? `Start with the Office of Residential Tenancies (ORT) for information and forms, and free clinics like CLASSIC and Pro Bono Law Saskatchewan. Legal Aid Saskatchewan can help eligible lower-income renters in ${name}.`
     : province === "NB"
-    ? `Start with the Residential Tenancies Tribunal and PLEIS-NB's plain-language guides. Legal Aid New Brunswick can help eligible lower-income renters in ${name}.`
+    ? `Start with the Tenant and Landlord Relations Office and PLEIS-NB's plain-language guides. Legal Aid New Brunswick can help eligible lower-income renters in ${name}.`
     : province === "PE"
     ? `Start with the Residential Tenancy Office (IRAC) for forms and information, and Community Legal Information PEI. Legal Aid and community services can help eligible renters in ${name}.`
     : province === "NL"

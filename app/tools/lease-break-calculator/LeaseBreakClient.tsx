@@ -125,7 +125,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     actionSteps: [
       "Notify your landlord in writing as soon as possible.",
       "You may owe damages — confirm the landlord is actively trying to re-rent.",
-      "Contact the Residential Tenancies Tribunal of New Brunswick for guidance.",
+      "Contact New Brunswick's Tenant and Landlord Relations Office for guidance.",
       "Keep records of all written communication.",
     ],
   },

@@ -14,41 +14,40 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "New Brunswick Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
-  description: "Understand your rights as a New Brunswick renter under the Residential Tenancies Act. Learn about the Residential Tenancies Tribunal (RTT), rent control cap, deposit rules, and lease protections in Moncton, Fredericton, and Saint John.",
+  description: "Understand your rights as a New Brunswick renter under the Residential Tenancies Act. Learn about the 3% rent cap, deposit rules, landlord entry notice, and where to get help from the Tenant and Landlord Relations Office.",
   path: "/canada/new-brunswick",
 });
 
 const tenantProtections = [
-  "Security deposits are capped at one month's rent and must be remitted by the landlord to the Residential Tenancies Tribunal (RTT) within 15 days of collection — landlords do not hold deposits themselves.",
+  "A security deposit is capped at one month's rent for month-to-month, year-to-year and fixed-term leases (one week's rent for a week-to-week lease), and a landlord cannot ask for both the first and last month's rent.",
+  "A landlord who collects a security deposit must submit it to the Tenant and Landlord Relations Office within 15 days; the Office sends a Certificate of Deposit to the landlord and tenant.",
   "Rent can only be increased once every 12 months, and the landlord must give 6 months written notice before the increase takes effect.",
   "Tenants who receive a rent increase notice can accept it, end the tenancy with written notice, or request a review within 60 days.",
-  "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
-  "Tenants cannot be evicted without a formal order from the Residential Tenancies Tribunal — self-help eviction is illegal.",
-  "Security deposits must be returned within 7 days if there is no dispute, or within 30 days with an itemized written statement.",
-  "The Residential Tenancies Tribunal offers fully bilingual services in English and French — Canada's only officially bilingual province.",
-  "Landlords must maintain the rental unit in a habitable condition and comply with health and safety standards.",
+  "A landlord must give notice before entering an occupied unit unless it is an emergency: at least 24 hours for viewings and inspections, and at least seven days' written notice for routine maintenance. Entering without notice is an offence under the Act.",
+  "A landlord who wants a tenant out must ask the Residential Tenancies Tribunal; only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant.",
+  "A tenant cannot be evicted for making a complaint against the landlord; the tenant can file an application with the Tenant and Landlord Relations Office within 15 days of being served the notice.",
+  "A landlord has seven days from the end of the tenancy to make a claim against the security deposit (unpaid rent or utilities, late fees, cleaning or repairs); each tenant on the Certificate of Deposit applies separately to get their share back.",
 ];
 
 const watchInLeases = [
-  "Deposits exceeding one month's rent — this is above New Brunswick's legal maximum and is unlawful.",
-  "Clauses allowing the landlord to enter without 24 hours written notice for routine repairs or inspections.",
+  "A deposit above the limit for your lease type (one month's rent for most leases) or a request for both first and last month's rent.",
+  "Clauses allowing the landlord to enter without the notice the Act requires (24 hours for viewings and inspections; seven days' written notice for routine maintenance).",
   "Rent increase clauses that do not comply with the 6-month written notice requirement or that allow more than one increase per 12 months.",
-  "Provisions attempting to waive the tenant's right to apply to the Residential Tenancies Tribunal.",
   "Leases that try to waive the tenant's right to request a review of a rent increase within 60 days of the notice.",
 ];
 
 const cities = [
-  { name: "Moncton", desc: "New Brunswick's fastest-growing city — strong bilingual rental market, RTT office located here" },
-  { name: "Fredericton", desc: "Provincial capital — government and university rental market, RTT main office in Fredericton" },
-  { name: "Saint John", desc: "New Brunswick's oldest city — affordable rental market with heritage housing stock" },
+  { name: "Moncton", desc: "Moncton tenants deal with the same provincial Tenant and Landlord Relations Office (PO Box 5001, Moncton) as the rest of New Brunswick" },
+  { name: "Fredericton", desc: "Provincial capital; the same provincial rules and 3% rent cap apply as everywhere in New Brunswick" },
+  { name: "Saint John", desc: "The same provincial rules and 3% rent cap apply in Saint John as everywhere in New Brunswick" },
 ];
 
 const faqItems = [
-                  { q: "Is there rent control in New Brunswick?", a: "Yes. New Brunswick introduced a 3% annual rent increase cap effective February 1, 2025. Landlords must apply for permission to go above the cap, up to 9%, for justified capital expenditures on renovations, with supporting evidence. Landlords must give tenants 6 months written notice before any rent increase takes effect." },
-                  { q: "What is the maximum security deposit in New Brunswick?", a: "New Brunswick caps security deposits at one month's rent. The landlord must remit the deposit to the Residential Tenancies Tribunal (RTT) within 15 days of collection — the landlord does not hold it. The deposit is returned within 7 days of the tenancy ending, minus any valid deductions." },
-                  { q: "How do I resolve a landlord-tenant dispute in New Brunswick?", a: "File a complaint with the Residential Tenancies Tribunal (RTT), administered by Service New Brunswick. The RTT mediates and adjudicates disputes at little or no cost, with fully bilingual services in English and French." },
-                  { q: "Can a New Brunswick landlord evict a tenant without cause?", a: "Not without a listed reason. Under the Residential Tenancies Act (s. 24.12), a landlord can only serve a notice of termination for reasons such as the landlord or a close family member moving in for at least three months, or converting the unit to a non-residential use. For a month-to-month tenancy the notice must be served at least one month before the end of a month (s. 24(1)), and the tenant can ask a residential tenancies officer to review it within 15 days. Non-payment of rent uses a separate Notice to Vacate." },
-                  { q: "Is New Brunswick's tenancy law available in French?", a: "Yes. New Brunswick is Canada's only officially bilingual province. The Residential Tenancies Act and government services are fully available in both English and French." }
+                  { q: "Is there rent control in New Brunswick?", a: "Yes. New Brunswick has had a 3% annual rent increase cap since February 2025, maintained for 2027. Landlords must apply for permission to go above the cap, up to 9%, for justified capital expenditures on renovations, with supporting evidence. Landlords must give tenants 6 months written notice before any rent increase takes effect." },
+                  { q: "What is the maximum security deposit in New Brunswick?", a: "For month-to-month, year-to-year and fixed-term leases the maximum is one month's rent; for a week-to-week lease it is one week's rent (a mobile home site lease allows up to three months). A landlord can't ask for both first and last month's rent. The landlord must submit the deposit to the Tenant and Landlord Relations Office within 15 days. When you move out, apply for the return of your deposit; the landlord has seven days from the end of the tenancy to make a claim against it." },
+                  { q: "How do I resolve a landlord-tenant dispute in New Brunswick?", a: "Contact the Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca, weekdays 8:30 a.m. to 4 p.m.), which handles applications and reviews for tenants. If a claim is made against your deposit and you disagree, tell the Office and be ready to explain why and to provide evidence; staff will walk you through the hearing process." },
+                  { q: "Can a New Brunswick landlord evict a tenant on their own?", a: "No. An eviction is a legal proceeding in which a landlord asks the Residential Tenancies Tribunal for an order, and only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant. A tenant can't be evicted for making a complaint against the landlord; if that happens, file an application with the Tenant and Landlord Relations Office within 15 days of being served the notice." },
+                  { q: "How much notice must a landlord give before entering a unit?", a: "Except in an emergency, a landlord must give notice. For viewings (to buyers or new tenants) and inspections, at least 24 hours. For routine maintenance or normal repairs, at least seven days' written notice. After a tenant asks in writing for a repair, the landlord may enter without notice within two working days; after that, at least 24 hours' written notice is required. Entry for repairs is limited to 8 a.m. to 8 p.m., excluding Sundays and holidays, unless it is an emergency or at the tenant's request." }
 ];
 
 const speakableSchema = {
@@ -93,11 +92,11 @@ export default function NewBrunswickPage() {
               New Brunswick Tenant Rights: Lease Help &amp; Renter Protections
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              New Brunswick's <em>Residential Tenancies Act</em> governs landlord-tenant relationships
+              New Brunswick&apos;s <em>Residential Tenancies Act</em> governs landlord-tenant relationships
               across Canada's only officially bilingual province. With a 3% annual rent increase cap
-              (effective February 1, 2025), strong notice requirements, and a fully bilingual
-              Residential Tenancies Tribunal (RTT), NB renters in Moncton, Fredericton, and Saint John
-              need to understand exactly what protections the law provides.
+              (in effect since February 2025 and maintained for 2027), notice requirements for rent
+              increases and landlord entry, and a Tenant and Landlord Relations Office that holds security
+              deposits, NB renters in Moncton, Fredericton, and Saint John need to understand what protections the law provides.
             </p>
           </div>
         </section>
@@ -111,19 +110,15 @@ export default function NewBrunswickPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">New Brunswick Residential Tenancies Act</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The <em>Residential Tenancies Act</em> (New Brunswick) governs the rights and obligations
-                  of landlords and tenants for most residential rental units in the province. Administered
-                  by <strong>Service New Brunswick</strong>, the Act establishes the{" "}
-                  <strong>Residential Tenancies Tribunal (RTT)</strong> as the body responsible for
-                  resolving disputes. The RTT operates offices in Fredericton and Moncton and provides
-                  fully bilingual services in both English and French.
+                  of landlords and tenants for rental units in the province. Day to day, tenants deal with
+                  the <strong>Tenant and Landlord Relations Office</strong>, which holds security deposits,
+                  reviews rent increases and takes applications for assistance. A landlord who wants a
+                  tenant evicted asks the <strong>Residential Tenancies Tribunal</strong> for an order.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
-                  The RTT handles a broad range of landlord-tenant issues including security deposit
-                  disputes, eviction proceedings, repair orders, and illegal lockout complaints. Hearings
-                  can be conducted in person or online. As Canada's only officially bilingual province,
-                  New Brunswick gives tenants the right to conduct all RTT proceedings in the official
-                  language of their choice — a meaningful protection for the province's Francophone
-                  community.
+                  The Office can be reached at 1-888-762-8600 or renting@gnb.ca, Monday to Friday, 8:30 a.m. to 4 p.m.
+                  New Brunswick is Canada&apos;s only officially bilingual province, and the Government of New Brunswick
+                  publishes its renting pages in English and French.
                 </p>
               </div>
 
@@ -142,8 +137,7 @@ export default function NewBrunswickPage() {
               <div className="bg-amber-50 border border-amber-100 rounded-xl p-6">
                 <h3 className="font-semibold text-amber-900 mb-3">New Brunswick Rent Cap Explained</h3>
                 <p className="text-sm text-amber-800 leading-relaxed mb-3">
-                  New Brunswick introduced a <strong>3% annual rent increase cap effective February 1,
-                  2025</strong>. Landlords must apply for permission to go above the cap, up to 9%, for justified capital
+                  New Brunswick has had a <strong>3% annual rent increase cap since February 2025</strong>, maintained for 2027. Landlords must apply for permission to go above the cap, up to 9%, for justified capital
                   expenditures on renovations, with supporting evidence. Rent can only be increased once
                   every 12 months, and the landlord must give <strong>6 months written notice</strong>{" "}
                   before the increase takes effect.
@@ -153,7 +147,7 @@ export default function NewBrunswickPage() {
                   review through the Tenant and Landlord Relations Office. A review request must be made
                   within <strong>60 days</strong> of receiving the notice, and there is no fee. To leave
                   instead, give at least one month&apos;s written notice before the increase starts (one week
-                  for a week-to-week lease). The province has maintained the 3% cap for 2027.</p>
+                  for a week-to-week lease).</p>
               </div>
 
               <div>
@@ -220,7 +214,7 @@ export default function NewBrunswickPage() {
                 <h3 className="font-bold text-lg mb-2">Check your New Brunswick lease</h3>
                 <p className="text-blue-100 text-sm mb-5 leading-relaxed">
                   Our AI reviews your lease against the New Brunswick Residential Tenancies Act and
-                  flags clauses that may exceed deposit limits, waive your RTT rights, or create
+                  flags clauses that may exceed deposit limits, skip required notice, or create
                   unenforceable obligations.
                 </p>
                 <Link

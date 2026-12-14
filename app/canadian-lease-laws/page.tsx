@@ -22,7 +22,7 @@ const provinceData = [
   { province: "Manitoba", law: "Residential Tenancies Act", body: "RTB", rentControl: "Limited", deposit: "0.5x monthly", href: "/canada/manitoba" },
   { province: "Saskatchewan", law: "Residential Tenancies Act", body: "ORT", rentControl: "No", deposit: "1x monthly", href: "/canada/saskatchewan" },
   { province: "Nova Scotia", law: "Residential Tenancies Act", body: "RTO", rentControl: "Yes (5% cap)", deposit: "0.5x monthly (gov't held)", href: "/canada/nova-scotia" },
-  { province: "New Brunswick", law: "Residential Tenancies Act", body: "RTT", rentControl: "Yes (3% cap since Feb 2025)", deposit: "1x monthly", href: "/canada/new-brunswick" },
+  { province: "New Brunswick", law: "Residential Tenancies Act", body: "Tenant and Landlord Relations Office", rentControl: "Yes (3% cap since Feb 2025)", deposit: "1x monthly", href: "/canada/new-brunswick" },
   { province: "Newfoundland & Labrador", law: "Residential Tenancies Act", body: "Service NL (Residential Tenancies Section)", rentControl: "No", deposit: "0.75x monthly", href: "/canada/newfoundland-and-labrador" },
   { province: "PEI", law: "Residential Tenancy Act", body: "IRAC", rentControl: "Yes (Director's annual cap)", deposit: "1x monthly (landlord-held in trust)", href: "/canada/prince-edward-island" },
 ];

@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "Who runs residential tenancies in New Brunswick?",
-    a: "The Residential Tenancies Tribunal, part of Service New Brunswick, which also holds security deposits and resolves disputes.",
+    a: "Evictions go through the Residential Tenancies Tribunal; only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant. The Tenant and Landlord Relations Office holds security deposits and takes tenant applications.",
   },
 ];
 

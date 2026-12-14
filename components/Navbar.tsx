@@ -4,10 +4,9 @@ import Link from "next/link";
 import { useState, useRef, useEffect, useCallback } from "react";
 import { usePathname } from "next/navigation";
 import {
-  Menu, X, ChevronDown, LogOut, LayoutDashboard, ChevronRight,
+  Menu, X, ChevronDown, ChevronRight,
 } from "lucide-react";
-import { useSession, signOut } from "@/lib/auth-client";
-import { useRouter } from "next/navigation";
+import dynamic from "next/dynamic";
 import ThemeToggle from "@/components/ThemeToggle";
 import SiteSearch from "@/components/SiteSearch";
 
@@ -584,21 +583,52 @@ interface MobileSection {
   content: React.ReactNode;
 }
 
+// Signed-out links render immediately (same markup the server sends). The auth
+// client then loads once the browser is idle and swaps in Dashboard / Sign out
+// for signed-in users, so it no longer sits in every page's first-load JS.
+const NavAuth = dynamic(() => import("@/components/NavAuth"), { ssr: false });
+
+function NavAuthSlot({
+  variant,
+  pathname,
+  closeMobile,
+}: {
+  variant: "desktop" | "mobile";
+  pathname: string | null;
+  closeMobile?: () => void;
+}) {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    type IdleWindow = Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number };
+    const w = window as IdleWindow;
+    if (typeof w.requestIdleCallback === "function") {
+      w.requestIdleCallback(() => setReady(true), { timeout: 3000 });
+      return;
+    }
+    const t = setTimeout(() => setReady(true), 1500);
+    return () => clearTimeout(t);
+  }, []);
+  if (ready) return <NavAuth variant={variant} pathname={pathname} closeMobile={closeMobile} />;
+  if (variant === "desktop") {
+    return (
+      <Link href="/login" className="text-sm font-medium text-muted hover:text-ink transition-colors">
+        Log in
+      </Link>
+    );
+  }
+  return (
+    <Link href="/login" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">
+      Log in
+    </Link>
+  );
+}
+
 // ─── Navbar ──────────────────────────────────────────────────────────────────
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
   const pathname = usePathname();
-  const { data: session } = useSession();
-  const router = useRouter();
-  const user = session?.user;
-
-  const handleSignOut = async () => {
-    await signOut();
-    router.push("/");
-    router.refresh();
-  };
 
   const closeMobile = () => {
     setMobileOpen(false);
@@ -769,34 +799,7 @@ export default function Navbar() {
         <div className="hidden xl:flex items-center gap-3">
           <SiteSearch variant="bar" />
           <ThemeToggle />
-          {user ? (
-            <>
-              <Link
-                href="/dashboard"
-                className={`text-sm font-medium flex items-center gap-1.5 transition-colors hover:text-ink ${
-                  pathname === "/dashboard" ? "text-blue-600" : "text-slate-600"
-                }`}
-              >
-                <LayoutDashboard className="w-4 h-4" aria-hidden="true" />
-                Dashboard
-              </Link>
-              <button
-                type="button"
-                onClick={handleSignOut}
-                className="text-sm font-medium flex items-center gap-1.5 text-muted hover:text-ink transition-colors"
-              >
-                <LogOut className="w-4 h-4" aria-hidden="true" />
-                Sign out
-              </button>
-            </>
-          ) : (
-            <Link
-              href="/login"
-              className="text-sm font-medium text-muted hover:text-ink transition-colors"
-            >
-              Log in
-            </Link>
-          )}
+          <NavAuthSlot variant="desktop" pathname={pathname} />
           <Link
             href="/upload"
             className="inline-flex items-center gap-1.5 bg-accent text-accent-fg text-sm font-semibold px-4 py-2.5 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
@@ -868,26 +871,7 @@ export default function Navbar() {
               Contact
             </Link>
 
-            {user ? (
-              <>
-                <Link href="/dashboard" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 flex items-center gap-2">
-                  <LayoutDashboard className="w-4 h-4" aria-hidden="true" />
-                  Dashboard
-                </Link>
-                <button
-                  type="button"
-                  onClick={() => { closeMobile(); handleSignOut(); }}
-                  className="text-left py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 flex items-center gap-2"
-                >
-                  <LogOut className="w-4 h-4" aria-hidden="true" />
-                  Sign out
-                </button>
-              </>
-            ) : (
-              <Link href="/login" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">
-                Log in
-              </Link>
-            )}
+            <NavAuthSlot variant="mobile" pathname={pathname} closeMobile={closeMobile} />
 
             <div className="pt-2 pb-1">
               <Link

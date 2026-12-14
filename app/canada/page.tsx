@@ -64,8 +64,8 @@ const provinces = [
     name: "New Brunswick",
     href: "/canada/new-brunswick",
     law: "Residential Tenancies Act",
-    body: "Residential Tenancies Tribunal (RTT)",
-    highlights: ["3% annual rent increase cap (since Feb 2025)", "Security deposit capped at 1x monthly rent", "Disputes handled by the Residential Tenancies Tribunal (RTT)"],
+    body: "Tenant and Landlord Relations Office",
+    highlights: ["3% annual rent increase cap (since Feb 2025)", "Security deposit capped at 1x monthly rent (one week for week-to-week leases)", "Deposits and rent-increase reviews handled by the Tenant and Landlord Relations Office; evictions by the Residential Tenancies Tribunal"],
   },
   {
     name: "Saskatchewan",

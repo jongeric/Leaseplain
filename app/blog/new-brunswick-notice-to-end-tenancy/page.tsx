@@ -44,7 +44,7 @@ const faqItems = [
   },
   {
     q: "Where are tenancy disputes decided in New Brunswick?",
-    a: "By the Residential Tenancies Tribunal (Service New Brunswick), which resolves disputes and issues decisions. A landlord can't force you out without the proper process.",
+    a: "A landlord who wants a tenant out must ask the Residential Tenancies Tribunal for an order; only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant. The Tenant and Landlord Relations Office handles tenant applications and holds security deposits.",
   },
 ];
 

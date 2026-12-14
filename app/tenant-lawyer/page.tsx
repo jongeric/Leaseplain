@@ -7,6 +7,7 @@ import GetListedForm from "@/components/GetListedForm";
 import { ChevronRight, Scale, MapPin, Phone, Info } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS } from "@/lib/legalHelp";
 import { buildMetadata } from "@/lib/seo";
+import { provinceHelpPath } from "@/lib/provinceHelp";
 
 export const dynamic = "force-static";
 
@@ -125,7 +126,12 @@ export default function TenantLawyerHubPage() {
                 { code: "NL", label: "Newfoundland & Labrador" },
               ] as const).map((prov) => (
                 <div key={prov.code} className="mb-8 last:mb-0">
-                  <h3 className="text-sm font-bold uppercase tracking-wide text-slate-500 mb-3">{prov.label}</h3>
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-slate-500 mb-3">
+                    {prov.label}{" "}
+                    <Link href={provinceHelpPath(prov.code)} className="ml-2 text-xs font-semibold normal-case tracking-normal text-indigo-700 hover:underline">
+                      Province-wide help →
+                    </Link>
+                  </h3>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     {DIRECTORY_CITIES.filter((c) => c.province === prov.code).map((c) => (
                       <Link

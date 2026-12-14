@@ -1,3 +1,15 @@
+// !!! STALE SOURCE: DO NOT REGENERATE FROM THIS FILE !!! (marked December 14, 2026)
+// All 47 pages below exist and have been hand-corrected since this file was
+// written, so their live text differs from the entries here. Known stale claims
+// in this file include: New Brunswick: "Residential Tenancies Tribunal (Service
+// New Brunswick)" as the dispute body and the "with interest" deposit claims
+// (GNB: the Tenant and Landlord Relations Office handles deposits and disputes;
+// interest on held deposits goes to the Crown, RTA s. 8.1), "no fixed rent cap"
+// (NB has had a 3% cap since February 2025), and the old 15-day/7-day eviction
+// wording. Pages for other provinces were also edited in later batches (new Key
+// Takeaways and Sources blocks, official-source fixes), so compare an entry with the
+// live page and its official sources before reusing any text.
+// scripts/gen-province-posts.mjs now refuses to overwrite existing pages.
 // Content specs for province blog posts. Prose lives here; the generator
 // (gen-province-posts.mjs) turns each into a page.tsx identical in structure to
 // the hand-written posts. Text supports **bold** and [label](/href) markdown.

@@ -15,7 +15,6 @@ export function provinceFromSlug(slug: string): Province | undefined {
 export const provinceHelpPath = (p: Province) => `/tenant-legal-help/${PROVINCE_SLUG[p]}`;
 
 function buildFaqs(name: string, province: Province) {
-  const p = PROVINCE_META[province];
   if (province === "ON") {
     return [
       {

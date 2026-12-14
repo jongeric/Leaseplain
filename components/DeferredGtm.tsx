@@ -15,7 +15,7 @@ import { useEffect } from "react";
  *   - GTM_FALLBACK_MS after the window `load` event.
  */
 const GTM_ID = "GTM-WMMH9S7S";
-const GTM_FALLBACK_MS = 3500;
+const GTM_FALLBACK_MS = 1500;
 const INTERACTION_EVENTS = ["pointerdown", "keydown", "scroll", "touchstart", "mousemove"] as const;
 
 export default function DeferredGtm() {

@@ -110,7 +110,7 @@ const provincialTable = [
     province: "New Brunswick",
     rentControl: "Yes (since Feb 2025)",
     currentCap: "3% per year",
-    noticePeriod: "3 months",
+    noticePeriod: "6 months",
     form: "Written notice",
     disputeBody: "Residential Tenancy Tribunal (RTT)",
   },
@@ -472,7 +472,7 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-xs text-slate-500 mb-3">Residential Tenancies Act · Residential Tenancy Tribunal (RTT)</p>
                     <p className="text-sm text-slate-700 leading-relaxed">
                       A 3% annual cap on rent increases has been in place since February 2025. Landlords must
-                      give at least 3 months written notice. Tenants can file a dispute with the Residential
+                      give at least 6 months written notice. Tenants can file a dispute with the Residential
                       Tenancy Tribunal (RTT) at no cost — the RTT is free for tenants.
                     </p>
                   </div>

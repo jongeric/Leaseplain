@@ -22,7 +22,7 @@ const PROVINCES: Record<string, { name: string; noticeDays?: number; noticeMonth
   MB: { name: "Manitoba", noticeMonths: 3, note: "3 months' written notice; capped at the annual guideline (some units exempt)." },
   SK: { name: "Saskatchewan", noticeMonths: 6, note: "Longer notice applies for periodic tenancies (commonly ~1 year for some cases); no rent cap. Confirm with the ORT." },
   NS: { name: "Nova Scotia", noticeMonths: 4, note: "4 months' written notice; increase capped at 5% through end of 2027." },
-  NB: { name: "New Brunswick", noticeMonths: 3, note: "Written notice required; no fixed cap, but large increases can be reviewed." },
+  NB: { name: "New Brunswick", noticeMonths: 6, note: "Six months' written notice; increases are capped at 3% every 12 months." },
   PE: { name: "Prince Edward Island", noticeMonths: 3, note: "3 months' notice; increase capped at the IRAC allowable amount." },
   NL: { name: "Newfoundland & Labrador", noticeMonths: 3, note: "Written notice required; no rent cap. Confirm the exact period for your tenancy." },
 };
@@ -136,7 +136,7 @@ export default function RentIncreaseDateClient({ children }: { children?: React.
             { q: "How often can my landlord raise my rent?", a: "In every province, rent can generally be increased only once every 12 months, and not during the first 12 months of your tenancy. This tool calculates that earliest date from your move-in or last increase." },
             { q: "How much notice does my landlord have to give?", a: "It varies by province: 90 days in Ontario, three months in BC, Alberta, Manitoba, PEI, and (as a minimum) Quebec, and four months in Nova Scotia. The notice must be in writing on the correct form." },
             { q: "What if my landlord raises rent too early or without notice?", a: "An increase that ignores the once-a-year rule or the notice period generally isn't valid. Keep paying your existing lawful rent, object in writing, and raise it with your provincial tenancy authority if needed." },
-            { q: "Does this apply to every unit?", a: "The once-a-year and notice rules apply broadly, but rent-increase caps have exemptions (for example, newer buildings in Ontario and Manitoba, and no cap at all in Alberta, Saskatchewan, New Brunswick, and Newfoundland). Check the rules for your province." },
+            { q: "Does this apply to every unit?", a: "The once-a-year and notice rules apply broadly, but rent-increase caps have exemptions (for example, newer buildings in Ontario and Manitoba, and no cap at all in Alberta, Saskatchewan, and Newfoundland and Labrador). Check the rules for your province." },
           ]} />
         </div>
         {children && <div className="max-w-3xl mx-auto">{children}</div>}

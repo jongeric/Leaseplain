@@ -686,7 +686,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Assuming the full requested increase is automatic — the tribunal often grants less",
     ],
     provinceConsiderations:
-      "Ontario landlords must apply to the Landlord and Tenant Board for an AGI, usually for capital work, security costs, or municipal tax hikes. BC and Manitoba have their own limited above-guideline processes. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent cap, so there's no AGI concept. Post-2018 Ontario units are exempt from the guideline entirely.",
+      "Ontario landlords must apply to the Landlord and Tenant Board for an AGI, usually for capital work, security costs, or municipal tax hikes. BC and Manitoba have their own limited above-guideline processes. Alberta, Saskatchewan, and Newfoundland and Labrador have no rent cap, so there's no AGI concept, and New Brunswick applies a flat 3% cap. Post-2018 Ontario units are exempt from the guideline entirely.",
     faqs: [
       { q: "Do I have to pay an above-guideline increase?", a: "Not unless the tribunal approves it. The landlord must apply and justify the increase, and you can dispute it. Don't pay the portion above the guideline until there's an order." },
       { q: "What reasons justify an AGI?", a: "Typically major capital repairs, large increases in municipal taxes, or significant new security-service costs — not ordinary maintenance or a desire for higher rent." },

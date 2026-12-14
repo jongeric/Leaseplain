@@ -19,12 +19,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Landlord Selling the House? Do You Have to Move Out? (2026) | LeasePlain",
-  description: "Usually not: a sale doesn't end your lease, and the new owner takes over on the same terms. Learn when a buyer can evict (Ontario N12) and your rights.",
+  description: "Selling doesn't end your tenancy by itself. A buyer can end it only with a specific notice: Ontario N12 (60 days), BC three-month notice, or Alberta's sale-based notice.",
   path: "/blog/landlord-selling-property-tenant-rights",
   image: "/blog/landlord-selling-property-tenant-rights/opengraph-image.png",
   type: "article",
   publishedTime: "2026-06-03T00:00:00Z",
-  modifiedTime: "2026-12-06T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   keywords: [
     "landlord selling property tenant rights",
     "does lease survive sale Ontario",
@@ -36,23 +36,23 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Do I have to move out if my landlord sells the house in Ontario?",
-    a: "No. Under the Ontario Residential Tenancies Act, a property sale does not terminate your tenancy. The new owner steps into the landlord's shoes and the lease continues on the same terms. You only have to leave if the new owner (who must be an individual, not a corporation) serves a valid N12 notice and obtains an LTB order — and even then only after the LTB process concludes.",
-  },
-  {
-    q: "Does a new owner have to honour my lease?",
-    a: "Yes. In every Canadian province, a lease 'runs with the land.' When a property sells, the new owner inherits the existing lease, including your rent amount, term, renewal rights, and all other conditions. The new owner cannot impose new terms, demand you sign a new lease, or raise rent outside the normal rent-increase rules.",
+    a: "Not automatically. A sale doesn't end the tenancy. A buyer can only end it through an N12 notice, given by the landlord, if the buyer or an immediate family member (or caregiver) wants to move in, the complex has no more than three residential units, and there's an agreement of purchase and sale. Even then you don't have to leave on the termination date: the landlord must apply to the Landlord and Tenant Board, and only a Board order can evict you.",
   },
   {
     q: "What is a purchaser N12 in Ontario?",
-    a: "A purchaser N12 is an eviction notice under s.49 of the Ontario RTA that allows a purchaser (the person buying the property) to seek vacant possession so they or a close family member can move in. It requires 60 days notice expiring on the last day of a rental period, one month's compensation paid on or before the termination date, and must be on the official LTB Form N12. Even after receiving an N12, you have the right to dispute the eviction at the LTB.",
+    a: "It's the Landlord and Tenant Board's Form N12, used by a landlord to end a tenancy so a purchaser can move in. It needs a termination date at least 60 days after the notice and on the last day of a rental period, and the landlord must pay one month's rent or offer another acceptable unit by the termination date. The September 21, 2026 rule that waives compensation for 120 days' notice doesn't apply to purchaser notices.",
   },
   {
-    q: "Can a corporation use an N12 to evict a tenant?",
-    a: "No. In Ontario, only an individual purchaser can serve a purchaser N12 — a corporation cannot use s.49 of the RTA because a corporation cannot personally occupy a unit. If you receive an N12 from a numbered company or corporation, you can raise this at the LTB as a defence.",
+    q: "Can a new owner end my tenancy in British Columbia?",
+    a: "Yes, if the sale's conditions have been satisfied and the purchaser asks the landlord in writing to end the tenancy because the purchaser or a close family member wants to occupy the unit. The landlord must generate a Three Month Notice to End Tenancy for Purchaser's Use (RTB-32P) through the RTB portal, and you have 21 days to dispute it. The purchaser or family member must then live there for at least 12 months.",
+  },
+  {
+    q: "Can a new owner end my tenancy in Alberta?",
+    a: "For a periodic tenancy, yes, once all the conditions of the sales agreement are satisfied or waived and the buyer asks the landlord in writing to give notice, if the buyer or a relative wants to move in — or, for a detached or semi-detached home or one condominium unit, regardless of whether the buyer occupies it. The usual notice applies: 3 months for monthly, 90 days for yearly, one week for weekly. A fixed term ends on its date and isn't shortened by a sale.",
   },
   {
     q: "What happens to my deposit when my landlord sells?",
-    a: "Your deposit transfers automatically to the new owner as part of the sale. The old landlord is obligated to hand it over on closing. If the new owner claims they have no record of your deposit, document the original payment and ask the previous landlord in writing to confirm the transfer. In BC, the RTB holds deposits in trust in some circumstances — contact the RTB if there is confusion.",
+    a: "In Alberta, a person who acquires a landlord's interest has the previous landlord's rights and obligations for your security deposit and must serve you a statement of the deposit and interest (Residential Tenancies Act, s. 47). In other provinces, keep your receipt and ask the new owner and the previous landlord to confirm the deposit in writing.",
   },
 ];
 
@@ -61,11 +61,11 @@ export default function LandlordSellingPropertyTenantRightsPage() {
   return (
     <>
       <ArticleSchema
-        headline="What Happens to Your Lease When Your Landlord Sells? Tenant Rights in Canada"
-        description="Your landlord just told you they're selling. Do you have to leave? In most cases, no. Your lease survives the sale. Here's exactly what your rights are in Ontario, BC, and Alberta."
+        headline={"What Happens to Your Lease When Your Landlord Sells? Tenant Rights in Canada"}
+        description={"A sale doesn't end a tenancy by itself in Ontario, BC or Alberta. A buyer can end it only with a specific notice if the buyer or a relative will move in (Ontario N12, BC three-month notice), or in Alberta for certain sales. Notice periods, compensation and tenant rights."}
         url="https://leaseplain.com/blog/landlord-selling-property-tenant-rights"
         datePublished="2026-06-03"
-        dateModified="2026-12-06"
+        dateModified="2026-12-14"
         keywords={[
           "landlord selling property tenant rights",
           "does lease survive sale Ontario",
@@ -128,9 +128,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                 What Happens to Your Lease When Your Landlord Sells? Tenant Rights in Canada
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Your landlord just told you they are selling the property. You might be worried you
-                have to leave — but in most cases you do not. Your lease survives the sale. Here is
-                exactly what your rights are in Ontario, BC, and Alberta, and what to watch out for.
+                No — a sale doesn&apos;t end your tenancy by itself. A buyer can end it only with a specific notice, and generally only if the buyer or a relative will move in: an N12 with at least 60 days&apos; notice in Ontario, a three-month notice in BC, or a sale-based notice for a periodic tenancy in Alberta.
               </p>
             </div>
           </section>
@@ -140,282 +138,44 @@ export default function LandlordSellingPropertyTenantRightsPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "A <strong>property sale doesn't end your tenancy</strong> — the lease continues on the same terms.",
-                  "A lease <strong>&ldquo;runs with the land&rdquo;</strong> in every province; the new owner inherits it and can't impose new terms.",
-                  "A <strong>purchaser N12</strong> (Ontario s.49) lets an individual buyer seek vacant possession for their or a close family member's use.",
-                  "It needs <strong>60 days' notice, one month's compensation</strong>, and the official Form N12 — and you can dispute it at the LTB.",
-                  "Rent can't change outside the <strong>normal rent-increase rules</strong>.",
+                  "A sale <strong>doesn't end your tenancy by itself</strong>; nothing changes until you get a formal written notice.",
+                  "<strong>Ontario:</strong> a purchaser N12 needs 60+ days' notice, complex of 3 units or fewer, a signed purchase agreement and one month's compensation from the landlord.",
+                  "<strong>BC:</strong> a Three Month Notice (RTB-32P); the buyer must occupy for 12 months or may owe 12 months' rent.",
+                  "<strong>Alberta:</strong> periodic tenancies only, with the usual notice (3 months for monthly), after sale conditions are met.",
+                  "You don't have to move on the notice date in Ontario — only an <strong>LTB order</strong> can evict you.",
                 ]} />
                 <ContextCta variant="notice-check" ctaId="blog_landlord_selling_property_tenant_rights_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline updated="December 2026" jurisdiction="Ontario, British Columbia and Alberta residential tenancy law" />
                 <TableOfContents />
-
-                {/* Section 1 */}
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    The Core Rule: Your Lease Survives a Property Sale
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    In virtually every Canadian province, a lease &quot;runs with the land.&quot; This
-                    is a fundamental principle of property law: when a landlord sells, the new owner
-                    does not get to start fresh. They inherit the existing tenancy — your rent amount,
-                    lease terms, and rights remain exactly the same on closing day.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    The new owner becomes your landlord the moment title transfers. Nothing changes for
-                    you. You do not sign a new lease. The rent does not increase. Any outstanding
-                    repairs the old landlord owed you are now the new owner&apos;s obligation.
-                  </p>
-                  <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 mb-3">
-                    <p className="text-amber-800 text-sm font-semibold mb-1">Common myth to bust</p>
-                    <p className="text-amber-700 text-sm leading-relaxed">
-                      &quot;My landlord sold the building so I have to leave.&quot; This is incorrect
-                      in Ontario, BC, Alberta, and most Canadian provinces. A sale by itself is never
-                      grounds for eviction.
-                    </p>
-                  </div>
-                  <p className="text-slate-700 leading-relaxed">
-                    The only exception — and it is a real one — is when a purchaser or new owner
-                    follows a specific statutory process to end your tenancy for personal use. Even
-                    then, you have the right to dispute it. Read on for the details by province.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Does your tenancy end when your landlord sells the property?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">No. In Ontario, BC and Alberta, a sale on its own is not a reason to end a tenancy. The official sources list sale-related grounds only where the <strong>buyer (or a family member) wants to move in</strong> — and, in Alberta, certain sales of a house or condominium unit — and each one requires a specific written notice. Until you receive one, nothing changes: same rent, same terms, and you still need to pay rent to whoever is now the landlord.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">In Alberta the statute is explicit that the &quot;landlord&quot; under the <em>Residential Tenancies Act</em> includes the owner&apos;s heirs, assigns and successors in title (s. 1(1)(f)), and a person who acquires a landlord&apos;s interest has the previous landlord&apos;s rights and obligations for your security deposit (s. 47).</p>
                 </div>
-
-                {/* Section 2 */}
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    Ontario: Your Rights When the Property Sells
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Ontario&apos;s Residential Tenancies Act (RTA) s.18 states that a new owner steps
-                    directly into the landlord&apos;s shoes. Your lease continues unchanged and the new
-                    owner takes on all existing landlord obligations the moment the sale closes.
-                  </p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>The new owner must continue to make repairs and maintain the unit.</li>
-                    <li>They must provide rent receipts on request.</li>
-                    <li>They must use the standard Ontario lease for any new tenants they bring in.</li>
-                    <li>Any outstanding LTB orders against the old landlord bind the new owner.</li>
-                  </ul>
-                  <p className="text-slate-700 leading-relaxed">
-                    The new owner cannot demand you sign a new lease, cannot change your rent outside
-                    the annual rent-increase guideline, and cannot add new terms or conditions. If they
-                    try, those terms are void and you can file with the LTB.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can a buyer evict you in Ontario? (the purchaser N12)</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Only in a narrow case. A landlord can give an <strong>N12 notice</strong> on behalf of a purchaser if the purchaser, a member of the purchaser&apos;s immediate family, or a person who provides care services to them wants to move into the unit, the complex has <strong>no more than three residential units</strong>, and the landlord has entered into an <strong>agreement of purchase and sale</strong> (LTB N12 instructions). The notice must come from an individual landlord, not a corporation.</p>
+                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3"><li><strong>Notice:</strong> the termination date must be at least <strong>60 days</strong> after the notice is given, and fall on the last day of a rental period (or the end of a fixed term).</li><li><strong>Compensation:</strong> the <em>landlord</em> must pay one month&apos;s rent, or offer another unit acceptable to you, on or before the termination date. Since September 21, 2026, a landlord who gives 120 days&apos; notice for their <em>own</em> use no longer has to pay — but the LTB says that change <strong>does not apply to purchaser notices</strong>.</li><li><strong>You don&apos;t have to leave on the termination date:</strong> the landlord must apply to the LTB (Form L2) within 30 days after that date, and a landlord can&apos;t recover possession without a Board order (s. 39). You can also end the tenancy earlier with at least 10 days&apos; written notice.</li><li><strong>Bad faith:</strong> if the LTB finds a notice was given in bad faith — including where the landlord or purchaser doesn&apos;t move in — it can order the landlord to pay the rent difference for up to a year, up to 12 months&apos; rent, and moving expenses. Fines for RTA offences can reach $100,000 for an individual and $500,000 for a corporation (Ontario.ca).</li></ul>
                 </div>
-
-                {/* Section 3 */}
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    The Purchaser N12 Exception (Ontario)
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    The one scenario where an Ontario sale can lead to eviction is when the
-                    <strong> purchaser</strong> — the individual buying the property — genuinely intends
-                    to move in themselves or have a close family member do so. Under RTA s.49, a
-                    purchaser can serve a Form N12 (Notice to End your Tenancy Because the Landlord, a
-                    Purchaser or a Family Member Requires the Rental Unit).
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Key requirements for a valid purchaser N12:
-                  </p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>
-                      <strong>60 days notice</strong> — the termination date must be at least 60 days
-                      after the notice is given, and must fall on the last day of a rental period.
-                    </li>
-                    <li>
-                      <strong>One month&apos;s compensation</strong> — the purchaser must pay you one
-                      month&apos;s rent on or before the termination date.
-                    </li>
-                    <li>
-                      <strong>Official LTB Form N12 must be used</strong> — an informal letter is not
-                      sufficient.
-                    </li>
-                    <li>
-                      <strong>Genuine intent required</strong> — the purchaser or a close family member
-                      must genuinely intend to occupy the unit.
-                    </li>
-                    <li>
-                      <strong>Individuals only</strong> — a corporation cannot use s.49. If the buyer
-                      is a numbered company or other corporation, this notice is invalid on its face.
-                    </li>
-                  </ul>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Even after receiving a valid N12, you are not required to leave on the stated
-                    termination date. You can wait for the LTB to schedule a hearing. At the hearing
-                    you can challenge whether the purchaser genuinely intends to occupy, whether the
-                    compensation was actually paid, and whether all procedural requirements were met.
-                  </p>
-                  <div className="bg-blue-50 border border-blue-200 rounded-xl p-4">
-                    <p className="text-blue-800 text-sm leading-relaxed">
-                      <strong>Important:</strong> A purchaser N12 is often made a condition of the
-                      Agreement of Purchase and Sale. This means the deal may not close unless you
-                      agree to leave. You are under no legal obligation to cooperate with a sale
-                      condition — that is between the buyer and seller. You still have the full right
-                      to dispute at the LTB.
-                    </p>
-                  </div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can a buyer evict you in British Columbia?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Yes, in a narrow case. A landlord can end a tenancy if they&apos;ve reached an agreement to sell, <strong>all conditions of the sale have been satisfied</strong>, and the purchaser asks the landlord <strong>in writing</strong> to end it because the purchaser or a close family member (spouse, or parents or children of the purchaser or spouse) wants to occupy the unit. The landlord must generate a <strong>Three Month Notice to End Tenancy for Purchaser&apos;s Use (RTB-32P)</strong> through the RTB web portal; for notices generated on or after August 21, 2024 you have <strong>21 days</strong> to dispute it.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">After the tenancy ends, the purchaser or close family member must occupy the unit for at least <strong>12 months</strong>, beginning within a reasonable period after the effective date. If they don&apos;t, then unless there were extenuating circumstances, they must pay you 12 months&apos; rent (RTB Policy Guideline 50). RTB Policy Guideline 50 also describes compensation of one month&apos;s rent for a valid notice to end a tenancy for landlord&apos;s use (s. 51(1)).</p>
                 </div>
-
-                {/* Section 4 */}
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    British Columbia: Sale and Tenancy
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Under BC&apos;s Residential Tenancy Act, your lease survives the sale in the same
-                    way as Ontario. The new landlord inherits the tenancy and all its terms on closing.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    However, if the buyer or a close family member intends to live in the unit, the
-                    buyer can ask the landlord to end the tenancy with a{" "}
-                    <strong>Three Month Notice to End Tenancy for Purchaser&apos;s Use</strong>. Key
-                    rules:
-                  </p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>The notice must be generated on form RTB-32P through the RTB web portal and give at least three months&apos; notice.</li>
-                    <li>You&apos;re entitled to compensation equal to one month&apos;s rent.</li>
-                    <li>You can dispute the notice through RTB dispute resolution within 21 days.</li>
-                  </ul>
-                  <p className="text-slate-700 leading-relaxed">
-                    BC also has an additional protection: if the unit isn&apos;t used for the stated
-                    purpose for at least 12 months, you can apply to the RTB for compensation equal
-                    to 12 months&apos; rent, unless there were extenuating circumstances. This is a
-                    meaningful deterrent against bad-faith evictions.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can a buyer evict you in Alberta?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Yes — Alberta does allow it, but only for <strong>periodic</strong> tenancies. A fixed-term tenancy ends on its end date without notice, and the sale-based grounds Alberta.ca lists apply to periodic tenancies. For a periodic tenancy, Alberta.ca says a landlord may end it if the landlord agrees to sell the rental premises, <strong>all conditions of the sales agreement have been satisfied or waived</strong>, and the buyer or a relative of the buyer wants to move in. A buyer of a <strong>detached or semi-detached dwelling or one condominium unit</strong> can also have the tenancy ended after the same conditions are met, and in that case neither the buyer nor the buyer&apos;s relatives have to occupy it. Either way, the buyer must ask the landlord in writing to give you the notice.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">The notice must be in writing, include the address, the date the tenancy ends, the landlord&apos;s signature, and the landlord&apos;s reasons. The notice period depends on the tenancy: <strong>one week</strong> for weekly, <strong>3 months</strong> for monthly, and <strong>90 days</strong> before the last day of the tenancy year for yearly tenancies. A late notice pushes the end date back to the end of the next full period. You can challenge a notice through the Residential Tenancy Dispute Resolution Service (RTDRS) or in court.</p>
                 </div>
-
-                {/* Section 5 */}
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Alberta</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Alberta&apos;s Residential Tenancies Act follows the same core principle: a lease
-                    survives the sale of the property and the new owner inherits all landlord
-                    obligations including repairs, maintenance, and compliance with the RTA.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Unlike Ontario and BC, Alberta does not have a specific &quot;purchaser personal
-                    use&quot; notice form. Instead, standard termination rules apply. For a
-                    month-to-month tenancy, a landlord must give proper notice (generally three months
-                    for annual tenancies, one rental period for monthly). If the new landlord wants to
-                    move in or renovate, they must follow the same termination processes any landlord
-                    would use.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Alberta tenants can dispute improper notices through the Residential Tenancy
-                    Dispute Resolution Service (RTDRS) or Alberta courts.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What if the new owner plans to demolish, renovate or convert the building?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Different notices, longer notice periods and more compensation apply:</p>
+                  <div className="overflow-x-auto rounded-xl border border-slate-200 mb-3"><table className="w-full text-left text-sm border-collapse bg-white"><thead><tr className="bg-slate-50 border-b border-slate-200"><th className="px-4 py-2 font-bold text-slate-700">Province</th><th className="px-4 py-2 font-bold text-slate-700">Notice</th><th className="px-4 py-2 font-bold text-slate-700">Notice period</th><th className="px-4 py-2 font-bold text-slate-700">Compensation</th></tr></thead><tbody><tr className="border-b border-slate-100"><td className="px-4 py-2 align-top">Ontario</td><td className="px-4 py-2 align-top">N13 (demolition, repairs or renovations, conversion)</td><td className="px-4 py-2 align-top">At least 120 days</td><td className="px-4 py-2 align-top">Demolition or conversion: 3 months&apos; rent if the complex has 5 or more units; 1 month&apos;s rent (or another unit you accept) if fewer than 5. Renovations: the same amounts, reduced to the rent for the repair period if that is less, when you tell the landlord in writing you&apos;ll move back — plus a right of first refusal at no more than the rent you would otherwise have paid.</td></tr><tr className="border-b border-slate-100"><td className="px-4 py-2 align-top">British Columbia</td><td className="px-4 py-2 align-top">Four-month notice for demolition or conversion</td><td className="px-4 py-2 align-top">4 months</td><td className="px-4 py-2 align-top">One month&apos;s rent</td></tr><tr className="border-b border-slate-100"><td className="px-4 py-2 align-top">Alberta</td><td className="px-4 py-2 align-top">Notice for major renovations that require vacancy, or conversion to a condominium unit</td><td className="px-4 py-2 align-top">1 year</td><td className="px-4 py-2 align-top">None listed on Alberta.ca</td></tr></tbody></table></div>
+                  <p className="text-slate-700 leading-relaxed mb-3">Sources for each row are listed below. A new owner can only use these notices if the statutory conditions are met — check the dates, the form and the compensation before you act.</p>
                 </div>
-
-                {/* Section 6 */}
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    What to Do When You Learn the Property is Being Sold
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Here is a practical checklist to follow when your landlord announces a sale:
-                  </p>
-                  <ol className="list-decimal list-inside space-y-3 text-slate-700 leading-relaxed">
-                    <li>
-                      <strong>Do nothing — your lease continues.</strong> Unless and until you receive
-                      formal written notice from a buyer, nothing changes for you.
-                    </li>
-                    <li>
-                      <strong>Review any notice you receive carefully.</strong> If you receive an N12
-                      (Ontario) or Three Month Notice (BC), check the date, the form used, and whether
-                      compensation was or will be paid. Defective notices can be challenged.
-                    </li>
-                    <li>
-                      <strong>Do not agree to vacate voluntarily without advice.</strong> If the buyer
-                      or agent pressures you to sign a &quot;move-out agreement,&quot; get independent
-                      legal advice first. Once you agree to leave, you typically waive your right to
-                      dispute.
-                    </li>
-                    <li>
-                      <strong>Attend your LTB or RTB hearing if one is scheduled.</strong> You can
-                      present evidence that the claimed personal use is not genuine — for example,
-                      evidence that the buyer already owns multiple properties and rents them all out.
-                    </li>
-                    <li>
-                      <strong>Keep paying rent to the new owner once notified of the sale.</strong>{" "}
-                      Ask for new banking or payment instructions in writing to protect yourself.
-                    </li>
-                  </ol>
-                </div>
-
-                {/* Section 7 */}
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    Your Deposit on Sale
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Your existing deposit — whether last month&apos;s rent in Ontario or a security
-                    deposit in BC or Alberta — transfers to the new owner automatically as part of the
-                    sale. The old landlord is legally required to hand it over at closing.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    If the new owner claims they never received your deposit:
-                  </p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>Gather your original documentation — bank records, receipts, or lease clauses confirming the deposit amount.</li>
-                    <li>Contact the previous landlord in writing requesting confirmation that the deposit was transferred.</li>
-                    <li>
-                      In BC, the RTB holds deposits in trust in certain circumstances. If there is
-                      confusion, file a Deposit Dispute with the RTB to have the funds properly
-                      allocated.
-                    </li>
-                  </ul>
-                  <p className="text-slate-700 leading-relaxed">
-                    A sale does not allow a landlord to pocket your deposit. The new owner is
-                    responsible for returning it at the end of your tenancy under the same rules that
-                    applied to the original landlord.
-                  </p>
-                </div>
-
-                {/* Section 8 */}
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
-                    Condo Buildings Sold for Redevelopment
-                  </h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    A more complex situation arises when an entire building is sold and the new owner
-                    plans demolition or major redevelopment. Standard personal-use notices do not apply
-                    here — specific demolition notices are required.
-                  </p>
-                  <div className="overflow-x-auto rounded-xl border border-slate-200 mb-3">
-                    <table className="w-full text-sm">
-                      <thead className="bg-slate-50 text-slate-600 text-xs font-semibold uppercase tracking-wide">
-                        <tr>
-                          <th className="text-left px-4 py-3">Province</th>
-                          <th className="text-left px-4 py-3">Notice Required</th>
-                          <th className="text-left px-4 py-3">Notice Period</th>
-                          <th className="text-left px-4 py-3">Compensation</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-slate-100">
-                        <tr className="hover:bg-slate-50 transition-colors">
-                          <td className="px-4 py-3 font-medium text-slate-900">Ontario</td>
-                          <td className="px-4 py-3 text-slate-700">Form N13 (demolition/conversion)</td>
-                          <td className="px-4 py-3 text-slate-600">120 days</td>
-                          <td className="px-4 py-3 text-slate-600">3 months&apos; rent (5+ units); 1 month (under 5)</td>
-                        </tr>
-                        <tr className="hover:bg-slate-50 transition-colors">
-                          <td className="px-4 py-3 font-medium text-slate-900">British Columbia</td>
-                          <td className="px-4 py-3 text-slate-700">Four Month Notice (RTB-29, demolition/conversion)</td>
-                          <td className="px-4 py-3 text-slate-600">4 months</td>
-                          <td className="px-4 py-3 text-slate-600">1 month rent</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <p className="text-slate-700 leading-relaxed">
-                    In Ontario, tenants also have a right of first refusal — the right to move back
-                    into the renovated or rebuilt unit at a rent no higher than when they left. This
-                    right must be exercised in writing and preserved throughout the process. If your
-                    landlord fails to offer you the unit first, you can file with the LTB for
-                    significant compensation.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What should you do when you learn your landlord is selling?</h2>
+                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3"><li><strong>Keep paying rent</strong> to your landlord until you get written instructions about a new payee, and keep records of every payment.</li><li><strong>Check any notice carefully:</strong> the form, the termination date, whether it gives enough notice for your province, and whether compensation is included.</li><li><strong>Be careful before agreeing to move out.</strong> A signed move-out agreement may make it harder to dispute a notice later — get independent advice first.</li><li><strong>Attend any hearing</strong> the LTB or RTB schedules, and bring evidence that the stated use isn&apos;t genuine.</li><li><strong>Ask for the deposit confirmation in writing</strong> from the new owner and the previous landlord. In Alberta the new owner must serve a statement of the deposit and interest owing to you (s. 47(2)).</li></ul>
                 </div>
 
                 <ContextCta variant="lawyer" ctaId="blog_landlord_selling_property_tenant_rights_before_faq" />

@@ -18,7 +18,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "New Brunswick Rent Increase Rules: Notice & How to Dispute | LeasePlain",
-  description: "New Brunswick has no fixed rent cap, but rent can rise only once a year with proper notice — and unreasonable increases can be challenged at the Residential Tenancies Tribunal. How the rules work.",
+  description: "New Brunswick caps rent increases at 3% every 12 months and requires six months' written notice. The cap is maintained for the 2027 calendar year. How the rules work and how to challenge an increase.",
   path: "/blog/new-brunswick-rent-increase-rules",
   ogDescription: "New Brunswick's rent-increase notice rules and how to dispute an unreasonable increase.",
   type: "article",
@@ -31,7 +31,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in New Brunswick?",
-    a: "There's no fixed percentage cap, but rent can only rise once every 12 months with proper notice, and you can challenge an unreasonable increase at the Residential Tenancies Tribunal.",
+    a: "Yes. Landlords can't increase rent by more than 3% every 12 months, and must give six months' written notice. The province has maintained the 3% cap for the 2027 calendar year.",
   },
   {
     q: "How often can rent go up in New Brunswick?",
@@ -39,7 +39,7 @@ const faqItems = [
   },
   {
     q: "Can I dispute a rent increase in New Brunswick?",
-    a: "Yes. If an increase is unreasonable, you can bring it to the Residential Tenancies Tribunal, which can review it and adjust or phase it in. Act within the time limits and keep paying your lawful rent.",
+    a: "Yes. If you believe an increase breaks the cap or the notice rules, you can bring it to the Residential Tenancies Tribunal. Act within the time limits and keep paying your lawful rent.",
   },
   {
     q: "Can my landlord raise rent during my lease in New Brunswick?",
@@ -52,7 +52,7 @@ export default function NewBrunswickRentIncreaseRulesPage() {
     <>
       <ArticleSchema
         headline={"New Brunswick Rent Increase Rules: Notice and How to Challenge One"}
-        description={"New Brunswick has no fixed rent cap, but rent can rise only once a year with proper notice — and unreasonable increases can be challenged at the Residential Tenancies Tribunal. How the rules work."}
+        description={"New Brunswick caps rent increases at 3% every 12 months and requires six months' written notice. The cap is maintained for the 2027 calendar year. How the rules work and how to challenge an increase."}
         url="https://leaseplain.com/blog/new-brunswick-rent-increase-rules"
         datePublished="2026-09-11"
         dateModified="2026-09-11"
@@ -106,7 +106,7 @@ export default function NewBrunswickRentIncreaseRulesPage() {
                 New Brunswick Rent Increase Rules: Notice &amp; How to Dispute
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                New Brunswick doesn&apos;t set a hard percentage cap on rent — but it does give tenants notice rights and, importantly, a way to challenge an increase that&apos;s out of line. Here&apos;s how it works.
+                Landlords in New Brunswick can&apos;t increase rent by more than 3% every 12 months, and must give six months&apos; written notice. The province has maintained the 3% cap for the 2027 calendar year.
               </p>
             </div>
           </section>
@@ -115,7 +115,7 @@ export default function NewBrunswickRentIncreaseRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "New Brunswick has <strong>no fixed percentage cap</strong>, but rent can rise only once every 12 months with proper notice.",
+                  "New Brunswick caps increases at <strong>3% every 12 months</strong>, with <strong>six months&apos;</strong> written notice, and the cap is maintained for 2027.",
                   "Rent can't increase <strong>during a fixed term</strong>; a second increase in the window isn't valid.",
                   "You can challenge an <strong>unreasonable increase at the Residential Tenancies Tribunal</strong>, which can adjust or phase it in.",
                   "Act within the time limits and <strong>keep paying your lawful rent</strong> meanwhile.",
@@ -126,13 +126,13 @@ export default function NewBrunswickRentIncreaseRulesPage() {
                 <TableOfContents />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">No Fixed Cap — But Real Rules</h2>
-                  <p className="text-slate-700 leading-relaxed">New Brunswick has <strong>no set percentage cap</strong> on rent increases. Instead, protection comes from the <strong>once-a-year rule, the required notice, and the right to challenge</strong> an unreasonable increase at the Residential Tenancies Tribunal.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is there a rent cap in New Brunswick?</h2>
+                  <p className="text-slate-700 leading-relaxed">Yes. According to the Government of New Brunswick, landlords are not permitted to increase rent by more than <strong>3% every 12 months</strong>, and the province announced on June 24, 2026 that the 3% cap is maintained for the 2027 calendar year, with the next review in May 2027.</p>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Once a Year, With Notice</h2>
-                  <p className="text-slate-700 leading-relaxed">Rent can only be increased <strong>once every 12 months</strong>, and the landlord must give proper <strong>written notice well in advance</strong> — generally at least a few months for a month-to-month tenancy. Rent can&apos;t be raised during a fixed term.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How much notice does a landlord have to give?</h2>
+                  <p className="text-slate-700 leading-relaxed">Rent can only be increased <strong>once every 12 months</strong>, and the landlord must give proper <strong>written notice well in advance</strong> — at least six months, according to the Government of New Brunswick. Rent can&apos;t be raised during a fixed term.</p>
                 </div>
 
                 <div>

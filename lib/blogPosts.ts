@@ -110,7 +110,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/cosigner-guarantor-lease-rights-canada",
     title: "Co-signers & Guarantors on a Lease: Your Rights in Canada",
     excerpt:
-      "What a guarantor is actually on the hook for, how long the obligation lasts, the difference between a guarantor and a co-tenant, and how to limit your risk before you sign.",
+      "What a guarantor is responsible for, how long a guarantee lasts, how a guarantor differs from a co-tenant, and Manitoba's specific guarantee rules.",
     date: "October 3, 2026",
     category: "Canada",
   },
@@ -126,7 +126,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/rental-application-what-landlords-can-ask-canada",
     title: "What Can a Landlord Legally Ask For on a Rental Application in Canada?",
     excerpt:
-      "Can a landlord ask for your SIN, a credit check, bank statements, or a deposit before you sign? What's legal, what you can refuse, and your privacy rights as a rental applicant.",
+      "Can a landlord ask for your SIN, a credit check, proof of income, or a fee before you sign? What you can refuse, what's illegal in Ontario, and your privacy rights.",
     date: "October 3, 2026",
     category: "Canada",
   },
@@ -142,7 +142,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/new-brunswick-rent-increase-rules",
     title: "New Brunswick Rent Increase Rules: Notice & How to Dispute",
     excerpt:
-      "No fixed cap, but rent rises only once a year with notice — and unreasonable increases can be challenged at the Residential Tenancies Tribunal. How the rules work.",
+      "A 3% cap on increases every 12 months, six months' written notice, and the cap maintained for 2027. How the rules work and how to challenge an increase.",
     date: "September 14, 2026",
     category: "New Brunswick",
   },
@@ -214,7 +214,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/newfoundland-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Newfoundland?",
     excerpt:
-      "One month if you're leaving month-to-month; the landlord's no-fault notice is 3 months. Tenant and landlord notice periods and what makes a notice valid.",
+      "One month if you're leaving month-to-month, two months before a fixed term ends; the landlord's no-fault notice is 3 months. Tenant and landlord notice periods and what makes a notice valid.",
     date: "September 14, 2026",
     category: "Newfoundland & Labrador",
   },
@@ -262,7 +262,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/saskatchewan-security-deposit-rules",
     title: "Saskatchewan Security Deposit Rules: Damage Deposits & Refunds",
     excerpt:
-      "In Saskatchewan a damage deposit can't exceed one month's rent, can be paid in instalments, and must be returned within 7 business days. Deductions and how to get it back.",
+      "A Saskatchewan security deposit is capped at one month's rent, with no more than half due at signing, and the landlord has 7 business days to repay it or serve a claim. How to get it back.",
     date: "September 14, 2026",
     category: "Saskatchewan",
   },
@@ -630,7 +630,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/last-months-rent-deposit-ontario",
     title: "Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back",
     excerpt:
-      "Your Ontario landlord can only collect a last month's rent deposit — never a damage or cleaning deposit. What it can be used for, the interest you're owed every year, and how to recover what you're owed.",
+      "Your Ontario landlord can only collect a last month's rent deposit. What it covers, the interest owed every year (2.1% for 2026, 1.9% for 2027), and how to recover what you're owed.",
     date: "August 3, 2026",
     category: "Ontario",
   },
@@ -734,7 +734,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/landlord-selling-property-tenant-rights",
     title: "Landlord Selling the Property? Here's What Canadian Tenants Need to Know",
     excerpt:
-      "Your lease survives a property sale in almost every Canadian province. Here's exactly what your rights are in Ontario, BC, and Alberta when your landlord sells.",
+      "A sale doesn't end your tenancy by itself. When a buyer can end it, and the notice, compensation and rights that apply in Ontario, BC and Alberta.",
     date: "June 3, 2026",
     category: "Canada",
   },

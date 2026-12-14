@@ -5,20 +5,23 @@ import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import FAQAccordion from "@/components/FAQAccordion";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import { TrendingUp, ChevronRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rent Increase Rules by Province in Canada (2026) | LeasePlain",
-  description: "Which provinces have rent control, the 2026 maximum rent increase, and the notice a landlord must give — Ontario 2.1%, BC 2.3%, Manitoba 1.8%, PEI 2%, Nova Scotia 5%, and the provinces with no cap — in one citable table.",
+  title: "Rent Increase Rules by Province in Canada (2026 & 2027) | LeasePlain",
+  description: "2027 rent increase limits by province: Ontario 1.9%, BC 2.2%, Manitoba 3.0%, PEI 2.1%, New Brunswick 3%, Nova Scotia 5%; Quebec not yet published; no cap in Alberta, Saskatchewan or Newfoundland.",
   path: "/rent-increase-rules-canada",
-  ogDescription: "Rent control status, 2026 maximum increase, and notice required for every Canadian province in one table.",
+  ogDescription: "Rent control status, 2026 and 2027 maximum increase, and notice required for every Canadian province in one table.",
   type: "article",
   image: "/rent-increase-rules-canada/opengraph-image.png",
   keywords: [
     "rent increase rules by province canada",
+    "how much can landlord raise rent 2027",
+    "rent increase limit 2027 by province",
     "how much can landlord raise rent 2026",
     "rent control by province canada",
     "rent increase cap 2026",
@@ -26,44 +29,50 @@ export const metadata: Metadata = buildMetadata({
   ],
 });
 
-// Verified against provincial authorities (Sept 2026). Figures are the 2026
-// maximum allowable increase for existing tenancies where a cap exists.
+// Verified against provincial authorities (updated Dec 14, 2026). Figures are the
+// maximum allowable increase for existing tenancies where a cap exists. 2027 figures
+// are official announcements only; Quebec has not published one.
 const ROWS: Array<{
   prov: string;
   href?: string;
   control: string;
   max2026: string;
+  max2027: string;
   notice: string;
   note: string;
 }> = [
-  { prov: "Ontario", href: "/blog/ontario-rent-increase-guideline-2026", control: "Yes (guideline)", max2026: "2.1%", notice: "90 days", note: "Units first occupied after Nov 15, 2018 are exempt from the guideline. The 2027 guideline is 1.9%." },
-  { prov: "British Columbia", href: "/blog/bc-rent-increase-rules", control: "Yes", max2026: "2.3%", notice: "3 months", note: "No vacancy control — a new tenancy can start at any rent." },
-  { prov: "Alberta", href: "/blog/alberta-rent-increase-rules", control: "No cap", max2026: "No limit", notice: "3 months (periodic)", note: "No rent control, but only once per 12 months and not in the first year." },
-  { prov: "Quebec", href: "/blog/quebec-rent-increase-rules", control: "Mediated", max2026: "No fixed cap (TAL ~3.1%)", notice: "3–6 months", note: "No hard cap, but you can refuse an increase and stay while the TAL fixes a fair rent." },
-  { prov: "Manitoba", href: "/blog/manitoba-rent-increase-rules", control: "Yes (guideline)", max2026: "1.8%", notice: "3 months", note: "The 2027 guideline is 3%. Units renting at $1,670+ (2026) or $2,000+ (2027) and buildings first occupied after March 7, 2005 (for 20 years) are exempt." },
-  { prov: "Saskatchewan", href: "/blog/saskatchewan-rent-increase-rules", control: "No cap", max2026: "No limit", notice: "12 months", note: "No rent control, but periodic tenancies need 12 months' notice (6 months if the landlord is in a prescribed association) — once per 12 months." },
-  { prov: "Nova Scotia", href: "/blog/nova-scotia-rent-increase-rules", control: "Yes (temporary cap)", max2026: "5%", notice: "4 months", note: "The 5% cap is extended through December 31, 2027." },
-  { prov: "New Brunswick", href: "/blog/new-brunswick-rent-increase-rules", control: "No formal cap", max2026: "No set limit", notice: "Varies", note: "No fixed cap; large increases can be reviewed by the tribunal." },
-  { prov: "Prince Edward Island", href: "/blog/pei-rent-increase-rules", control: "Yes (IRAC)", max2026: "2%", notice: "3 months", note: "Set annually (2.1% for 2027) and capped at 3% by law. Rent is tied to the unit, so it can't jump for a new tenant." },
-  { prov: "Newfoundland & Labrador", href: "/blog/newfoundland-rent-increase-rules", control: "No cap", max2026: "No limit", notice: "8 wks–6 mo", note: "No rent control; once per 12 months with 8 weeks' notice (month-to-month) or 6 months (yearly)." },
+  { prov: "Ontario", href: "/blog/ontario-rent-increase-2027-guideline", control: "Yes (guideline)", max2026: "2.1%", max2027: "1.9%", notice: "90 days", note: "The 2027 guideline of 1.9% is set by the province (Ontario.ca). Units first occupied after Nov 15, 2018 are exempt from the guideline." },
+  { prov: "British Columbia", href: "/blog/bc-rent-increase-rules", control: "Yes", max2026: "2.3%", max2027: "2.2%", notice: "3 months", note: "The 2027 limit of 2.2% was announced by the BC government on August 27, 2026. No vacancy control — a new tenancy can start at any rent." },
+  { prov: "Alberta", href: "/blog/alberta-rent-increase-rules", control: "No cap", max2026: "No limit", max2027: "No cap", notice: "3 months (periodic)", note: "Alberta.ca describes no percentage limit; only timing and notice rules apply: one increase per 12 months, and none in the first year." },
+  { prov: "Quebec", href: "/blog/quebec-rent-increase-rules", control: "Mediated", max2026: "No fixed cap (TAL base 3.1%)", max2027: "Not yet published", notice: "3–6 months", note: "No hard cap, but you can refuse an increase and stay while the TAL fixes a fair rent. As of December 14, 2026 the TAL's page shows only the 2025 and 2026 percentages; no 2027 figure has been published." },
+  { prov: "Manitoba", href: "/blog/manitoba-rent-increase-rules", control: "Yes (guideline)", max2026: "1.8%", max2027: "3.0%", notice: "3 months", note: "The 2027 guideline is 3.0%, effective January 1, 2027 (Manitoba RTB). Units renting at $1,670+ (2026) or $2,000+ (2027) and buildings first occupied after March 7, 2005 (for 20 years) are exempt." },
+  { prov: "Saskatchewan", href: "/blog/saskatchewan-rent-increase-rules", control: "No cap", max2026: "No limit", max2027: "No cap", notice: "12 months (6 if the landlord belongs to a prescribed association)", note: "No percentage limit in the Act, but a periodic tenancy needs 12 months' notice (6 months for landlords in good standing of a prescribed association), and the increase can't take effect until the later of 18 months after the tenancy began and 12 months after the last increase (s. 54)." },
+  { prov: "Nova Scotia", href: "/blog/nova-scotia-rent-increase-rules", control: "Yes (temporary cap)", max2026: "5%", max2027: "5% (cap in force through Dec 31, 2027)", notice: "4 months", note: "The 5% cap is in force through December 31, 2027; no figure beyond that date has been announced." },
+  { prov: "New Brunswick", href: "/blog/new-brunswick-rent-increase-rules", control: "Yes (3% cap)", max2026: "3%", max2027: "3%", notice: "6 months", note: "Landlords can't increase rent by more than 3% every 12 months and must give six months' written notice (GNB). The province maintained the 3% cap for the 2027 calendar year, with the next review in May 2027." },
+  { prov: "Prince Edward Island", href: "/blog/pei-rent-increase-rules", control: "Yes (IRAC)", max2026: "2%", max2027: "2.1%", notice: "3 months", note: "The Director of Residential Tenancy sets the allowable annual increase each year; for 2027 it is 2.1%. Rent is tied to the unit, so it can't jump for a new tenant." },
+  { prov: "Newfoundland & Labrador", href: "/blog/newfoundland-rent-increase-rules", control: "No cap", max2026: "No limit", max2027: "No cap", notice: "8 weeks (weekly) / 6 months (monthly or fixed term)", note: "The Act sets no percentage limit. Rent can't be raised in the first 12 months or more than once in 12 months, and not during a fixed term; notice is 8 weeks for week-to-week and 6 months for month-to-month or fixed-term tenancies (s. 16)." },
 ];
 
 const faqItems = [
   {
-    q: "Which Canadian provinces have rent control?",
-    a: "Ontario, British Columbia, Manitoba, Prince Edward Island, and (through a temporary cap) Nova Scotia limit annual increases. Quebec has no fixed cap but lets tenants refuse an increase and have the TAL set a fair rent. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent cap.",
+    q: "How much can a landlord raise rent in 2027?",
+    a: "Where an official 2027 figure exists: Ontario 1.9%, British Columbia 2.2%, Manitoba 3.0%, Prince Edward Island 2.1%, New Brunswick 3%, and Nova Scotia 5% (the temporary cap is in force through December 31, 2027). Quebec has not published a 2027 figure as of December 14, 2026. Alberta, Saskatchewan and Newfoundland and Labrador set no percentage limit, though timing and notice rules still apply.",
   },
   {
     q: "How much can a landlord raise rent in 2026?",
-    a: "Where there's a cap: Ontario 2.1%, BC 2.3%, Manitoba 1.8%, PEI 2%, and Nova Scotia 5%. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no percentage limit, though timing and notice rules still apply.",
+    a: "Where there's a cap: Ontario 2.1%, BC 2.3%, Manitoba 1.8%, PEI 2%, New Brunswick 3%, and Nova Scotia 5%. Alberta, Saskatchewan, and Newfoundland and Labrador have no percentage limit, though timing and notice rules still apply.",
+  },
+  {
+    q: "Which Canadian provinces have rent control?",
+    a: "Ontario, British Columbia, Manitoba, Prince Edward Island, New Brunswick (a 3% cap), and, through a temporary cap, Nova Scotia limit annual increases. Quebec has no fixed cap but lets tenants refuse an increase and have the TAL set a fair rent. Alberta, Saskatchewan, and Newfoundland and Labrador set no rent cap.",
   },
   {
     q: "How much notice must a landlord give to raise rent?",
-    a: "Typically three months (BC, Manitoba, PEI, Alberta for periodic tenancies), 90 days in Ontario, and four months in Nova Scotia. In every province rent can generally be increased only once every 12 months.",
+    a: "It varies: 90 days in Ontario; three months in British Columbia, Manitoba, PEI and (for periodic tenancies) Alberta; four months in Nova Scotia; six months in New Brunswick and, for monthly or fixed-term tenancies, Newfoundland and Labrador; and 12 months in Saskatchewan (6 months for landlords in a prescribed association). Rent can generally be increased only once every 12 months.",
   },
   {
     q: "Can a landlord raise rent by any amount in some provinces?",
-    a: "Yes. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent-control cap, so there's no percentage limit — but the increase can still happen only once a year and requires proper written notice.",
+    a: "In Alberta, Saskatchewan and Newfoundland and Labrador the official sources describe no percentage limit, so the protection is the notice period and the once-a-year rule. New Brunswick is not one of them: it caps increases at 3% every 12 months.",
   },
 ];
 
@@ -71,12 +80,12 @@ export default function RentIncreaseRulesCanadaPage() {
   const datasetSchema = {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    name: "Rent Increase Rules by Province in Canada (2026)",
+    name: "Rent Increase Rules by Province in Canada (2026 and 2027)",
     description:
-      "Rent control status, 2026 maximum allowable rent increase, and required notice for each Canadian province.",
+      "Rent control status, 2026 and 2027 maximum allowable rent increase, and required notice for each Canadian province.",
     url: "https://leaseplain.com/rent-increase-rules-canada",
     creator: { "@type": "Organization", name: "LeasePlain", url: "https://leaseplain.com" },
-    keywords: ["rent increase", "rent control", "Canada", "by province", "2026"],
+    keywords: ["rent increase", "rent control", "Canada", "by province", "2026", "2027"],
   };
 
   return (
@@ -93,16 +102,16 @@ export default function RentIncreaseRulesCanadaPage() {
                 <h1 className="text-4xl font-bold text-slate-900">Rent Increase Rules by Province in Canada</h1>
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                How much can your rent go up in 2026, and how much notice do you get? Five provinces cap the
-                increase, one lets you refuse it, and four have no limit at all. Here&apos;s every province
-                in one table.
+                For 2027, the official maximum rent increase is 1.9% in Ontario, 2.2% in British Columbia, 3.0% in
+                Manitoba, 2.1% in PEI, 3% in New Brunswick and 5% in Nova Scotia. Quebec hasn&apos;t published a 2027
+                figure yet, and Alberta, Saskatchewan and Newfoundland and Labrador set no percentage limit.
               </p>
             </div>
           </section>
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="September 2026" />
+              <ReviewedByline updated="December 2026" jurisdiction="each province's residential tenancy law" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white text-sm">
@@ -111,6 +120,7 @@ export default function RentIncreaseRulesCanadaPage() {
                       <th className="px-4 py-3 font-bold text-slate-700">Province</th>
                       <th className="px-4 py-3 font-bold text-slate-700">Rent control</th>
                       <th className="px-4 py-3 font-bold text-slate-700">2026 max increase</th>
+                      <th className="px-4 py-3 font-bold text-slate-700">2027 max increase</th>
                       <th className="px-4 py-3 font-bold text-slate-700">Notice</th>
                     </tr>
                   </thead>
@@ -122,6 +132,7 @@ export default function RentIncreaseRulesCanadaPage() {
                         </td>
                         <td className="px-4 py-3 text-slate-700">{r.control}</td>
                         <td className="px-4 py-3"><span className="font-bold text-indigo-700">{r.max2026}</span></td>
+                        <td className="px-4 py-3"><span className="font-bold text-indigo-700">{r.max2027}</span></td>
                         <td className="px-4 py-3 text-slate-700">{r.notice}</td>
                       </tr>
                     ))}
@@ -130,7 +141,7 @@ export default function RentIncreaseRulesCanadaPage() {
               </div>
 
               <div className="space-y-3">
-                <h2 className="text-2xl font-bold text-slate-900">Notes by province</h2>
+                <h2 className="text-2xl font-bold text-slate-900">What should you know about each province?</h2>
                 <ul className="space-y-2">
                   {ROWS.map((r) => (
                     <li key={r.prov} className="text-sm text-slate-700 leading-relaxed">
@@ -141,17 +152,18 @@ export default function RentIncreaseRulesCanadaPage() {
               </div>
 
               <div className="prose-none space-y-4">
-                <h2 className="text-2xl font-bold text-slate-900">The big picture</h2>
+                <h2 className="text-2xl font-bold text-slate-900">Which provinces cap rent increases?</h2>
                 <p className="text-slate-700 leading-relaxed">
-                  Rent control in Canada is a patchwork. <strong>Ontario, BC, Manitoba, and PEI</strong> set
-                  an annual guideline; <strong>Nova Scotia</strong> holds a temporary 5% cap through 2027;{" "}
+                  Rent control in Canada is a patchwork. <strong>Ontario, BC, Manitoba, PEI and New Brunswick</strong> set a
+                  limit on annual increases (a yearly guideline in four, a fixed 3% in New Brunswick);{" "}
+                  <strong>Nova Scotia</strong> holds a temporary 5% cap through December 31, 2027;{" "}
                   <strong>Quebec</strong> has no cap but lets you refuse an increase and stay. In{" "}
-                  <strong>Alberta, Saskatchewan, New Brunswick, and Newfoundland</strong>, there&apos;s no
-                  percentage limit — your protection is the once-a-year rule, the notice period, and the
+                  <strong>Alberta, Saskatchewan and Newfoundland and Labrador</strong>, the official sources describe
+                  no percentage limit — your protection is the once-a-year rule, the notice period, and the
                   option to move.
                 </p>
                 <p className="text-sm text-slate-400">
-                  Last reviewed: September 2026. Guidelines are announced yearly and rules change — confirm
+                  Last reviewed: December 14, 2026. Guidelines are announced yearly and rules change — confirm
                   the current figure with your provincial authority before relying on it.
                 </p>
               </div>
@@ -170,7 +182,9 @@ export default function RentIncreaseRulesCanadaPage() {
                 <h2 className="text-sm font-bold text-slate-900 mb-3">Rent increase guides &amp; tools</h2>
                 <ul className="grid sm:grid-cols-2 gap-2">
                   {[
+                    { label: "Ontario 2027 rent increase guideline", href: "/blog/ontario-rent-increase-2027-guideline" },
                     { label: "Ontario 2026 rent increase guideline", href: "/blog/ontario-rent-increase-guideline-2026" },
+                    { label: "New Brunswick rent increase rules", href: "/blog/new-brunswick-rent-increase-rules" },
                     { label: "BC rent increase rules", href: "/blog/bc-rent-increase-rules" },
                     { label: "Alberta rent increase rules", href: "/blog/alberta-rent-increase-rules" },
                     { label: "Quebec rent increase rules", href: "/blog/quebec-rent-increase-rules" },
@@ -199,6 +213,7 @@ export default function RentIncreaseRulesCanadaPage() {
                 <strong>General information, not legal advice.</strong> Rent rules vary by province, unit
                 type, and lease. Confirm with your provincial tenancy authority for your situation.
               </div>
+              <ReviewedBy path="/rent-increase-rules-canada" />
             </div>
           </section>
         </main>

@@ -153,7 +153,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                   "You never have to leave until the tribunal issues an <strong>order</strong> — cosmetic renovations can't justify eviction.",
                 ]} />
                 <ContextCta variant="notice-check" ctaId="blog_renoviction_canada_tenant_rights_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -478,6 +478,10 @@ export default function RenovictionCanadaTenantRightsPage() {
                 </div>
 
                 <ContextCta variant="lawyer" ctaId="blog_renoviction_canada_tenant_rights_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">If your landlord is selling rather than renovating, the rules are different: see <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">what tenants can do when a landlord sells the property</Link>, including the Alberta position.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions

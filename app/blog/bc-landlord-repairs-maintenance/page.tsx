@@ -122,7 +122,7 @@ export default function BcLandlordRepairsMaintenancePage() {
                   "The RTB can order repairs <strong>plus a rent reduction</strong> for the time you went without.",
                 ]} />
                 <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_landlord_repairs_maintenance_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

@@ -123,7 +123,7 @@ export default function BcRentIncreaseRulesPage() {
                   "Above the limit only if <strong>you agree in writing</strong> or the <strong>RTB approves</strong> an additional increase.",
                 ]} />
                 <ContextCta variant="rent-increase" province="BC" ctaId="blog_bc_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -185,6 +185,10 @@ export default function BcRentIncreaseRulesPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

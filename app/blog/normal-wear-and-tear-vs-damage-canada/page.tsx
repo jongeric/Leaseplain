@@ -192,7 +192,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                   "<strong>Dated move-in and move-out photos</strong> are your best defence.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_normal_wear_and_tear_vs_damage_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

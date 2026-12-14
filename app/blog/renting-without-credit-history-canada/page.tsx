@@ -197,7 +197,7 @@ export default function RentingWithoutCreditHistoryCanadaPage() {
                   "Newcomers can offer a <strong>GIC, tuition proof, an institution letter, or international bank statements</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_renting_without_credit_history_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Canadian privacy and human-rights law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -320,6 +320,10 @@ export default function RentingWithoutCreditHistoryCanadaPage() {
                 </div>
 
                 <ContextCta variant="lease-check" ctaId="blog_renting_without_credit_history_canada_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Landlords may ask for a co-signer or guarantor instead: see <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">co-signer and guarantor rights in Canada</Link> and <Link href="/blog/rental-application-what-landlords-can-ask-canada" className="text-blue-600 hover:underline">what a landlord can ask on a rental application</Link>.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

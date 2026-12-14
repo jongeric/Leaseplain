@@ -150,7 +150,7 @@ export default function OntarioRentIncrease2026Page() {
                   "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> from the guideline (notice and frequency rules still apply).",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_ontario_rent_increase_guideline_2026_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -288,6 +288,10 @@ export default function OntarioRentIncrease2026Page() {
                 </div>
 
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_rent_increase_guideline_2026_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

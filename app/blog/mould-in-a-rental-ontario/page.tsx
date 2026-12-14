@@ -121,7 +121,7 @@ export default function MouldInARentalOntarioPage() {
                   "Mould alone isn't an automatic right to leave — <strong>get tenant-clinic advice</strong> before breaking the lease.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_mould_in_a_rental_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

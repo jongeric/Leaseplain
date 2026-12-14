@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -132,7 +133,7 @@ export default function PeiRentIncreaseRulesPage() {
                   "Rules are set by the <strong>Residential Tenancy Office (IRAC)</strong>, which also decides disputes.",
                 ]} />
                 <ContextCta variant="rent-increase" province="PE" ctaId="blog_pei_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -158,6 +159,10 @@ export default function PeiRentIncreaseRulesPage() {
                 <RentIncreaseDeepDive id="PE" />
 
                 <ContextCta variant="lease-check" province="PE" ctaId="blog_pei_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -196,6 +201,7 @@ export default function PeiRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/pei-rent-increase-rules" />
         </main>
 
         <Footer />

@@ -132,7 +132,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                   "Don't pay above the guideline unless the increase has been <strong>approved</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="MB" ctaId="blog_manitoba_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Manitoba's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -163,6 +163,10 @@ export default function ManitobaRentIncreaseRulesPage() {
                 <RentIncreaseDeepDive id="MB" />
 
                 <ContextCta variant="lease-check" province="MB" ctaId="blog_manitoba_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

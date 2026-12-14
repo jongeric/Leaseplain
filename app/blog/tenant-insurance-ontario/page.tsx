@@ -130,7 +130,7 @@ export default function TenantInsuranceOntarioPage() {
                   "It's inexpensive, so <strong>keeping a policy</strong> is the simplest path.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_insurance_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

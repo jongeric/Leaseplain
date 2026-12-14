@@ -139,7 +139,7 @@ export default function NoPetClauseOntarioPage() {
                   "Narrow exception: a <strong>condo's own declaration</strong> can ban a type of animal.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_no_pet_clause_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

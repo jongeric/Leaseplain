@@ -122,7 +122,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                   "Dated move-in/move-out photos are your <strong>best protection</strong>.",
                 ]} />
                 <ContextCta variant="deposit" province="NL" ctaId="blog_newfoundland_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

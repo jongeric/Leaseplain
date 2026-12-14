@@ -140,7 +140,7 @@ export default function NoticeToMoveOutOntarioPage() {
                   "Deliver the signed N9 and <strong>keep a copy</strong> for your records.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_notice_to_move_out_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

@@ -122,7 +122,7 @@ export default function QuebecEndingYourLeasePage() {
                   "<strong>Assignment (cession de bail)</strong> releases you from future obligations; the landlord can only refuse for a serious reason.",
                 ]} />
                 <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_ending_your_lease_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

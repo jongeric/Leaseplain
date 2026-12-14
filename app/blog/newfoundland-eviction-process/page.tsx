@@ -124,7 +124,7 @@ export default function NewfoundlandEvictionProcessPage() {
                   "Residential tenancies are administered through <strong>Service NL</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="NL" ctaId="blog_newfoundland_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

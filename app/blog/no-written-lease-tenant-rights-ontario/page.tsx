@@ -122,7 +122,7 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
                   "A <strong>verbal agreement to a bigger increase isn't enforceable</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_no_written_lease_tenant_rights_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

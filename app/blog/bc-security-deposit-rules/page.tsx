@@ -122,7 +122,7 @@ export default function BcSecurityDepositRulesPage() {
                   "A proper <strong>move-out condition inspection</strong> (or an RTB order) is required to keep any of it; the deposit earns interest.",
                 ]} />
                 <ContextCta variant="deposit" province="BC" ctaId="blog_bc_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

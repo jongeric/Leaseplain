@@ -123,7 +123,7 @@ export default function NewBrunswickNoticeToEndTenancyPage() {
                   "A landlord <strong>can't force you out</strong> without the proper process.",
                 ]} />
                 <ContextCta variant="notice-check" province="NB" ctaId="blog_new_brunswick_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="New Brunswick's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

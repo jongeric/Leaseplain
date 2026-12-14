@@ -124,7 +124,7 @@ export default function NewBrunswickEvictionProcessPage() {
                   "The Tribunal (Service NB) also <strong>holds deposits</strong> and resolves disputes.",
                 ]} />
                 <ContextCta variant="notice-check" province="NB" ctaId="blog_new_brunswick_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="New Brunswick's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

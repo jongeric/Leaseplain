@@ -123,7 +123,7 @@ export default function SaskatchewanEvictionProcessPage() {
                   "Free help: <strong>Pro Bono Law Saskatchewan</strong>, CLASSIC, and Legal Aid Saskatchewan for eligible tenants.",
                 ]} />
                 <ContextCta variant="notice-check" province="SK" ctaId="blog_saskatchewan_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Saskatchewan's Residential Tenancies Act, 2006" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

@@ -122,7 +122,7 @@ export default function QuebecSecurityDepositRulesPage() {
                   "Move-in and move-out <strong>photos</strong> are your best protection.",
                 ]} />
                 <ContextCta variant="deposit" province="QC" ctaId="blog_quebec_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

@@ -123,7 +123,7 @@ export default function SaskatchewanRentIncreaseRulesPage() {
                   "An increase inside the 12-month window, or without proper notice, <strong>isn't valid</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="SK" ctaId="blog_saskatchewan_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Saskatchewan's Residential Tenancies Act, 2006" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -147,6 +147,15 @@ export default function SaskatchewanRentIncreaseRulesPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="SK" ctaId="blog_saskatchewan_rent_increase_rules_before_faq" />
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is there a 2027 rent increase limit in Saskatchewan?</h2>
+                  <p className="text-slate-700 leading-relaxed">No. Saskatchewan has no annual percentage limit, so there is no 2027 guideline figure to look up. What still applies in 2027 are the timing and written-notice rules described above. See the <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">2027 limits for every province</Link>.</p>
+                </div>
+
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

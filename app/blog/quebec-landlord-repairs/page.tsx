@@ -122,7 +122,7 @@ export default function QuebecLandlordRepairsPage() {
                   "The TAL can <strong>reduce your rent</strong> for the period the unit wasn't up to standard.",
                 ]} />
                 <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_landlord_repairs_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

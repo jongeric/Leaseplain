@@ -155,7 +155,7 @@ export default function LandlordEntryNoticeCanadaPage() {
                   "A pattern of fake &ldquo;emergencies&rdquo; can be <strong>harassment</strong> (RTA s.22) — keep an entry log.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_landlord_entry_notice_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

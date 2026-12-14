@@ -140,7 +140,7 @@ export default function LandlordHeatACOntarioPage() {
                   "Check your <strong>city's bylaws</strong> for exact figures and any emerging maximum-temperature/cooling rules.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_landlord_heat_air_conditioning_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

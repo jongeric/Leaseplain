@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -30,7 +31,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much can a landlord raise rent in Quebec?",
-    a: "There's no fixed percentage cap. The TAL publishes an annual estimate (around 3.1% for the 2026–2027 cycle), but the real limit is what's justified by the landlord's building costs. Crucially, you can refuse an increase and stay while the TAL decides what's fair.",
+    a: "There's no fixed percentage cap. The TAL publishes an annual estimate (3.1% basic for 2026; the 2027 percentages had not been published as of December 14, 2026), but the real limit is what's justified by the landlord's building costs. Crucially, you can refuse an increase and stay while the TAL decides what's fair.",
   },
   {
     q: "Can I refuse a rent increase in Quebec?",
@@ -114,19 +115,19 @@ export default function QuebecRentIncreaseRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Quebec has <strong>no fixed cap</strong> — the TAL publishes an annual estimate (~3.1% for 2026–2027), but the real limit is justified building costs.",
+                  "Quebec has <strong>no fixed cap</strong> — the TAL publishes an annual estimate (3.1% basic for 2026; 2027 not yet published), but the real limit is justified building costs.",
                   "You can <strong>refuse an increase in writing within one month</strong> of the notice — and stay.",
                   "Refuse and your <strong>tenancy continues</strong>; the landlord must apply to the TAL to fix the rent, often lower than requested.",
                   "Notice for a 12-month-plus lease is <strong>3 to 6 months before it ends</strong>, in writing, stating the new rent.",
                   "A new building (<strong>5 years or newer, &ldquo;F&rdquo; clause</strong>) can remove the right to contest — check your lease.",
                 ]} />
                 <ContextCta variant="rent-increase" province="QC" ctaId="blog_quebec_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">No Fixed Cap — But a Real Check</h2>
-                  <p className="text-slate-700 leading-relaxed">There&apos;s no province-wide percentage cap in Quebec. Instead, the <strong>Tribunal administratif du logement (TAL)</strong> publishes an annual method and estimate for reasonable increases, based on inflation, taxes, insurance, and building expenses. For leases renewing in the 2026–2027 cycle, the TAL&apos;s suggested basic increase is around 3.1%, but the real limit is what&apos;s justified for your building.</p>
+                  <p className="text-slate-700 leading-relaxed">There&apos;s no province-wide percentage cap in Quebec. Instead, the <strong>Tribunal administratif du logement (TAL)</strong> publishes an annual method and estimate for reasonable increases, based on inflation, taxes, insurance, and building expenses. The TAL&apos;s basic percentage for 2026 is 3.1%, and its page had not yet shown 2027 percentages as of December 14, 2026, but the real limit is what&apos;s justified for your building.</p>
                 </div>
 
                 <div>
@@ -156,6 +157,10 @@ export default function QuebecRentIncreaseRulesPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -193,6 +198,7 @@ export default function QuebecRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/quebec-rent-increase-rules" />
         </main>
 
         <Footer />

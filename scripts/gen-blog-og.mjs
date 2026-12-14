@@ -14,7 +14,6 @@ const posts = [
   ["security-deposit-return-timeline-by-us-state", "How Long Does a Landlord Have to Return Your Deposit? (By U.S. State)", "United States"],
   ["holiday-guests-how-long-can-visitors-stay-canada", "Holiday Guests: How Long Can Visitors Stay?"],
   ["tenant-lawyer-cost-canada", "How Much Does a Tenant Lawyer Cost in Canada?"],
-  ["subletting-without-permission-canada", "Subletting Without the Landlord's Permission: Your Rights"],
   ["rental-application-what-landlords-can-ask-canada", "What Can a Landlord Legally Ask For on a Rental Application?"],
   ["how-to-avoid-rental-scams-canada", "How to Spot and Avoid Rental Scams in Canada"],
   ["cosigner-guarantor-lease-rights-canada", "Co-signers & Guarantors on a Lease: Your Rights"],

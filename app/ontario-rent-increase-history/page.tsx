@@ -98,7 +98,7 @@ export default function OntarioRentIncreaseHistoryPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-4xl mx-auto space-y-10">
-              <ReviewedByline updated="December 2026" />
+              <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white">
                   <thead>

@@ -102,7 +102,7 @@ export default function SecurityDepositLimitsCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="September 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="September 2026" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white text-sm">

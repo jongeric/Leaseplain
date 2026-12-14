@@ -130,7 +130,7 @@ export default function CashForKeysOntarioPage() {
                   "Harassment or pressure after you decline can support a <strong>T2</strong> application.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_cash_for_keys_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

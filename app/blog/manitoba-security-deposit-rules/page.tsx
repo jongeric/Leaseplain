@@ -122,7 +122,7 @@ export default function ManitobaSecurityDepositRulesPage() {
                   "Dispute an unfair hold through the <strong>Residential Tenancies Branch (RTB)</strong> — photos and inspection notes are strong evidence.",
                 ]} />
                 <ContextCta variant="deposit" province="MB" ctaId="blog_manitoba_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Manitoba's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

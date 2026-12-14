@@ -147,7 +147,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   "Free help: <strong>community legal clinics</strong> and Tenant Duty Counsel at the LTB (1-888-332-3234).",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_how_to_fight_an_illegal_eviction_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

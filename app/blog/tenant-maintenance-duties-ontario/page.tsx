@@ -247,7 +247,7 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                   "Routine wear and deterioration remain the <strong>landlord's responsibility</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_maintenance_duties_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

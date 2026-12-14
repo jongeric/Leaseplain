@@ -121,7 +121,7 @@ export default function QuebecLeaseAssignmentSubletPage() {
                   "No fee allowed — only <strong>reasonable actual costs</strong> (e.g. a credit check), and no higher rent for consenting.",
                 ]} />
                 <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_lease_assignment_sublet_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

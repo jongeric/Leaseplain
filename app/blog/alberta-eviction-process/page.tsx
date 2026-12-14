@@ -124,7 +124,7 @@ export default function AlbertaEvictionProcessPage() {
                   "Only after an order is granted can a bailiff schedule the <strong>actual removal</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="AB" ctaId="blog_alberta_eviction_process_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -159,6 +159,10 @@ export default function AlbertaEvictionProcessPage() {
                 </div>
 
                 <ContextCta variant="lawyer" province="AB" ctaId="blog_alberta_eviction_process_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">If the landlord is selling the property, see <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">landlord selling the property: tenant rights in Ontario, BC and Alberta</Link>.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

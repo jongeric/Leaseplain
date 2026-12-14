@@ -124,7 +124,7 @@ export default function BcEvictionNoticesRtbPage() {
                   "Free help: <strong>TRAC</strong> (Tenant Resource &amp; Advisory Centre), legal aid, and RTB application fee waivers.",
                 ]} />
                 <ContextCta variant="notice-check" province="BC" ctaId="blog_bc_eviction_notices_rtb_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

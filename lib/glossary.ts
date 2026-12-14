@@ -715,9 +715,9 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Confusing 'rent control' with a total freeze — it's a cap, not a freeze",
     ],
     provinceConsiderations:
-      "Ontario, BC, Manitoba, and PEI set annual guidelines; Nova Scotia has a temporary cap; Quebec has no fixed cap but lets tenants refuse increases. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent control. Ontario exempts units first occupied after November 15, 2018.",
+      "Ontario, BC, Manitoba and PEI set annual guidelines; New Brunswick caps increases at 3% and Nova Scotia at 5% (temporary); Quebec has no fixed cap but lets tenants refuse increases. Alberta, Saskatchewan and Newfoundland and Labrador have no percentage limit. Ontario exempts units first occupied after November 15, 2018.",
     faqs: [
-      { q: "How do I know if my unit is rent-controlled?", a: "Check your province and, in Ontario, when the unit was first occupied (post-Nov 15, 2018 units are exempt). Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent control at all." },
+      { q: "How do I know if my unit is rent-controlled?", a: "Check your province and, in Ontario, when the unit was first occupied (post-Nov 15, 2018 units are exempt). Alberta, Saskatchewan and Newfoundland and Labrador have no rent control (no percentage limit). New Brunswick has a 3% cap." },
       { q: "Does rent control apply when a new tenant moves in?", a: "Usually no. Most provinces don't have vacancy control, so the landlord can set any starting rent for a new tenancy — the cap applies while you stay." },
     ],
     relatedTerms: ["rent-increase", "above-guideline-increase", "lease-renewal"],

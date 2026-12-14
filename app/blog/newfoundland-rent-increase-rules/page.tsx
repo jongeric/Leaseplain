@@ -123,7 +123,7 @@ export default function NewfoundlandRentIncreaseRulesPage() {
                   "A new rent can only take effect on <strong>renewal or in a periodic tenancy</strong>, with proper notice.",
                 ]} />
                 <ContextCta variant="rent-increase" province="NL" ctaId="blog_newfoundland_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -147,6 +147,15 @@ export default function NewfoundlandRentIncreaseRulesPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="NL" ctaId="blog_newfoundland_rent_increase_rules_before_faq" />
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is there a 2027 rent increase limit in Newfoundland and Labrador?</h2>
+                  <p className="text-slate-700 leading-relaxed">No. Newfoundland and Labrador has no annual percentage limit, so there is no 2027 guideline figure to look up. What still applies in 2027 are the timing and written-notice rules described above. See the <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">2027 limits for every province</Link>.</p>
+                </div>
+
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

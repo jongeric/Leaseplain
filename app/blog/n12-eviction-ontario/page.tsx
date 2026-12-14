@@ -150,7 +150,7 @@ export default function N12EvictionOntarioPage() {
                   "Since September 21, 2026, if no one named in a landlord's own-use N12 moves in within <strong>60 days</strong>, the LTB presumes <strong>bad faith</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_n12_eviction_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 {/* What is an N12 */}

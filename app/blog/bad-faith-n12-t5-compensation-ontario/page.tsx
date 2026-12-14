@@ -141,7 +141,7 @@ export default function BadFaithN12T5OntarioPage() {
                   "Remedies can include the <strong>rent difference</strong> (up to a year), moving/storage, and other costs — on top of any one month's N12 compensation.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_bad_faith_n12_t5_compensation_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

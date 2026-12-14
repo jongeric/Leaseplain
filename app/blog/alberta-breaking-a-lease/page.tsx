@@ -124,7 +124,7 @@ export default function AlbertaBreakingALeasePage() {
                   "Assignment or sublet is usually the <strong>cleanest exit</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_breaking_a_lease_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

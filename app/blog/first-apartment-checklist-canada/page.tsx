@@ -210,7 +210,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                   "Know your province's <strong>tenancy board</strong> before you ever need it.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_first_apartment_checklist_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 {/* Section 1 */}
@@ -728,6 +728,10 @@ export default function FirstApartmentChecklistCanadaPage() {
 
                 <ContextCta variant="lease-check" ctaId="blog_first_apartment_checklist_canada_before_faq" />
                 {/* FAQ */}
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Before you apply, know <Link href="/blog/rental-application-what-landlords-can-ask-canada" className="text-blue-600 hover:underline">what a landlord can and can&apos;t ask on a rental application</Link>.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">
                     Frequently Asked Questions

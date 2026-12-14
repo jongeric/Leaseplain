@@ -123,7 +123,7 @@ export default function QuebecRepossessionEvictionPage() {
                   "Certain tenants — e.g. long-term <strong>senior tenants with modest income</strong> — have added protection; get advice first.",
                 ]} />
                 <ContextCta variant="notice-check" province="QC" ctaId="blog_quebec_repossession_eviction_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

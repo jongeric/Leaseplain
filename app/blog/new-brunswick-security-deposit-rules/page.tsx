@@ -123,7 +123,7 @@ export default function NewBrunswickSecurityDepositRulesPage() {
                   "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — the Tribunal decides disputes.",
                 ]} />
                 <ContextCta variant="deposit" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="New Brunswick's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

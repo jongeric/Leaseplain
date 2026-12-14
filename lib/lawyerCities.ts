@@ -43,7 +43,7 @@ export const TRIBUNAL_INFO: Record<Province, TribunalInfo> = {
   },
   MB: {
     name: "Residential Tenancies Branch (RTB)",
-    contact: ["Winnipeg: 1700 – 155 Carlton Street, 204-945-2476 or toll-free 1-800-782-8403", "Brandon: 143 – 340 9th Street, 204-726-6230"],
+    contact: ["Winnipeg: 1700 – 155 Carlton Street", "Brandon: 143 – 340 9th Street", "All RTB offices: 1-800-782-8403 (separate local numbers are discontinued from January 1, 2027)"],
     fee: "A tenant claim for compensation costs $50.",
     sourceLabel: "Manitoba RTB: Tenant claims",
     sourceHref: "https://www.gov.mb.ca/cca/rtb/forms/instr_samples/tclaim.html",
@@ -324,15 +324,15 @@ export const CITY_LOCAL: Record<string, CityLocal> = {
     ],
     note: "The Residential Tenancies Branch's main office is downtown at 1700 – 155 Carlton Street.",
     faqs: [
-      { q: "Where is the Residential Tenancies Branch in Winnipeg?", a: "At 1700 – 155 Carlton Street, Winnipeg. Phone 204-945-2476 or toll-free 1-800-782-8403. A tenant claim for compensation costs $50." },
+      { q: "Where is the Residential Tenancies Branch in Winnipeg?", a: "At 1700 – 155 Carlton Street, Winnipeg. Phone 1-800-782-8403; the RTB is replacing its local numbers with this one toll-free number from January 1, 2027. A tenant claim for compensation costs $50." },
       { q: "Who can help me prepare for an RTB hearing in Winnipeg?", a: "The Community Unemployed Help Centre (102B – 275 Broadway) helps with housing problems, Legal Aid Manitoba can help eligible tenants, and CLEA publishes a free tenant FAQ." },
     ],
   },
   brandon: {
     orgs: [MBLA, CLEA],
-    note: "Brandon has its own Residential Tenancies Branch office at 143 – 340 9th Street (204-726-6230).",
+    note: "Brandon has its own Residential Tenancies Branch office at 143 – 340 9th Street (phone 1-800-782-8403 from January 1, 2027, when the local numbers are discontinued).",
     faqs: [
-      { q: "Is there a Residential Tenancies Branch office in Brandon?", a: "Yes. The RTB's Brandon office is at 143 – 340 9th Street, phone 204-726-6230. It has its own version of the tenant claim form." },
+      { q: "Is there a Residential Tenancies Branch office in Brandon?", a: "Yes. The RTB's Brandon office is at 143 – 340 9th Street; from January 1, 2027, call 1-800-782-8403. It has its own version of the tenant claim form." },
       { q: "Where can Brandon tenants get free legal information?", a: "The Community Legal Education Association (CLEA) publishes a free tenant FAQ, and Legal Aid Manitoba helps eligible lower-income Manitobans." },
     ],
   },
@@ -384,7 +384,7 @@ export const CITY_LOCAL: Record<string, CityLocal> = {
     orgs: [PLEIS, NBCTR],
     faqs: [
       { q: "Where can Fredericton tenants get free legal information?", a: "PLEIS-NB's Tenant Information Program has free guides for New Brunswick tenants. You can contact the Residential Tenancies Tribunal at 1-888-762-8600." },
-      { q: "Can a Fredericton landlord raise the rent by any amount?", a: "New Brunswick has no fixed rent cap. A tenant can ask the Residential Tenancies Tribunal to review an increase they think is excessive. Check the current rules with the Tribunal before you rely on a deadline." },
+      { q: "Can a Fredericton landlord raise the rent by any amount?", a: "No. New Brunswick caps rent increases at 3% every 12 months (maintained for 2027) and requires six months' written notice. A tenant can request a review through the Tenant and Landlord Relations Office within 60 days of the notice." },
     ],
   },
   "saint-john": {

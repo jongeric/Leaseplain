@@ -123,7 +123,7 @@ export default function NovaScotiaEvictionProcessPage() {
                   "Free help: <strong>Dalhousie Legal Aid Service</strong> and Nova Scotia Legal Aid for eligible tenants.",
                 ]} />
                 <ContextCta variant="notice-check" province="NS" ctaId="blog_nova_scotia_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

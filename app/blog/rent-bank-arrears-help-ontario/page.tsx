@@ -121,7 +121,7 @@ export default function RentBankArrearsHelpOntarioPage() {
                   "<strong>Act early</strong>, before an N4 becomes an eviction order, for the most options.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_rent_bank_arrears_help_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

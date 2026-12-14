@@ -139,7 +139,7 @@ export default function SublettingAssignmentOntarioPage() {
                   "You <strong>can't charge a subtenant more</strong> than the lawful rent you pay.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_subletting_assignment_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

@@ -122,7 +122,7 @@ export default function AlbertaSecurityDepositRulesPage() {
                   "Dispute an unfair hold through the <strong>RTDRS</strong> or Provincial Court — move-out photos and the inspection report are key.",
                 ]} />
                 <ContextCta variant="deposit" province="AB" ctaId="blog_alberta_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

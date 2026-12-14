@@ -122,7 +122,7 @@ export default function NovaScotiaSecurityDepositRulesPage() {
                   "Dispute an unfair hold through the <strong>Residential Tenancies Program</strong> — move-in/move-out photos help.",
                 ]} />
                 <ContextCta variant="deposit" province="NS" ctaId="blog_nova_scotia_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

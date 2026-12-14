@@ -150,7 +150,7 @@ export default function Post2018ExemptionOntarioPage() {
                   "Confirm your unit's first-occupancy date via the landlord, building/occupancy records, or the LTB.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_post_2018_rent_control_exemption_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

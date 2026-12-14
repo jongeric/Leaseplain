@@ -139,7 +139,7 @@ export default function LastMonthsRentDepositOntarioPage() {
                   "Unpaid interest or a deposit not applied or returned: file a <strong>T1</strong> with the LTB — mind the <strong>12-month</strong> limits.",
                 ]} />
                 <ContextCta variant="deposit" province="ON" interest ctaId="blog_last_months_rent_deposit_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">What deposit can an Ontario landlord charge?</h2>
@@ -168,6 +168,10 @@ export default function LastMonthsRentDepositOntarioPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_last_months_rent_deposit_ontario_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Asked to bring a co-signer or guarantor too? Read <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">co-signer and guarantor rights in Canada</Link>.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

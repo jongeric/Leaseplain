@@ -123,7 +123,7 @@ export default async function LTBFormPage({
 
           <section className="py-12 px-4 bg-surface">
             <div className="max-w-3xl mx-auto">
-              <div className="mb-8"><ReviewedByline updated="August 2026" /></div>
+              <div className="mb-8"><ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" /></div>
 
               <div className="space-y-4 mb-8">
                 {(() => {

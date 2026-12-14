@@ -131,7 +131,7 @@ export default async function AnswerPage({
               <ContextCta variant={ctaFirst} province={ctaProvince} ctaId="answers_after_answer" className="mb-8" />
 
               <div className="mb-8">
-                <ReviewedByline updated={a.checked ?? "August 2026"} />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated={a.checked ?? "August 2026"} />
               </div>
 
               <div className="space-y-4 mb-10">

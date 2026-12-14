@@ -229,7 +229,7 @@ export default function MovingOutOntarioChecklistPage() {
                   "Return the keys and leave a <strong>forwarding address</strong> for any money owed.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_moving_out_ontario_checklist_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <figure className="mb-8">

@@ -128,7 +128,7 @@ export default function Ontario2027GuidelinePage() {
                   "Any increase still requires <strong>Form N1 and 90 days' written notice</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_ontario_rent_increase_2027_guideline_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

@@ -147,7 +147,7 @@ export default function OntarioStandardLeaseExplainedPage() {
                   "Common void add-ons: <strong>guest bans, all-repairs-on-tenant, and extra deposits</strong> beyond last month's rent.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_standard_lease_explained_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

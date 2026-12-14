@@ -124,7 +124,7 @@ export default function PeiEvictionProcessPage() {
                   "Residential tenancies are run by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_eviction_process_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

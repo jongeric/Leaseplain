@@ -122,7 +122,7 @@ export default function AlbertaLandlordRepairsMaintenancePage() {
                   "Pursue unresolved repairs through the <strong>RTDRS</strong> or Provincial Court.",
                 ]} />
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_landlord_repairs_maintenance_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

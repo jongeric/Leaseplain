@@ -152,7 +152,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                   "Any increase still needs <strong>90 days' notice</strong> and must follow the guideline for rent-controlled units.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_month_to_month_vs_fixed_term_lease_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

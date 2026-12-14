@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -148,7 +149,7 @@ export default function BCRentIncrease2026Page() {
                   "Above-cap increases are allowed only if the <strong>RTB approves</strong> them.",
                 ]} />
                 <ContextCta variant="rent-increase" province="BC" ctaId="blog_bc_rent_increase_2026_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -268,6 +269,10 @@ export default function BCRentIncrease2026Page() {
 
                 <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_rent_increase_2026_before_faq" />
                 <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
+                <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>
@@ -310,6 +315,7 @@ export default function BCRentIncrease2026Page() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/bc-rent-increase-2026" />
         </main>
 
         <Footer />

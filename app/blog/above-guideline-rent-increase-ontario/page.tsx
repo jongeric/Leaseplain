@@ -178,7 +178,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                   "You can <strong>dispute at the hearing</strong>: challenge the expenses, their useful life, and whether the work was elective.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" agi ctaId="blog_above_guideline_rent_increase_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 {/* Section 1 */}
@@ -452,6 +452,10 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
 
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_above_guideline_rent_increase_ontario_before_faq" />
                 {/* FAQ */}
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

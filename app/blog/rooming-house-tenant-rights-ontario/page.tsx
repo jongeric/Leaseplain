@@ -122,7 +122,7 @@ export default function RoomingHouseTenantRightsOntarioPage() {
                   "A landlord who <strong>locks you out</strong> or removes your belongings is acting illegally.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_rooming_house_tenant_rights_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

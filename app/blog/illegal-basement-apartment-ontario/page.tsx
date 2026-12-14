@@ -131,7 +131,7 @@ export default function IllegalBasementApartmentOntarioPage() {
                   "Your legal tenant protections <strong>stay intact either way</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_illegal_basement_apartment_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

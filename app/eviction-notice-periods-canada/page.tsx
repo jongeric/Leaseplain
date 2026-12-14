@@ -104,7 +104,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="December 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="December 2026" />
 
               <div className="rounded-xl bg-blue-50 border border-blue-100 p-5 flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />

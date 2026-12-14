@@ -38,6 +38,9 @@ const nextConfig: NextConfig = {
       // SEO plan P7: AI lease review cluster consolidated onto /lease-analyzer
       { source: "/resources/ai-lease-review", destination: "/lease-analyzer", statusCode: 301 },
       { source: "/resources/what-is-ai-lease-analyzer", destination: "/lease-analyzer", statusCode: 301 },
+      // Batch 4 merges: weaker duplicates folded into the stronger page
+      { source: "/resources/can-ai-explain-a-lease", destination: "/resources/is-ai-lease-review-accurate", statusCode: 301 },
+      { source: "/blog/subletting-without-permission-canada", destination: "/blog/subletting-assignment-ontario", statusCode: 301 },
       // SEO plan P8: breaking-a-lease and repairs clusters de-duplicated
       { source: "/blog/how-to-break-a-lease-ontario", destination: "/tenant-rights/breaking-a-lease", statusCode: 301 },
       { source: "/answers/can-i-withhold-rent-if-my-landlord-wont-repair-ontario", destination: "/blog/withholding-rent-repairs-ontario#can-i-withhold-rent", statusCode: 301 },

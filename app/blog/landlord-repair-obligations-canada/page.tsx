@@ -156,7 +156,7 @@ export default function LandlordRepairObligationsCanadaPage() {
                   "No response in about 7–10 days? Contact <strong>bylaw enforcement or property standards</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_landlord_repair_obligations_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

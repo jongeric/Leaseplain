@@ -122,7 +122,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
                   "A landlord's unpaid-rent notice is <strong>15 days (Form D)</strong> — paying within the window usually stops it.",
                 ]} />
                 <ContextCta variant="notice-check" province="NS" ctaId="blog_nova_scotia_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

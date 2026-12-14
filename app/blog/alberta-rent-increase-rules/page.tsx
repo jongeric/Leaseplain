@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -131,7 +132,7 @@ export default function AlbertaRentIncreaseRulesPage() {
                   "An increase inside the 12-month window, or without proper notice, <strong>isn't valid</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="AB" ctaId="blog_alberta_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -167,6 +168,15 @@ export default function AlbertaRentIncreaseRulesPage() {
                 <RentIncreaseDeepDive id="AB" />
 
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_rent_increase_rules_before_faq" />
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is there a 2027 rent increase limit in Alberta?</h2>
+                  <p className="text-slate-700 leading-relaxed">No. Alberta has no annual percentage limit, so there is no 2027 guideline figure to look up. What still applies in 2027 are the timing and written-notice rules described above. See the <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">2027 limits for every province</Link>.</p>
+                </div>
+
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -205,6 +215,7 @@ export default function AlbertaRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/alberta-rent-increase-rules" />
         </main>
 
         <Footer />

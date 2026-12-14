@@ -123,7 +123,7 @@ export default function PeiNoticeToEndTenancyPage() {
                   "Disputes are decided by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

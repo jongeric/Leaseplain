@@ -122,7 +122,7 @@ export default function PeiSecurityDepositRulesPage() {
                   "Dispute an unfair hold through the <strong>Residential Tenancy Office (IRAC)</strong> — move-in/move-out photos help.",
                 ]} />
                 <ContextCta variant="deposit" province="PE" ctaId="blog_pei_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

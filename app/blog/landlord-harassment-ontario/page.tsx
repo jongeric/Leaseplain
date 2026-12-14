@@ -131,7 +131,7 @@ export default function LandlordHarassmentOntarioPage() {
                   "A T2 can bring a <strong>rent abatement, a fine, an order to stop</strong>, and compensation.",
                 ]} />
                 <ContextCta variant="lawyer" province="ON" ctaId="blog_landlord_harassment_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

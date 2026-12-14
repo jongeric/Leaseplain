@@ -78,7 +78,7 @@ export default async function ChecklistPage({
           <section className="py-12 px-4">
             <div className="max-w-3xl mx-auto">
               <div className="mb-8">
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
               </div>
 
               <div className="space-y-8">

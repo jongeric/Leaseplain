@@ -167,7 +167,6 @@ const NAV_RESOURCES = [
     links: [
       { label: "Free AI Lease Review", href: "/lease-analyzer" },
       { label: "AI vs Lawyer", href: "/resources/ai-lease-review-vs-lawyer" },
-      { label: "Can AI Explain a Lease?", href: "/resources/can-ai-explain-a-lease" },
       { label: "Is AI Lease Review Accurate?", href: "/resources/is-ai-lease-review-accurate" },
       { label: "LeasePlain vs ChatGPT", href: "/resources/leaseplain-vs-chatgpt" },
     ],

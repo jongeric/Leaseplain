@@ -208,7 +208,7 @@ export default function LeaseRedFlagsPage() {
                   "At minimum, document that you <strong>signed under protest</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_lease_red_flags_to_watch_for_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -269,6 +269,10 @@ export default function LeaseRedFlagsPage() {
                 </div>
 
                 <ContextCta variant="lease-check" ctaId="blog_lease_red_flags_to_watch_for_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">A landlord asking for more than a rental application should: see <Link href="/blog/rental-application-what-landlords-can-ask-canada" className="text-blue-600 hover:underline">what a landlord can ask on a rental application</Link>.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

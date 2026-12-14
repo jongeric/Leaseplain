@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
 const tenantProtections = [
   "Security deposits are capped at one month's rent and must be remitted by the landlord to the Residential Tenancies Tribunal (RTT) within 15 days of collection — landlords do not hold deposits themselves.",
   "Rent can only be increased once every 12 months, and the landlord must give 6 months written notice before the increase takes effect.",
-  "Tenants have the right to give notice to terminate within 15 days of receiving a rent increase notice they do not accept.",
+  "Tenants who receive a rent increase notice can accept it, end the tenancy with written notice, or request a review within 60 days.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
   "Tenants cannot be evicted without a formal order from the Residential Tenancies Tribunal — self-help eviction is illegal.",
   "Security deposits must be returned within 7 days if there is no dispute, or within 30 days with an itemized written statement.",
@@ -34,7 +34,7 @@ const watchInLeases = [
   "Clauses allowing the landlord to enter without 24 hours written notice for routine repairs or inspections.",
   "Rent increase clauses that do not comply with the 6-month written notice requirement or that allow more than one increase per 12 months.",
   "Provisions attempting to waive the tenant's right to apply to the Residential Tenancies Tribunal.",
-  "Leases that do not acknowledge the tenant's right to terminate within 15 days of receiving an unacceptable rent increase notice.",
+  "Leases that try to waive the tenant's right to request a review of a rent increase within 60 days of the notice.",
 ];
 
 const cities = [
@@ -44,7 +44,7 @@ const cities = [
 ];
 
 const faqItems = [
-                  { q: "Is there rent control in New Brunswick?", a: "Yes. New Brunswick introduced a 3% annual rent increase cap effective February 1, 2025. Landlords may apply to the Residential Tenancies Tribunal (RTT) for up to 9% with demonstrated renovation justification. Landlords must give tenants 6 months written notice before any rent increase takes effect." },
+                  { q: "Is there rent control in New Brunswick?", a: "Yes. New Brunswick introduced a 3% annual rent increase cap effective February 1, 2025. Landlords must apply for permission to go above the cap, up to 9%, for justified capital expenditures on renovations, with supporting evidence. Landlords must give tenants 6 months written notice before any rent increase takes effect." },
                   { q: "What is the maximum security deposit in New Brunswick?", a: "New Brunswick caps security deposits at one month's rent. The landlord must remit the deposit to the Residential Tenancies Tribunal (RTT) within 15 days of collection — the landlord does not hold it. The deposit is returned within 7 days of the tenancy ending, minus any valid deductions." },
                   { q: "How do I resolve a landlord-tenant dispute in New Brunswick?", a: "File a complaint with the Residential Tenancies Tribunal (RTT), administered by Service New Brunswick. The RTT mediates and adjudicates disputes at little or no cost, with fully bilingual services in English and French." },
                   { q: "Can a New Brunswick landlord evict a tenant without cause?", a: "Not without a listed reason. Under the Residential Tenancies Act (s. 24.12), a landlord can only serve a notice of termination for reasons such as the landlord or a close family member moving in for at least three months, or converting the unit to a non-residential use. For a month-to-month tenancy the notice must be served at least one month before the end of a month (s. 24(1)), and the tenant can ask a residential tenancies officer to review it within 15 days. Non-payment of rent uses a separate Notice to Vacate." },
@@ -143,18 +143,17 @@ export default function NewBrunswickPage() {
                 <h3 className="font-semibold text-amber-900 mb-3">New Brunswick Rent Cap Explained</h3>
                 <p className="text-sm text-amber-800 leading-relaxed mb-3">
                   New Brunswick introduced a <strong>3% annual rent increase cap effective February 1,
-                  2025</strong>. Landlords may apply to the Residential Tenancies Tribunal (RTT) for
-                  up to 9% with demonstrated renovation justification. Rent can only be increased once
+                  2025</strong>. Landlords must apply for permission to go above the cap, up to 9%, for justified capital
+                  expenditures on renovations, with supporting evidence. Rent can only be increased once
                   every 12 months, and the landlord must give <strong>6 months written notice</strong>{" "}
                   before the increase takes effect.
                 </p>
                 <p className="text-sm text-amber-800 leading-relaxed">
-                  New Brunswick also provides a key exit protection: if you receive a rent increase
-                  notice and choose not to accept the new amount, you have <strong>15 days</strong> to
-                  give written notice to terminate the tenancy. This exit right means you are never
-                  forced to accept an unaffordable increase — but you must act within the 15-day window
-                  or the increase becomes binding.
-                </p>
+                  If you receive a rent increase notice you can accept it, end your tenancy, or request a
+                  review through the Tenant and Landlord Relations Office. A review request must be made
+                  within <strong>60 days</strong> of receiving the notice, and there is no fee. To leave
+                  instead, give at least one month&apos;s written notice before the increase starts (one week
+                  for a week-to-week lease). The province has maintained the 3% cap for 2027.</p>
               </div>
 
               <div>

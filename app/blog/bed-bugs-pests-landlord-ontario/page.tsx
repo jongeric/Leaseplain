@@ -129,7 +129,7 @@ export default function BedBugsPestsOntarioPage() {
                   "File a <strong>T6</strong> at the LTB for a rent abatement and an order requiring treatment.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_bed_bugs_pests_landlord_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

@@ -47,6 +47,11 @@ const S = {
   BC_EVICT: { label: "Gov. of BC: Types of evictions (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/evictions/types-of-evictions" },
   BC_GL2B: { label: "BC RTB Policy Guideline 2B: Ending a tenancy to demolish, renovate, or convert", href: "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/policy-guidelines/gl02b.pdf" },
     BC_TA: { label: "Gov. of BC: Tenancy agreements (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/tenancy-agreements" },
+    BC_RENT: { label: "Gov. of BC: Rent increases (RTB), incl. 2026 and 2027 limits and historical table", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases" },
+  BC_NEWS_2027: { label: "BC Gov News: 2027 maximum allowable rent increase set at 2.2% (Aug. 27, 2026)", href: "https://news.gov.bc.ca/releases/2026HMA0085-000982" },
+  BC_DEPOSITS: { label: "Gov. of BC: Deposits and fees (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/deposits-and-fees" },
+  BC_TENANT_NOTICE: { label: "Gov. of BC: Tenant notice to end a tenancy (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/tenant-notice" },
+  BC_FEES: { label: "Gov. of BC: Dispute resolution fees and fee waivers (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/solving-problems/tenancy-dispute-resolution/participatory-process/fees-and-fee-waivers" },
   NS_RTA: { label: "Residential Tenancies Act (Nova Scotia Legislature, PDF)", href: "https://www.nslegislature.ca/sites/default/files/legc/statutes/residential%20tenancies.pdf" },
 } satisfies Record<string, Source>;
 
@@ -56,6 +61,10 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/pei-eviction-process": [S.PE_RTA, S.PE_RO, S.PE_FORMS],
   "/blog/quebec-repossession-eviction": [S.QC_CCQ, S.QC_TAL_REPO, S.QC_TAL_EVICT],
   "/blog/bc-notice-to-end-tenancy": [S.BC_RTA, S.BC_EVICT, S.BC_GL2B],
+  "/blog/bc-rent-increase-rules": [S.BC_RENT, S.BC_NEWS_2027, S.BC_FEES],
+  "/bc-rent-increase-history": [S.BC_RENT, S.BC_NEWS_2027],
+  "/canada/british-columbia": [S.BC_RTB, S.BC_RENT, S.BC_DEPOSITS, S.BC_EVICT, S.BC_TA],
+  "/tenant-rights/british-columbia": [S.BC_RTA, S.BC_RENT, S.BC_DEPOSITS, S.BC_TENANT_NOTICE, S.BC_EVICT, S.BC_FEES],
   "/blog/bc-eviction-notices-rtb": [S.BC_RTA, S.BC_EVICT, S.BC_GL2B],
   "/blog/illegal-basement-apartment-ontario": [S.ON_RTA, S.ON_RIGHTS, S.ON_LTB],
   "/blog/tenant-maintenance-duties-ontario": [S.ON_RTA, S.ON_MAINT, S.ON_LTB_FORMS],

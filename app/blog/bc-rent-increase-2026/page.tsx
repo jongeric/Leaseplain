@@ -128,9 +128,11 @@ export default function BCRentIncrease2026Page() {
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 British Columbia caps rent increases at BC CPI each year — no additional buffer.
-                The 2026 allowable increase is <strong>2.3%</strong>. Here is what that means,
-                what notice your landlord must give, and what to do if the increase exceeds the
-                allowed amount.
+                The 2026 allowable increase is <strong>2.3%</strong>. For increases taking effect from
+                January 1, 2027, the limit is <strong>2.2%</strong>; see our{" "}
+                <Link href="/blog/bc-rent-increase-rules" className="text-blue-600 hover:underline">BC rent increase rules for 2027</Link>.
+                Here is what the 2026 limit means, what notice your landlord must give, and what to do
+                if the increase exceeds the allowed amount.
               </p>
             </div>
           </section>

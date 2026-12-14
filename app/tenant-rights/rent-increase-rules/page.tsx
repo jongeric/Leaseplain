@@ -69,9 +69,9 @@ const provincialTable = [
   {
     province: "British Columbia",
     rentControl: "Yes (all units)",
-    currentCap: "2.3% (2026)",
+    currentCap: "2.3% (2026); 2.2% (2027)",
     noticePeriod: "3 full rental months",
-    form: "RTB-7 or letter",
+    form: "RTB-7",
     disputeBody: "Residential Tenancy Branch (RTB)",
   },
   {
@@ -147,7 +147,7 @@ const faqItems = [
   },
   {
     q: "How do I dispute a rent increase in BC?",
-    a: "In British Columbia, if your landlord gives you a rent increase that exceeds the annual allowable increase set by the provincial government (2.3% for 2026, down from 3% in 2025), you can dispute it with the Residential Tenancy Branch (RTB). File a dispute resolution application online at gov.bc.ca/tenants. The landlord must give you at least 3 full rental months notice in writing before the increase takes effect, and it can only happen once every 12 months. Keep all written notices as evidence.",
+    a: "In British Columbia, if your landlord gives you a rent increase that exceeds the annual allowable increase set by the provincial government (2.3% for 2026 and 2.2% for 2027), you can dispute it with the Residential Tenancy Branch (RTB). File a dispute resolution application online at gov.bc.ca/tenants. The landlord must give you at least 3 full rental months notice in writing before the increase takes effect, and it can only happen once every 12 months. Keep all written notices as evidence.",
   },
   {
     q: "Which Canadian provinces have no rent control?",
@@ -334,10 +334,10 @@ export default function RentIncreaseRulesPage() {
                 <p className="text-sm text-slate-500 mb-5">Residential Tenancy Act · Residential Tenancy Branch (RTB)</p>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "BC rent control applies to ALL residential units — there is no new-unit exemption like Ontario.",
-                    "The annual allowable increase is set each fall by the provincial government and takes effect January 1.",
-                    "2025 allowable increase: 3.0%. 2026 allowable increase: 2.3% (announced by BC government).",
-                    "The increase was previously tied to BC CPI, but the formula was restructured — now it is simply the government-announced figure.",
+                    "BC's annual limit has no new-building exemption like Ontario's. It doesn't apply to tenancies outside the Act, such as co-op housing or non-profit housing where rent is geared to income.",
+                    "The province announces each year's limit in advance (the 2027 limit was announced August 27, 2026), and it takes effect January 1.",
+                    "2025 allowable increase: 3.0%. 2026: 2.3%. 2027: 2.2%.",
+                    "Since 2019 the limit equals BC inflation (the formula used to add 2% on top). In some years, such as 2021 and 2023, the province set it below inflation.",
                     "Rent can only be increased once every 12 months for the same tenant in the same unit.",
                     "Landlords must give at least 3 full rental months written notice before the increase takes effect. The effective date must be the last day of a rental period.",
                     "Proper notice can be given using RTB-7 form or a written letter that includes the amount of the increase and the date it takes effect.",

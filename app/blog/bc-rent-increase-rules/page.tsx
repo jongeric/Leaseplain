@@ -13,37 +13,38 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "BC Rent Increase Rules: Limits, Notice & Disputes | LeasePlain",
-  description: "In BC your landlord can raise rent only once a year, up to the annual limit set by the province, with three full months' written notice. How the cap works, what's exempt, and how to challenge an illegal increase.",
+  title: "BC Rent Increase 2027: 2.2% Limit, Notice & Rules | LeasePlain",
+  description: "BC's 2027 rent increase limit is 2.2% (2.3% in 2026). Rent can rise once a year with three full months' notice on Form RTB-7. How to check and dispute it.",
   path: "/blog/bc-rent-increase-rules",
-  ogDescription: "How much and how often rent can rise in British Columbia, the notice required, and how to dispute an illegal increase.",
+  ogDescription: "BC's 2027 rent increase limit is 2.2%. How much and how often rent can rise, the notice required, and how to dispute an illegal increase.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/bc-rent-increase-rules/opengraph-image.png",
-  keywords: ["bc rent increase rules", "how much can landlord raise rent bc", "rent increase notice bc", "bc rent increase limit", "illegal rent increase bc"],
+  keywords: ["bc rent increase 2027", "bc rent increase rules", "rent increase bc", "bc tenancy act rent increase", "how much can landlord raise rent bc", "rent increase notice bc"],
 });
 
 const faqItems = [
   {
     q: "How much can my landlord raise my rent in BC?",
-    a: "No more than the maximum allowable rent increase the province sets each year, and only once every 12 months. The increase requires three full months' written notice on the approved form.",
+    a: "For increases that take effect in 2027, no more than 2.2% (it was 2.3% in 2026), and only once every 12 months. The landlord must give three full months' written notice on Form RTB-7, stating the exact dollar amount and the date it takes effect.",
   },
   {
     q: "How often can rent be increased in BC?",
-    a: "Only once every 12 months, and not until you've been a tenant for at least a year. A second increase within the same 12-month window isn't valid, even with notice.",
+    a: "Only once every 12 months: at least 12 months must pass since the rent was set at the start of the tenancy or since the last lawful increase. This applies even if the landlord changes, or a new tenant takes over through a sublet or assignment.",
   },
   {
     q: "How much notice is required for a rent increase in BC?",
-    a: "At least three full months' written notice, using the government's approved rent increase form. A verbal increase or short notice isn't enforceable.",
+    a: "At least three full months' written notice, on the government's Notice of Rent Increase (Form RTB-7). You don't have to pay an increase given without proper notice.",
   },
   {
     q: "Can a landlord raise rent above the annual limit in BC?",
-    a: "Only in limited situations approved by the Residential Tenancy Branch, such as certain unavoidable cost increases. Otherwise the annual cap applies, and you shouldn't pay more unless the RTB has ordered it.",
+    a: "Only if you agree to it in a signed written agreement (you don't have to), or if the Residential Tenancy Branch approves an additional rent increase, for example for certain capital expenditures. A landlord can't add last year's unused increase on top of this year's limit.",
   },
 ];
 
@@ -51,12 +52,12 @@ export default function BcRentIncreaseRulesPage() {
   return (
     <>
       <ArticleSchema
-        headline={"BC Rent Increase Rules: How Much, How Often, and the Notice Required"}
-        description={"In BC your landlord can raise rent only once a year, up to the annual limit set by the province, with three full months' written notice. How the cap works, what's exempt, and how to challenge an illegal increase."}
+        headline={"BC Rent Increase Rules 2027: The 2.2% Limit, Notice and Disputes"}
+        description={"BC's 2027 rent increase limit is 2.2% (2.3% in 2026). Rent can rise once a year with three full months' notice on Form RTB-7. How to check and dispute it."}
         url="https://leaseplain.com/blog/bc-rent-increase-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
-        keywords={["bc rent increase rules", "how much can landlord raise rent bc", "rent increase notice bc"]}
+        dateModified="2026-12-14"
+        keywords={["bc rent increase 2027", "bc rent increase rules", "rent increase bc", "rent increase notice bc"]}
       />
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
@@ -103,10 +104,10 @@ export default function BcRentIncreaseRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                BC Rent Increase Rules: Limits, Notice &amp; Disputes
+                BC Rent Increase Rules 2027: The 2.2% Limit, Notice &amp; Disputes
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                British Columbia caps how much your rent can go up each year and demands long notice. If your landlord asks for more, or more often, the increase usually isn&apos;t legal — and you don&apos;t have to pay it.
+                In BC, a landlord can raise rent by no more than 2.2% for increases that take effect in 2027 (2.3% in 2026). Rent can go up only once every 12 months, and only with three full months&apos; written notice on Form RTB-7. You don&apos;t have to pay an increase that breaks these rules.
               </p>
             </div>
           </section>
@@ -115,39 +116,72 @@ export default function BcRentIncreaseRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "A BC landlord can raise rent only up to the province's <strong>annual maximum</strong>, and only <strong>once every 12 months</strong>.",
-                  "Increases need <strong>three full months' written notice</strong> on the government's approved form.",
-                  "No increase until you've been a tenant for <strong>at least a year</strong>; a second hike in the same 12 months isn't valid.",
-                  "A <strong>verbal or short-notice</strong> increase isn't enforceable.",
-                  "Above-cap increases are allowed only if the <strong>RTB approves</strong> them — otherwise don't pay more.",
+                  "The <strong>2027 limit is 2.2%</strong> (2.3% in 2026), and rent can rise only <strong>once every 12 months</strong>.",
+                  "Increases need <strong>three full months' written notice</strong> on Form RTB-7, with the exact dollar amount and start date.",
+                  "Unused increases <strong>don't carry over</strong>: a landlord can't add last year's skipped increase to this year's.",
+                  "If you paid an illegal increase, you can <strong>deduct the overpayment</strong> from future rent, explaining why in writing.",
+                  "Above the limit only if <strong>you agree in writing</strong> or the <strong>RTB approves</strong> an additional increase.",
                 ]} />
                 <ContextCta variant="rent-increase" province="BC" ctaId="blog_bc_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" />
                 <TableOfContents />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The Annual Limit</h2>
-                  <p className="text-slate-700 leading-relaxed">Each year BC sets a <strong>maximum allowable rent increase</strong> that applies to existing tenancies. A landlord can&apos;t raise your rent above that percentage without your agreement, and the limit is tied to inflation. For the current year&apos;s exact figure, see our <Link href="/blog/bc-rent-increase-2026" className="text-blue-600 hover:underline">BC 2026 rent increase guide</Link>.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What Is the BC Rent Increase Limit for 2027?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">The maximum allowable rent increase for 2027 is <strong>2.2%</strong>, down from <strong>2.3%</strong> in 2026. The province announced it on August 27, 2026, and it applies to increases that take effect on or after <strong>January 1, 2027</strong>. The limit equals the 12-month average change in BC&apos;s all-items Consumer Price Index ending in July of the year before.</p>
+                  <p className="text-slate-700 leading-relaxed mb-4">The limit covers your whole rent. If utilities or other services are included, the landlord can&apos;t go above it even if their own costs rose more. It doesn&apos;t apply to commercial tenancies, non-profit housing where rent is geared to income, co-op housing, or some assisted-living facilities.</p>
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-sm border border-slate-200 rounded-xl">
+                      <caption className="text-left text-xs text-slate-500 pb-2">BC maximum allowable rent increase by year (Residential Tenancy Branch)</caption>
+                      <thead className="bg-slate-50 text-left text-slate-900">
+                        <tr><th className="p-3 font-semibold">Year</th><th className="p-3 font-semibold">Limit</th><th className="p-3 font-semibold">On $2,000 rent</th></tr>
+                      </thead>
+                      <tbody className="text-slate-700 divide-y divide-slate-200">
+                        <tr><td className="p-3">2027</td><td className="p-3 font-semibold">2.2%</td><td className="p-3">up to $44.00</td></tr>
+                        <tr><td className="p-3">2026</td><td className="p-3 font-semibold">2.3%</td><td className="p-3">up to $46.00</td></tr>
+                        <tr><td className="p-3">2025</td><td className="p-3 font-semibold">3%</td><td className="p-3">up to $60.00</td></tr>
+                        <tr><td className="p-3">2024</td><td className="p-3 font-semibold">3.5%</td><td className="p-3">up to $70.00</td></tr>
+                        <tr><td className="p-3">2023</td><td className="p-3 font-semibold">2%</td><td className="p-3">up to $40.00</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="text-slate-600 text-sm leading-relaxed mt-3">Every year back to 2003 is in our <Link href="/bc-rent-increase-history" className="text-blue-600 hover:underline">BC rent increase history</Link>. For 2026 details, see the <Link href="/blog/bc-rent-increase-2026" className="text-blue-600 hover:underline">BC 2026 rent increase guide</Link>.</p>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Once a Year, With Three Months&apos; Notice</h2>
-                  <p className="text-slate-700 leading-relaxed">Two timing rules always apply: rent can only be increased <strong>once every 12 months</strong>, and the landlord must give at least <strong>three full months&apos; written notice</strong> on the approved form. An increase can&apos;t take effect until you&apos;ve been a tenant for at least a year.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How Do You Calculate a Legal Increase?</h2>
+                  <p className="text-slate-700 leading-relaxed">Multiply your current rent by the limit for the year the increase takes effect. On $2,000 a month, a 2027 increase can be at most $2,000 &times; 2.2% = <strong>$44</strong>, for a new rent of $2,044. Landlords can&apos;t round up. The province&apos;s <a href="https://www.housing.gov.bc.ca/rtb/WebTools/RentIncrease.html" className="text-blue-600 hover:underline" rel="noopener" target="_blank">rent increase calculator</a> also checks the earliest date an increase is allowed.</p>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">There&apos;s No Vacancy Control</h2>
-                  <p className="text-slate-700 leading-relaxed">The annual cap applies while you stay in the unit. When a tenancy ends and a <strong>new tenant</strong> moves in, the landlord can set any starting rent they want — BC doesn&apos;t have vacancy control. That&apos;s why staying put often protects a below-market rent.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How Often Can Rent Go Up, and How Much Notice Is Needed?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Rent can be increased <strong>once every 12 months</strong>. At least 12 months must have passed since the rent was set at the start of your tenancy or since the last lawful increase. That holds even if there&apos;s a new landlord, or a new tenant through a sublet or assignment.</p>
+                  <p className="text-slate-700 leading-relaxed">The landlord must give <strong>three full months&apos; written notice</strong> on the Notice of Rent Increase, <strong>Form RTB-7</strong>. It has to state the exact dollar amount of the increase and the date it takes effect. Utilities and other fees agreed in writing can&apos;t be raised without your agreement.</p>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Additional (Above-Limit) Increases</h2>
-                  <p className="text-slate-700 leading-relaxed">A landlord can apply to the RTB for an increase above the annual limit only in narrow circumstances (for example, significant financial loss from an unavoidable cost increase). These are the exception, and you have the right to respond. Don&apos;t agree to pay more than the cap unless the RTB has approved it.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can a Landlord Catch Up on Skipped Increases?</h2>
+                  <p className="text-slate-700 leading-relaxed">No. A landlord can only apply the current year&apos;s limit, even if they skipped last year&apos;s increase or used only part of it. If last year&apos;s limit was 2% and they raised rent by 1%, they can&apos;t add the missing 1% this year.</p>
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">If the Increase Is Illegal</h2>
-                  <p className="text-slate-700 leading-relaxed">If your landlord tries to raise rent by more than the limit, more than once a year, or without proper notice, the increase isn&apos;t valid. Put your objection in writing, keep paying your lawful rent, and apply to the RTB if needed. You can recover overpayments you were wrongly charged.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Does the Limit Apply to a New Tenant?</h2>
+                  <p className="text-slate-700 leading-relaxed">No. The annual limit applies while you stay in the unit. When a tenancy ends and a <strong>new tenant</strong> moves in, the landlord can set any starting rent they want, because BC doesn&apos;t have vacancy control. That&apos;s why staying put often protects a below-market rent.</p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">When Can Rent Go Above the Limit?</h2>
+                  <p className="text-slate-700 leading-relaxed">Only in two ways. You can <strong>agree</strong> to a bigger increase, but you don&apos;t have to; if you do, it must be in a written agreement you sign, showing the exact dollar amount, the start date and any conditions. Or the landlord can apply to the Residential Tenancy Branch for an <strong>additional rent increase</strong> for certain costs and expenditures, which you can respond to.</p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What Can You Do About an Illegal Increase?</h2>
+                  <p className="text-slate-700 leading-relaxed">You don&apos;t have to pay an increase above the legal amount or one given without proper notice. Raise it with your landlord in writing first. If you&apos;ve already paid it, you can deduct the overpayment from future rent; explain in writing why you&apos;re paying less. If you can&apos;t resolve it, apply to the RTB for dispute resolution. The filing fee is $100, and it can be waived if you have a low income or recent extraordinary expenses.</p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">More on Renting in BC</h2>
+                  <p className="text-slate-700 leading-relaxed">For deposits, notice to end a tenancy, evictions and the RTB process, read our full guide to <Link href="/tenant-rights/british-columbia" className="text-blue-600 hover:underline">BC tenant rights under the Residential Tenancy Act</Link>. For key numbers and city guides (Vancouver, Burnaby, Surrey, Victoria), start at <Link href="/canada/british-columbia" className="text-blue-600 hover:underline">renting in British Columbia</Link>.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_rent_increase_rules_before_faq" />
@@ -171,10 +205,11 @@ export default function BcRentIncreaseRulesPage() {
                   <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Articles</h3>
                   <ul className="flex flex-col gap-2">
                     {[
+                      { label: "BC Rent Increase History (2003–2027)", href: "/bc-rent-increase-history" },
                       { label: "BC 2026 Rent Increase Guide", href: "/blog/bc-rent-increase-2026" },
-                      { label: "BC Rent Increase History (2019–2026)", href: "/bc-rent-increase-history" },
+                      { label: "BC Tenant Rights Guide", href: "/tenant-rights/british-columbia" },
+                      { label: "Renting in British Columbia", href: "/canada/british-columbia" },
                       { label: "How Much Notice to End a Tenancy in BC", href: "/blog/bc-notice-to-end-tenancy" },
-                      { label: "BC Tenant Rights", href: "/canada/british-columbia" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">
@@ -189,6 +224,7 @@ export default function BcRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/bc-rent-increase-rules" />
         </main>
 
         <Footer />

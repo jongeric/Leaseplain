@@ -436,9 +436,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     href: "/blog/bc-rent-increase-rules",
-    title: "BC Rent Increase Rules: Limits, Notice & Disputes",
+        title: "BC Rent Increase Rules 2027: The 2.2% Limit, Notice & Disputes",
     excerpt:
-      "In BC rent can rise only once a year, up to the province's annual limit, with three full months' notice. How the cap works, why there's no vacancy control, and how to fight an illegal increase.",
+      "BC's 2027 rent increase limit is 2.2% (2.3% in 2026). Rent can rise only once a year with three full months' notice on Form RTB-7. Worked examples, why there's no vacancy control, and how to fight an illegal increase.",
     date: "September 11, 2026",
     category: "British Columbia",
   },

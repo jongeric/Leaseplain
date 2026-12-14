@@ -43,7 +43,7 @@ const provinces = [
     name: "British Columbia",
     legislation: "Residential Tenancy Act",
     body: "Residential Tenancy Branch (RTB)",
-    rentControl: "Annual allowable increase set by government (2.3% for 2026, down from 3.0% in 2025); applies to all units",
+    rentControl: "Annual allowable increase set from BC inflation (2.3% for 2026, 2.2% for 2027); no new-building exemption",
     deposit: "Max 0.5 months rent (security deposit) + 0.5 months rent (pet deposit if allowed)",
     notice: "1 month from tenant; 1–4 months from landlord depending on reason",
     href: "/tenant-rights/british-columbia",

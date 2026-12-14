@@ -36,11 +36,11 @@ const faqItems = [
   },
   {
     q: "Who holds my deposit in New Brunswick?",
-    a: "The landlord must send it to the Tenant and Landlord Relations Office (Service New Brunswick) within 15 days — they can't hold it themselves. It earns interest while held.",
+    a: "The landlord must send it to the Tenant and Landlord Relations Office (Service New Brunswick) within 15 days — they can't hold it themselves.",
   },
   {
     q: "How do I get my deposit back in New Brunswick?",
-    a: "Apply to Service New Brunswick for your refund. The landlord then has about 7 days to file a claim; if they don't, the deposit (with interest) is returned to you. Deductions are only for unpaid rent or damage beyond normal wear and tear, and the Tribunal decides any dispute.",
+    a: "Apply to Service New Brunswick for your refund. The landlord then has about 7 days to file a claim; if they don't, the deposit is returned to you. Deductions are only for unpaid rent or damage beyond normal wear and tear, and the Tribunal decides any dispute.",
   },
   {
     q: "Can my landlord keep my deposit for cleaning?",
@@ -118,8 +118,8 @@ export default function NewBrunswickSecurityDepositRulesPage() {
                 <KeyTakeaways items={[
                   "New Brunswick caps the deposit at <strong>one month's rent</strong> (one week for weekly tenancies) — no stacked extras.",
                   "The landlord must send it to the <strong>Tenant and Landlord Relations Office (Service NB) within 15 days</strong> — they can't hold it themselves.",
-                  "It <strong>earns interest</strong> while held by the office.",
-                  "To get it back, apply to Service NB; the landlord then has about <strong>7 days to file a claim</strong> or it's returned with interest.",
+                  "Interest earned on deposits held by the province is paid to the Crown, not to the tenant (Residential Tenancies Act, s. 8.1).",
+                  "To get it back, apply to Service NB; the landlord then has about <strong>7 days to file a claim</strong> or it's returned.",
                   "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — the Tribunal decides disputes.",
                 ]} />
                 <ContextCta variant="deposit" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_after_takeaways" />
@@ -133,12 +133,12 @@ export default function NewBrunswickSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Deposit Is Held by the Government</h2>
-                  <p className="text-slate-700 leading-relaxed">This is the key difference: a landlord who collects a deposit must <strong>remit it to the Tenant and Landlord Relations Office</strong> (part of Service New Brunswick) within <strong>15 days</strong> — they don&apos;t hold it themselves. It earns interest while held.</p>
+                  <p className="text-slate-700 leading-relaxed">This is the key difference: a landlord who collects a deposit must <strong>remit it to the Tenant and Landlord Relations Office</strong> (part of Service New Brunswick) within <strong>15 days</strong> — they don&apos;t hold it themselves.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Getting It Back</h2>
-                  <p className="text-slate-700 leading-relaxed">At the end of the tenancy you apply to Service New Brunswick for your refund. The <strong>landlord then has about 7 days to file a claim</strong> against the deposit — if they don&apos;t, the money (with interest) is returned to you. A landlord can only claim it for unpaid rent or damage beyond normal wear and tear, and the Residential Tenancies Tribunal decides any dispute.</p>
+                  <p className="text-slate-700 leading-relaxed">At the end of the tenancy you apply to Service New Brunswick for your refund. The <strong>landlord then has about 7 days to file a claim</strong> against the deposit — if they don&apos;t, the money is returned to you. A landlord can only claim it for unpaid rent or damage beyond normal wear and tear, and the Residential Tenancies Tribunal decides any dispute.</p>
                 </div>
 
                 <div>

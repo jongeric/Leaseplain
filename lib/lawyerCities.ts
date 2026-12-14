@@ -63,9 +63,9 @@ export const TRIBUNAL_INFO: Record<Province, TribunalInfo> = {
     sourceHref: "https://www.saskatchewan.ca/residents/housing-and-renting/renting-and-leasing/settling-disputes-and-steps-to-a-hearing",
   },
   NB: {
-    name: "Residential Tenancies Tribunal (Tenant and Landlord Relations Office)",
+    name: "Tenant and Landlord Relations Office",
     contact: ["Toll-free 1-888-762-8600"],
-    fee: "Check the current process and any fee with the Tribunal before you file.",
+    fee: "Check the current process and any fee with the Tenant and Landlord Relations Office before you file.",
     sourceLabel: "GNB: Solve a renting problem",
     sourceHref: "https://www.gnb.ca/en/topic/family-home-community/renting/solve-problem.html",
   },
@@ -376,21 +376,21 @@ export const CITY_LOCAL: Record<string, CityLocal> = {
   moncton: {
     orgs: [PLEIS, NBCTR],
     faqs: [
-      { q: "Who can Moncton tenants call about a dispute?", a: "The Residential Tenancies Tribunal (Tenant and Landlord Relations Office) at 1-888-762-8600. PLEIS-NB has free plain-language tenant guides." },
+      { q: "Who can Moncton tenants call about a dispute?", a: "The Tenant and Landlord Relations Office at 1-888-762-8600. PLEIS-NB has free plain-language tenant guides." },
       { q: "Is there a tenant rights group in New Brunswick?", a: "Yes. The NB Coalition for Tenants Rights shares information and advocates for tenants. It doesn't give legal representation." },
     ],
   },
   fredericton: {
     orgs: [PLEIS, NBCTR],
     faqs: [
-      { q: "Where can Fredericton tenants get free legal information?", a: "PLEIS-NB's Tenant Information Program has free guides for New Brunswick tenants. You can contact the Residential Tenancies Tribunal at 1-888-762-8600." },
+      { q: "Where can Fredericton tenants get free legal information?", a: "PLEIS-NB's Tenant Information Program has free guides for New Brunswick tenants. You can contact the Tenant and Landlord Relations Office at 1-888-762-8600." },
       { q: "Can a Fredericton landlord raise the rent by any amount?", a: "No. New Brunswick caps rent increases at 3% every 12 months (maintained for 2027) and requires six months' written notice. A tenant can request a review through the Tenant and Landlord Relations Office within 60 days of the notice." },
     ],
   },
   "saint-john": {
     orgs: [PLEIS, NBCTR],
     faqs: [
-      { q: "Who handles tenancy disputes in Saint John?", a: "New Brunswick's Residential Tenancies Tribunal (Tenant and Landlord Relations Office), toll-free 1-888-762-8600." },
+      { q: "Who handles tenancy disputes in Saint John?", a: "New Brunswick's Tenant and Landlord Relations Office, toll-free 1-888-762-8600." },
       { q: "Where can Saint John tenants learn their rights?", a: "PLEIS-NB's Tenant Information Program publishes free tenant guides, and the NB Coalition for Tenants Rights shares tenant information." },
     ],
   },

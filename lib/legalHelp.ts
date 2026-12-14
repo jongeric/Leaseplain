@@ -50,7 +50,7 @@ export const DIRECTORY_CITIES: DirectoryCity[] = [
   // New Brunswick
   { slug: "moncton", name: "Moncton", province: "NB", region: "New Brunswick", blurb: "New Brunswick's largest city, where deposits are held by the Tenant and Landlord Relations Office." },
   { slug: "fredericton", name: "Fredericton", province: "NB", region: "New Brunswick", blurb: "New Brunswick's capital, with a large student and government-worker rental population." },
-  { slug: "saint-john", name: "Saint John", province: "NB", region: "New Brunswick", blurb: "A historic port city covered by the same Residential Tenancies Tribunal." },
+  { slug: "saint-john", name: "Saint John", province: "NB", region: "New Brunswick", blurb: "A historic port city served by the same province-wide Tenant and Landlord Relations Office." },
   // Prince Edward Island
   { slug: "charlottetown", name: "Charlottetown", province: "PE", region: "Prince Edward Island", blurb: "PEI's capital and largest rental market, home to the IRAC Residential Tenancy Office." },
   // Newfoundland & Labrador
@@ -195,11 +195,11 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
   NB: {
     code: "NB",
     name: "New Brunswick",
-    tribunal: "RTT",
-    tribunalFull: "Residential Tenancies Tribunal",
+    tribunal: "TLRO",
+    tribunalFull: "Tenant and Landlord Relations Office",
     lawSociety: "Law Society of New Brunswick",
     legalAid: "Legal Aid New Brunswick",
-    systemNote: "New Brunswick's tenant-help system is province-wide, run through the Tenant and Landlord Relations Office, which holds security deposits and takes tenant applications (including at Service New Brunswick centres); evictions go to the Residential Tenancies Tribunal.",
+    systemNote: "New Brunswick's tenant-help system is province-wide, run through the Tenant and Landlord Relations Office, which holds security deposits and takes tenant applications (including at Service New Brunswick centres). A landlord seeking an eviction asks the Residential Tenancies Tribunal for an order.",
     guides: [
       { label: "New Brunswick rent increase rules", href: "/blog/new-brunswick-rent-increase-rules" },
       { label: "The New Brunswick eviction process", href: "/blog/new-brunswick-eviction-process" },
@@ -548,7 +548,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   ],
   NB: [
     {
-      title: "Residential Tenancies Tribunal",
+      title: "Tenant and Landlord Relations Office",
       who: "Free information and dispute resolution",
       cost: "Free",
       detail:

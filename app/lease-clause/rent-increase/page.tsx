@@ -133,13 +133,13 @@ export default function RentIncreasePage() {
                   Each year, the Ontario government sets a <strong>Rent Increase Guideline</strong> — the
                   maximum percentage a landlord can increase rent for most tenants. For 2026, the
                   guideline is <strong>2.1%</strong>, and for 2027 it is <strong>1.9%</strong>. These numbers are tied to the Ontario
-                  Consumer Price Index (CPI) and are announced each August for the following year.
+                  Consumer Price Index (CPI) and are announced ahead of the year they apply to.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   If a landlord wants to increase rent above the guideline, they must apply to the
                   Landlord and Tenant Board (LTB) for an "above-guideline increase" (AGI). AGIs are
-                  only granted for specific reasons — extraordinary increases in operating costs,
-                  capital expenditures, or security services.
+                  only granted for specific reasons — eligible capital expenditures,
+                  security services, or extraordinary increases in municipal taxes and charges.
                 </p>
               </div>
 

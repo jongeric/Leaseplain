@@ -401,9 +401,9 @@ export default function RentIncreaseRulesPage() {
                   {[
                     "For leases of 12 months or more, the landlord must send written notice of lease renewal (with any proposed rent change) between 3 and 6 months before the lease expires.",
                     "For leases shorter than 12 months, notice must be given between 1 and 2 months before expiry.",
-                    "The tenant has 1 month from receipt of the renewal notice to: (a) accept the proposed rent, (b) refuse the proposed rent and propose a different amount, or (c) refuse to renew the lease.",
-                    "If the tenant refuses the proposed increase, the landlord can apply to the TAL to fix the rent. If the landlord does not apply within 1 month, the lease renews at the tenant's proposed rent.",
-                    "Typical TAL-guided increases vary by building type — recent years have seen suggested increases of 4–8% depending on property expenses, taxes, and operating costs.",
+                    "The tenant has 1 month from receipt of the renewal notice to: (a) accept the proposed rent, (b) refuse the increase and renew the lease, or (c) not renew the lease and move out.",
+                    "If the tenant refuses the increase and renews, the landlord can apply to the TAL to fix the rent. If the landlord does not apply within 1 month, the lease renews at the existing rent.",
+                    "The TAL publishes an annual estimate of reasonable increases based on factors such as inflation, taxes, insurance and building expenses; its basic percentage for 2026 is 3.1%.",
                     "Security deposits of any kind are illegal in Quebec.",
                     "A tenant who refuses a proposed increase can contest it at the TAL, which charges a filing fee (lower for some rent-modification applications).",
                   ].map((r) => (

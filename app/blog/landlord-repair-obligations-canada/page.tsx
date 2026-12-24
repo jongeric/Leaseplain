@@ -151,7 +151,7 @@ export default function LandlordRepairObligationsCanadaPage() {
                 <KeyTakeaways items={[
                   "<strong>Don't withhold rent</strong> in Ontario — it isn't a recognized remedy and can trigger an N4; file a T6 instead.",
                   "A <strong>T6</strong> can order repairs and a rent abatement — keep paying rent while it's processed.",
-                  "A <strong>rent abatement</strong> is a retroactive refund — often 5–25% for moderate issues, up to 100% for severe habitability problems.",
+                  "A <strong>rent abatement</strong> is a retroactive refund for the period the unit was in disrepair; the LTB sets the amount case by case, and it can be up to 100% for uninhabitable conditions.",
                   "Document with <strong>dated photos and video</strong> and a written (emailed) repair request.",
                   "No response within a reasonable time? Contact <strong>bylaw enforcement or property standards</strong>.",
                 ]} />

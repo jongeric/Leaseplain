@@ -18,7 +18,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Can You Be Evicted in Winter in Canada? (2026 Rules by Province) | LeasePlain",
-  description: "Yes — most Canadian provinces have no winter eviction ban, but landlords still need a tribunal order and sheriff/bailiff. What protects you in winter and how to delay an eviction.",
+  description: "Usually yes: most Canadian provinces have no winter eviction ban, but landlords still need a tribunal order and sheriff/bailiff. What protects you in winter and how to delay an eviction.",
   path: "/blog/can-you-be-evicted-in-winter-canada",
   ogDescription: "There's no general winter eviction ban in most of Canada — but proper process still applies. What protects you in the cold months, and how to buy time.",
   type: "article",

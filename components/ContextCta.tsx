@@ -70,7 +70,7 @@ function config(
       return {
         hook: prov
           ? `Got a rent increase notice? Check it against the ${prov} rules.`
-          : "Got a rent increase notice? See if it's within your province's legal limit.",
+          : "Got a rent increase notice? See if it's within the legal limit where you live.",
         button: "Check my increase",
         href: "/tools/rent-increase-calculator",
         privacy: CTA_PRIVACY.tool,

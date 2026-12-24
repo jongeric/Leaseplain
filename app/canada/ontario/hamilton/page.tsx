@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const hamiltonRights = [
   "The Ontario Residential Tenancies Act (RTA) applies fully to all private residential rentals in Hamilton.",
-  "Rent increases are limited to the Ontario annual guideline — no exceptions without an LTB above-guideline application.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are limited to the Ontario annual guideline, unless the LTB approves an above-guideline increase. Units first occupied after that date are exempt from the guideline.",
   "Landlords must use the Ontario standard lease form for most residential tenancies.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications (T1, T2, T6) cost $53 to file, and fee waivers are available for low-income applicants.",
   "Hamilton tenants have the right to request repairs; failure to maintain a unit allows tenants to apply for a rent abatement.",

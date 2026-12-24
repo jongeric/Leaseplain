@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const ottawaRights = [
   "The Ontario Residential Tenancies Act (RTA) applies in full to all private residential rentals in Ottawa.",
-  "Rent increases are capped at the Ontario provincial guideline — no exceptions without an LTB above-guideline application.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are capped at the Ontario provincial guideline, unless the LTB approves an above-guideline increase. Units first occupied after that date are exempt from the guideline.",
   "Landlords must use the Ontario standard lease form for most residential tenancies.",
   "Ottawa tenants can file applications with the LTB — most tenant applications (T1, T2, T6) cost $53 to file, and fee waivers are available for low-income applicants.",
   "Tenants cannot be evicted mid-lease without a valid LTB order — even if they fail to pay rent, the LTB process must be followed.",

@@ -404,7 +404,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Letting the grace period lapse into a pattern of late payment",
     ],
     provinceConsiderations:
-      "Grace periods are not required by law in most provinces or states — they are a lease term. In Ontario, a landlord can give an N4 notice (non-payment) as soon as rent is a day late, regardless of any grace period. In BC, a landlord can serve notice after the 5th day of the month. Grace periods offer practical flexibility but limited legal protection.",
+      "Grace periods are not required by law in most provinces or states — they are a lease term. In Ontario, a landlord can give an N4 notice (non-payment) as soon as rent is a day late, regardless of any grace period. In BC, a landlord can serve a 10 Day Notice to End Tenancy for unpaid rent on any day after the day rent is due (RTA s. 46). Grace periods offer practical flexibility but limited legal protection.",
     faqs: [
       {
         q: "Does a grace period protect me from eviction notices?",

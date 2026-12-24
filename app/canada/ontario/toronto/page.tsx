@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const torontoRights = [
   "The Ontario RTA applies in full to all private residential rentals in Toronto, including condominiums.",
-  "Rent increases are limited to the provincial guideline — your landlord cannot raise rent by more than the guideline without an LTB order.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are limited to the provincial guideline, and your landlord cannot raise rent above it without an LTB order. Units first occupied after that date are exempt from the guideline.",
   "Above-guideline rent increases (AGI) require the landlord to apply to the LTB, citing extraordinary cost increases for capital work.",
   "Toronto tenants can file applications at the LTB — most tenant applications (T1, T2, T6) cost $53 to file, and fee waivers are available for low-income applicants. Landlord applications (L1/L2) cost more.",
   "New condominium units built after November 15, 2018 are exempt from rent control under Ontario's 2018 RTA amendments.",

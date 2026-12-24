@@ -22,7 +22,7 @@ const cityRights = [
   "University of Waterloo and Wilfrid Laurier students can access free legal help through student legal services organizations.",
   "Co-op sublets are common in Waterloo — the RTA permits subletting with landlord consent; a landlord cannot unreasonably withhold consent.",
   "A landlord cannot refuse to allow a sublet simply because it is for a 4-month co-op term.",
-  "Rent increases are limited to the annual Ontario guideline, even in student housing.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are limited to the annual Ontario guideline, including in student housing. Units first occupied after that date are exempt from the guideline.",
 ];
 
 const cityLeaseIssues = [

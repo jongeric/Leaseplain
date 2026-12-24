@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
 
 const cityRights = [
   "Ontario RTA applies fully in Oshawa and the Durham Region.",
-  "Rent increases are capped at the annual Ontario guideline — Oshawa landlords cannot charge above-guideline increases without an LTB application.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are capped at the annual Ontario guideline, and Oshawa landlords cannot charge above-guideline increases on those units without an LTB application. Units first occupied after that date are exempt from the guideline.",
   "Ontario Tech University students are protected by the full Ontario RTA in all off-campus housing.",
   "Basement apartment tenants in Oshawa have full RTA protections — including maintenance, quiet enjoyment, and entry notice requirements.",
   "Landlords must use the Ontario Standard Lease form for most Oshawa rentals.",

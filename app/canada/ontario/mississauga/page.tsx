@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const mississaugaRights = [
   "The Ontario Residential Tenancies Act (RTA) applies fully to all private residential rentals in Mississauga.",
-  "Rent increases are capped at the Ontario provincial guideline — no above-guideline increase is permitted without an LTB order.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are capped at the Ontario provincial guideline, and no above-guideline increase is permitted without an LTB order. Units first occupied after that date are exempt from the guideline.",
   "Landlords must use the Ontario standard lease form for most residential tenancies.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications (T1, T2, T6) cost $53 to file, with fee waivers available for low-income applicants.",
   "Condominium investor-landlords are bound by the RTA, even if the condo corporation has additional rules.",

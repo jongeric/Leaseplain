@@ -23,7 +23,7 @@ const provinces = [
     href: "/canada/ontario",
     law: "Residential Tenancies Act (RTA)",
     body: "Ontario Landlord and Tenant Board (LTB)",
-    highlights: ["60 days notice to end tenancy", "Annual rent increase guideline", "No application fee for tenants"],
+    highlights: ["60 days notice to end tenancy", "Annual rent increase guideline", "LTB tenant applications $53 ($48 online)"],
   },
   {
     name: "British Columbia",
@@ -37,7 +37,7 @@ const provinces = [
     href: "/canada/alberta",
     law: "Residential Tenancies Act (RTA)",
     body: "RTDRS (Residential Tenancy Dispute Resolution Service)",
-    highlights: ["No province-wide rent control", "Security deposit capped at 1x monthly rent", "3 months notice for fixed-term non-renewal"],
+    highlights: ["No province-wide rent control", "Security deposit capped at 1x monthly rent", "Fixed-term lease ends on its end date"],
   },
   {
     name: "Quebec",
@@ -51,7 +51,7 @@ const provinces = [
     href: "/canada/manitoba",
     law: "Residential Tenancies Act",
     body: "Residential Tenancies Branch (RTB)",
-    highlights: ["Rent increases require RTB approval", "Security deposit capped at 0.5x monthly rent", "Dispute resolution through RTB"],
+    highlights: ["Annual rent increase guideline (3.0% for 2027)", "Security deposit capped at 0.5x monthly rent", "Dispute resolution through RTB"],
   },
   {
     name: "Nova Scotia",
@@ -95,7 +95,7 @@ const keyFacts = [
   "Most provinces cap security deposits, though the limits vary significantly.",
   "Rent control rules differ: Ontario and BC have annual guideline increases; Alberta has none.",
   "Notice periods for ending a tenancy range from 28 days to 3 months depending on the province and reason.",
-  "Tenant advocacy boards and dispute resolution services are available in every province at little or no cost.",
+  "Every province has a tenancy dispute body; filing fees vary, and fee waivers are available in several provinces.",
   "Standard lease forms are mandatory in Ontario and Quebec; other provinces may use custom leases.",
 ];
 
@@ -103,7 +103,7 @@ const faqItems = [
   { q: "Does Canada have a national tenancy law?", a: "No. Residential tenancy law in Canada falls under provincial jurisdiction, so every province has its own legislation, deposit rules, notice periods, and dispute bodies. There is no single federal tenancy statute." },
   { q: "Can a lease clause override provincial tenant-protection law?", a: "No. A clause that conflicts with provincial legislation is automatically void and unenforceable, even if both parties signed the lease. The provincial Residential Tenancies Act (or equivalent) always takes precedence." },
   { q: "What is a security deposit and how much can a landlord charge in Canada?", a: "A security deposit is money held by the landlord to cover unpaid rent or damages. The maximum varies: Ontario only permits a last month's rent deposit (not a security deposit for damages), BC caps it at half a month's rent, and Alberta caps it at one month's rent. Quebec bans security deposits entirely." },
-  { q: "How do I dispute a problem with my landlord in Canada?", a: "File an application with your province's tenancy tribunal — the Ontario LTB, BC Residential Tenancy Branch, Alberta RTDRS, or Quebec TAL. Most hearings are free or very low cost for tenants and can be requested online." },
+  { q: "How do I dispute a problem with my landlord in Canada?", a: "File an application with your province's tenancy tribunal — the Ontario LTB, BC Residential Tenancy Branch, Alberta RTDRS, or Quebec TAL. Filing fees vary by province, and several provinces offer fee waivers for low-income tenants." },
   { q: "Can I use LeasePlain to check a Canadian lease?", a: "Yes. Upload your PDF or paste your lease text and our AI will flag clauses that may violate your province's tenant-protection rules and explain them in plain English." },
 ];
 

@@ -51,7 +51,7 @@ function config(
       return {
         hook: prov
           ? `Got a notice from your landlord? Check whether it gives you enough notice under ${prov} rules.`
-          : "Got a notice from your landlord? Check whether it gives you enough notice for your province.",
+          : "Got a notice from your landlord? Check whether it gives you enough notice where you live.",
         button: "Check my notice",
         href: "/tools/eviction-notice-checker",
         privacy: CTA_PRIVACY.tool,

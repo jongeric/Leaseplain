@@ -60,7 +60,7 @@ export default function LeadRequestForm({ city }: { city?: string }) {
         <label htmlFor="lr-issue" className="block text-xs font-semibold text-muted mb-1">What&apos;s your situation?</label>
         <select id="lr-issue" name="issue"
           className="w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm text-ink focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20">
-          <option>Facing an eviction (N4/N12/N13)</option>
+          <option>Facing an eviction notice</option>
           <option>Rent increase dispute</option>
           <option>Landlord won&apos;t make repairs</option>
           <option>Deposit / last month&apos;s rent issue</option>

@@ -94,7 +94,7 @@ export default function SecurityDepositLimitsCanadaPage() {
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 How much deposit can a landlord actually charge — and how fast must they give it back? The
-                rules differ sharply across Canada, and two provinces ban security deposits entirely.
+                rules differ sharply across Canada: Quebec bans security deposits entirely, and Ontario allows only a last month's rent deposit.
                 Here&apos;s every province in one table.
               </p>
             </div>

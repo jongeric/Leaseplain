@@ -21,7 +21,7 @@ const provinceData = [
   { province: "Quebec", law: "Civil Code of Québec + TAL Act", body: "TAL", rentControl: "Yes (formula)", deposit: "None permitted", href: "/canada/quebec" },
   { province: "Manitoba", law: "Residential Tenancies Act", body: "RTB", rentControl: "Limited", deposit: "0.5x monthly", href: "/canada/manitoba" },
   { province: "Saskatchewan", law: "Residential Tenancies Act", body: "ORT", rentControl: "No", deposit: "1x monthly", href: "/canada/saskatchewan" },
-  { province: "Nova Scotia", law: "Residential Tenancies Act", body: "RTO", rentControl: "Yes (5% cap)", deposit: "0.5x monthly (gov't held)", href: "/canada/nova-scotia" },
+  { province: "Nova Scotia", law: "Residential Tenancies Act", body: "RTO", rentControl: "Yes (5% cap)", deposit: "0.5x monthly (held in trust by landlord)", href: "/canada/nova-scotia" },
   { province: "New Brunswick", law: "Residential Tenancies Act", body: "Tenant and Landlord Relations Office", rentControl: "Yes (3% cap since Feb 2025)", deposit: "1x monthly", href: "/canada/new-brunswick" },
   { province: "Newfoundland & Labrador", law: "Residential Tenancies Act", body: "Government Services (Residential Tenancies Section)", rentControl: "No", deposit: "0.75x monthly", href: "/canada/newfoundland-and-labrador" },
   { province: "PEI", law: "Residential Tenancy Act", body: "IRAC", rentControl: "Yes (Director's annual cap)", deposit: "1x monthly (landlord-held in trust)", href: "/canada/prince-edward-island" },
@@ -42,7 +42,7 @@ const illegalClauses = [
   "Clauses requiring tenants to pay for routine maintenance or repairs that are the landlord's statutory responsibility.",
   "Deposit amounts above the provincial legal maximum (e.g., more than 0.5x monthly rent in BC, or any security deposit in Quebec).",
   "Clauses allowing the landlord to enter the unit without the notice period required by provincial law.",
-  "\"No pets\" clauses that attempt to override the tenant's provincial rights (varies by province — Ontario allows no-pet clauses by default).",
+  "\"No pets\" clauses that attempt to override the tenant's provincial rights (varies by province — in Ontario a no-pet clause is void).",
   "Clauses purporting to waive the tenant's right to a tribunal hearing or require binding private arbitration for disputes.",
   "Provisions allowing the landlord to increase rent more frequently or by more than the provincial maximum.",
 ];

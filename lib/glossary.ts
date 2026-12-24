@@ -25,7 +25,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     definition:
       "A sum of money paid by a tenant to a landlord at the start of a tenancy, held as financial protection against unpaid rent, property damage beyond normal wear and tear, or other lease violations.",
     plainEnglish:
-      "A security deposit is money you pay upfront — usually equal to one or two months' rent — that your landlord holds while you live there. When you move out, you should get it back, minus any deductions for damage you caused (not normal wear). Think of it as a safety net for the landlord: if you trash the place or skip out on rent, they can use the deposit. But they have to follow specific rules about how they hold it, what they can deduct, and when they must return it — rules that vary by province and state.",
+      "A security deposit is money you pay upfront — often equal to up to one month's rent in Canada — that your landlord holds while you live there. When you move out, you should get it back, minus any deductions for damage you caused (not normal wear). Think of it as a safety net for the landlord: if you trash the place or skip out on rent, they can use the deposit. But they have to follow specific rules about how they hold it, what they can deduct, and when they must return it — rules that vary by province and state.",
     whyItMatters:
       "Security deposit disputes are among the most common landlord-tenant conflicts. Knowing how large a deposit can legally be, what counts as a valid deduction versus normal wear, and what deadlines apply for return can be the difference between getting your money back and losing hundreds or thousands of dollars.",
     riskLevel: "medium",
@@ -36,11 +36,11 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     commonMistakes: [
       "Not documenting the property's condition with photos at move-in and move-out",
       "Confusing 'last month's rent' (LMR) with security deposit — they're separate in most provinces",
-      "Missing the deadline to dispute improper deductions (usually 30–60 days after receiving the deduction statement)",
+      "Waiting too long to dispute improper deductions (deadlines depend on your province)",
       "Accepting verbal promises about the deposit instead of getting terms in writing",
     ],
     provinceConsiderations:
-      "In Ontario, landlords may only collect a last month's rent (LMR) deposit and, optionally, a refundable key deposit capped at the actual replacement cost — damage security deposits are prohibited under the Residential Tenancies Act. BC caps security deposits at half a month's rent; landlords may also collect a separate pet damage deposit also capped at half a month's rent (so a tenant with a pet may pay the equivalent of a full month's rent in deposits). Alberta's cap is one full month's rent. In most US states, deposits are typically capped at 1–2 months' rent, with strict timelines for return. Quebec has a unique system with no security deposits allowed by law.",
+      "In Ontario, landlords may only collect a last month's rent (LMR) deposit and, optionally, a refundable key deposit capped at the actual replacement cost — damage security deposits are prohibited under the Residential Tenancies Act. BC caps security deposits at half a month's rent; landlords may also collect a separate pet damage deposit also capped at half a month's rent (so a tenant with a pet may pay the equivalent of a full month's rent in deposits). Alberta's cap is one full month's rent. In the US, deposit caps and return deadlines vary by state. Quebec has a unique system with no security deposits allowed by law.",
     faqs: [
       {
         q: "Can my landlord use my security deposit for last month's rent?",
@@ -173,7 +173,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     faqs: [
       {
         q: "How much notice does my landlord need to give before raising rent?",
-        a: "In most Canadian provinces, landlords must give 90 days' written notice before a rent increase takes effect. In BC, it's also 3 months. US requirements vary by state — often 30–60 days for month-to-month tenancies. Check your jurisdiction's specific rules.",
+        a: "Notice periods for a rent increase vary by province. Ontario and Manitoba require 3 months' written notice, BC requires 3 months on the approved form (RTB-7), and Saskatchewan requires 12 months' notice, or 6 months if the landlord belongs to an approved landlord association. US requirements vary by state — often 30–60 days for month-to-month tenancies. Check your jurisdiction's specific rules.",
       },
       {
         q: "Can my landlord increase rent during a fixed-term lease?",
@@ -217,7 +217,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       },
       {
         q: "What's a typical grace period before late fees apply?",
-        a: "Leases often specify a 3–5 day grace period after the rent due date before late fees kick in. Some jurisdictions also have statutory grace periods. Check your specific lease and local law.",
+        a: "A lease may set a grace period after the rent due date before late fees kick in. Some jurisdictions also have statutory grace periods. Check your specific lease and local law.",
       },
       {
         q: "What if I regularly have trouble paying on the 1st?",

@@ -118,7 +118,7 @@ export default function NewfoundlandEvictionProcessPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Removing you over your objection goes through <strong>Residential Tenancies (Government Services)</strong>; lockouts are illegal.",
-                  "Unpaid rent: once rent is about <strong>5 days late</strong>, the landlord can serve a <strong>10-day notice to vacate</strong>.",
+                  "Unpaid rent: once rent is <strong>5 days or more</strong> overdue, the landlord can serve a notice to vacate at least <strong>10 days</strong> after it is served (s. 19).",
                   "Paying all overdue rent before the vacate date <strong>voids the notice</strong>, but only for the first two such notices in 12 months (s. 19).",
                   "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
                   "Residential tenancies are administered through <strong>Government Services</strong>.",

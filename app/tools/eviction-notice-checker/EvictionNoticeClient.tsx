@@ -65,7 +65,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     name: "British Columbia",
     notices: [
       {
-        label: "One Month Notice – Non-payment of rent",
+        label: "10 Day Notice – Non-payment of rent or utilities",
         requiredDays: 10,
         note: "In BC, a non-payment notice requires only 10 days. The tenant can avoid eviction by paying all rent within 5 days of receiving the notice.",
       },

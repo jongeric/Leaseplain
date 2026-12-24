@@ -107,12 +107,12 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
   PE: {
     firstMonth: true,
     lastMonthDeposit: false,
-    securityDepositCap: 2.0,
-    securityDepositNote: "PEI allows up to 2× monthly rent as a security deposit",
+    securityDepositCap: 1.0,
+    securityDepositNote: "PEI allows up to 1× monthly rent as a security deposit (one week's rent for weekly tenancies)",
     petDepositCap: null,
     petDepositNote: "No separate pet deposit permitted in PEI",
     notAllowed:
-      "PEI landlords cannot charge a last month's rent deposit or a separate pet deposit. The security deposit is capped at 2× monthly rent.",
+      "PEI landlords cannot charge a last month's rent deposit or a separate pet deposit. The security deposit is capped at 1× monthly rent (one week's rent for weekly tenancies).",
   },
   NL: {
     firstMonth: true,

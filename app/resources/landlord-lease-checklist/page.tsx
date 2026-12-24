@@ -163,8 +163,10 @@ export default function LandlordLeaseChecklistPage() {
               <h3 className="font-bold text-amber-900 mb-2">Ontario Landlords: Use the Standard Lease</h3>
               <p className="text-sm text-amber-800 leading-relaxed">
                 Since April 30, 2018, Ontario landlords must use the provincially approved Standard Lease
-                Form for most residential tenancies. Using a different form — or omitting required disclosures
-                — can give tenants the right to withhold rent until a compliant lease is provided.
+                Form for most residential tenancies. If the tenancy agreement does not comply, the tenant may demand in writing, once
+                during the tenancy, that you provide a compliant agreement for their signature. If at least
+                21 days pass without that, the tenant may withhold rent payments that become due afterwards,
+                up to a total of one month&apos;s rent (RTA s. 12.1).
               </p>
             </div>
           </div>

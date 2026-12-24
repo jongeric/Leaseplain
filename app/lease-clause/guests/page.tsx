@@ -23,7 +23,7 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Guest Clause in a Lease: How Long Can Guests Stay? | LeasePlain",
+  title: "How Long Can a Guest Stay? Guest Clauses in Ontario Leases | LeasePlain",
   description: "What does a guest clause in a lease mean? Learn the difference between guests and occupants in Ontario, whether guest restrictions are enforceable, and what red flags to avoid.",
   path: "/lease-clause/guests",
   keywords: ["guest clause lease", "how long can guests stay rental", "guest vs occupant Ontario", "tenant guest rights Canada", "overnight guest lease rules"],
@@ -53,7 +53,7 @@ const redFlags = [
 ];
 
 const faqs = [
-  { q: "Can a landlord restrict guests in a lease?", a: "Landlords can include reasonable guest policies, but very restrictive clauses (like banning all overnight guests) may be unenforceable. Tenants in Canada generally have the right to reasonable enjoyment of their unit, which includes hosting visitors." },
+  { q: "Can a landlord restrict guests in a lease?", a: "In Ontario, no blanket restriction. The province's guide to the standard lease lists a term that does not allow guests, roommates or any additional occupants among the extra terms that are void and unenforceable. Tenants also have the right to reasonable enjoyment of their unit (RTA s. 22), which includes hosting visitors." },
   { q: "What is the legal difference between a guest and an occupant?", a: "A guest is a temporary visitor with no right to occupy the unit on their own. An occupant is someone who lives there regularly but is not on the lease. Having unauthorized long-term occupants can be grounds for lease termination in most provinces." },
   { q: "Can a landlord charge extra rent for an additional occupant?", a: "In most provinces, landlords cannot charge more rent simply because of an additional legal occupant (e.g., a partner) unless the increase follows proper notice procedures. However, additional occupants should generally be disclosed to the landlord." },
   { q: "Can my landlord ban my family from visiting?", a: "No. Restricting family members from visiting your home is generally unreasonable. Lease clauses that prohibit visits by immediate family members are likely unenforceable as a violation of the tenant's right to quiet enjoyment." },
@@ -132,8 +132,9 @@ export default function GuestsClausePage() {
                 <p className="text-slate-700 leading-relaxed mb-4">
                   A guest clause in a lease sets out the rules for visitors to your rental unit.
                   Typical clauses define how long a &ldquo;guest&rdquo; can stay before they are
-                  considered an unauthorized occupant. Common standard lease language permits guests
-                  for 7 to 14 consecutive days, or up to a certain number of days per calendar month.
+                  considered an unauthorized occupant. In Ontario, though, the province&apos;s guide to
+                  the standard lease lists a term that does &ldquo;not allow guests, roommates, any
+                  additional occupants&rdquo; among the extra terms that are void and unenforceable.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The legal distinction between a <strong>guest</strong> and an <strong>occupant</strong> matters
@@ -160,7 +161,7 @@ export default function GuestsClausePage() {
               </div>
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">Are Guest Restrictions Enforceable in Ontario?</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Can a Landlord Restrict Guests in Ontario?</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Ontario&apos;s <em>Residential Tenancies Act, 2006</em> does not explicitly cap the
                   length of guest stays. The Act does, however, enshrine a tenant&apos;s right to
@@ -168,16 +169,16 @@ export default function GuestsClausePage() {
                   to have visitors and control who enters their home.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  Reasonable guest clauses — such as those preventing a person from effectively
-                  moving in without the landlord&apos;s knowledge — can be enforceable. The key test is
-                  reasonableness. Courts and the LTB look at whether:
+                  Ontario&apos;s guide to the standard lease explains that any extra term which tries to
+                  take away a right or responsibility under the Act is void and cannot be enforced, and
+                  it gives terms that do not allow guests, roommates or any additional occupants as an
+                  example. Watch for guest clauses that:
                 </p>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "The restriction is proportionate to a legitimate landlord interest (preventing unauthorized occupancy, protecting other residents)",
-                    "The guest clause does not amount to a blanket prohibition on having visitors",
-                    "The clause does not require landlord approval for normal social interactions",
-                    "The timeframes set out are not so short as to be unreasonable (e.g., no guests for more than 2 nights is likely too restrictive)",
+                    "Ban guests or visitors, or limit them to certain hours",
+                    "Require the landlord's approval before someone can visit or stay overnight",
+                    "Charge a fee or penalty for having guests",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
                       <CheckCircle className="w-4 h-4 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
@@ -188,8 +189,8 @@ export default function GuestsClausePage() {
                 <p className="text-slate-700 leading-relaxed">
                   Where a guest effectively becomes a permanent occupant, a landlord may apply to the
                   LTB if the person has not been added to the lease and there is a legitimate concern
-                  about unauthorized occupancy — particularly if additional rent is justified. But
-                  normal visits of friends and family cannot be restricted or penalized.
+                  about unauthorized occupancy. But normal visits of friends and family cannot be
+                  restricted or penalized.
                 </p>
               </div>
 

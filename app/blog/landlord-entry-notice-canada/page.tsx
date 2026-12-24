@@ -245,6 +245,24 @@ export default function LandlordEntryNoticeCanadaPage() {
                             hours: "8 AM – 8 PM (excluding Sundays and holidays).",
                             emergency: "Yes — immediate entry permitted for genuine emergencies.",
                           },
+                          {
+                            province: "Nova Scotia",
+                            notice: "24 hours to 30 days written, stating the purpose, date and time (statutory condition 7).",
+                            hours: "8 AM – 8 PM, unless the tenant agrees otherwise.",
+                            emergency: "Yes — emergency entry permitted.",
+                          },
+                          {
+                            province: "Prince Edward Island",
+                            notice: "24 hours written (Residential Tenancy Act s. 23) for repairs, inspections, viewing by a potential purchaser, or showings.",
+                            hours: "9 AM – 9 PM for showing the unit to a prospective tenant after the tenancy is ending; not specified otherwise.",
+                            emergency: "Yes — emergency entry permitted.",
+                          },
+                          {
+                            province: "Newfoundland & Labrador",
+                            notice: "24 hours' written notice (Residential Tenancies Act, 2018, statutory condition 5). Once notice to end the tenancy is given, a reasonable effort to give at least 4 hours' notice is enough to show the unit to a prospective tenant or purchaser.",
+                            hours: "Reasonable time.",
+                            emergency: "Yes — emergency entry permitted.",
+                          },
                         ].map((row) => (
                           <tr key={row.province} className="hover:bg-slate-50 transition-colors">
                             <td className="px-4 py-3 font-medium text-slate-900">{row.province}</td>

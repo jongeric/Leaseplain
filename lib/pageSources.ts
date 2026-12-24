@@ -151,7 +151,7 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/saskatchewan-rent-increase-rules": [S.SK_RENT_INC, S.SK_RENT, S.SK_DISPUTE],
   "/letters/notice-to-end-tenancy-letter": [S.ON_RTA, S.ON_LTB_FORMS, S.BC_RTB],
   "/blog/new-brunswick-eviction-process": [S.NB_RTA, S.NB_EVICT, S.NB_LEASE],
-  "/blog/new-brunswick-security-deposit-rules": [S.NB_RTA, S.NB_RENT],
+  "/blog/new-brunswick-security-deposit-rules": [S.NB_RTA, S.NB_DEPOSITS, S.NB_RENT],
   "/blog/newfoundland-notice-to-end-tenancy": [S.NL_RTA, S.NL_GUIDE, S.NL_ACT_PAGE],
   "/canadian-lease-laws": CANADA,
   "/blog/alberta-notice-to-end-tenancy": [S.AB_RTA, S.AB_ENDING],

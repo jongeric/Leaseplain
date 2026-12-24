@@ -214,7 +214,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/newfoundland-eviction-process",
     title: "The Newfoundland Eviction Process: Notices & Your Rights",
     excerpt:
-      "An eviction notice isn't an eviction. The notice types, the 10-day pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes.",
+      "An eviction notice isn't an eviction. The notice types, the 10-day pay-and-stay window for unpaid rent, and how Residential Tenancies (Government Services) decides disputes.",
     date: "September 14, 2026",
     category: "Newfoundland & Labrador",
   },

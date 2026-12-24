@@ -47,7 +47,7 @@ const ROWS: Array<{
   { prov: "Nova Scotia", notice: "Form D — 10 days (once rent is 3 days late)", payStay: "Pay in full within 10 days to void the notice", body: "Residential Tenancies Program" },
   { prov: "New Brunswick", notice: "Notice to Vacate (pay within 7 days); repeat: Final Notice to Vacate, at least 15 days", payStay: "Pay within 7 days of a first Notice to Vacate", body: "Tenant and Landlord Relations Office" },
   { prov: "Prince Edward Island", notice: "Form 4(A) — at least 20 days", payStay: "Pay within 10 days to void the notice", body: "PEI Rental Office (Director of Residential Tenancy)" },
-  { prov: "Newfoundland & Labrador", notice: "10-day notice (after rent is 5 days late)", payStay: "Pay the arrears to stop the eviction", body: "Residential Tenancies (Service NL)" },
+  { prov: "Newfoundland & Labrador", notice: "10-day notice (after rent is 5 days late)", payStay: "Pay the arrears to stop the eviction", body: "Residential Tenancies (Government Services)" },
 ];
 
 const faqItems = [

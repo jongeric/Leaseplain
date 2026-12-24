@@ -43,7 +43,7 @@ const faqItems = [
   },
   {
     q: "Where do I dispute a deposit in Newfoundland?",
-    a: "Through Residential Tenancies (Service NL), which resolves disputes and issues decisions.",
+    a: "Through Residential Tenancies (Government Services), which resolves disputes and issues decisions.",
   },
 ];
 
@@ -118,7 +118,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                   "Newfoundland caps the deposit at <strong>three-quarters of one month's rent</strong> (about two weeks for week-to-week).",
                   "It must be <strong>returned within about 10 days</strong> of moving out, with interest, unless there's a valid claim.",
                   "Deductions are only for <strong>unpaid rent and damage beyond normal wear</strong> — not routine cleaning.",
-                  "Disputes are decided through <strong>Residential Tenancies (Service NL)</strong>.",
+                  "Disputes are decided through <strong>Residential Tenancies (Government Services)</strong>.",
                   "Dated move-in/move-out photos are your <strong>best protection</strong>.",
                 ]} />
                 <ContextCta variant="deposit" province="NL" ctaId="blog_newfoundland_security_deposit_rules_after_takeaways" />
@@ -147,7 +147,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If There&apos;s a Dispute</h2>
-                  <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to <strong>Residential Tenancies</strong> (Service NL). A move-in and move-out record and photos are your strongest evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to <strong>Residential Tenancies</strong> (Government Services). A move-in and move-out record and photos are your strongest evidence.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="NL" ctaId="blog_newfoundland_security_deposit_rules_before_faq" />

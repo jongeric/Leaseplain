@@ -53,6 +53,10 @@ const faqItems = [
     a: "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's in the lease. Ontario is the key exception: under the Residential Tenancies Act, a no-pet clause is void once you've signed, so you generally can't be evicted just for having a pet (unless it causes damage, serious disturbance, or allergic reactions, or is a dangerous breed).",
   },
   {
+    q: "Are landlords allowed to say no pets in Quebec?",
+    a: "Yes. In Quebec a no-pet clause written into a signed lease is generally enforceable, so a landlord can refuse pets or rely on that clause. Quebec also doesn't allow security or pet deposits.",
+  },
+  {
     q: "Are no-pet clauses legal?",
     a: "It depends on the province. In Ontario, a no-pet clause in a signed lease is void and unenforceable. In BC, Alberta, Quebec, and the rest of Canada, a no-pet clause written into the lease is generally enforceable. A landlord anywhere can decline to rent to a pet owner before the lease is signed.",
   },

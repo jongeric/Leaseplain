@@ -20,7 +20,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "The Newfoundland Eviction Process: Notices & Your Rights | LeasePlain",
-  description: "An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes.",
+  description: "An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Government Services) decides disputes.",
   path: "/blog/newfoundland-eviction-process",
   ogDescription: "Newfoundland eviction notice types, pay windows, and the Residential Tenancies process.",
   type: "article",
@@ -33,7 +33,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Can my landlord evict me without Residential Tenancies in Newfoundland?",
-    a: "No. A landlord can serve a notice, but removing you over your objection goes through Residential Tenancies (Service NL). Locking you out is illegal.",
+    a: "No. A landlord can serve a notice, but removing you over your objection goes through Residential Tenancies (Government Services). Locking you out is illegal.",
   },
   {
     q: "How long is an eviction notice for unpaid rent in Newfoundland?",
@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "Who runs residential tenancies in Newfoundland?",
-    a: "Residential Tenancies, administered through Service NL (Digital Government and Service NL).",
+    a: "Residential Tenancies, administered through the Department of Government Services.",
   },
 ];
 
@@ -54,7 +54,7 @@ export default function NewfoundlandEvictionProcessPage() {
     <>
       <ArticleSchema
         headline={"The Newfoundland & Labrador Eviction Process: Notices & Your Rights"}
-        description={"An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes."}
+        description={"An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Government Services) decides disputes."}
         url="https://leaseplain.com/blog/newfoundland-eviction-process"
         datePublished="2026-09-11"
         dateModified="2026-09-11"
@@ -117,11 +117,11 @@ export default function NewfoundlandEvictionProcessPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Removing you over your objection goes through <strong>Residential Tenancies (Service NL)</strong>; lockouts are illegal.",
+                  "Removing you over your objection goes through <strong>Residential Tenancies (Government Services)</strong>; lockouts are illegal.",
                   "Unpaid rent: once rent is about <strong>5 days late</strong>, the landlord can serve a <strong>10-day notice to vacate</strong>.",
                   "Paying what you owe <strong>usually stops</strong> the eviction.",
                   "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
-                  "Residential tenancies are administered through <strong>Service NL</strong>.",
+                  "Residential tenancies are administered through <strong>Government Services</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="NL" ctaId="blog_newfoundland_eviction_process_after_takeaways" />
                 <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="September 2026" />
@@ -129,7 +129,7 @@ export default function NewfoundlandEvictionProcessPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">A Notice Is Not an Eviction</h2>
-                  <p className="text-slate-700 leading-relaxed">In Newfoundland and Labrador, a landlord can serve a notice, but they <strong>can&apos;t remove you themselves</strong>. <strong>Residential Tenancies</strong> (Service NL) decides disputes and issues orders. Only that process — not the landlord — can end your tenancy over your objection.</p>
+                  <p className="text-slate-700 leading-relaxed">In Newfoundland and Labrador, a landlord can serve a notice, but they <strong>can&apos;t remove you themselves</strong>. <strong>Residential Tenancies</strong> (Government Services) decides disputes and issues orders. Only that process — not the landlord — can end your tenancy over your objection.</p>
                 </div>
 
                 <div>

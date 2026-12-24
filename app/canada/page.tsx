@@ -85,7 +85,7 @@ const provinces = [
     name: "Newfoundland & Labrador",
     href: "/canada/newfoundland-and-labrador",
     law: "Residential Tenancies Act",
-    body: "Digital Government & Service NL",
+    body: "Department of Government Services",
     highlights: ["No rent control", "Security deposit capped at 75% of one month's rent", "Disputes via Residential Tenancies Section"],
   },
 ];

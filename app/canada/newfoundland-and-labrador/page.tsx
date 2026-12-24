@@ -24,7 +24,7 @@ const tenantProtections = [
   "Tenants give at least 1 month's written notice for a monthly tenancy, 2 months before the end of a fixed term, or 7 days for a weekly tenancy (s. 18(1)).",
   "Rent cannot be increased during the first 12 months of a tenancy, during a fixed term, or more than once in 12 months — and requires 6 months' written notice for monthly or fixed-term tenancies (8 weeks for week-to-week) (s. 16).",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
-  "The Residential Tenancies Section of Service NL provides accessible hearings to resolve disputes without requiring legal representation.",
+  "The Residential Tenancies Section of Government Services provides accessible hearings to resolve disputes without requiring legal representation.",
   "Landlords cannot apply the security deposit toward rent arrears without the tenant's written agreement — the deposit exists solely to cover damage beyond normal wear and tear.",
 ];
 
@@ -32,18 +32,18 @@ const watchInLeases = [
   "Deposits exceeding 75% of one month's rent — this exceeds the legal cap under the NL Residential Tenancies Act and is unlawful.",
   "Any clause purporting to charge a separate pet deposit — Newfoundland and Labrador does not permit additional pet deposits.",
   "Clauses shortening the statutory 6-month rent-increase notice period (monthly/fixed-term) or 3-month landlord termination notice period.",
-  "Provisions waiving the tenant's right to apply to the Residential Tenancies Section of Service NL for dispute resolution.",
+  "Provisions waiving the tenant's right to apply to the Residential Tenancies Section of Government Services for dispute resolution.",
   "Entry clauses purporting to allow the landlord to enter without 24 hours written notice for non-emergency situations.",
 ];
 
 const cities = [
-  { name: "St. John's", desc: "NL's largest city and capital — growing rental demand, historic housing stock, Service NL main office" },
+  { name: "St. John's", desc: "NL's largest city and capital — growing rental demand, historic housing stock, Government Services main office" },
 ];
 
 const faqItems = [
                   { q: "Is there rent control in Newfoundland and Labrador?", a: "No. Newfoundland and Labrador has no percentage cap on rent increases for 2026 or 2027. However, rent cannot be raised in the first 12 months of a tenancy, during a fixed term, or more than once every 12 months, and landlords must give at least 6 months' written notice for monthly or fixed-term tenancies (8 weeks for week-to-week) under s. 16 of the Residential Tenancies Act, 2018." },
                   { q: "What is the security deposit limit in Newfoundland?", a: "Newfoundland and Labrador caps security deposits at three-quarters (0.75×) of one month's rent — a unique limit compared to most other provinces. The deposit must be returned within 10 days of tenancy end." },
-                  { q: "How do I file a landlord-tenant complaint in Newfoundland?", a: "Contact the Residential Tenancies Section of Service NL. Tenants and landlords can file applications for hearings on rent disputes, deposits, evictions, and maintenance issues." },
+                  { q: "How do I file a landlord-tenant complaint in Newfoundland?", a: "Contact the Residential Tenancies Section of Government Services. Tenants and landlords can file applications for hearings on rent disputes, deposits, evictions, and maintenance issues." },
                   { q: "What happens if a NL landlord doesn't return my deposit?", a: "File a complaint with the Residential Tenancies Division within 60 days of the tenancy ending. An officer can order the landlord to return your deposit plus interest, and may award additional compensation for non-compliance." },
                   { q: "What notice does a Newfoundland landlord need to terminate a tenancy?", a: "For non-payment of rent, a landlord can give at least 10 days' written notice once rent is 5 days or more overdue (s. 19). For a no-fault termination, a landlord must give at least 3 months' written notice for a monthly or fixed-term tenancy, or 4 weeks for a week-to-week tenancy (s. 18(2))." }
 ];
@@ -105,11 +105,11 @@ export default function NewfoundlandAndLabradorPage() {
               <ContextCta variant="lease-check" province="NL" ctaId="canada_newfoundland_and_labrador_after_intro" />
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">NL Residential Tenancies Act</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Newfoundland and Labrador Landlord and Tenant Act: the Residential Tenancies Act</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The <em>Residential Tenancies Act</em> (Newfoundland and Labrador) governs residential
                   rental housing across the province. The Act is administered by the{" "}
-                  <strong>Residential Tenancies Section of Service NL</strong>, which appoints
+                  <strong>Residential Tenancies Section of Government Services</strong>, which appoints
                   Residential Tenancies Officers to hear and resolve disputes between landlords and
                   tenants. Hearings are held in St. John&apos;s and at regional offices across the province.
                 </p>
@@ -218,7 +218,7 @@ export default function NewfoundlandAndLabradorPage() {
                 <h3 className="font-bold text-lg mb-2">Check your NL lease</h3>
                 <p className="text-blue-100 text-sm mb-5 leading-relaxed">
                   Our AI reviews your lease against the NL Residential Tenancies Act and flags clauses
-                  that may exceed deposit limits, waive Service NL rights, or shorten required notice
+                  that may exceed deposit limits, waive Government Services rights, or shorten required notice
                   periods under Newfoundland and Labrador law.
                 </p>
                 <Link

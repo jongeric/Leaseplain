@@ -50,7 +50,7 @@ function buildFaqs(name: string, province: Province) {
     : province === "PE"
     ? "You don't need a lawyer for the Residential Tenancy Office (IRAC) — it's designed to be accessible, and community legal information can help you prepare."
     : province === "NL"
-    ? "You don't need a lawyer for Residential Tenancies (Service NL) — it's designed to be accessible, and PLIAN can help you understand your rights."
+    ? "You don't need a lawyer for Residential Tenancies (Government Services) — it's designed to be accessible, and PLIAN can help you understand your rights."
     : "You don't need a lawyer for the Tribunal administratif du logement (TAL) — many tenants present their own case, often with help from a local housing committee (comité logement).";
   const freeHelp = province === "BC"
     ? `Start with TRAC (the Tenant Resource & Advisory Centre) for information and templates, and Access Pro Bono for a free legal advice clinic. Local tenant advocates and Legal Aid BC can help eligible lower-income renters in ${name}.`
@@ -67,7 +67,7 @@ function buildFaqs(name: string, province: Province) {
     : province === "PE"
     ? `Start with the Residential Tenancy Office (IRAC) for forms and information, and Community Legal Information PEI. Legal Aid and community services can help eligible renters in ${name}.`
     : province === "NL"
-    ? `Start with Residential Tenancies (Service NL) and PLIAN's legal information line. Newfoundland and Labrador Legal Aid can help eligible lower-income renters in ${name}.`
+    ? `Start with Residential Tenancies (Government Services) and PLIAN's legal information line. Newfoundland and Labrador Legal Aid can help eligible lower-income renters in ${name}.`
     : `Start with your local comité logement (housing committee) and Éducaloi's plain-language guides. Quebec's legal aid (aide juridique) can help eligible lower-income renters in ${name}, and housing committees can help you prepare for the TAL.`;
   return [
     {

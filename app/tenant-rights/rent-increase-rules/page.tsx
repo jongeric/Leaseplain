@@ -426,7 +426,7 @@ export default function RentIncreaseRulesPage() {
                     "Landlords must give at least 3 months written notice before a rent increase takes effect.",
                     "Rent can only be raised once every 12 months.",
                     "Landlords may apply to the Residential Tenancies Branch for an above-guideline increase in exceptional circumstances.",
-                    "Tenants can dispute improper increases with the Residential Tenancies Branch — there is no filing fee for tenants.",
+                    "Tenants can dispute an improper increase with the Residential Tenancies Branch; contact the Branch to confirm any fee before filing.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
                       <CheckCircle className="w-4 h-4 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />

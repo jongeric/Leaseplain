@@ -11,7 +11,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent | LeasePlain",
+  title: "Alberta Tenant Rights & Landlord Tenant Act: Deposits & Rent",
   description: "Complete guide to Alberta tenant rights — the Residential Tenancies Act (SA 2004), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
   path: "/tenant-rights/alberta",
   keywords: ["Alberta tenant rights", "Residential Tenancies Act Alberta", "RTDRS Alberta", "Alberta rent increase rules", "Alberta security deposit", "Alberta eviction notice", "rent control Alberta"],

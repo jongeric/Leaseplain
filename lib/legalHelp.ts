@@ -54,7 +54,7 @@ export const DIRECTORY_CITIES: DirectoryCity[] = [
   // Prince Edward Island
   { slug: "charlottetown", name: "Charlottetown", province: "PE", region: "Prince Edward Island", blurb: "PEI's capital and largest rental market, home to the IRAC Residential Tenancy Office." },
   // Newfoundland & Labrador
-  { slug: "st-johns", name: "St. John's", province: "NL", region: "Newfoundland & Labrador", blurb: "Newfoundland's capital and largest rental market, covered by Residential Tenancies (Service NL)." },
+  { slug: "st-johns", name: "St. John's", province: "NL", region: "Newfoundland & Labrador", blurb: "Newfoundland's capital and largest rental market, covered by Residential Tenancies (Government Services)." },
 ];
 
 export function getCity(slug: string): DirectoryCity | undefined {
@@ -228,10 +228,10 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
     code: "NL",
     name: "Newfoundland & Labrador",
     tribunal: "Residential Tenancies Office",
-    tribunalFull: "Residential Tenancies (Service NL)",
+    tribunalFull: "Residential Tenancies (Government Services)",
     lawSociety: "Law Society of Newfoundland and Labrador",
     legalAid: "Newfoundland and Labrador Legal Aid",
-    systemNote: "Newfoundland and Labrador's tenant-help system is province-wide, run through Residential Tenancies (Service NL).",
+    systemNote: "Newfoundland and Labrador's tenant-help system is province-wide, run through Residential Tenancies (Government Services).",
     guides: [
       { label: "Newfoundland rent increase rules", href: "/blog/newfoundland-rent-increase-rules" },
       { label: "The Newfoundland eviction process", href: "/blog/newfoundland-eviction-process" },
@@ -610,11 +610,11 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   ],
   NL: [
     {
-      title: "Residential Tenancies (Service NL)",
+      title: "Residential Tenancies (Government Services)",
       who: "Free information and dispute resolution",
       cost: "Free info; low filing fee",
       detail:
-        "Newfoundland and Labrador's Residential Tenancies section (Service NL) provides information and forms and decides disputes on rent, deposits, and evictions.",
+        "Newfoundland and Labrador's Residential Tenancies section (Government Services) provides information and forms and decides disputes on rent, deposits, and evictions.",
     },
     {
       title: "Public Legal Information (PLIAN)",

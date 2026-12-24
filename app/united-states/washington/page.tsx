@@ -37,7 +37,7 @@ const cities = [
 ];
 
 const faqItems = [
-  { q: "How much can a landlord raise rent in Washington?", a: "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 — with no increase allowed in the first year of a tenancy. Manufactured-home lots are capped at 5%, and some cities (like Seattle) require longer notice." },
+  { q: "How much can a landlord raise rent in Washington?", a: "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 and 10% for 2027 — with no increase allowed in the first year of a tenancy. Manufactured-home lots are capped at 5%, and some cities (like Seattle) require longer notice." },
   { q: "What is the security deposit limit in Washington?", a: "There is no statewide dollar cap on the deposit amount, but the landlord must give a written move-in condition checklist and return the deposit within 30 days of move-out with an itemized statement. Seattle caps deposits at one month's rent." },
   { q: "Does Washington require just cause to evict?", a: "Yes. Since 2021 (RCW 59.18.650), a landlord must have a legally allowed reason to end most tenancies — they can't simply decline to renew because the lease term ended. Non-payment of rent uses a 14-day pay-or-vacate notice." },
   { q: "How much notice before a landlord enters in Washington?", a: "At least 2 days' notice for entry (and 1 day to show the unit to prospective tenants or buyers) under RCW 59.18.150, except in a genuine emergency. Entry must be at reasonable times." },
@@ -93,7 +93,7 @@ export default function WashingtonPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
                 <KeyTakeaways items={[
-                  "Rent increases are capped (HB 1217, 2025) at the lesser of 7% + CPI or 10% — <strong>9.683% for 2026</strong> — with none in the first year.",
+                  "Rent increases are capped (HB 1217, 2025) at the lesser of 7% + CPI or 10% — <strong>9.683% for 2026, 10% for 2027</strong> — with none in the first year.",
                   "<strong>No statewide deposit dollar cap</strong>, but a move-in checklist is required and the deposit returns within <strong>30 days</strong> (Seattle caps at one month).",
                   "Washington requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650); non-payment uses a 14-day pay-or-vacate notice.",
                   "Entry needs at least <strong>2 days' notice</strong> (1 day to show the unit), except in a genuine emergency.",

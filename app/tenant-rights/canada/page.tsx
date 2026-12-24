@@ -162,7 +162,7 @@ const faqItems = [
   },
   {
     q: "How do I file a complaint against my landlord in Canada?",
-    a: "Each province has its own tribunal. In Ontario, file an application at the Landlord and Tenant Board (tribunalsontario.ca/ltb). In BC, apply for dispute resolution at the Residential Tenancy Branch (gov.bc.ca/tenants). In Alberta, file at the RTDRS (rtdrs.alberta.ca). In Quebec, file at the TAL (tal.gouv.qc.ca). Most applications can be filed online. Filing fees range from free (New Brunswick, Nova Scotia, PEI, Manitoba) to roughly $75–$200+ (Ontario, BC, Alberta). Gather all relevant documents — your lease, written notices, photographs, and any correspondence — before filing.",
+    a: "Each province has its own tribunal. In Ontario, file an application at the Landlord and Tenant Board (tribunalsontario.ca/ltb). In BC, apply for dispute resolution at the Residential Tenancy Branch (gov.bc.ca/tenants). In Alberta, file at the RTDRS (rtdrs.alberta.ca). In Quebec, file at the TAL (tal.gouv.qc.ca). Most applications can be filed online. Filing fees vary: for example, Ontario tenant applications cost $53 ($48 online), BC dispute resolution costs $100, Alberta's RTDRS charges $75 or $150, Manitoba charges $50 for a tenant compensation claim, Nova Scotia charges $31.15 for a Form J application, and Newfoundland and Labrador charges $20. Fee waivers are available in several provinces. Gather all relevant documents — your lease, written notices, photographs, and any correspondence — before filing.",
   },
   {
     q: "Can a landlord evict me without going to a tribunal in Canada?",

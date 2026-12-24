@@ -48,7 +48,7 @@ const faqItems = [
   },
   {
     q: "Where are tenancy disputes decided in Newfoundland and Labrador?",
-    a: "Through the Residential Tenancies Office (Service NL), where the director decides applications. You can reach it at 709-729-2608 or toll-free at 1-877-829-2608.",
+    a: "Through the Residential Tenancies Office (Government Services), where the director decides applications. You can reach it at 709-729-2608 or toll-free at 1-877-829-2608.",
   },
 ];
 

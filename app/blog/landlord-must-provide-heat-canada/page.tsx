@@ -136,7 +136,7 @@ export default function LandlordHeatPage() {
                 <TableOfContents />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Heat Is a Vital Service</h2>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is It Illegal for a Landlord Not to Provide Heat?</h2>
                   <p className="text-slate-700 leading-relaxed">Across Canada, heat is treated as a <strong>vital service</strong>. A landlord generally can&apos;t shut it off or let it fail — not even if you owe rent. Where the landlord supplies heat, they must keep the unit at or above the local minimum during the heating season. Cutting off heat to pressure a tenant is an illegal act that can amount to <Link href="/blog/landlord-harassment-ontario" className="text-blue-600 hover:underline">harassment or an illegal eviction</Link>.</p>
                 </div>
 

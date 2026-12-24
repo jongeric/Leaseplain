@@ -421,7 +421,7 @@ export default function AboutPage() {
                   <h3 className="font-semibold text-slate-900 mb-1 text-sm">Not a law firm</h3>
                   <p className="text-sm text-slate-600">
                     LeasePlain is an educational technology platform, not a law firm. We do not
-                    provide legal advice, and no attorney-client relationship is formed by using our
+                    provide legal advice, and no lawyer-client relationship is formed by using our
                     service.
                   </p>
                 </div>

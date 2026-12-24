@@ -49,7 +49,7 @@ const speakableSchema = {
 };
 
 const nycRights = [
-  "NYC Rent Stabilization covers approximately one million apartments — primarily in buildings of 6 or more units built before 1974. Stabilized tenants' rents can only increase by the percentage set annually by the NYC Rent Guidelines Board (RGB).",
+  "NYC Rent Stabilization covers approximately one million apartments — primarily in buildings of 6 or more units built before 1974. Stabilized tenants' rents can only increase by the percentage set annually by the NYC Rent Guidelines Board (RGB). For leases starting October 1, 2026 through September 30, 2027, Order #58 sets that increase at 0% for both one-year and two-year leases.",
   "Rent-stabilized tenants have the right to a lease renewal on substantially the same terms, with only guideline-permitted increases. A landlord cannot refuse to renew without a legal basis.",
   "The Good Cause Eviction law (enacted April 2024) applies automatically in New York City. Other New York municipalities may opt in via local legislation. It limits annual rent increases for non-rent-stabilized apartments to 5% plus local CPI (max 10%), and requires landlords to show good cause before nonrenewal or eviction.",
   "Security deposits are capped at one month's rent under the 2019 Housing Stability and Tenant Protection Act (HSTPA). Any deposit exceeding one month must be returned, and landlords must return deposits with an itemized statement within 14 days of tenancy end.",

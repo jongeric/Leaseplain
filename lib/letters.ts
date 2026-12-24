@@ -106,7 +106,7 @@ export const LETTERS: LetterDef[] = [
       `I would prefer to resolve this directly and amicably. Thank you for your attention.\n\n` +
       `${signature(v)}`,
     faqs: [
-      { q: "What is the 2026 rent increase guideline in Ontario?", a: "For 2026 the guideline is 2.1%. Units first occupied after November 15, 2018 are exempt from the guideline, but proper notice and the once-every-12-months rule still apply." },
+      { q: "What is the rent increase guideline in Ontario?", a: "The guideline is 2.1% for 2026 and 1.9% for 2027. Units first occupied after November 15, 2018 are exempt from the guideline, but proper notice and the once-every-12-months rule still apply." },
       { q: "Do I have to pay a rent increase I'm disputing?", a: "You must keep paying the lawful rent. If the increase is invalid, you generally continue paying the current amount; if you've already overpaid, you can file a T1 with the LTB to recover it." },
       { q: "Is this letter enough to stop the increase?", a: "It's a strong first step that creates a record, but if your landlord insists, the dispute may need to go to the Landlord and Tenant Board." },
     ],

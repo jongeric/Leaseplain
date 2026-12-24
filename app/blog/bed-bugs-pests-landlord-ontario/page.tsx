@@ -44,7 +44,7 @@ const faqItems = [
   },
   {
     q: "What do I do if my landlord ignores a pest problem?",
-    a: "Report it in writing and keep a copy. If the landlord doesn't act, you can call your municipality's property standards / bylaw office to order treatment, and you can file a T6 (Tenant Rights) application with the Landlord and Tenant Board for a rent abatement and an order requiring treatment.",
+    a: "Report it in writing and keep a copy. If the landlord doesn't act, you can call your municipality's property standards / bylaw office to order treatment, and you can file a T6 (Tenant Application about Maintenance) with the Landlord and Tenant Board for a rent abatement and an order requiring treatment.",
   },
   {
     q: "Can I break my lease because of bed bugs?",

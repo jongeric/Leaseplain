@@ -138,7 +138,7 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Above-Guideline Increases (AGIs)</h2>
-                  <p className="text-slate-700 leading-relaxed">If the increase is above the guideline, the landlord <strong>must apply to the LTB</strong> for an above-guideline increase order (usually for major capital work or big cost increases). You&apos;ll get notice and the right to participate in the hearing. <strong>Don&apos;t pay the excess</strong> unless and until the LTB approves it.</p>
+                  <p className="text-slate-700 leading-relaxed">If the increase is above the guideline, the landlord <strong>must apply to the LTB</strong> for an above-guideline increase order (for eligible capital expenditures, security services, or extraordinary increases in municipal taxes and charges). You&apos;ll get notice and the right to participate in the hearing. <strong>Don&apos;t pay the excess</strong> unless and until the LTB approves it.</p>
                 </div>
 
                 <div>

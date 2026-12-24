@@ -24,7 +24,7 @@ const checks = [
 ];
 
 const whatWeCheck = [
-  "Security deposit and pet damage deposit — each capped at half (0.5x) of one month's rent under the BC Residential Tenancy Act, and they cannot be combined to exceed that limit.",
+  "Security deposit and pet damage deposit — each capped at half (0.5x) of one month's rent under the BC Residential Tenancy Act, so together they can total up to one month's rent.",
   "Rent increase clauses — compared against the province's allowable annual increase, which is 2.3% for 2026 and 2.2% for 2027.",
   "Move-in cost stacking — flagged when a lease bundles deposits, fees, and first month's rent in a way that exceeds what's legally collectible upfront.",
   "Fixed-term \"vacate at end of term\" clauses — generally unenforceable since BC's 2021 RTA amendment, unless a specific statutory exception applies.",

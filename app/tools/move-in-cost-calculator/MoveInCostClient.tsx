@@ -340,7 +340,7 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
             },
             {
               q: "Can a landlord charge separate fees for a key deposit, parking deposit, or application fee?",
-              a: "Application fees are illegal in most Canadian provinces. Key deposits are allowed in some provinces but must be refundable. Parking deposits vary. Any charge not permitted by provincial law is illegal and should be refused in writing.",
+              a: "Whether an application fee is allowed depends on the province (in Ontario, for example, the standard lease provides only for a rent deposit and a limited key deposit). Key deposits are allowed in some provinces but must be refundable. Parking deposits vary. Any charge not permitted by provincial law is illegal and should be refused in writing.",
             },
           ]} />
         </div>

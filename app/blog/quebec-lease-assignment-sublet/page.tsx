@@ -105,7 +105,7 @@ export default function QuebecLeaseAssignmentSubletPage() {
                 Assigning or Subletting Your Lease in Quebec
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Need to leave your Quebec apartment before the lease ends? You have a strong right to hand it off — and your landlord can&apos;t unreasonably say no. Here&apos;s how assignment and subletting work.
+                Need to leave your Quebec apartment before the lease ends? You have a strong right to hand it off — and since Bill 31, a landlord who refuses an assignment for a reason that isn&apos;t serious ends your lease on the proposed assignment date. Here&apos;s how assignment and subletting work.
               </p>
             </div>
           </section>

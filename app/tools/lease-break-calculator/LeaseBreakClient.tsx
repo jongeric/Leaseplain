@@ -70,7 +70,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     realisticExposure: "Negotiable — lease assignment is the preferred route",
     realisticMonths: null,
     actionSteps: [
-      "Consider lease assignment (cession de bail) as the primary option — the landlord cannot unreasonably refuse.",
+      "Consider lease assignment (cession de bail) as the primary option — since Bill 31, if the landlord refuses the assignment for a reason that isn't serious, the lease ends on the proposed assignment date.",
       "Contact the Tribunal administratif du logement (TAL) for guidance on your specific situation.",
       "Negotiate directly with your landlord for a mutual release.",
       "If a penalty is agreed, ensure it reflects actual losses — excessive penalties are often void.",

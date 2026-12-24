@@ -292,9 +292,9 @@ export default function RentIncreaseRulesPage() {
                 </p>
                 <ul className="flex flex-col gap-2.5 text-sm text-slate-700 mb-4">
                   {[
-                    "Extraordinary increases in property taxes or municipal utility costs",
+                    "Extraordinary increases in municipal taxes and charges (utility costs are no longer an eligible AGI ground)",
                     "Significant capital expenditures — major repairs or improvements to the building",
-                    "Increases in operating costs for security services",
+                    "Operating costs related to third-party security services",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <CheckCircle className="w-4 h-4 text-slate-300 mt-0.5 flex-shrink-0" aria-hidden="true" />

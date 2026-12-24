@@ -39,7 +39,7 @@ const faqItems = [
   },
   {
     q: "Is a 'no guests over X nights' clause enforceable?",
-    a: "A blanket clause banning guests, or setting an unreasonably low limit, is often unenforceable because it conflicts with your right to reasonable enjoyment of your home. Reasonable rules (for example, around building security, parking passes, or registering long-term occupants) are more likely to hold. If a guest clause seems extreme, have it reviewed.",
+    a: "In Ontario, a clause banning guests is void: the province's guide to the standard lease lists a term that does not allow guests, roommates or any additional occupants among the extra terms that are void and unenforceable. Rules in other provinces depend on their own tenancy laws. If a guest clause seems extreme, have it reviewed.",
   },
   {
     q: "Can my rent go up if guests stay over the holidays?",
@@ -123,7 +123,7 @@ export default function Page() {
                 <KeyTakeaways items={[
                   "You have the right to <strong>reasonable guests</strong> — a landlord can't ban them or charge a guest fee.",
                   "A guest becomes an <strong>&ldquo;occupant&rdquo;</strong> only if they move in indefinitely, get mail there, or pay rent.",
-                  "Blanket <strong>&ldquo;no guests&rdquo;</strong> clauses or very low night limits are often unenforceable.",
+                  "In Ontario, a lease term that does not allow guests is one of the extra terms the province&apos;s standard lease guide lists as void.",
                   "A short visit <strong>never changes your rent</strong>; increases require the formal process and notice.",
                   "If a guest will stay long-term, ask about <strong>adding them as an occupant</strong> or the sublet rules.",
                 ]} />
@@ -162,10 +162,12 @@ export default function Page() {
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">What a Guest Clause Can — and Can&apos;t — Do</h2>
                   <p className="text-slate-700 leading-relaxed">
-                    A blanket &ldquo;no guests&rdquo; clause, or one capping visitors at an unreasonably low
-                    number of nights, is often unenforceable because it collides with your right to reasonable
-                    enjoyment. Reasonable, limited rules — registering a long-term occupant, building security
-                    sign-ins, or visitor parking passes — are more likely to hold. If your lease&apos;s guest
+                    In Ontario, the province&apos;s guide to the standard lease says any extra term that tries to
+                    take away a right or responsibility under the Residential Tenancies Act is void and cannot be
+                    enforced, and it lists a term that does &ldquo;not allow guests, roommates, any additional
+                    occupants&rdquo; as an example. A tenant&apos;s right to reasonable enjoyment of the rental unit
+                    also covers having visitors. Other provinces have their own tenancy laws, so check the rules
+                    where you live. If your lease&apos;s guest
                     language looks extreme, run it through our free <Link href="/tools/clause-checker" className="text-blue-600 hover:underline">clause scanner</Link> or
                     read our breakdown of the <Link href="/lease-clause/guests" className="text-blue-600 hover:underline">guest policy clause</Link>.
                   </p>

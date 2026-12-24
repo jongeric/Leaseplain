@@ -60,7 +60,7 @@ export default function LegalDisclaimerPage() {
                 Everything on this website — including lease analyses, educational articles,
                 glossary definitions, and clause explanations — is for informational and
                 educational purposes only. It is not legal advice and does not create an
-                attorney-client relationship.
+                lawyer-client relationship.
               </p>
             </div>
           </div>
@@ -93,19 +93,19 @@ export default function LegalDisclaimerPage() {
             </div>
           </section>
 
-          {/* No Attorney-Client Relationship */}
+          {/* No Lawyer-Client Relationship */}
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <div className="flex items-start gap-4 mb-4">
               <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0">
                 <Users className="w-5 h-5 text-blue-600" />
               </div>
               <h2 className="text-xl font-bold text-slate-900 mt-1">
-                No Attorney-Client Relationship
+                No Lawyer-Client Relationship
               </h2>
             </div>
             <div className="space-y-3 text-sm text-slate-600 leading-relaxed">
               <p>
-                Using LeasePlain does not create an attorney-client relationship between you and
+                Using LeasePlain does not create a lawyer-client relationship between you and
                 LeasePlain or any of its operators, employees, or affiliated parties.
               </p>
               <p>
@@ -114,7 +114,7 @@ export default function LegalDisclaimerPage() {
               </p>
               <p>
                 Any communication through LeasePlain — including uploaded documents and generated
-                analyses — is not protected by solicitor-client privilege or attorney-client privilege.
+                analyses — is not protected by solicitor-client privilege.
               </p>
             </div>
           </section>

@@ -133,6 +133,7 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/manitoba-eviction-process": [S.MB_RTA, S.MB_REG, S.MB_G_ENFORCE, S.MB_G_OWNUSE, S.MB_RTB_HOME],
   "/lease-clause/early-termination": [S.ON_RTA, S.ON_LEASE, S.ON_LTB],
   "/lease-clause/guests": [S.ON_RTA, S.ON_LEASE],
+  "/blog/holiday-guests-how-long-can-visitors-stay-canada": [S.ON_RTA, S.ON_LEASE],
   "/blog/quiet-enjoyment-noise-complaints-canada": [S.ON_RTA, S.BC_RTA, S.AB_RTA, S.QC_CCQ],
   "/tenant-rights/breaking-a-lease": [S.ON_RTA, S.ON_LTB_FORMS, S.ON_RIGHTS],
   "/canada/manitoba": [S.MB_RTA, S.MB_RENT_FAQ, S.MB_RTB, S.MB_GUIDE],

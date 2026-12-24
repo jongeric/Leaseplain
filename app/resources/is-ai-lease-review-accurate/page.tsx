@@ -316,7 +316,7 @@ export default function IsAILeaseReviewAccuratePage() {
               <p className="font-semibold mb-1">AI is not legal advice</p>
               <p>
                 Regardless of accuracy, AI lease review — including LeasePlain — does not constitute
-                legal advice and does not create an attorney-client relationship. For legal disputes,
+                legal advice and does not create a lawyer-client relationship. For legal disputes,
                 enforcement questions, or situations where the stakes are high, consult a licensed
                 lawyer or paralegal in your jurisdiction. See our{" "}
                 <Link href="/legal-disclaimer" className="underline">

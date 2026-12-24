@@ -31,7 +31,7 @@ const noticePeriods = [
   { who: "Tenant (monthly)", period: "1 full month", detail: "Effective at the end of a monthly tenancy period; notice must be given before the first day of the month" },
   { who: "Tenant (weekly)", period: "1 week", detail: "Effective at the end of a weekly tenancy period" },
   { who: "Landlord — personal use (monthly periodic)", period: "3 full tenancy months", detail: "Landlord or close family member requires the unit for personal use" },
-  { who: "Landlord — non-payment (14-day)", period: "14 days", detail: "If tenant pays all arrears within 14 days of receiving the notice, the notice is void" },
+  { who: "Landlord — non-payment (14-day)", period: "14 days", detail: "The notice is void if the tenant pays the rent due and any overdue rent by the termination date in the notice" },
   { who: "Landlord — substantial breach", period: "At least 14 clear days", detail: "For example, significant damage, disturbing others or not paying rent. A tenant who objects to the reasons must give the landlord a written objection before the 14 days are over; if the tenant objects or doesn't leave, the landlord can apply to the RTDRS or court, and the tenant may stay until an order is issued. An unpaid-rent notice is void if the tenant pays by the termination date" },
   { who: "Fixed-term lease", period: "End date (no notice)", detail: "Ends on the agreed-upon end date — no notice required unless parties agree to renew or convert to periodic" },
 ];
@@ -341,15 +341,15 @@ export default function AlbertaTenantRightsPage() {
                   {[
                     {
                       ground: "Non-payment of rent — 14-day notice",
-                      detail: "The landlord must serve a Termination for Non-payment of Rent Notice. The tenant has 14 days to pay all arrears. If the tenant pays within 14 days, the notice is void and the tenancy continues. If the tenant does not pay, the landlord can apply to the RTDRS for a possession order.",
+                      detail: "Not paying rent in full when due is a substantial breach, so the landlord can give at least 14 days' notice to end the tenancy, or apply to the RTDRS or court. The notice must state that the tenancy will not be terminated if, by the termination date in the notice, the tenant pays the rent due and any overdue rent. If the tenant pays by the termination date, the notice is void and the tenancy continues. If the tenant does not pay, the landlord can apply to the RTDRS or court for an order.",
                     },
                     {
                       ground: "Substantial breach (damage or serious disturbance) — 14-day notice",
                       detail: "For a substantial breach such as disturbing other tenants, endangering others, significant damage, or not keeping the premises clean, the landlord can give at least 14 days' notice to end the tenancy, or apply to the RTDRS or court. The notice must be given at least 14 clear days before the tenancy ends: the day it is given and the day the tenancy ends don't count. If the tenant objects to the reasons, the tenant must give the landlord a written explanation of why they disagree before the 14 days are over. If the tenant objects or doesn't leave, the landlord can apply to the RTDRS or court, and the tenant may stay until an order is issued.",
                     },
                     {
-                      ground: "Repeated late payment or significant breach — 14-day notice",
-                      detail: "If a tenant has been in breach (including repeated late rent payments) on more than one occasion, the landlord may give a 14-day notice even if rent is currently paid up. The history of breaches is relevant.",
+                      ground: "Series of breaches (such as repeated late rent) — 14-day notice",
+                      detail: "Under the Residential Tenancies Act, a substantial breach by a tenant includes a series of breaches of the tenancy agreement whose cumulative effect is substantial, such as repeatedly paying rent late. The landlord can then give at least 14 days' notice to end the tenancy, or apply to the RTDRS or court. If the alleged breach is not a failure to pay rent, a tenant who disagrees with the reasons must give the landlord a written objection before the termination date.",
                     },
                     {
                       ground: "Landlord personal use (periodic tenancy) — 3 full tenancy months' notice for a monthly tenancy",

@@ -92,7 +92,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
       {
         label: "14-Day Notice – Non-payment of rent",
         requiredDays: 14,
-        note: "14 days' notice required for non-payment of rent. The tenant can remedy by paying all overdue rent before the 14 days expire.",
+        note: "At least 14 days' notice for non-payment of rent. The notice is void if the tenant pays the rent due and any overdue rent by the termination date in the notice.",
       },
       {
         label: "14-Day Notice – Substantial breach",

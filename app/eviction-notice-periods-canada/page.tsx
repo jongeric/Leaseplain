@@ -40,7 +40,7 @@ const ROWS: Array<{
 }> = [
   { prov: "Ontario", href: "/blog/n4-non-payment-rent-ontario", notice: "N4 — 7 days", payStay: "Pay in full to void the notice (and often later, 'pay and stay')", body: "Landlord and Tenant Board (LTB)" },
   { prov: "British Columbia", href: "/blog/bc-eviction-notices-rtb", notice: "10-Day Notice", payStay: "Pay within 5 days to cancel it", body: "Residential Tenancy Branch (RTB)" },
-  { prov: "Alberta", href: "/blog/alberta-eviction-process", notice: "14-day notice", payStay: "Pay the arrears before the termination date", body: "RTDRS or Alberta Court of Justice" },
+  { prov: "Alberta", href: "/blog/alberta-eviction-process", notice: "14-day notice", payStay: "Pay the arrears by the termination date", body: "RTDRS or Alberta Court of Justice" },
   { prov: "Quebec", href: "/blog/quebec-repossession-eviction", notice: "No fixed notice — landlord applies once rent is 3+ weeks late", payStay: "Pay what's owed (with costs) to stop termination", body: "Tribunal administratif du logement (TAL)" },
   { prov: "Manitoba", href: "/blog/manitoba-eviction-process", notice: "Notice once rent is 3 days late; move-out date set in the notice", payStay: "Pay the total in the notice by the move-out date to stop it", body: "Residential Tenancies Branch" },
   { prov: "Saskatchewan", notice: "Notice once rent is 15 days late", payStay: "Pay the arrears to remedy", body: "Office of Residential Tenancies (ORT)" },

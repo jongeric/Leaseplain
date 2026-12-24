@@ -119,7 +119,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "eviction-nonpayment": {
       period: "14 days",
       legalBasis: "Residential Tenancies Act (Alberta), s. 29 — at least 14 days' notice for non-payment of rent (a substantial breach). The notice must say the tenancy won't end if the tenant pays the rent due by the termination date.",
-      nonComplianceNote: "Paying all rent due before the termination date makes the notice ineffective (s. 29(4)(a)). Tenant may apply to RTDRS to dispute.",
+      nonComplianceNote: "Paying the rent due and any overdue rent by the termination date means the tenancy is not terminated (s. 29(3)). Tenant may apply to RTDRS to dispute.",
     },
     "eviction-cause": {
       period: "14 days",

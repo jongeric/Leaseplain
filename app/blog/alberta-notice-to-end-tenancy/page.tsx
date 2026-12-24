@@ -172,7 +172,7 @@ export default function AlbertaNoticeToEndTenancyPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Ending for Non-Payment or Breach</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">Problems have their own faster process:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> a 14-day notice — which you can stop by paying the overdue rent before it takes effect.</li>
+                    <li><strong>Unpaid rent:</strong> a 14-day notice — which you can stop by paying the rent due and any overdue rent by the termination date in the notice.</li>
                     <li><strong>Substantial breach:</strong> a 14-day notice to end the tenancy.</li>
                     <li><strong>Serious cases</strong> (major damage, endangering others): as little as 24 hours&apos; notice.</li>
                   </ul>

@@ -61,7 +61,7 @@ const redFlags = [
 
 const repairSteps = [
   { step: "Document the issue", detail: "Photograph or video the problem with a timestamp. Note when you first noticed it." },
-  { step: "Send a written repair request", detail: "Email or written letter to your landlord detailing the issue and requesting repair within a reasonable timeframe (7-14 days for non-urgent issues; 24 hours for urgent ones like heating or plumbing)." },
+  { step: "Send a written repair request", detail: "Email or written letter to your landlord detailing the issue and requesting repair within a reasonable timeframe (sooner for urgent issues like heating or plumbing)." },
   { step: "Follow up in writing", detail: "If no response or action within the requested timeframe, send a follow-up. Keep all correspondence." },
   { step: "File a T6 application with the LTB", detail: "Use Form T6 (Tenant Application about Maintenance) if your landlord continues to ignore the issue. The LTB can order repairs and award rent abatement." },
   { step: "Contact municipal bylaw enforcement", detail: "Your local municipality has property standards bylaws. A bylaw officer can inspect and order repairs — sometimes faster than the LTB process." },

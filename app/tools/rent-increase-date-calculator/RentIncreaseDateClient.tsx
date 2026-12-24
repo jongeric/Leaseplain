@@ -133,7 +133,7 @@ export default function RentIncreaseDateClient({ children }: { children?: React.
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={[
-            { q: "How often can my landlord raise my rent?", a: "In every province, rent can generally be increased only once every 12 months, and not during the first 12 months of your tenancy. This tool calculates that earliest date from your move-in or last increase." },
+            { q: "How often can my landlord raise my rent?", a: "In most provinces, rent can be increased only once every 12 months, and not during the first 12 months of a tenancy. Quebec works differently: rent is normally revised when the lease is renewed. This tool calculates that earliest date from your move-in or last increase." },
             { q: "How much notice does my landlord have to give?", a: "It varies by province: 90 days in Ontario, three months in BC, Alberta, Manitoba, PEI, and (as a minimum) Quebec, and four months in Nova Scotia. The notice must be in writing on the correct form." },
             { q: "What if my landlord raises rent too early or without notice?", a: "An increase that ignores the once-a-year rule or the notice period generally isn't valid. Keep paying your existing lawful rent, object in writing, and raise it with your provincial tenancy authority if needed." },
             { q: "Does this apply to every unit?", a: "The once-a-year and notice rules apply broadly, but rent-increase caps have exemptions (for example, newer buildings in Ontario and Manitoba, and no cap at all in Alberta, Saskatchewan, and Newfoundland and Labrador). Check the rules for your province." },

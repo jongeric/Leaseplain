@@ -467,7 +467,7 @@ export default function LandlordQuizClient({ children }: { children?: React.Reac
               },
               {
                 q: "What if my landlord insists they're allowed to do something?",
-                a: "Politely point them to the relevant section of your provincial tenancy legislation. If they continue, file a complaint with your provincial tenancy tribunal — most are free for tenants.",
+                a: "Politely point them to the relevant section of your provincial tenancy legislation. If they continue, file a complaint with your provincial tenancy tribunal. Filing fees vary by province, and several provinces offer fee waivers.",
               },
               {
                 q: "Do these rules apply to all types of rentals?",

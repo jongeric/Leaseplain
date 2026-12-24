@@ -53,7 +53,7 @@ const questions = [
 ];
 
 const faqs = [
-  { q: "How much notice is required for a rent increase in Canada?", a: "Most provinces require 3 months' written notice. Ontario requires 90 days. BC requires 3 months. Alberta requires 3 months. Notice must typically be in writing on a prescribed form and given only once every 12 months." },
+  { q: "How much notice is required for a rent increase in Canada?", a: "Notice periods vary by province. Ontario requires 90 days, BC and Alberta require 3 months, and Saskatchewan requires 12 months' notice (6 months for landlords in approved associations). Notice must typically be in writing on a prescribed form and given only once every 12 months." },
   { q: "Can my landlord raise rent above the provincial guideline?", a: "In provinces with rent control (Ontario for pre-2018 buildings, BC, Manitoba, PEI, New Brunswick), raises above the guideline require tribunal approval. In provinces without rent control (Alberta, Saskatchewan, Newfoundland and Labrador), landlords can raise by any amount with proper notice." },
   { q: "What is a rent-increase guideline?", a: "Provincial governments publish an annual guideline — the maximum percentage landlords can raise rent without approval. Ontario's is based on inflation; BC's is tied to the CPI. Exceeding the guideline without approval is illegal in rent-controlled provinces." },
   { q: "Can a landlord raise rent when I renew my lease?", a: "Generally yes, but only once per 12-month period and with the required notice. In Ontario, a lease renewal itself does not trigger a new rental period — existing rent-control protections continue regardless of whether you sign a new lease or go month-to-month." },

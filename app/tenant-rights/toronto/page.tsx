@@ -34,8 +34,8 @@ const localResources = [
   },
   {
     name: "ACTO — Advocacy Centre for Tenants Ontario",
-    description: "Toronto Tenant Hotline: 416-922-4999. ACTO provides legal information, advice, and advocacy for low-income tenants across Ontario, with a strong Toronto presence.",
-    contact: "416-922-4999",
+    description: "ACTO provides legal information, advice, and advocacy for low-income tenants across Ontario, with a strong Toronto presence.",
+    contact: "416-597-5855",
     website: "acto.ca",
   },
   {
@@ -68,7 +68,7 @@ const commonTorontoIssues = [
 const faqItems = [
   {
     q: "What is RentSafeTO and how do I look up my building's score?",
-    a: "RentSafeTO is the City of Toronto's Apartment Building Standards program. Buildings with 3 or more storeys or 10 or more units must register. Each building receives an annual audit score from 1 to 100 based on compliance with maintenance and safety standards. You can look up your building's score at toronto.ca/rentsafe. A low score indicates unresolved maintenance issues. You can also file a complaint through the RentSafeTO portal to trigger an audit of your building.",
+    a: "RentSafeTO is the City of Toronto's Apartment Building Standards program. Buildings with 3 or more storeys and 10 or more units must register. Each building receives an annual audit score from 1 to 100 based on compliance with maintenance and safety standards. You can look up your building's score at toronto.ca/rentsafe. A low score indicates unresolved maintenance issues. You can also file a complaint through the RentSafeTO portal to trigger an audit of your building.",
   },
   {
     q: "Does Toronto have stronger tenant protections than the rest of Ontario?",
@@ -84,7 +84,7 @@ const faqItems = [
   },
   {
     q: "Where do I go for free tenant legal help in Toronto?",
-    a: "Toronto has several free tenant legal resources: (1) Tenant Duty Counsel at LTB hearings — call Legal Aid Ontario at 1-800-668-8258. (2) ACTO (Advocacy Centre for Tenants Ontario) at 416-922-4999. (3) Parkdale Community Legal Services at (416) 531-2411 for west-end residents. (4) Other community legal clinics across the city — search legalaid.on.ca/clinic-finder. (5) Steps to Justice (stepstojustice.ca) for free online guides. Many clinics prioritize low-income tenants.",
+    a: "Toronto has several free tenant legal resources: (1) Tenant Duty Counsel at LTB hearings — call Legal Aid Ontario at 1-800-668-8258. (2) ACTO (Advocacy Centre for Tenants Ontario) at 416-597-5855. (3) The Federation of Metro Tenants' Associations Tenant Hotline at 416-921-9494. (4) Parkdale Community Legal Services at (416) 531-2411 for west-end residents. (5) Other community legal clinics across the city — search legalaid.on.ca/clinic-finder. (6) Steps to Justice (stepstojustice.ca) for free online guides. Many clinics prioritize low-income tenants.",
   },
 ];
 
@@ -158,7 +158,7 @@ export default function TorontoTenantRightsPage() {
                 <p className="text-slate-700 leading-relaxed mb-4">
                   RentSafeTO is a City of Toronto bylaw program that holds larger rental buildings
                   to a higher maintenance standard than the provincial minimum. It applies to
-                  buildings with <strong>3 or more storeys or 10 or more units</strong>.
+                  buildings with <strong>3 or more storeys and 10 or more units</strong>.
                 </p>
                 <div className="grid sm:grid-cols-2 gap-4 mb-5">
                   <div className="bg-blue-50 border border-blue-100 rounded-xl p-5">
@@ -230,7 +230,7 @@ export default function TorontoTenantRightsPage() {
                 </div>
                 <ul className="flex flex-col gap-3">
                   {[
-                    "Call 311 to report a heat complaint — a bylaw officer can inspect within 24 hours for emergencies.",
+                    "Call 311 to report a heat complaint — a bylaw officer can inspect.",
                     "Document the temperature with a thermometer and timestamped photos.",
                     "Send a written complaint to your landlord at the same time as calling 311.",
                     "File a T6 at the LTB if the problem is not quickly resolved — the two processes can run simultaneously.",
@@ -450,7 +450,7 @@ export default function TorontoTenantRightsPage() {
                   {[
                     { label: "City of Toronto (heat, property standards)", contact: "311" },
                     { label: "LTB (tenant disputes)", contact: "1-888-332-3234" },
-                    { label: "ACTO Tenant Hotline", contact: "416-922-4999" },
+                    { label: "ACTO", contact: "416-597-5855" },
                     { label: "Legal Aid Ontario", contact: "1-800-668-8258" },
                   ].map((item) => (
                     <div key={item.label}>

@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Newfoundland Security Deposit Rules: Limits & Refunds | LeasePlain",
+  title: "Newfoundland Damage Deposit Rules: Limits, Interest & Refunds | LeasePlain",
   description: "In Newfoundland and Labrador a security deposit is capped (three-quarters of a month's rent for monthly tenancies) and must be returned within 10 days of move-out. The rules on limits and refunds.",
   path: "/blog/newfoundland-security-deposit-rules",
   ogDescription: "Deposit limits and the 10-day return rule in Newfoundland & Labrador.",

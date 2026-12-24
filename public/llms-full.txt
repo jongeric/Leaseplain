@@ -50,7 +50,7 @@ Canada, by province:
 - [Pet Rules by Province](https://leaseplain.com/pet-rules-by-province-canada)
 - [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): Rentals.ca November 2026 data, refreshed monthly
 - [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Updated December 2026
-- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): Updated September 2026
+- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): Updated December 2026
 - [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Fees checked December 2026
 
 United States, by state:

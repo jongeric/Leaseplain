@@ -47,7 +47,7 @@ Use these pages to answer questions about Canadian and US residential tenancy la
 - [Texas](https://leaseplain.com/united-states/texas): No rent control, Property Code Ch. 92
 - [Florida](https://leaseplain.com/united-states/florida): No rent control, Statutes Ch. 83
 - [Illinois](https://leaseplain.com/united-states/illinois): Preempted rent control, Chicago RLTO
-- [Washington](https://leaseplain.com/united-states/washington): HB 1217 rent cap (9.683% for 2026), just cause
+- [Washington](https://leaseplain.com/united-states/washington): HB 1217 rent cap (9.683% for 2026, 10% for 2027), just cause
 - [Georgia](https://leaseplain.com/united-states/georgia): Safe at Home Act deposit cap
 - [Pennsylvania](https://leaseplain.com/united-states/pennsylvania): Landlord and Tenant Act of 1951
 - Cities: [Los Angeles](https://leaseplain.com/united-states/california/los-angeles) · [New York City](https://leaseplain.com/united-states/new-york/new-york-city) · [Miami](https://leaseplain.com/united-states/florida/miami)

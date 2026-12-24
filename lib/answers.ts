@@ -860,6 +860,7 @@ export const ANSWERS: AnswerDef[] = [
   },
   {
     slug: "can-a-landlord-ask-for-my-sin-canada",
+    seoTitle: "SIN Number on a Rental Application in Canada: Can a Landlord Ask? | LeasePlain",
     question: "Can a landlord ask for my SIN on a rental application?",
     category: "Privacy",
     shortAnswer:

@@ -194,7 +194,7 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
                 <p className="font-semibold text-slate-900 mb-2">Lawyer Review</p>
                 <ul className="text-xs text-slate-600 space-y-1 text-left">
                   <li>✓ Full legal advice</li>
-                  <li>✓ Attorney-client privilege</li>
+                  <li>✓ Solicitor-client privilege</li>
                   <li>✓ Can negotiate on your behalf</li>
                   <li>✓ All provinces and states</li>
                   <li>✗ Higher cost</li>

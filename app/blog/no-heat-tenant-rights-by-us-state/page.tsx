@@ -16,7 +16,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "No Heat in Your Apartment? Tenant Rights by U.S. State | LeasePlain",
+  title: "Is It Illegal to Have No Heat in Your Apartment? U.S. State Rules | LeasePlain",
   description: "Landlords in every U.S. state must provide heat under the implied warranty of habitability. 'Heat season' dates, minimum temperatures, and your remedies — repair-and-deduct, withholding, and reporting.",
   path: "/blog/no-heat-tenant-rights-by-us-state",
   ogDescription: "Heat is a legal requirement in every state. 'Heat season' rules, minimum indoor temperatures, and your remedies when the landlord won't fix it.",

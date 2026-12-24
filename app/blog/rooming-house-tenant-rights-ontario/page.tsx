@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rooming House & Shared Housing Tenant Rights in Ontario | LeasePlain",
+  title: "I Rent a Room in a House: Tenant Rights in Ontario Rooming Houses | LeasePlain",
   description: "Renting a room in a rooming or boarding house in Ontario? You usually have full Residential Tenancies Act rights — with one key exception for sharing a kitchen or bathroom with the owner. Your rights explained.",
   path: "/blog/rooming-house-tenant-rights-ontario",
   ogDescription: "When rooming-house and shared-housing renters are covered by the RTA in Ontario — and the owner-sharing exception.",

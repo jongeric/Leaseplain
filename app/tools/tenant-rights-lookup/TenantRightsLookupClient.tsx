@@ -193,7 +193,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     tribunal_url: "gnb.ca/en/topic/family-home-community/renting.html",
     deposit: "Security deposit: max 1x monthly rent.",
     rent_control: "3% annual cap (effective Feb 1, 2025), up to 9% with approval from the Tenant and Landlord Relations Office for renovations.",
-    notice_rent_increase: "3 months written notice",
+    notice_rent_increase: "6 months written notice",
     notice_entry: "24 hours (viewings and inspections); 7 days' written notice (routine maintenance)",
     notice_eviction_nonpayment: "15 days",
     notice_landlord_end: "3 months",
@@ -202,7 +202,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     repairs: "Landlord must maintain the unit.",
     key_protections: [
       "Tenant and Landlord Relations Office handles tenant applications and disputes",
-      "Deposit must be returned within 7 days",
+      "Tenant applies to the Tenant and Landlord Relations Office, which holds the deposit; landlord must claim within 7 days from the end of the tenancy",
       "3% annual rent cap as of 2025",
     ],
   },

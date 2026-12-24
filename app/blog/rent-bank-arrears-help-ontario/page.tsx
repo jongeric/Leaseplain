@@ -102,7 +102,7 @@ export default function RentBankArrearsHelpOntarioPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Behind on Rent in Ontario? Rent Banks &amp;amp; Arrears Help
+                Behind on Rent in Ontario? Rent Banks &amp; Arrears Help
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 If you&apos;ve fallen behind on rent, the worst thing you can do is nothing. Ontario has real programs — rent banks, benefits, and payment plans — that can stop a missed month from turning into an eviction. Here&apos;s where to turn, fast.

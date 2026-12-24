@@ -113,7 +113,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Manitoba Rent Increase Rules: The Guideline &amp;amp; Your Rights
+                Manitoba Rent Increase Rules: The Guideline &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Manitoba is a rent-controlled province: most landlords can only raise rent by the annual guideline, once a year, with long notice. Here&apos;s the 2026 figure and how the rules protect you.

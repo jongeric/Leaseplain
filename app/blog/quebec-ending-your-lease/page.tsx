@@ -103,7 +103,7 @@ export default function QuebecEndingYourLeasePage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Ending a Lease in Quebec: Renewal, Notice &amp;amp; Early Exit
+                Ending a Lease in Quebec: Renewal, Notice &amp; Early Exit
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Quebec leases don&apos;t just end on the last day — they renew themselves. If you want to leave, the burden is on you to give notice at the right time. Miss the window and you&apos;re locked in for another term.

@@ -18,7 +18,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Renting an Illegal Basement Apartment in Ontario: Your Rights | LeasePlain",
+  title: "Illegal Basement Apartment in Ontario: Tenant Rights & Eviction Rules (2026) | LeasePlain",
   description: "Even if your basement apartment isn't legally registered, you're still a tenant with full rights under the Residential Tenancies Act. What 'illegal' really means, why you can't be evicted for it, and the real risks.",
   path: "/blog/illegal-basement-apartment-ontario",
   ogDescription: "An unregistered basement unit doesn't strip you of tenant rights in Ontario. Here's what actually matters.",

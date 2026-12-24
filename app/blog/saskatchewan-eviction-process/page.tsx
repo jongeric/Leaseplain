@@ -104,7 +104,7 @@ export default function SaskatchewanEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The Saskatchewan Eviction Process: Notices &amp;amp; Your Rights
+                The Saskatchewan Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Getting an eviction notice in Saskatchewan is the start of a process, not the end of your tenancy. Knowing the notice types and your right to remedy or dispute can change the outcome.

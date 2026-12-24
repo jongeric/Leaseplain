@@ -105,7 +105,7 @@ export default function NewBrunswickEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The New Brunswick Eviction Process: Notices &amp;amp; Your Rights
+                The New Brunswick Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 In New Brunswick a landlord can&apos;t evict you on their own: only a Residential Tenancies Officer or a judge of the Court of King&apos;s Bench can. The landlord applies to the Tenant and Landlord Relations Office, which contacts you for your side and decides. For unpaid rent, paying within seven days of a Notice to Vacate means you don&apos;t have to leave.

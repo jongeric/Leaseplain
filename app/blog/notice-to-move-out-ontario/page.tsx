@@ -17,7 +17,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Notice Do You Have to Give to Move Out in Ontario? | LeasePlain",
+  title: "How Much Notice to Move Out in Ontario? (60-Day Form N9 Rule) | LeasePlain",
   description: "Moving out of an Ontario rental? Learn how much notice you must give (Form N9), why it's 60 days, the fixed-term trap that catches tenants, and how to time your termination date correctly.",
   path: "/blog/notice-to-move-out-ontario",
   ogDescription: "The 60-day rule, Form N9, and the fixed-term trap — how to give proper notice to end your Ontario tenancy.",

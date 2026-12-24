@@ -103,7 +103,7 @@ export default function PeiSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                PEI Security Deposit Rules: Limits, Interest &amp;amp; Refunds
+                PEI Security Deposit Rules: Limits, Interest &amp; Refunds
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Prince Edward Island caps the deposit a landlord can hold and sets a clear deadline to return it. Here&apos;s what a landlord can charge, what they can keep, and how to recover your deposit through IRAC.

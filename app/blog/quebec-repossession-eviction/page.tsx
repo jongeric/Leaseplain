@@ -104,7 +104,7 @@ export default function QuebecRepossessionEvictionPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Repossession &amp;amp; Eviction in Quebec: Your Rights
+                Repossession &amp; Eviction in Quebec: Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Quebec tenants have some of Canada&apos;s strongest security of tenure. A landlord can take back your unit or evict you only in narrow situations — with long notice, compensation, and your right to fight it before the tribunal.

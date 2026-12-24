@@ -103,7 +103,7 @@ export default function ManitobaSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Manitoba Security Deposit Rules: Half a Month &amp;amp; Getting It Back
+                Manitoba Security Deposit Rules: Half a Month &amp; Getting It Back
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Manitoba caps what a landlord can hold and gives them a tight deadline to give it back. Here&apos;s exactly what a landlord can charge, what they can keep, and how to recover your deposit.

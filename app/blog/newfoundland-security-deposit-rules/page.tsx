@@ -103,7 +103,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Newfoundland Security Deposit Rules: Limits &amp;amp; Refunds
+                Newfoundland Security Deposit Rules: Limits &amp; Refunds
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Newfoundland and Labrador caps what a landlord can hold as a deposit and sets a quick deadline to return it. Here&apos;s what a landlord can charge and how to get it back.

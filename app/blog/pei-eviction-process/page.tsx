@@ -105,7 +105,7 @@ export default function PeiEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The PEI Eviction Process: Notices &amp;amp; Your Rights
+                The PEI Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 A notice of eviction in PEI is the start of a process, not the end of your tenancy. Knowing the notice types and your right to pay or dispute can change the outcome.

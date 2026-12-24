@@ -24,7 +24,7 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Early Termination Clause in a Lease: What the Wording Means | LeasePlain",
+  title: "Early Termination Clause in a Lease: Are Break Fees Legal? (2026) | LeasePlain",
   description: "Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable.",
   path: "/lease-clause/early-termination",
   keywords: ["early termination clause", "break a lease Ontario", "lease break fee Canada", "tenant rights early exit", "ending tenancy early Ontario"],
@@ -116,7 +116,7 @@ export default function EarlyTerminationPage() {
             <p className="speakable-summary text-lg text-slate-600 max-w-2xl leading-relaxed">
               An early termination clause sets the rules for leaving before your lease ends. In
               Ontario, tenants have more rights to break a lease than many landlords let on — and
-              large "lease-break fees" are often unenforceable.
+              large &ldquo;lease-break fees&rdquo; are often unenforceable.
             </p>
           </div>
         </section>
@@ -129,7 +129,7 @@ export default function EarlyTerminationPage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">What Is an Early Termination Clause?</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  An early termination clause (sometimes called a "lease-break clause") specifies what
+                  An early termination clause (sometimes called a &ldquo;lease-break clause&rdquo;) specifies what
                   happens if you want to leave before your lease term is up. Landlords often use these
                   clauses to deter tenants from leaving early by imposing financial penalties.
                 </p>
@@ -202,7 +202,7 @@ export default function EarlyTerminationPage() {
                 <h3 className="font-bold text-lg mb-2">Check your termination clause</h3>
                 <p className="text-blue-100 text-sm mb-5 leading-relaxed">
                   Our AI flags early termination clauses that impose excessive penalties or
-                  waive rights you're entitled to under Ontario law.
+                  waive rights you&apos;re entitled to under Ontario law.
                 </p>
                 <Link
                   href="/upload"

@@ -103,7 +103,7 @@ export default function QuebecLandlordRepairsPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Landlord Repairs &amp;amp; Maintenance in Quebec: Your Rights
+                Landlord Repairs &amp; Maintenance in Quebec: Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 In Quebec your landlord is legally bound to hand over a home in good condition and keep it that way. Here&apos;s what they must fix, what you can do yourself in an emergency, and how to make them act.

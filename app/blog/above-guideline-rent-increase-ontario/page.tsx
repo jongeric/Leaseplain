@@ -18,8 +18,8 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Above-Guideline Rent Increases (AGI) in Ontario | LeasePlain",
-  description: "Ontario landlords can apply for rent increases above the annual guideline — but only for specific reasons. Here's how AGIs work, what grounds are allowed, and how tenants can dispute them.",
+  title: "Above-Guideline Rent Increases (AGI) in Ontario (2026–2027): Form L5 & Limits | LeasePlain",
+  description: "Ontario landlords need LTB approval (Form L5) to raise rent above the 2.1% (2026) or 1.9% (2027) guideline. Only 3 grounds qualify — municipal taxes, capital work, or security services — capped at 3%/year for capital/security.",
   path: "/blog/above-guideline-rent-increase-ontario",
   image: "/blog/above-guideline-rent-increase-ontario/opengraph-image.png",
   type: "article",
@@ -41,13 +41,14 @@ const guidelineHistory = [
   { year: "2023", guideline: "2.5%", notes: "Restored" },
   { year: "2024", guideline: "2.5%", notes: "Same" },
   { year: "2025", guideline: "2.5%", notes: "Same" },
-  { year: "2026", guideline: "2.1%", notes: "Current year" },
+  { year: "2026", guideline: "2.1%", notes: "2026 guideline" },
+  { year: "2027", guideline: "1.9%", notes: "Effective Jan 1, 2027" },
 ];
 
 const faqItems = [
   {
     q: "Can my Ontario landlord raise rent above the guideline?",
-    a: "Yes, but only with approval from the Landlord and Tenant Board. A landlord must file a Form L5 application and prove that the increase is justified under one of the three permitted grounds: extraordinary capital expenditures, extraordinary increases in municipal taxes, or extraordinary increases in utilities. The LTB must grant permission — the increase cannot happen automatically.",
+    a: "Yes, but only with approval from the Landlord and Tenant Board. A landlord must file a Form L5 application and prove that the increase is justified under one of the three statutory grounds: eligible capital expenditures, extraordinary increases in municipal taxes and charges, or operating costs for third-party security services. Utilities are no longer an AGI ground. The LTB must issue an order — an above-guideline increase cannot happen automatically.",
   },
   {
     q: "What is an extraordinary capital expenditure for an AGI?",
@@ -63,7 +64,7 @@ const faqItems = [
   },
   {
     q: "What is Form L5 in Ontario?",
-    a: "Form L5 is the LTB application form a landlord must file to apply for an above-guideline rent increase. It sets out the grounds for the request and must be accompanied by supporting documentation such as invoices, contracts, and cost records. Once filed, the LTB notifies all affected tenants, who then have 30 days to respond or file a T3 motion.",
+    a: "Form L5 is the LTB application form a landlord must file to apply for an above-guideline rent increase. It sets out the grounds for the request and must include supporting documentation such as invoices, contracts, and cost records. Once filed, the landlord must serve affected tenants with the Notice of Hearing and a copy of the L5 application and supporting materials so tenants can review the evidence and dispute the claim at the LTB hearing.",
   },
 ];
 
@@ -76,7 +77,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
         description="Ontario landlords can apply for rent increases above the annual guideline — but only for specific reasons. Here's how AGIs work, what grounds are allowed, and how tenants can dispute them."
         url="https://leaseplain.com/blog/above-guideline-rent-increase-ontario"
         datePublished="2026-05-10"
-        dateModified="2026-06-01"
+        dateModified="2026-12-24"
         keywords={[
           "above guideline rent increase Ontario",
           "AGI rent increase",
@@ -116,7 +117,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
           "description": "A step-by-step guide for Ontario tenants on how to challenge a landlord's above-guideline rent increase (AGI) application at the Landlord and Tenant Board.",
           "step": [
             { "@type": "HowToStep", "position": 1, "name": "Receive and read the LTB notice of the AGI application", "text": "When a landlord files a Form L5 (Application for Above Guideline Increase), the LTB notifies all affected tenants. Read the notice carefully to understand which units are covered, what grounds are claimed, and your deadline to respond." },
-            { "@type": "HowToStep", "position": 2, "name": "File a T3 motion within 30 days", "text": "Use the T3 (Tenant's Motion to Strike Out or Amend Grounds) to formally challenge the application. State why the claimed expenditures do not qualify — for example, that the work was routine maintenance rather than an extraordinary capital expenditure, or that costs were inflated." },
+            { "@type": "HowToStep", "position": 2, "name": "Review the L5 disclosure package and organize evidence", "text": "Inspect the landlord's invoices, contracts, and cost breakdowns served with the Form L5 application. Check whether the claimed work was actually routine maintenance, whether costs are inflated, or whether the landlord has outstanding serious maintenance work orders." },
             { "@type": "HowToStep", "position": 3, "name": "Attend the LTB hearing", "text": "Your presence at the hearing matters. An uncontested AGI hearing often proceeds quickly in the landlord's favour. Attending signals to the adjudicator that the claims will be scrutinized, and gives you the opportunity to present your evidence directly." },
             { "@type": "HowToStep", "position": 4, "name": "Challenge the invoices and contractor relationships", "text": "Ask whether the contractors are real, arm's-length companies and whether the amounts are consistent with market rates. Inflated invoices from related parties, or from contractors with undisclosed relationships to the landlord, are grounds for dismissal of those cost items." },
             { "@type": "HowToStep", "position": 5, "name": "Argue that claimed work was routine maintenance", "text": "The LTB will not approve an AGI for work the landlord was already obligated to do under the RTA. Cosmetic upgrades, routine repairs, and work that does not provide a lasting benefit to the building cannot support an above-guideline increase." },
@@ -178,7 +179,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                   "You can <strong>dispute at the hearing</strong>: challenge the expenses, their useful life, and whether the work was elective.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" agi ctaId="blog_above_guideline_rent_increase_ontario_after_takeaways" />
-                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 {/* Section 1 */}
@@ -194,7 +195,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     The guideline is set each year by the Ontario government based on the Ontario
-                    Consumer Price Index. For 2026 the guideline is <strong>2.1%</strong>; it was
+                    Consumer Price Index. For 2026 the guideline is <strong>2.1%</strong>, and for 2027 it is <strong>1.9%</strong>; it was
                     2.5% in both 2024 and 2025.
                   </p>
                   <p className="text-slate-700 leading-relaxed">
@@ -239,8 +240,8 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                     <li className="flex gap-3">
                       <span className="mt-1 flex-shrink-0 w-5 h-5 rounded-full bg-blue-100 text-blue-700 text-xs font-bold flex items-center justify-center">c</span>
                       <div>
-                        <p className="font-semibold text-slate-900 text-sm">Extraordinary increases in utilities</p>
-                        <p className="text-slate-600 text-sm leading-relaxed">Major cost increases in gas, hydro, or water that are borne by the landlord and that go substantially beyond what the guideline accounts for.</p>
+                        <p className="font-semibold text-slate-900 text-sm">Operating costs for security services</p>
+                        <p className="text-slate-600 text-sm leading-relaxed">Operating costs for security services provided by a third party (not an employee of the landlord) that are experienced for the first time or have increased. (Note: utilities are no longer an eligible AGI ground in Ontario.)</p>
                       </div>
                     </li>
                   </ul>
@@ -262,7 +263,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                       {
                         step: "1",
                         title: "Landlord files Form L5",
-                        body: "The landlord submits an Application for Above Guideline Increase (Form L5) to the LTB, along with supporting documentation — invoices, contracts, cost records, and utility bills.",
+                        body: "The landlord submits an Application for Above Guideline Increase (Form L5) to the LTB, along with supporting documentation — invoices, contracts, tax bills, and cost records.",
                       },
                       {
                         step: "2",
@@ -271,8 +272,8 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                       },
                       {
                         step: "3",
-                        title: "Tenants have 30 days to respond",
-                        body: "Within 30 days of receiving notice, tenants can file a T3 (Tenant's Motion to Strike Out or Amend Grounds) challenging the application, or submit a written response to the LTB.",
+                        title: "Tenants review the L5 package and prepare submissions",
+                        body: "The landlord must give affected tenants the Notice of Hearing and access to the Form L5 application and supporting documents. Tenants can review the invoices, coordinate as a group, and submit written evidence and arguments before the LTB hearing.",
                       },
                       {
                         step: "4",
@@ -341,8 +342,8 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                     {[
                       {
                         step: "1",
-                        title: "File a T3 within 30 days",
-                        body: "Use the T3 form to challenge the grounds of the application. State clearly why you believe the claimed work does not qualify as extraordinary — or that it was never completed.",
+                        title: "Inspect the L5 disclosure and document maintenance issues",
+                        body: "Request and review every invoice and contract in the L5 package, and document any serious unresolved maintenance issues or municipal work orders — the LTB can dismiss or defer an AGI if the landlord has not complied with serious maintenance obligations.",
                       },
                       {
                         step: "2",

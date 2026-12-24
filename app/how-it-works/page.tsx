@@ -247,7 +247,7 @@ export default function HowItWorksPage() {
               <ChevronRight className="w-4 h-4" aria-hidden="true" />
             </TrackedCtaLink>
             <p className="text-xs text-blue-200 mt-5">
-              Not legal advice. Always consult a licensed attorney before signing.
+              Not legal advice. Always consult a licensed lawyer or paralegal before signing.
             </p>
           </div>
         </section>

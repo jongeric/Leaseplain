@@ -82,7 +82,7 @@ export default async function AnalysisPage({
           </div>
 
           <p className="text-center text-xs text-slate-400 mt-6">
-            <strong>Disclaimer:</strong> This analysis is for informational purposes only and is not legal advice. Always consult a licensed attorney before signing any lease agreement.
+            <strong>Disclaimer:</strong> This analysis is for informational purposes only and is not legal advice. Always consult a licensed lawyer or paralegal before signing any lease agreement.
           </p>
         </div>
       </main>

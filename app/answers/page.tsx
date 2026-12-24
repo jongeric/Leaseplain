@@ -10,10 +10,10 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Tenant Questions, Answered | LeasePlain",
-  description: "Quick, plain-English answers to the most common Ontario tenant questions — rent increases, evictions, deposits, repairs, privacy, and moving out. Straight answers, with links to the details.",
+  title: "Tenant Questions, Answered: Ontario, Canada & US Renters | LeasePlain",
+  description: "Quick, plain-English answers to common tenant questions in Ontario, other Canadian provinces and US states — rent increases, evictions, deposits, repairs, privacy, and moving out. Straight answers, with links to the details.",
   path: "/answers",
-  ogDescription: "Straight answers to common Ontario tenant questions — rent, evictions, deposits, repairs, privacy, and moving.",
+  ogDescription: "Straight answers to common tenant questions in Ontario, across Canada and in US states — rent, evictions, deposits, repairs, privacy, and moving.",
   image: { url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 },
 });
 
@@ -23,7 +23,7 @@ export default function AnswersHubPage() {
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Ontario Tenant Questions — LeasePlain",
+    name: "Tenant Questions — LeasePlain",
     url: "https://leaseplain.com/answers",
     itemListElement: ANSWERS.map((a, i) => ({
       "@type": "ListItem",
@@ -47,10 +47,10 @@ export default function AnswersHubPage() {
               <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "Answers" }]} />
               <div className="flex items-center gap-3 mb-4">
                 <HelpCircle className="w-7 h-7 text-indigo-600" aria-hidden="true" />
-                <h1 className="text-4xl font-bold text-slate-900">Ontario Tenant Questions, Answered</h1>
+                <h1 className="text-4xl font-bold text-slate-900">Tenant Questions, Answered</h1>
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Straight, plain-English answers to the questions Ontario renters ask most — no jargon,
+                Straight, plain-English answers to the questions renters ask most — no jargon,
                 no fluff. Tap any question for the short answer, then follow through to the full guide.
               </p>
             </div>

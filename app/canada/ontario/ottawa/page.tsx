@@ -40,7 +40,8 @@ const faqItems = [
                   { q: "How do Ottawa bilingualism rights affect my lease?", a: "You have the right to request government services in French, but private leases are governed by contract law. A lease written only in English is still valid; however, if your landlord is a government body or federally regulated, French services must be available." },
                   { q: "What are Ottawa-specific tenant resources?", a: "In addition to the Ontario LTB, Ottawa has Ottawa Community Housing and several legal aid clinics — Community Legal Services Ottawa Centre and other neighbourhood clinics offer free advice to low-income tenants. For maintenance and property-standards problems, call 311 to reach the City of Ottawa's Property Standards and By-law Services." },
                   { q: "How do I report a bad landlord to the City of Ottawa?", a: "Call 311 (or use the City of Ottawa's online service requests) to report property-standards and maintenance violations — things like no heat, pests, or unsafe conditions. By-law Services can inspect and order the landlord to comply. This runs separately from an LTB application, and you can pursue both at once." },
-                  { q: "Can an Ottawa landlord charge for parking separately?", a: "Parking can be listed as a separate charge or included in rent. If parking is included in rent at the time of tenancy commencement, it becomes part of the rent and is subject to the same rent-increase rules as base rent." }
+                  { q: "Can an Ottawa landlord charge for parking separately?", a: "Parking can be listed as a separate charge or included in rent. If parking is included in rent at the time of tenancy commencement, it becomes part of the rent and is subject to the same rent-increase rules as base rent." },
+                  { q: "Does Ottawa have a renoviction by-law?", a: "Yes. Ottawa City Council approved a Rental Renovation Licence By-law on July 15, 2026, and it comes into effect on January 1, 2027. A landlord seeking to evict a tenant for renovation or repair work must get a building permit before issuing the eviction notice, give the tenant a City eviction education guide with the notice, and apply to the City for a licence within 7 days of issuing the notice. The Landlord and Tenant Board still decides evictions." }
 ];
 
 const speakableSchema = {
@@ -166,6 +167,14 @@ export default function OttawaPage() {
                     <span>Pursue a city complaint and an LTB <strong>T6 (maintenance)</strong> application at the same time — a city order is strong evidence at the Board.</span>
                   </li>
                 </ul>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Ottawa&apos;s Rental Renovation Licence By-law</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  On July 15, 2026, Ottawa City Council approved a Rental Renovation Licence By-law (a &ldquo;renovictions&rdquo; by-law) that comes into effect on January 1, 2027. Under it, a landlord seeking to evict a tenant for renovation or repair work must get a building permit for the work before issuing the eviction notice, give the tenant a City-produced eviction education guide along with the notice, and apply to the City for a licence to do the work within 7 days of issuing the notice. The by-law does not replace the provincial eviction process: landlords must still get an eviction order from the Landlord and Tenant Board when one is required.{" "}
+                  <a href="https://ottawa.ca/en/living-ottawa/laws-licences-and-permits/law-reviews/current-law-reviews/rental-renovation-licence-law" className="text-blue-600 hover:underline" rel="noopener">City of Ottawa: Rental Renovation Licence By-law</a>
+                </p>
               </div>
 
               <div>

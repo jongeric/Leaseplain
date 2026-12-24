@@ -134,6 +134,18 @@ export default function WaterlooPage() {
               </div>
 
               <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Waterloo&apos;s Rental Licensing and Renovation Rules</h2>
+                <p className="text-slate-700 text-sm leading-relaxed mb-3">
+                  New rental licensing requirements started in Waterloo on July 1, 2026. A long-term rental licence is needed for a unit rented out for more than 30 days at a time, except units in apartment buildings. The City defines an apartment building as a residential building with 3 or more storeys and 5 or more units, where each unit has access to a shared interior hallway and units enter and exit through a shared ground-floor entrance. Houses, duplexes, townhouses, and secondary and basement units are among the rentals that need a licence.{" "}
+                  <a href="https://www.waterloo.ca/building-and-renovating/residential-rental-licences/get-a-long-term-rental-licence/" className="text-blue-600 hover:underline" rel="noopener">City of Waterloo: long-term rental licence</a>
+                </p>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Waterloo also has a Rental Renovation Licensing Bylaw for renovictions. A landlord who issues an N13 notice must apply for a Rental Renovation Licence within 7 days, and the notice must give at least 120 days&apos; written notice before the termination date. An N13 notice is not an eviction order; only the Landlord and Tenant Board can issue one, and a tenant can challenge the eviction at the LTB. After the renovations, the tenant has the right of first refusal to return, paying the same rent plus any increases allowed under provincial rules.{" "}
+                  <a href="https://www.waterloo.ca/building-and-renovating/residential-rental-licences/renovictions-and-tenant-rights/" className="text-blue-600 hover:underline" rel="noopener">City of Waterloo: renovictions and tenant rights</a>
+                </p>
+              </div>
+
+              <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Common Lease Issues in Waterloo</h2>
                 <ul className="flex flex-col gap-3">
                   {cityLeaseIssues.map((i) => (

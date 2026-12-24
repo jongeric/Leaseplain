@@ -205,7 +205,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                 <KeyTakeaways items={[
                   "Always insist on a <strong>written lease</strong> — Ontario requires the Standard Lease for most tenancies.",
                   "<strong>Photograph every room</strong> at move-in (timestamped and backed up) to protect your deposit.",
-                  "In Ontario the only permitted deposit is a <strong>last month's rent deposit</strong> — damage, pet, and extra key deposits are illegal.",
+                  "In Ontario the only permitted deposit is a <strong>last month's rent deposit</strong> — damage and pet deposits are illegal, and a key deposit can be no more than the cost of replacing the keys.",
                   "Do a <strong>move-in inspection</strong> and document existing damage, however minor.",
                   "Know your province's <strong>tenancy board</strong> before you ever need it.",
                 ]} />

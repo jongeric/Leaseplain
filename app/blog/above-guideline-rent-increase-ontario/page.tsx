@@ -201,7 +201,7 @@ export default function AboveGuidelineRentIncreaseOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">
                     One critical limitation: rent control under the RTA only applies to units first
                     occupied for residential purposes <strong>on or before November 15, 2018</strong>. If
-                    your unit was first rented after that date, the guideline does not apply to
+                    your unit was first occupied for residential purposes after that date, the guideline does not apply to
                     you — your landlord can raise the rent by any amount with proper notice, no LTB
                     approval required.
                   </p>

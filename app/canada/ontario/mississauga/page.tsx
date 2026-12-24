@@ -23,7 +23,7 @@ const mississaugaRights = [
   "Landlords must use the Ontario standard lease form for most residential tenancies.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications (T1, T2, T6) cost $53 to file, with fee waivers available for low-income applicants.",
   "Condominium investor-landlords are bound by the RTA, even if the condo corporation has additional rules.",
-  "Units built after November 15, 2018 are exempt from Ontario rent control but all other RTA protections apply.",
+  "Units first occupied for residential purposes after November 15, 2018 are exempt from Ontario rent control but all other RTA protections apply.",
 ];
 
 const mississaugaLeaseIssues = [

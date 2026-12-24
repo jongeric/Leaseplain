@@ -25,7 +25,7 @@ const quebecProtections = [
   "Tenants have the right to refuse a rent increase — if refused, the landlord must apply to the TAL to have the increase authorized.",
   "Quebec has strong anti-eviction protections — a landlord cannot refuse to renew a lease without a valid reason recognized by law.",
   "Tenants (or their spouse) 65 or older who have lived in a unit for at least 10 years and have a modest income generally can't be repossessed or evicted (Civil Code art. 1959.1).",
-  "The TAL handles lease disputes, rent determinations, and eviction proceedings — filing fees are low.",
+  "The TAL handles lease disputes, rent determinations, and eviction proceedings — most tenant applications cost $94 (rent-related applications cost $60, $72 or $94).",
   "Leases in Quebec automatically renew on the same terms unless a change notice is given within the required window.",
 ];
 
@@ -46,7 +46,7 @@ const cities = [
 const faqItems = [
                   { q: "What is the Quebec standard lease (bail)?", a: "Quebec requires most residential leases to use the standard lease form (bail) issued by the Tribunal administratif du logement (TAL). Using a non-standard form does not invalidate the tenancy but tenants can request the standard form within 10 days of signing." },
                   { q: "Does Quebec allow security deposits?", a: "No. Quebec law prohibits landlords from collecting a security deposit, damage deposit, or any advance rent beyond one month. Asking for a deposit is illegal." },
-                  { q: "How do rent increases work in Quebec?", a: "Landlords must send tenants a written notice of any proposed rent increase within the prescribed window: 3 to 6 months before lease renewal for leases of 12 months or more, or 1 to 2 months before lease renewal for leases under 12 months. Tenants can accept, negotiate, or refuse. If refused, the landlord can apply to the TAL to set a reasonable increase." },
+                  { q: "How do rent increases work in Quebec?", a: "Landlords must send tenants a written notice of any proposed rent increase within the prescribed window: 3 to 6 months before lease renewal for leases of 12 months or more, or 1 to 2 months before lease renewal for leases under 12 months. Tenants have one month to reply: accept the increase, refuse it and renew the lease, or not renew and move out. If a tenant refuses and renews, the landlord has one month to apply to the TAL to fix the rent; otherwise the lease renews at the existing rent. If the tenant does not reply within the month, the lease renews on the landlord's proposed terms." },
                   { q: "What is the Tribunal administratif du logement (TAL)?", a: "The TAL is Quebec's housing tribunal that handles disputes about rent increases, lease renewals, repairs, and evictions. Applications can be filed online at tal.gouv.qc.ca. Most tenant applications cost $94 (rent-related applications cost $60, $72 or $94 depending on the rent), and people receiving last-resort financial assistance are exempt." },
                   { q: "What is July 1 moving day in Quebec?", a: "Historically, most Quebec leases expire on June 30 and renew July 1. This creates a mass moving day tradition. While less universal today, many Quebec leases still use this cycle." }
 ];

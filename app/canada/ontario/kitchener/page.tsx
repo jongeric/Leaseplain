@@ -39,7 +39,7 @@ const faqItems = [
                   { q: "Is Kitchener a good rental market for tenants?", a: "Kitchener-Waterloo has grown significantly due to tech-sector expansion. Rents have risen but remain lower than Toronto. The area has a mix of older apartment buildings (subject to rent control) and newer units (exempt)." },
                   { q: "Can a Kitchener landlord terminate a lease early?", a: "Landlords can only terminate a tenancy for specific reasons listed in the RTA — such as non-payment, the landlord's own use, or major renovations. Simply wanting the unit back is not a valid reason." },
                   { q: "What is LIV Student in Kitchener?", a: "LIV Student and similar purpose-built student housing providers are private landlords covered by the RTA. Students in these buildings have the same rights as any Ontario tenant, including LTB access." },
-                  { q: "How do I dispute a rent increase in Kitchener?", a: "If your landlord has already charged you an illegal amount, file a T1 application with the LTB to claim a rebate of money paid illegally. To challenge an unlawful rent increase before paying it, file a T2 (tenant rights application) or respond to the N1 notice at your hearing. If you believe your building was built after November 15, 2018, verify first — it may be exempt from rent control." }
+                  { q: "How do I dispute a rent increase in Kitchener?", a: "If your landlord has already charged you an illegal amount, file a T1 application with the LTB to claim a rebate of money paid illegally. To challenge an unlawful rent increase before paying it, file a T2 (tenant rights application) or respond to the N1 notice at your hearing. If you believe your unit was first occupied for residential purposes after November 15, 2018, verify first — it may be exempt from rent control." }
 ];
 
 const speakableSchema = {
@@ -109,9 +109,9 @@ export default function KitchenerPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   Ontario's <em>Residential Tenancies Act</em> applies in full throughout Kitchener.
-                  New condo buildings first rented after November 15, 2018 are exempt from rent control,
-                  while purpose-built rentals built before that date remain subject to the annual
-                  guideline increase.
+                  Units first occupied for residential purposes after November 15, 2018 (including many
+                  newer condo units) are exempt from rent control, while units first occupied on or before
+                  that date remain subject to the annual guideline increase.
                 </p>
               </div>
 
@@ -130,11 +130,11 @@ export default function KitchenerPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">Waterloo Region Tech Rental Market</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  New condo buildings in Kitchener first rented after November 15, 2018 are exempt from
+                  Units in Kitchener first occupied for residential purposes after November 15, 2018 are exempt from
                   Ontario's rent control guideline — landlords can raise rent to market rate between
-                  tenancies. Purpose-built rental buildings constructed before that date remain subject
+                  tenancies. Units first occupied on or before that date remain subject
                   to the annual guideline increase. If you are unsure whether your unit is subject to
-                  rent control, check your lease commencement date and whether the building was purpose-built
+                  rent control, find out when the unit was first occupied for residential purposes, not just when your own lease began, and whether the building was purpose-built
                   for rental or converted from condo stock.
                 </p>
               </div>

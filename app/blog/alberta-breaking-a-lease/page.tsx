@@ -19,8 +19,8 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Breaking a Lease in Alberta: How to End a Fixed Term Early | LeasePlain",
-  description: "You generally can't just give notice to leave a fixed-term lease early in Alberta — but you have options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the situations that end a tenancy early.",
+  title: "Breaking a Lease in Alberta: Penalties, Costs & Legal Options | LeasePlain",
+  description: "What is the penalty for breaking a lease in Alberta? There is no fixed statutory fee — you may owe rent until re-rented, but landlords must mitigate losses. See your legal options: assignment, subletting, mutual agreement, and early-exit exceptions.",
   path: "/blog/alberta-breaking-a-lease",
   ogDescription: "Assignment, subletting, mutual agreement, and duty to mitigate — the legal ways to break a lease early in Alberta.",
   type: "article",

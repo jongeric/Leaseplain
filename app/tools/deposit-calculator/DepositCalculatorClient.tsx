@@ -28,7 +28,7 @@ export default function DepositCalculatorClient({ children }: { children?: React
   const RETURN_DEADLINES: Record<string, { days: number | null; note?: string }> = {
     ON: { days: null, note: "Ontario LMR deposit is applied to last month's rent — no separate return deadline" },
     BC: { days: 15 }, AB: { days: 10 }, QC: { days: 3 }, MB: { days: 14 },
-    SK: { days: 7 }, NS: { days: 10 }, NB: { days: 7 }, PE: { days: 10 }, NL: { days: 14 },
+    SK: { days: 7, note: "7 business days (Saskatchewan RTA, 2006)" }, NS: { days: 10 }, NB: { days: 7 }, PE: { days: 15 }, NL: { days: 10 },
   };
 
   const calculate = () => {

@@ -150,7 +150,7 @@ const faqs = [
   },
   {
     q: "What is 'without cause' eviction?",
-    a: "Some provinces (like BC) allow landlords to end a tenancy without cause by giving extended notice (typically 4 months for renovations or 2 months for personal use). Ontario requires a specific reason for every eviction notice — there is no 'no-fault' eviction in Ontario outside of specific forms.",
+    a: "Some provinces (like BC) allow landlords to end a tenancy for specific non-fault reasons — such as 3 months' notice for landlord's or a buyer's own use (RTB-32L / RTB-32P), 4 months for demolition or conversion, or an RTB order effective at least 4 months out for renovations (RTA s. 49.2). Ontario requires a specific reason for every eviction notice — there is no 'no-fault' eviction in Ontario outside of specific forms.",
   },
   {
     q: "Can I dispute an eviction notice?",

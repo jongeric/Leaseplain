@@ -131,16 +131,16 @@ const SCENARIOS: Scenario[] = [
     id: 6,
     title: "Raise my rent during a fixed-term lease",
     explanation:
-      "The rent in a fixed-term lease is locked until the lease ends. The landlord can only raise rent at renewal, and must still follow provincial notice requirements and increase limits.",
+      "In most provinces, the rent in a fixed-term lease is locked until the lease ends, and the landlord can only raise rent at renewal while following provincial notice requirements and increase limits. In Saskatchewan, a fixed-term landlord can increase rent during the term by the percentage or dollar amount set out in the written tenancy agreement.",
     whatToDo:
-      "If your landlord tries to raise rent mid-lease, inform them in writing that the fixed-term rent cannot be changed. If they insist, file with your provincial tenancy tribunal.",
+      "If your landlord tries to raise rent mid-lease, check whether your written lease sets out that increase (in Saskatchewan it can). Otherwise, inform them in writing that the fixed-term rent cannot be changed. If they insist, file with your provincial tenancy tribunal.",
     results: {
       ON: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       BC: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       AB: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       QC: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       MB: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
-      SK: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
+      SK: { verdict: "depends", detail: "Rent can be increased during a fixed term by the percentage or dollar amount set out in the written tenancy agreement." },
       NS: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       NB: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       PE: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },

@@ -295,7 +295,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     },
     "landlord-entry": {
       period: "24 hours",
-      legalBasis: "Residential Tenancy Act (PEI), s. 23 — 24 hours' written notice, with entry between 9 a.m. and 9 p.m., unless there is an emergency or the tenant agrees.",
+      legalBasis: "Residential Tenancy Act (PEI), s. 23 — 24 hours' written notice for repairs, inspections, viewing by a potential purchaser, or showings, unless there is an emergency or the tenant agrees. The Act sets entry hours (9 a.m. to 9 p.m.) only for showing the unit to a prospective tenant after the tenancy is ending.",
       nonComplianceNote: "Unauthorized entry can be raised with the PEI Rental Office.",
     },
     "tenant-ending": {

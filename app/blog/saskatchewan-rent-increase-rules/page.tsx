@@ -147,7 +147,7 @@ export default function SaskatchewanRentIncreaseRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Your Real Leverage</h2>
-                  <p className="text-slate-700 leading-relaxed">Because there&apos;s no cap, the market and your lease are the main checks. A fixed-term lease locks your rent for the whole term — useful in a rising market. If an increase is unaffordable, you can give notice and move at the end of your term.</p>
+                  <p className="text-slate-700 leading-relaxed">Because there&apos;s no cap, the market and your lease are the main checks. A fixed-term lease locks your rent for the whole term unless the written agreement sets out an increase — useful in a rising market. If an increase is unaffordable, you can give notice and move at the end of your term.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="SK" ctaId="blog_saskatchewan_rent_increase_rules_before_faq" />

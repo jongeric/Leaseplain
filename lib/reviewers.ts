@@ -1,6 +1,6 @@
 // SEO plan P16: legal reviewers. Leave EMPTY until a real, licensed reviewer has
 // confirmed in writing that they reviewed the pages. Never invent a reviewer.
-// When this is empty, ReviewedBy and /about/reviewers render nothing and no
+// When this is empty, ReviewedBy shows no "Reviewed by" line and no
 // reviewedBy schema is emitted.
 export interface Reviewer {
   id: string;

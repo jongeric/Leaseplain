@@ -12,7 +12,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Newfoundland & Labrador Tenant Rights (2026–2027): Deposits, Notice & Rent | LeasePlain",
+  title: "NL Landlord Tenant Act: Newfoundland & Labrador Tenant Rights (2026–2027) | LeasePlain",
   description: "Under NL's Residential Tenancies Act, 2018, deposits are capped at 3/4 of a month's rent (10-day return), rent increases require 6 months' notice, and monthly landlords must give 3 months' notice.",
   path: "/canada/newfoundland-and-labrador",
 });

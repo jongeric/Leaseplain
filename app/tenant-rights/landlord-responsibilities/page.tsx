@@ -36,7 +36,7 @@ const otherProvincesLandlord = [
   {
     province: "Alberta",
     body: "RTDRS (Residential Tenancy Dispute Resolution Service)",
-    detail: "RTDRS handles most landlord-tenant disputes quickly and cheaply. For larger claims, the Court of King's Bench has jurisdiction. Alberta landlords have similar heat and maintenance obligations.",
+    detail: "RTDRS handles most landlord-tenant disputes quickly and cheaply. Tenants can also apply to the Alberta Court of Justice. Alberta landlords have similar heat and maintenance obligations.",
   },
   {
     province: "Quebec",

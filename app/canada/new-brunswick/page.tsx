@@ -24,7 +24,7 @@ const tenantProtections = [
   "Rent can only be increased once every 12 months, and the landlord must give 6 months written notice before the increase takes effect.",
   "Tenants who receive a rent increase notice can accept it, end the tenancy with written notice, or request a review within 60 days.",
   "A landlord must give notice before entering an occupied unit unless it is an emergency: at least 24 hours for viewings and inspections, and at least seven days' written notice for routine maintenance. Entering without notice is an offence under the Act.",
-  "A landlord who wants a tenant out must ask the Residential Tenancies Tribunal; only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant.",
+  "A landlord who wants a tenant out must apply to the Tenant and Landlord Relations Office; only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant.",
   "A tenant cannot be evicted for making a complaint against the landlord; the tenant can file an application with the Tenant and Landlord Relations Office within 15 days of being served the notice.",
   "A landlord has seven days from the end of the tenancy to make a claim against the security deposit (unpaid rent or utilities, late fees, cleaning or repairs); each tenant on the Certificate of Deposit applies separately to get their share back.",
 ];
@@ -46,7 +46,7 @@ const faqItems = [
                   { q: "Is there rent control in New Brunswick?", a: "Yes. New Brunswick has had a 3% annual rent increase cap since February 2025, maintained for 2027. Landlords must apply for permission to go above the cap, up to 9%, for justified capital expenditures on renovations, with supporting evidence. Landlords must give tenants 6 months written notice before any rent increase takes effect." },
                   { q: "What is the maximum security deposit in New Brunswick?", a: "For month-to-month, year-to-year and fixed-term leases the maximum is one month's rent; for a week-to-week lease it is one week's rent (a mobile home site lease allows up to three months). A landlord can't ask for both first and last month's rent. The landlord must submit the deposit to the Tenant and Landlord Relations Office within 15 days. When you move out, apply for the return of your deposit; the landlord has seven days from the end of the tenancy to make a claim against it." },
                   { q: "How do I resolve a landlord-tenant dispute in New Brunswick?", a: "Contact the Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca, weekdays 8:30 a.m. to 4 p.m.), which handles applications and reviews for tenants. If a claim is made against your deposit and you disagree, tell the Office and be ready to explain why and to provide evidence; staff will walk you through the hearing process." },
-                  { q: "Can a New Brunswick landlord evict a tenant on their own?", a: "No. An eviction is a legal proceeding in which a landlord asks the Residential Tenancies Tribunal for an order, and only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant. A tenant can't be evicted for making a complaint against the landlord; if that happens, file an application with the Tenant and Landlord Relations Office within 15 days of being served the notice." },
+                  { q: "Can a New Brunswick landlord evict a tenant on their own?", a: "No. An eviction is a legal proceeding in which a landlord applies to the Tenant and Landlord Relations Office, and only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant. A tenant can't be evicted for making a complaint against the landlord; if that happens, file an application with the Tenant and Landlord Relations Office within 15 days of being served the notice." },
                   { q: "How much notice must a landlord give before entering a unit?", a: "Except in an emergency, a landlord must give notice. For viewings (to buyers or new tenants) and inspections, at least 24 hours. For routine maintenance or normal repairs, at least seven days' written notice. After a tenant asks in writing for a repair, the landlord may enter without notice within two working days; after that, at least 24 hours' written notice is required. Entry for repairs is limited to 8 a.m. to 8 p.m., excluding Sundays and holidays, unless it is an emergency or at the tenant's request." }
 ];
 
@@ -113,7 +113,7 @@ export default function NewBrunswickPage() {
                   of landlords and tenants for rental units in the province. Day to day, tenants deal with
                   the <strong>Tenant and Landlord Relations Office</strong>, which holds security deposits,
                   reviews rent increases and takes applications for assistance. A landlord who wants a
-                  tenant evicted asks the <strong>Residential Tenancies Tribunal</strong> for an order.
+                  tenant evicted applies to the <strong>Tenant and Landlord Relations Office</strong>, which investigates and decides whether the eviction proceeds.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   The Office can be reached at 1-888-762-8600 or renting@gnb.ca, Monday to Friday, 8:30 a.m. to 4 p.m.

@@ -199,7 +199,7 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
     tribunalFull: "Tenant and Landlord Relations Office",
     lawSociety: "Law Society of New Brunswick",
     legalAid: "Legal Aid New Brunswick",
-    systemNote: "New Brunswick's tenant-help system is province-wide, run through the Tenant and Landlord Relations Office, which holds security deposits and takes tenant applications (including at Service New Brunswick centres). A landlord seeking an eviction asks the Residential Tenancies Tribunal for an order.",
+    systemNote: "New Brunswick's tenant-help system is province-wide, run through the Tenant and Landlord Relations Office, which holds security deposits and takes tenant applications (including at Service New Brunswick centres). A landlord seeking an eviction applies to the Tenant and Landlord Relations Office.",
     guides: [
       { label: "New Brunswick rent increase rules", href: "/blog/new-brunswick-rent-increase-rules" },
       { label: "The New Brunswick eviction process", href: "/blog/new-brunswick-eviction-process" },
@@ -552,7 +552,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
       who: "Information and dispute resolution",
       cost: "Free",
       detail:
-        "New Brunswick's Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca) holds security deposits and takes tenant applications such as rent-increase reviews; evictions go to the Residential Tenancies Tribunal. It's the first stop for most tenant questions.",
+        "New Brunswick's Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca) holds security deposits and takes tenant applications such as rent-increase reviews; landlords apply to the Tenant and Landlord Relations Office for an eviction. It's the first stop for most tenant questions.",
     },
     {
       title: "PLEIS-NB & community legal info",

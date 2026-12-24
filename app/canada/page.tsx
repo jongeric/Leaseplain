@@ -65,7 +65,7 @@ const provinces = [
     href: "/canada/new-brunswick",
     law: "Residential Tenancies Act",
     body: "Tenant and Landlord Relations Office",
-    highlights: ["3% annual rent increase cap (since Feb 2025)", "Security deposit capped at 1x monthly rent (one week for week-to-week leases)", "Deposits and rent-increase reviews handled by the Tenant and Landlord Relations Office; evictions by the Residential Tenancies Tribunal"],
+    highlights: ["3% annual rent increase cap (since Feb 2025)", "Security deposit capped at 1x monthly rent (one week for week-to-week leases)", "Deposits and rent-increase reviews handled by the Tenant and Landlord Relations Office; eviction applications to the Tenant and Landlord Relations Office"],
   },
   {
     name: "Saskatchewan",

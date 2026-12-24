@@ -189,8 +189,7 @@ export default function FightIllegalEvictionOntarioPage() {
                       <p className="text-sm text-slate-700 leading-relaxed">
                         Issued when the landlord, their spouse, parent, or child wants to move into the
                         unit. Requires at least 60 days notice and must terminate on the last day of a
-                        rental period. The landlord must also pay one month&apos;s rent in compensation (RTA s.48.1), unless the notice was given on or after September 21, 2026 with at least 120 days&apos; notice
-                        and actually move in — or face bad-faith eviction penalties.
+                        rental period. The landlord must also pay one month&apos;s rent in compensation (RTA s.48.1), unless the notice is for the landlord&apos;s own use, was given on or after September 21, 2026, and gives at least 120 days&apos; notice. If you move out and the person named doesn&apos;t actually move in, you may be able to claim compensation for a bad-faith eviction.
                       </p>
                     </div>
                     <div className="bg-white border border-slate-100 rounded-xl p-4 shadow-sm">

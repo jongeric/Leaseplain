@@ -22,7 +22,7 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Security Deposit Clauses in Leases: What's Legal in Ontario & Canada | LeasePlain",
+  title: "What Is a Security Deposit Clause in a Lease? Legal Limits in Ontario & Canada | LeasePlain",
   description: "Understand what a security deposit clause means, how much your landlord can legally charge, and when you're entitled to get it back — with interest.",
   path: "/lease-clause/security-deposit",
   keywords: ["security deposit clause", "rental deposit rules Ontario", "last month rent Ontario", "deposit return Canada", "damage deposit illegal Ontario"],

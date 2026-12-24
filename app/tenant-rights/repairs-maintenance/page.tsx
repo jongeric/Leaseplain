@@ -38,7 +38,7 @@ const requestSteps = [
   {
     step: "Step 2: Wait a reasonable time based on urgency",
     detail:
-      "Emergencies (no heat in winter, sewage backup, gas leak) require a response within hours. Urgent issues (no hot water, broken exterior lock) should be addressed within 24–48 hours. Non-urgent repairs (dripping faucet, cracked tile) allow the landlord a few weeks. If the landlord does not respond within the appropriate window, you can escalate.",
+      "Emergencies (no heat in winter, sewage backup, gas leak) need action right away. Urgent issues (no hot water, broken exterior lock) should be dealt with promptly. Non-urgent repairs (dripping faucet, cracked tile) should be done within a reasonable time. If the landlord does not respond within the appropriate window, you can escalate.",
   },
   {
     step: "Step 3: Follow up in writing if ignored",
@@ -58,9 +58,9 @@ const requestSteps = [
 ];
 
 const emergencyExamples = [
-  { type: "Emergency (respond within hours)", color: "red", examples: ["No heat when outdoor temperature is below 0°C or when indoor temperature falls below 20°C during heating season (September 1 to June 15)", "Sewage backup or sewage odour inside the unit", "Gas leak or suspected gas leak", "Complete loss of electricity", "Structural failure (ceiling collapse, floor giving way)"] },
-  { type: "Urgent (respond within 24–48 hours)", color: "amber", examples: ["No hot water", "Broken exterior door lock or window lock on a ground-floor unit", "Refrigerator failure (food spoilage risk)", "Flooding or significant water leak", "Loss of elevator service in a building with elderly or disabled tenants"] },
-  { type: "Non-urgent (respond within a few weeks)", color: "slate", examples: ["Dripping faucets", "Minor cosmetic damage (peeling paint, cracked tile)", "Interior door lock malfunction", "Non-structural cracks in walls", "Appliance malfunction (where unit is otherwise habitable)"] },
+  { type: "Emergency (act right away)", color: "red", examples: ["No heat when outdoor temperature is below 0°C or when indoor temperature falls below 20°C during heating season (September 1 to June 15)", "Sewage backup or sewage odour inside the unit", "Gas leak or suspected gas leak", "Complete loss of electricity", "Structural failure (ceiling collapse, floor giving way)"] },
+  { type: "Urgent (deal with promptly)", color: "amber", examples: ["No hot water", "Broken exterior door lock or window lock on a ground-floor unit", "Refrigerator failure (food spoilage risk)", "Flooding or significant water leak", "Loss of elevator service in a building with elderly or disabled tenants"] },
+  { type: "Non-urgent (within a reasonable time)", color: "slate", examples: ["Dripping faucets", "Minor cosmetic damage (peeling paint, cracked tile)", "Interior door lock malfunction", "Non-structural cracks in walls", "Appliance malfunction (where unit is otherwise habitable)"] },
 ];
 
 const rentAbatementInfo = [
@@ -88,7 +88,7 @@ const otherProvincesRepairs = [
   {
     province: "Alberta",
     law: "Residential Tenancies Act (AB), s. 16",
-    body: "Residential Tenancy Dispute Resolution Service (RTDRS) or Court of King's Bench",
+    body: "Residential Tenancy Dispute Resolution Service (RTDRS) or the Alberta Court of Justice",
     detail: "Landlords must keep the premises in reasonably good repair and comply with health and safety standards. Tenants can apply to RTDRS; remedies include rent reduction and compensation.",
   },
   {
@@ -102,7 +102,7 @@ const otherProvincesRepairs = [
 const faqItems = [
   {
     q: "How long does my landlord have to make repairs in Ontario?",
-    a: "It depends on urgency. Emergencies — like no heat when the temperature is below 0°C or a sewage backup — require a response within hours. Urgent repairs (no hot water, broken exterior lock) should be resolved within 24 to 48 hours. Non-urgent repairs (dripping faucet, minor cosmetic damage) allow the landlord a few weeks. There is no single fixed statutory deadline, but unreasonable delay can be used as evidence at a T6 hearing.",
+    a: "It depends on urgency. Emergencies — like no heat when the temperature is below 0°C or a sewage backup — need action right away. Urgent repairs (no hot water, broken exterior lock) should be dealt with promptly. Non-urgent repairs (dripping faucet, minor cosmetic damage) should be done within a reasonable time. There is no single fixed statutory deadline, but unreasonable delay can be used as evidence at a T6 hearing.",
   },
   {
     q: "Can I withhold rent if my landlord won't fix something?",
@@ -346,10 +346,9 @@ export default function RepairsMaintenancePage() {
                 <div className="bg-slate-50 border border-slate-100 rounded-xl p-4">
                   <p className="text-sm text-slate-600 leading-relaxed">
                     <strong>Example:</strong> If your furnace was broken for 2 months in winter and
-                    the landlord failed to repair it despite written requests, the LTB might award a
-                    25–40% rent abatement for those 2 months, plus any documented additional heating
-                    costs you incurred (e.g., space heaters). At $2,000/month rent, that could be
-                    $1,000–$1,600 back in your pocket.
+                    the landlord failed to repair it despite written requests, you could ask the LTB for a
+                    rent abatement for those 2 months, plus any documented additional heating
+                    costs you incurred (e.g., space heaters). The LTB decides the amount based on the evidence.
                   </p>
                 </div>
               </div>

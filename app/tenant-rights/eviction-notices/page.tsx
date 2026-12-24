@@ -265,7 +265,7 @@ const faqs = [
   {
     question: "How long does eviction take in Ontario?",
     answer:
-      "The timeline varies. For non-payment (N4/L1), LTB hearing wait times have historically ranged from a few weeks to several months depending on the region and complexity. For N12 (personal use) or N13 (demolition), the process including the 60 or 120-day notice period and subsequent LTB wait time can take 6 months or more. If the eviction order is issued but you require more time, you can ask the LTB for a delay ('relief from eviction') based on hardship.",
+      "The timeline varies by application type, region and the LTB's caseload. It includes the notice period (for example, at least 7 days for an N4, 60 days for an N12, or 120 days for an N13), the time until the LTB hearing, and any time given before an order takes effect. Check Tribunals Ontario for current LTB scheduling information. If the eviction order is issued but you require more time, you can ask the LTB for a delay ('relief from eviction') based on hardship.",
   },
 ];
 

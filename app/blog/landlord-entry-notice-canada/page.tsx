@@ -42,7 +42,7 @@ const faqItems = [
   },
   {
     q: "Can I refuse my landlord entry in Ontario?",
-    a: "You can refuse entry if proper notice was not given. However, if the landlord has provided valid written notice under RTA s.27, you cannot unreasonably refuse. If the landlord has given notice for repairs and you refuse multiple times, they can apply to the LTB for a right-to-enter order under s.26 of the RTA.",
+    a: "You can refuse entry if proper notice was not given. However, if the landlord has provided valid written notice under RTA s.27, you cannot unreasonably refuse. If the landlord has given notice for repairs and you refuse multiple times, the landlord may treat that as interference and could pursue remedies at the LTB.",
   },
   {
     q: "What is an emergency that lets a landlord enter without notice?",
@@ -151,7 +151,7 @@ export default function LandlordEntryNoticeCanadaPage() {
                   "A landlord can enter with <strong>valid written notice</strong> (Ontario: 24 hours under RTA s.27), during permitted hours — even if you're out.",
                   "You can <strong>refuse entry if proper notice wasn't given</strong>, but you can't unreasonably refuse valid notice.",
                   "<strong>Genuine emergencies</strong> (fire, flood, burst pipe, gas leak) allow entry without notice — a routine repair doesn't.",
-                  "Repeatedly refusing valid repair notice can lead to a landlord's <strong>s.26 right-to-enter order</strong>.",
+                  "Repeatedly refusing valid repair notice can lead to the landlord <strong>seeking remedies at the LTB</strong>.",
                   "A pattern of fake &ldquo;emergencies&rdquo; can be <strong>harassment</strong> (RTA s.22) — keep an entry log.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_landlord_entry_notice_canada_after_takeaways" />

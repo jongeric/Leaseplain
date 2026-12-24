@@ -42,10 +42,10 @@ const ROWS: Array<{
   { prov: "Quebec", notice: "24 hours", hours: "7 a.m. – 7 p.m. (work/checks); 9 a.m. – 9 p.m. (visits)", note: "Civil Code art. 1931–1932 set the notice and hours; art. 1902 prohibits harassment. You can refuse entry outside statutory hours." },
   { prov: "Manitoba", notice: "24 hours, written (up to 2 weeks ahead)", hours: "Reasonable times", note: "Residential Tenancies Act s. 54. Notice must state the proposed time(s) of entry." },
   { prov: "Saskatchewan", notice: "24 hours to 7 days, written (2 hours for showings after notice)", hours: "Max 4-hour window, 8 a.m. – 8 p.m.", note: "Residential Tenancies Act, 2006 s. 45. Prospective-tenant showings cannot occur on a Sunday or day of religious worship." },
-  { prov: "Nova Scotia", notice: "24 hours, written", hours: "9 a.m. – 9 p.m.", note: "Residential Tenancies Act. Entry only for a valid reason; emergencies are the exception." },
+  { prov: "Nova Scotia", notice: "24 hours to 30 days, written", hours: "8 a.m. – 8 p.m.", note: "Residential Tenancies Act, statutory condition 7: written notice stating the purpose, date and a time between 8 a.m. and 8 p.m., given at least 24 hours and not more than 30 days before the day of entry. Emergencies and tenant consent are the exceptions." },
   { prov: "New Brunswick", notice: "24 hours (viewings/inspections); 7 days (routine maintenance)", hours: "8 a.m. – 8 p.m. (excl. Sundays & holidays)", note: "GNB rules: 24 hours' notice for viewings/inspections, 7 days' written notice for routine maintenance, or without notice within 2 working days of a tenant's written repair request (24h after that)." },
   { prov: "Prince Edward Island", notice: "24 hours, written", hours: "9 a.m. – 9 p.m.", note: "Residential Tenancy Act s. 23. Written notice required at least 24 hours before entry for repairs, inspections, or showings." },
-  { prov: "Newfoundland & Labrador", notice: "24 hours, written", hours: "9 a.m. – 5 p.m. & 7 p.m. – 9 p.m.", note: "Residential Tenancies Act, 2018. Once notice to end the tenancy is given, only 4 hours' notice is needed for showings." },
+  { prov: "Newfoundland & Labrador", notice: "24 hours, written", hours: "Reasonable time", note: "Residential Tenancies Act, 2018. Once notice to end the tenancy is given, only 4 hours' notice is needed for showings." },
 ];
 
 const faqItems = [

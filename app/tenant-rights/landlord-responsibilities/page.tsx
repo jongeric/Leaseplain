@@ -251,7 +251,7 @@ export default function LandlordResponsibilitiesPage() {
                   {[
                     { rule: "Repairs and maintenance", detail: "24 hours written notice required; entry must be between 8 a.m. and 8 p.m." },
                     { rule: "Routine inspections", detail: "24 hours written notice; the RTA sets no fixed number of inspections per year, but the inspection must be reasonable." },
-                    { rule: "Showing to prospective tenants or buyers", detail: "24 hours written notice; once the unit is being actively sold, landlord can show up to once per day with proper notice." },
+                    { rule: "Showing to prospective tenants or buyers", detail: "24 hours written notice to show the unit to prospective buyers. To show it to prospective tenants, the landlord needs 24 hours written notice, unless you or the landlord have already given notice to end the tenancy — then the landlord must inform you or make a reasonable effort to, and can enter between 8 a.m. and 8 p.m." },
                     { rule: "Emergency entry", detail: "No notice required in genuine emergencies (flooding, fire, gas leak). Landlord must still enter at a reasonable time if the emergency permits." },
                     { rule: "Harassment through repeated entries", detail: "Repeated entries — even with notice — can constitute interference with reasonable enjoyment. Tenant can file a T2 application." },
                   ].map((item) => (

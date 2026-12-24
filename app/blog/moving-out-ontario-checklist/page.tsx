@@ -323,7 +323,7 @@ export default function MovingOutOntarioChecklistPage() {
                   </p>
                   <ol className="list-decimal list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li><strong>Assign or sublet the unit</strong> — find a replacement tenant and request your landlord&apos;s consent (which cannot be unreasonably withheld).</li>
-                    <li><strong>Give 60 days notice with Form N9</strong> — you may still owe rent until the landlord finds a new tenant, but Ontario law requires landlords to make reasonable efforts to re-rent (duty to mitigate).</li>
+                    <li><strong>Agree with your landlord to end early</strong> (Form N11). An N9 generally can&apos;t end a fixed term before its end date; if you leave early anyway, the landlord must make reasonable efforts to re-rent (duty to mitigate).</li>
                   </ol>
                   <p className="text-slate-700 leading-relaxed">
                     Use the{" "}

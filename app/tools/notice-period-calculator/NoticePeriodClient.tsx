@@ -231,7 +231,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     },
     "landlord-entry": {
       period: "24 hours",
-      legalBasis: "Residential Tenancies Act (Nova Scotia) — 24 hours' written notice, and entry only during daylight hours, except in an emergency (Nova Scotia Residential Tenancies guides (April 2025)).",
+      legalBasis: "Residential Tenancies Act (Nova Scotia) — written notice at least 24 hours and not more than 30 days before the day of entry, stating a time between 8 a.m. and 8 p.m. unless the tenant agrees to a different time (statutory condition 7).",
       nonComplianceNote: "Unauthorized entry may be grounds for a complaint and compensation order.",
     },
     "tenant-ending": {

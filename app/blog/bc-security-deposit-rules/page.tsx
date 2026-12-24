@@ -144,7 +144,7 @@ export default function BcSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Miss the Deadline? They Owe You Double</h2>
-                  <p className="text-slate-700 leading-relaxed">This is the rule landlords forget. If the 15 days pass and the landlord hasn&apos;t returned the deposit or applied to the RTB, they generally must pay you <strong>double the deposit amount</strong>. To claim it, file for dispute resolution at the RTB. Keep proof of the date you gave your forwarding address — that starts the clock.</p>
+                  <p className="text-slate-700 leading-relaxed">This is the rule landlords forget. If the 15 days pass and the landlord hasn&apos;t returned the deposit or applied to the RTB, they generally must pay you <strong>double the deposit amount</strong>. To claim it, file for dispute resolution at the RTB. Keep proof of the date you gave your forwarding address in writing — the 15 days run from the later of that date and the end of the tenancy.</p>
                 </div>
 
                 <div>

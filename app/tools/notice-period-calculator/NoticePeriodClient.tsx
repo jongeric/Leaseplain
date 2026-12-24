@@ -46,7 +46,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "landlord-personal": {
       period: "60 days",
       legalBasis: "Residential Tenancies Act, s. 48 — landlord or immediate family member moving in.",
-      form: "Form N12 — landlord must pay 1 month's rent or offer another acceptable unit, unless they give 120 days' notice or more",
+      form: "Form N12 — landlord must pay 1 month's rent or offer another acceptable unit, unless they give 120 days' notice or more (for notices given on or after September 21, 2026)",
       nonComplianceNote: "If the landlord does not actually move in, the tenant can file a T5 application for bad-faith eviction. Substantial penalties may apply.",
     },
     "eviction-nonpayment": {

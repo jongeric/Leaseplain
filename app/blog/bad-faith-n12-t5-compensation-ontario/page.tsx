@@ -153,7 +153,7 @@ export default function BadFaithN12T5OntarioPage() {
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li>At least <strong>60 days&apos; notice</strong>, ending on the last day of a rental period;</li>
-                    <li><strong>One month&apos;s rent in compensation</strong> paid to you (or an offer of another acceptable unit), unless the notice is for the landlord&apos;s own use (not a purchaser&apos;s) and gives at least 120 days&apos; notice;</li>
+                    <li><strong>One month&apos;s rent in compensation</strong> paid to you (or an offer of another acceptable unit), unless the notice is for the landlord&apos;s own use (not a purchaser&apos;s) and gives at least 120 days&apos; notice (for notices given on or after September 21, 2026);</li>
                     <li>A <strong>genuine intention</strong> for the named person to move in and live there for at least a year.</li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed">

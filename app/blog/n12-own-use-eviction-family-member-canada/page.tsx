@@ -30,7 +30,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const ROWS: Array<{ prov: string; notice: string; comp: string }> = [
-  { prov: "Ontario (N12)", notice: "60 days (to end of a rental period)", comp: "1 month's rent, or none if the landlord gives 120+ days (own use only)" },
+  { prov: "Ontario (N12)", notice: "60 days (to end of a rental period)", comp: "1 month's rent, or none if a landlord's own-use notice gives 120+ days (notices given on or after September 21, 2026)" },
   { prov: "British Columbia", notice: "3 months", comp: "1 month's rent" },
   { prov: "Alberta", notice: "90 days (periodic tenancy)", comp: "Not required by statute" },
   { prov: "Quebec (repossession)", notice: "6 months before a 12-month lease ends", comp: "Moving/relocation expenses" },
@@ -44,7 +44,7 @@ const faqItems = [
   },
   {
     q: "How much notice and compensation is required in Ontario?",
-    a: "In Ontario, an own-use eviction uses Form N12 with at least 60 days' notice ending on the last day of a rental period, plus one month's rent in compensation (or another acceptable unit), unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice. The landlord — or the person moving in — must genuinely intend to live there for at least 12 months, and an affidavit is required.",
+    a: "In Ontario, an own-use eviction uses Form N12 with at least 60 days' notice ending on the last day of a rental period, plus one month's rent in compensation (or another acceptable unit), unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice (notices given on or after September 21, 2026). The landlord — or the person moving in — must genuinely intend to live there for at least 12 months, and an affidavit is required.",
   },
   {
     q: "What if my landlord doesn't actually move in?",
@@ -127,7 +127,7 @@ export default function OwnUseEvictionPage() {
                 <KeyTakeaways items={[
                   "In every province a landlord can end a tenancy for <strong>own use or a close family member</strong> — only in good faith, with notice and (often) compensation.",
                   "Which family members qualify, and the notice period, <strong>vary by province</strong>.",
-                  "Ontario: <strong>Form N12, 60 days' notice, one month's compensation</strong> (none if a landlord's own-use notice gives 120+ days), and genuine intent to live there for 12 months (affidavit required).",
+                  "Ontario: <strong>Form N12, 60 days' notice, one month's compensation</strong> (none if a landlord's own-use notice gives 120+ days, for notices given on or after September 21, 2026), and genuine intent to live there for 12 months (affidavit required).",
                   "Bad faith (never moves in, or re-rents higher) can mean <strong>substantial compensation</strong> — Ontario T5; BC up to 12 months' rent.",
                   "Keep evidence like <strong>new rental listings</strong> if you suspect bad faith.",
                 ]} />

@@ -132,10 +132,10 @@ export const LTB_FORMS: LTBForm[] = [
     code: "N12", name: "Notice to End your Tenancy for Landlord's or Purchaser's Own Use", group: "landlord-notice",
     purpose: "A notice ending your tenancy so the landlord, a buyer, or family can move in.",
     detail: [
-      "An N12 requires 60 days' notice ending on the last day of a rental period, one month's rent in compensation (unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice), and a genuine intention for the named person to move in for at least a year.",
+      "An N12 requires 60 days' notice ending on the last day of a rental period, one month's rent in compensation (unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice, for notices given on or after September 21, 2026), and a genuine intention for the named person to move in for at least a year.",
       "If the person never moves in — the unit is re-rented or sold shortly after — that may be a bad-faith eviction, and you can file a T5 for compensation within a year of moving out. Since September 21, 2026, if the person named in a landlord's own-use N12 doesn't move in within 60 days after the termination date (or after you moved out, if that was later), the LTB presumes the notice was given in bad faith when you file a T5. The landlord can try to prove good faith at the hearing. This presumption doesn't apply to a purchaser's N12.",
     ],
-    keyPoints: ["60 days' notice + one month's compensation (none if own use with 120+ days' notice)", "Person must intend to live there ≥ 1 year", "Bad faith → T5 compensation"],
+    keyPoints: ["60 days' notice + one month's compensation (none if own use with 120+ days' notice, for notices given on or after September 21, 2026)", "Person must intend to live there ≥ 1 year", "Bad faith → T5 compensation"],
     relatedGuides: [
       { label: "N12 eviction guide", href: "/blog/n12-eviction-ontario" },
       { label: "Bad-faith N12 & T5 compensation", href: "/blog/bad-faith-n12-t5-compensation-ontario" },

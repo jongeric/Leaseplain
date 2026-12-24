@@ -373,7 +373,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Within 15 days of the later of the day your tenancy ends and the day you give your forwarding address in writing. Within that window the landlord must return the deposit (with interest) or apply to the RTB to keep part of it — otherwise they generally owe you double.",
     blocks: [
-      { type: "p", text: "Give your forwarding address in writing and keep proof of the date — that is what starts the 15-day clock under section 38 of BC's Residential Tenancy Act. You must provide your forwarding address within 1 year of the tenancy ending (RTA s. 39), or you extinguish your right to the deposit." },
+      { type: "p", text: "Give your forwarding address in writing and keep proof of when the landlord receives it — under section 38(1) of BC's Residential Tenancy Act, the 15 days run from the later of the date the tenancy ends and the date the landlord receives your forwarding address in writing. You must provide your forwarding address within 1 year of the tenancy ending (RTA s. 39), or you extinguish your right to the deposit." },
       { type: "p", text: "Your landlord cannot deduct money for alleged damage unless you agree in writing or the RTB orders it — and if the landlord failed to complete a move-in or move-out condition inspection report, they generally lose the right to claim against the deposit for damage (RTA s. 24 and s. 36). If they miss the 15-day deadline without your written consent or an RTB application, you can apply through the RTB for double the deposit." },
     ],
     related: [
@@ -927,7 +927,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me to move in a family member?",
     category: "Eviction",
     shortAnswer:
-      "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with at least 60 days' notice and one month's rent, unless a landlord's own-use notice gives 120 days or more; in BC it's 3 months' notice and one month's rent.",
+      "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with at least 60 days' notice and one month's rent, unless a landlord's own-use notice gives 120 days or more (for notices given on or after September 21, 2026); in BC it's 3 months' notice and one month's rent.",
     blocks: [
       { type: "p", text: "The person moving in must genuinely intend to live there — in Ontario and BC, for at least 12 months. If they never move in, or the unit is re-rented at a higher price soon after, that's bad faith." },
       { type: "p", text: "For a bad-faith own-use eviction you can claim substantial compensation — a T5 application in Ontario (filed within one year after you move out; since September 21, 2026, bad faith is presumed if no one named in a landlord's own-use N12 moves in within 60 days), and up to 12 months' rent in BC. Keep evidence like new listings." },

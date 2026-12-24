@@ -120,7 +120,7 @@ const noticeDetails = [
     ltbApplication: "L2 application (if tenant does not vacate)",
     sections: ["RTA ss. 48, 48.1, 49"],
     detail:
-      "Used when the landlord (or their spouse, parent, child, or a purchaser) genuinely intends to move into the unit for residential use. The requirement of genuine intent is critical — bad faith N12 evictions are a serious violation of the RTA. Compensation equal to one month's rent (or an offer of another acceptable unit) is required and must be paid on or before the termination date, unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice.",
+      "Used when the landlord (or their spouse, parent, child, or a purchaser) genuinely intends to move into the unit for residential use. The requirement of genuine intent is critical — bad faith N12 evictions are a serious violation of the RTA. Compensation equal to one month's rent (or an offer of another acceptable unit) is required and must be paid on or before the termination date, unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice (for notices given on or after September 21, 2026).",
     keyPoints: [
       "Who qualifies: landlord, landlord's spouse, parent, child — or a purchaser under certain conditions.",
       "Genuine intention to occupy is required — the landlord cannot use N12 as a pretext to remove a tenant.",
@@ -631,7 +631,7 @@ export default function EvictionNoticesPage() {
                       { ref: "s. 61", desc: "N6 — illegal act" },
                       { ref: "s. 66", desc: "N7 — serious safety impairment" },
                       { ref: "s. 58", desc: "N8 — persistent late payment" },
-                      { ref: "s. 48/48.1", desc: "N12 — landlord/family use; 1-month compensation unless 120+ days' notice (own use)" },
+                      { ref: "s. 48/48.1", desc: "N12 — landlord/family use; 1-month compensation unless 120+ days' notice (own use, for notices given on or after September 21, 2026)" },
                       { ref: "s. 50/52-54", desc: "N13 — demolition/renovation; 3 months' rent (5+ units) or 1 month (under 5)" },
                       { ref: "s. 83", desc: "Relief from eviction — hardship discretion" },
                       { ref: "s. 21", desc: "Illegal service shutoffs" },

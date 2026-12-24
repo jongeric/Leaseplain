@@ -222,7 +222,7 @@ export default function N12EvictionOntarioPage() {
                           { req: "Correct termination date", detail: "Last day of a rental period, at least 60 days from when you received the notice." },
                           { req: "Named person identified", detail: "Must state the person who requires the unit and their relationship to the landlord." },
                           { req: "Eligible family member", detail: "Only landlord, spouse, parent, or child qualify under s.48. Purchaser qualifies under s.49." },
-                          { req: "Compensation paid on time", detail: "One month's rent must be paid on or before the termination date — not after — unless a landlord's own-use notice gives at least 120 days' notice." },
+                          { req: "Compensation paid on time", detail: "One month's rent must be paid on or before the termination date — not after — unless a landlord's own-use notice gives at least 120 days' notice (for notices given on or after September 21, 2026)." },
                           { req: "Genuine intent", detail: "The named person must genuinely intend to occupy the unit — not a pretextual claim." },
                         ].map((row) => (
                           <tr key={row.req} className="hover:bg-slate-50 transition-colors">
@@ -296,7 +296,7 @@ export default function N12EvictionOntarioPage() {
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
                     <li>Minimum 60 days&apos; notice, terminating on the last day of a rental period.</li>
-                    <li>One month&apos;s compensation must be paid on or before the termination date. The 120-day exception does not apply to purchaser notices.</li>
+                    <li>One month&apos;s compensation must be paid on or before the termination date. The 120-day exception applies only to notices given on or after September 21, 2026, and does not apply to purchaser notices.</li>
                     <li>You have the same right to remain, dispute at the LTB, and file a T5 for bad faith.</li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed">
@@ -327,7 +327,7 @@ export default function N12EvictionOntarioPage() {
                         {[
                           { feature: "Reason", n12: "Landlord, family, or purchaser needs the unit", n13: "Demolition, conversion, or major renovation requiring vacant possession" },
                           { feature: "Notice period", n12: "60 days minimum", n13: "120 days minimum" },
-                          { feature: "Compensation", n12: "1 month's rent (none for a landlord's own-use notice with 120+ days)", n13: "3 months' rent (5+ units) or 1 month's rent (under 5 units)" },
+                          { feature: "Compensation", n12: "1 month's rent (none for a landlord's own-use notice with 120+ days, for notices given on or after September 21, 2026)", n13: "3 months' rent (5+ units) or 1 month's rent (under 5 units)" },
                           { feature: "Right of first refusal", n12: "Not applicable", n13: "Tenant has right of first refusal to return at same rent (if renovation)" },
                           { feature: "Relevant RTA section", n12: "s.48 / s.49", n13: "s.50" },
                         ].map((row) => (

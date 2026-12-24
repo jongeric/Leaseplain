@@ -143,7 +143,7 @@ export default function Post2018ExemptionOntarioPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "The key date is <strong>November 15, 2018</strong>: units first occupied before it follow the guideline; after it are exempt.",
+                  "The key date is <strong>November 15, 2018</strong>: units first occupied on or before it follow the guideline; after it are exempt.",
                   "An exempt unit has <strong>no percentage cap</strong> — but the landlord still needs Form N1, <strong>90 days' notice</strong>, once per 12 months.",
                   "The exemption is <strong>only from the guideline</strong> — every other RTA protection still applies.",
                   "<strong>Vacancy decontrol</strong>: between tenants a landlord can set any starting rent (this applies to nearly all units).",

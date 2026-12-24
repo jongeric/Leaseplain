@@ -35,7 +35,7 @@ const ottawaLeaseIssues = [
 ];
 
 const faqItems = [
-                  { q: "What rent-control rules apply in Ottawa?", a: "Ottawa follows Ontario's provincial rent-control rules: units first occupied before November 15, 2018 are subject to the annual guideline increase. Newer units are exempt. The LTB enforces these rules." },
+                  { q: "What rent-control rules apply in Ottawa?", a: "Ottawa follows Ontario's provincial rent-control rules: units first occupied on or before November 15, 2018 are subject to the annual guideline increase. Newer units are exempt. The LTB enforces these rules." },
                   { q: "Is Ottawa cheaper to rent than Toronto?", a: "Yes, Ottawa's rental market is significantly more affordable than Toronto's, though it has tightened in recent years. Government employment helps support a stable rental demand, keeping vacancy rates relatively low." },
                   { q: "How do Ottawa bilingualism rights affect my lease?", a: "You have the right to request government services in French, but private leases are governed by contract law. A lease written only in English is still valid; however, if your landlord is a government body or federally regulated, French services must be available." },
                   { q: "What are Ottawa-specific tenant resources?", a: "In addition to the Ontario LTB, Ottawa has Ottawa Community Housing and several legal aid clinics — Community Legal Services Ottawa Centre and other neighbourhood clinics offer free advice to low-income tenants. For maintenance and property-standards problems, call 311 to reach the City of Ottawa's Property Standards and By-law Services." },

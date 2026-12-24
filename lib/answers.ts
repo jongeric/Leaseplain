@@ -590,7 +590,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Only in limited cases. An individual landlord can repossess (reprise de logement) to house themselves or a close family member, with six months' notice for a lease over six months. You can refuse, and the landlord must then get the TAL's approval — and bad-faith repossession can lead to damages in your favour.",
     blocks: [
-      { type: "p", text: "Eviction to subdivide, substantially enlarge, or change the use of a dwelling is separate and entitles you to compensation. Long-term senior tenants with modest income often have added protection from repossession and eviction." },
+      { type: "p", text: "Eviction to subdivide, substantially enlarge, or change the use of a dwelling is separate and entitles you to compensation. These evictions have been banned under a moratorium since June 6, 2024, and the ban now runs until June 6, 2029. Long-term senior tenants with modest income often have added protection from repossession and eviction." },
     ],
     related: [
       { label: "Repossession & eviction in Quebec", href: "/blog/quebec-repossession-eviction" },
@@ -634,7 +634,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "No more than half of one month's rent, calculated on the full rent. It must be held in trust and earn interest, and returned within 14 days of the tenancy ending if the landlord has no claim against it.",
     blocks: [
-      { type: "p", text: "Landlords can't charge extra cleaning, key, or pet deposits on top. If your deposit isn't returned, contact the Residential Tenancies Branch." },
+      { type: "p", text: "Landlords can't charge extra cleaning or key deposits, but if they allow a pet they may charge a separate pet damage deposit of up to one month's rent (not for service animals). If your deposit isn't returned, contact the Residential Tenancies Branch." },
     ],
     related: [
       { label: "Manitoba security deposit rules", href: "/blog/manitoba-security-deposit-rules" },

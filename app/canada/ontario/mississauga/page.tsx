@@ -35,7 +35,7 @@ const mississaugaLeaseIssues = [
 ];
 
 const faqItems = [
-                  { q: "Does rent control apply to Mississauga rentals?", a: "Yes, Ontario's rent-control rules apply throughout Mississauga. Units first occupied before November 15, 2018 are subject to the provincial rent-increase guideline. Newer units (occupied after that date) have no rent-increase limit." },
+                  { q: "Does rent control apply to Mississauga rentals?", a: "Yes, Ontario's rent-control rules apply throughout Mississauga. Units first occupied on or before November 15, 2018 are subject to the provincial rent-increase guideline. Newer units (occupied after that date) have no rent-increase limit." },
                   { q: "What lease rights do Mississauga condo tenants have?", a: "Condo tenants in Mississauga are protected by both the Ontario Residential Tenancies Act and the condo corporation's declaration and rules. Condo rules that are more restrictive than the RTA (e.g., no-smoking rules, quiet hours) are generally enforceable." },
                   { q: "Are there tenant legal aid resources in Mississauga?", a: "Mississauga Legal Aid and Peel Community Legal Services offer free or low-cost assistance to tenants with LTB applications, eviction notices, and lease review." },
                   { q: "What is the difference between a basement apartment and a legal secondary suite in Mississauga?", a: "A legal secondary suite meets Mississauga's zoning and building code requirements. Tenants in illegal units still have most RTA rights, but the unit may not have required fire safety features. Check with the City of Mississauga if uncertain." },

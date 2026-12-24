@@ -348,7 +348,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
 
   "lease-renewal": {
     slug: "lease-renewal",
-    seoTitle: "Lease Renewal Meaning: What Renewing a Lease Means | LeasePlain",
+    seoTitle: "What Does Renew Lease Mean? Lease Renewal Meaning & Rules | LeasePlain",
     term: "Lease Renewal",
     definition:
       "The process by which an existing lease is extended for an additional term, either automatically or through the mutual agreement of landlord and tenant.",

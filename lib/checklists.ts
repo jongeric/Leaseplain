@@ -119,7 +119,7 @@ export const CHECKLISTS: ChecklistDef[] = [
   },
   {
     slug: "move-out-checklist",
-    title: "Move-Out Checklist for Tenants (Ontario)",
+    title: "Move-Out Checklist for Tenants: Ontario Moving Out Checklist",
     h1: "Move-Out Checklist",
     metaDescription:
       "A printable move-out checklist for Ontario tenants — serve proper notice, document the unit, and protect your last month's rent deposit.",

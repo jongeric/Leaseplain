@@ -12,7 +12,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Standard Lease Guide: What Every Tenant Needs to Know | LeasePlain",
+  title: "Ontario Standard Form of Lease: Standard Lease Sections Explained | LeasePlain",
   description: "Ontario's standard lease is required for most tenancies signed since April 30, 2018. All 17 sections explained from ontario.ca's official guide, and which additional terms are void.",
   path: "/resources/ontario-standard-lease-guide",
 });

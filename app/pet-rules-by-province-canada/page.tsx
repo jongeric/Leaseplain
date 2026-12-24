@@ -27,7 +27,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 // Verified against provincial residential-tenancy authorities (Oct 2026).
-// Ontario is the notable outlier: no-pet clauses are void once a lease is signed.
+// Ontario is the notable outlier: no-pet clauses are void (RTA s. 14).
 const ROWS: Array<{
   prov: string;
   href?: string;
@@ -35,7 +35,7 @@ const ROWS: Array<{
   deposit: string;
   note: string;
 }> = [
-  { prov: "Ontario", href: "/blog/no-pet-clause-ontario", canRefuse: "No — 'no-pet' clauses are void", deposit: "No pet deposit allowed", note: "Under RTA s.14 a no-pet clause is void once the lease is signed. A landlord can still refuse an applicant, and can seek eviction if a pet causes damage, allergic reactions, or is a dangerous breed." },
+  { prov: "Ontario", href: "/blog/no-pet-clause-ontario", canRefuse: "No — 'no-pet' clauses are void", deposit: "No pet deposit allowed", note: "Under RTA s. 14, a provision in a tenancy agreement prohibiting animals in or about the residential complex is void. A landlord can still refuse an applicant, and can seek eviction if a pet causes damage, allergic reactions, or is a dangerous breed." },
   { prov: "British Columbia", canRefuse: "Yes — if stated in the lease", deposit: "Pet damage deposit up to ½ month's rent", note: "Landlords may ban pets or limit type/size/number if written into the tenancy agreement. The pet deposit is on top of the security deposit." },
   { prov: "Alberta", canRefuse: "Yes — if stated in the lease", deposit: "No separate pet deposit (one deposit cap)", note: "Landlords can enforce no-pet clauses and set rules on breed, size, and number. Any pet-related damage comes out of the single security deposit." },
   { prov: "Quebec", canRefuse: "Yes — no-pet clauses are generally enforceable", deposit: "No deposits allowed at all", note: "A signed no-pet clause is binding. (A 2026 TAL ruling questioned such clauses on Charter grounds, but the law is unchanged — treat a no-pet clause as enforceable for now.)" },
@@ -50,7 +50,7 @@ const ROWS: Array<{
 const faqItems = [
   {
     q: "Can a landlord say no to pets in Canada?",
-    a: "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's in the lease. Ontario is the key exception: under the Residential Tenancies Act, a no-pet clause is void once you've signed, so you generally can't be evicted just for having a pet (unless it causes damage, serious disturbance, or allergic reactions, or is a dangerous breed).",
+    a: "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's in the lease. Ontario is the key exception: under the Residential Tenancies Act, a provision in a tenancy agreement prohibiting animals is void under RTA s. 14, so you generally can't be evicted just for having a pet (unless it causes damage, serious disturbance, or allergic reactions, or is a dangerous breed).",
   },
   {
     q: "Are landlords allowed to say no pets in Quebec?",
@@ -144,8 +144,8 @@ export default function PetRulesByProvinceCanadaPage() {
               <div className="prose-none space-y-4">
                 <h2 className="text-2xl font-bold text-slate-900">The big picture</h2>
                 <p className="text-slate-700 leading-relaxed">
-                  <strong>Ontario stands alone:</strong> once you&apos;ve signed, a no-pet clause there is
-                  void. Everywhere else in Canada, a no-pet clause written into the lease is generally
+                  <strong>Ontario stands alone:</strong> there, a provision in a tenancy agreement prohibiting
+                  animals is void (RTA s. 14), even if you signed it. Everywhere else in Canada, a no-pet clause written into the lease is generally
                   enforceable, and a landlord can decline a pet-owning applicant before signing. Two rules
                   are nationwide: <strong>certified service animals are always protected</strong> under
                   human-rights law, and a pet that causes real damage or disturbance can lead to eviction

@@ -35,7 +35,7 @@ const faqItems = [
   },
   {
     q: "Does my deposit earn interest in Alberta?",
-    a: "Yes. Security deposits must be held in an interest-bearing trust account, and the landlord must pay interest at the province's prescribed rate, paid annually or at the end of the tenancy depending on your agreement.",
+    a: "Yes. Security deposits must be held in an interest-bearing trust account, and the landlord must pay interest at the province's prescribed rate (0% for 2026 and 2027), paid annually or at the end of the tenancy depending on your agreement.",
   },
   {
     q: "When do I get my deposit back in Alberta?",
@@ -132,7 +132,7 @@ export default function AlbertaSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">It Must Earn Interest</h2>
-                  <p className="text-slate-700 leading-relaxed">Your deposit has to be held in an <strong>interest-bearing trust account</strong>, and the landlord must pay you interest at the province&apos;s prescribed rate. Depending on your agreement, interest is paid annually or at the end of the tenancy. It&apos;s small, but it&apos;s yours.</p>
+                  <p className="text-slate-700 leading-relaxed">Your deposit has to be held in an <strong>interest-bearing trust account</strong>, and the landlord must pay you interest at the province&apos;s prescribed rate, which Alberta has set at 0% for both 2026 and 2027. Depending on your agreement, interest is paid annually or at the end of the tenancy. It&apos;s small, but it&apos;s yours.</p>
                 </div>
 
                 <div>

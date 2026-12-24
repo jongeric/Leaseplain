@@ -12,7 +12,7 @@ import { CITIES, NATIONAL_1BR, NATIONAL_2BR, SNAPSHOT, TEMPORAL_COVERAGE, UPDATE
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Average Rent in Canada (${UPDATED}): Prices by City, 1BR & 2BR | LeasePlain`,
+  title: `Average Rent in Canada (${SNAPSHOT}): Prices by City, 1BR & 2BR | LeasePlain`,
   description: `Average asking rent in Canada was about $${NATIONAL_1BR.toLocaleString("en-CA")} for a one-bedroom and $${NATIONAL_2BR.toLocaleString("en-CA")} for a two-bedroom in ${SNAPSHOT}. See how much rent costs in Canada by city.`,
   path: "/average-rent-by-city-canada",
   ogDescription: "Approximate average one-bedroom rent across major Canadian cities, and how each compares to the national average.",
@@ -74,7 +74,7 @@ export default function AverageRentByCityCanadaPage() {
               <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "Average Rent by City" }]} />
               <div className="flex items-center gap-3 mb-4">
                 <Building2 className="w-7 h-7 text-indigo-600" aria-hidden="true" />
-                <h1 className="text-4xl font-bold text-slate-900">Average Rent by City in Canada</h1>
+                <h1 className="text-4xl font-bold text-slate-900">Average Rent in Canada by City</h1>
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 What does a one-bedroom actually cost across Canada&apos;s major cities? Here&apos;s an

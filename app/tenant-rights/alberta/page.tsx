@@ -221,7 +221,8 @@ export default function AlbertaTenantRightsPage() {
                   <p className="text-sm text-blue-800 leading-relaxed">
                     <strong>Interest on deposits:</strong> Unlike some provinces that set a fixed
                     interest rate, Alberta&apos;s prescribed rate is set by regulation and changes
-                    annually. Landlords must
+                    annually. The rate is 0% for both 2026 and 2027
+                    (alberta.ca). In years when the rate is above 0%, landlords must
                     still calculate and pay it — failure to do so is a breach of the Act. Tenants
                     can request the interest payment or claim it through the RTDRS.
                   </p>

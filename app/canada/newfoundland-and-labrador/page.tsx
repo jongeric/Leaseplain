@@ -12,17 +12,17 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Newfoundland Tenant Rights 2026: Deposits, Notice, Rent | LeasePlain",
-  description: "In Newfoundland and Labrador, a deposit can't exceed 3/4 of a month's rent. Your rights on notice, rent increases, repairs and disputes under the Act.",
+  title: "Newfoundland & Labrador Tenant Rights (2026–2027): Deposits, Notice & Rent | LeasePlain",
+  description: "Under NL's Residential Tenancies Act, 2018, deposits are capped at 3/4 of a month's rent (10-day return), rent increases require 6 months' notice, and monthly landlords must give 3 months' notice.",
   path: "/canada/newfoundland-and-labrador",
 });
 
 const tenantProtections = [
   "Security deposits are capped at 75% of one month's rent — a unique limit not found in most other Canadian provinces.",
   "No separate pet deposit is permitted in Newfoundland and Labrador — a landlord cannot charge an additional deposit beyond the 75% cap.",
-  "Landlords must give 8 weeks (approximately 2 months) written notice for a landlord-initiated end to a periodic tenancy.",
-  "Tenants must give 4 weeks written notice to end a periodic tenancy — a shorter notice period than what landlords must provide.",
-  "Rent can only be increased once per 12-month period. For monthly and periodic tenancies, the landlord must give 8 weeks written notice before the increase takes effect. For yearly tenancies, the landlord must give 6 months written notice.",
+  "Landlords must give 3 months' written notice (monthly or fixed-term) or 4 weeks (week-to-week) for a no-fault termination (s. 18(2)).",
+  "Tenants give at least 1 month's written notice for a monthly tenancy, 2 months before the end of a fixed term, or 7 days for a weekly tenancy (s. 18(1)).",
+  "Rent cannot be increased during the first 12 months of a tenancy, during a fixed term, or more than once in 12 months — and requires 6 months' written notice for monthly or fixed-term tenancies (8 weeks for week-to-week) (s. 16).",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
   "The Residential Tenancies Section of Service NL provides accessible hearings to resolve disputes without requiring legal representation.",
   "Landlords cannot apply the security deposit toward rent arrears without the tenant's written agreement — the deposit exists solely to cover damage beyond normal wear and tear.",
@@ -31,7 +31,7 @@ const tenantProtections = [
 const watchInLeases = [
   "Deposits exceeding 75% of one month's rent — this exceeds the legal cap under the NL Residential Tenancies Act and is unlawful.",
   "Any clause purporting to charge a separate pet deposit — Newfoundland and Labrador does not permit additional pet deposits.",
-  "Clauses shortening the required 8-week notice period for landlord-initiated rent increases or tenancy terminations.",
+  "Clauses shortening the statutory 6-month rent-increase notice period (monthly/fixed-term) or 3-month landlord termination notice period.",
   "Provisions waiving the tenant's right to apply to the Residential Tenancies Section of Service NL for dispute resolution.",
   "Entry clauses purporting to allow the landlord to enter without 24 hours written notice for non-emergency situations.",
 ];
@@ -41,11 +41,11 @@ const cities = [
 ];
 
 const faqItems = [
-                  { q: "Is there rent control in Newfoundland and Labrador?", a: "No. Newfoundland and Labrador does not have rent control. Landlords may raise rent by any amount but must give tenants at least 8 weeks' written notice before the increase takes effect." },
+                  { q: "Is there rent control in Newfoundland and Labrador?", a: "No. Newfoundland and Labrador has no percentage cap on rent increases for 2026 or 2027. However, rent cannot be raised in the first 12 months of a tenancy, during a fixed term, or more than once every 12 months, and landlords must give at least 6 months' written notice for monthly or fixed-term tenancies (8 weeks for week-to-week) under s. 16 of the Residential Tenancies Act, 2018." },
                   { q: "What is the security deposit limit in Newfoundland?", a: "Newfoundland and Labrador caps security deposits at three-quarters (0.75×) of one month's rent — a unique limit compared to most other provinces. The deposit must be returned within 10 days of tenancy end." },
                   { q: "How do I file a landlord-tenant complaint in Newfoundland?", a: "Contact the Residential Tenancies Section of Service NL. Tenants and landlords can file applications for hearings on rent disputes, deposits, evictions, and maintenance issues." },
                   { q: "What happens if a NL landlord doesn't return my deposit?", a: "File a complaint with the Residential Tenancies Division within 60 days of the tenancy ending. An officer can order the landlord to return your deposit plus interest, and may award additional compensation for non-compliance." },
-                  { q: "What notice does a Newfoundland landlord need to terminate a tenancy?", a: "For non-payment of rent, landlords must give at least 30 days' notice. For other lease violations, notice periods vary. Month-to-month tenancies generally require 8 weeks' (2 months') notice to terminate without cause." }
+                  { q: "What notice does a Newfoundland landlord need to terminate a tenancy?", a: "For non-payment of rent, a landlord can give at least 10 days' written notice once rent is 5 days or more overdue (s. 19). For a no-fault termination, a landlord must give at least 3 months' written notice for a monthly or fixed-term tenancy, or 4 weeks for a week-to-week tenancy (s. 18(2))." }
 ];
 
 const speakableSchema = {
@@ -90,10 +90,10 @@ export default function NewfoundlandAndLabradorPage() {
               Newfoundland and Labrador Tenant Rights: Lease Help for NL Renters
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Newfoundland and Labrador's <em>Residential Tenancies Act</em> sets out distinct rules
+              Newfoundland and Labrador&apos;s <em>Residential Tenancies Act</em> sets out distinct rules
               for renters across the province — including a unique 75% deposit cap, no pet deposits,
-              and 8-week notice requirements for landlord-initiated terminations and rent increases.
-              Whether you rent in St. John's or a smaller NL community, knowing these rules is
+              6-month rent-increase notice for monthly and fixed-term tenancies, and 3-month landlord termination notice.
+              Whether you rent in St. John&apos;s or a smaller NL community, knowing these rules is
               essential before signing a lease.
             </p>
           </div>
@@ -111,14 +111,14 @@ export default function NewfoundlandAndLabradorPage() {
                   rental housing across the province. The Act is administered by the{" "}
                   <strong>Residential Tenancies Section of Service NL</strong>, which appoints
                   Residential Tenancies Officers to hear and resolve disputes between landlords and
-                  tenants. Hearings are held in St. John's and at regional offices across the province.
+                  tenants. Hearings are held in St. John&apos;s and at regional offices across the province.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   The Residential Tenancies Section handles applications related to deposit disputes,
                   repair orders, illegal lockout complaints, rent increase disputes, and eviction
                   proceedings. The process is designed to be accessible without legal representation.
                   Officers can issue binding orders, and those orders can be enforced through the courts.
-                  Newfoundland and Labrador's Act contains several rules that are distinct from other
+                  Newfoundland and Labrador&apos;s Act contains several rules that are distinct from other
                   Atlantic provinces — including the 75% deposit cap and the prohibition on pet deposits
                   — making it especially important for renters to understand the specific local rules.
                 </p>
@@ -140,8 +140,8 @@ export default function NewfoundlandAndLabradorPage() {
                 <h3 className="font-semibold text-blue-900 mb-3">Deposits in Newfoundland and Labrador</h3>
                 <p className="text-sm text-blue-800 leading-relaxed mb-3">
                   Newfoundland and Labrador uses a unique security deposit cap of{" "}
-                  <strong>75% of one month's rent</strong>. This is different from every other Canadian
-                  province, which generally caps deposits at either 50% or 100% of one month's rent.
+                  <strong>75% of one month&apos;s rent</strong>. This is different from every other Canadian
+                  province, which generally caps deposits at either 50% or 100% of one month&apos;s rent.
                   For example, if your rent is $1,200/month, the maximum deposit your landlord can
                   charge is $900. Any amount above this is unlawful and can be recovered through the
                   Residential Tenancies Section.
@@ -150,9 +150,7 @@ export default function NewfoundlandAndLabradorPage() {
                   Importantly, <strong>no separate pet deposit is permitted</strong> in NL. Unlike
                   Saskatchewan, landlords in Newfoundland and Labrador cannot charge an additional
                   deposit for tenants who have pets. The 75% cap applies to the total deposit,
-                  regardless of whether the tenant has pets. Interest accrues on deposits held for
-                  12 or more months at the prescribed rate, and deposits must be returned within
-                  10 days of the tenancy ending if there is no dispute.
+                  regardless of whether the tenant has pets. Under s. 14 of the Act, the landlord must credit interest at the rate prescribed by regulations while the deposit is held, and return the deposit within 10 days after you vacate if there is no claim.
                 </p>
               </div>
 

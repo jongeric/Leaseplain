@@ -7,8 +7,8 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Last Month's Rent Deposit Interest Calculator (Ontario) | LeasePlain",
-  description: "Ontario landlords owe you interest on your last month's rent deposit every year, at the rent increase guideline rate. Free calculator to see how much interest has built up and what you're owed.",
+  title: "Ontario Deposit Interest Calculator (2026: 2.1% / 2027: 1.9%) | LeasePlain",
+  description: "Calculate the annual interest your Ontario landlord owes on your last month's rent deposit — updated with the 2026 (2.1%) and 2027 (1.9%) guideline rates.",
   path: "/tools/deposit-interest-calculator",
   ogDescription: "See how much interest your landlord owes on your last month's rent deposit in Ontario — year by year.",
 });

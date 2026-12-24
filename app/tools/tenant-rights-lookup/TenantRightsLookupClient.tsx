@@ -235,7 +235,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     tribunal_url: "assembly.nl.ca/legislation/sr/statutes/r14-2.htm",
     deposit: "Security deposit: max 75% of monthly rent.",
     rent_control: "No rent control.",
-    notice_rent_increase: "8 weeks written notice",
+    notice_rent_increase: "6 months written notice (month-to-month or fixed term); 8 weeks (week-to-week)",
     notice_entry: "24 hours written notice",
     notice_eviction_nonpayment: "15 days",
     notice_landlord_end: "3 months",

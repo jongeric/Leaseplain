@@ -135,6 +135,7 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ltb-wait-times-2026": [S.ON_LTB, S.ON_LTB_FORMS],
   "/blog/new-brunswick-notice-to-end-tenancy": [S.NB_RTA, S.NB_LEASE, S.NB_EVICT, S.NB_INCREASE],
   "/blog/newfoundland-rent-increase-rules": [S.NL_RTA, S.NL_RT],
+  "/canada/newfoundland-and-labrador": [S.NL_RTA, S.NL_RT, S.NL_GUIDE],
   "/blog/pei-notice-to-end-tenancy": [S.PE_RTA, S.PE_RO, S.PE_FORMS],
   "/blog/saskatchewan-rent-increase-rules": [S.SK_RENT_INC, S.SK_RENT, S.SK_DISPUTE],
   "/letters/notice-to-end-tenancy-letter": [S.ON_RTA, S.ON_LTB_FORMS, S.BC_RTB],

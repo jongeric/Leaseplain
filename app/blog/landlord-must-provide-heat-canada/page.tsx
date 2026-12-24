@@ -16,7 +16,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Is My Landlord Required to Provide Heat? Minimum Temperatures in Canada | LeasePlain",
+  title: "Minimum Heat Laws in Canada: Required Temperatures by City (2026) | LeasePlain",
   description: "Heat is a vital service your landlord must maintain. The minimum indoor temperatures and heating-season dates for major Canadian cities — Toronto 21°C, Ottawa 20°C, Vancouver 22°C — and what to do if it's too cold.",
   path: "/blog/landlord-must-provide-heat-canada",
   ogDescription: "Minimum indoor temperatures and heating-season dates by city, and what to do if your landlord won't provide heat.",

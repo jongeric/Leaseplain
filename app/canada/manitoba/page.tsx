@@ -13,8 +13,8 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Manitoba Tenant Rights 2026: Rent Guideline, Deposits, RTB | LeasePlain",
-  description: "Manitoba caps security deposits at half a month's rent and limits most rent increases to an annual guideline. How the RTB handles notice and disputes.",
+  title: "Manitoba Tenant Rights (2026–2027): 3.0% Rent Guideline, Deposits & RTB | LeasePlain",
+  description: "Manitoba's rent increase guideline is 1.8% in 2026 and 3.0% for 2027 (with 3 months' notice), and security deposits are capped at half a month's rent. How RTB rules protect tenants.",
   path: "/canada/manitoba",
 });
 
@@ -42,9 +42,9 @@ const cities = [
 ];
 
 const faqItems = [
-                  { q: "Does Manitoba have rent control?", a: "Yes. Manitoba applies an annual rent increase guideline set each year by the Residential Tenancies Branch. Landlords generally cannot raise rent above the guideline without branch approval." },
+                  { q: "Does Manitoba have rent control?", a: "Yes. Manitoba's Residential Tenancies Branch sets an annual rent increase guideline — 1.8% for 2026 and 3.0% for 2027 (effective January 1, 2027) — with at least 3 months' written notice required. Exemptions include buildings first occupied after March 7, 2005 (for 20 years) and units renting at $1,670+ in 2026 ($2,000+ from 2027)." },
                   { q: "What is the security deposit limit in Manitoba?", a: "Manitoba limits security deposits to half a month's rent. In Manitoba, landlords hold security deposits in trust. The deposit must be returned within 14 days of move-out if there is no dispute." },
-                  { q: "How do I file a tenancy dispute in Manitoba?", a: "Contact the Residential Tenancies Branch (RTB) in person, by phone, or online. The RTB handles rent increases, deposits, maintenance complaints, evictions, and other landlord-tenant disputes throughout Manitoba." },
+                  { q: "How do I file a tenancy dispute in Manitoba?", a: "Contact Manitoba's Residential Tenancies Branch (RTB) at 1-800-782-8403 (the single province-wide phone line from January 1, 2027) or online. The RTB handles rent increases, deposits, maintenance complaints, evictions, and other landlord-tenant disputes across Manitoba." },
                   { q: "What notice is required to end a month-to-month tenancy in Manitoba?", a: "In Manitoba, tenants must give one full rental period notice (e.g., one month for monthly rentals). Landlords must give at least one rental period's notice unless evicting for cause, which may require a shorter or longer period." },
                   { q: "Can I get my Manitoba security deposit back?", a: "Yes, provided you have no outstanding rent or damages above normal wear and tear. The Residential Tenancies Branch holds deposits and releases them after the tenancy ends, usually within 14–28 days of a claim." }
 ];
@@ -91,7 +91,7 @@ export default function ManitobaPage() {
               Manitoba Tenant Rights: Lease Help Under the Residential Tenancies Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Manitoba's <em>Residential Tenancies Act</em> gives renters across the province meaningful
+              Manitoba&apos;s <em>Residential Tenancies Act</em> gives renters across the province meaningful
               protections — from annual rent increase guidelines tied to CPI to low-cost dispute resolution
               through the Residential Tenancies Branch. Whether you rent in Winnipeg or a smaller
               Manitoba community, knowing the law is your first line of defence before signing any lease.
@@ -145,7 +145,7 @@ export default function ManitobaPage() {
                   calendar year.
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  Landlords who wish to increase rent must give at least <strong>three months' written notice</strong>{" "}
+                  Landlords who wish to increase rent must give at least <strong>three months&apos; written notice</strong>{" "}
                   before the increase takes effect, and may only increase rent once in any 12-month period (Residential Tenancies Act, ss. 25(1) and 118(1)).
                   A landlord who wants to raise rent above the guideline must apply to the RTB and demonstrate
                   extraordinary circumstances such as significant capital improvements or unusually high operating

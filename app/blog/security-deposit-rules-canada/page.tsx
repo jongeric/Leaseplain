@@ -66,7 +66,7 @@ const faqItems = [
   },
   {
     q: "Can a landlord use my deposit to cover unpaid rent in BC?",
-    a: "No. In BC, a security deposit cannot be applied to unpaid rent — it can only be used for damage claims. Unpaid rent must be pursued separately through the RTB.",
+    a: "It can. Under section 38 of BC's Residential Tenancy Act, a landlord may keep an amount from a security or pet damage deposit that the tenant agrees in writing can be kept to pay a liability or obligation of the tenant, or that the director orders the landlord may keep, and may also keep an amount the director previously ordered the tenant to pay that is still unpaid. Our BC security deposit rules guide lists unpaid rent among the amounts that can be deducted.",
   },
 ];
 

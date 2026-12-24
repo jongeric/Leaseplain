@@ -144,7 +144,7 @@ export default function AlbertaPage() {
                   <source type="image/webp" srcSet="/diagrams/renting-alberta-key-numbers.webp" />
                   <img
                   src="/diagrams/renting-alberta-key-numbers.png"
-                  alt="Alberta renting key numbers: no rent increase cap but increases only once every 365 days and not during a fixed term, 3 months written notice for a month-to-month rent increase (12 weeks weekly, 90 days other periodic), security deposits capped at one month's rent, and deposits returned within 10 days"
+                  alt="Alberta renting key numbers: no rent increase cap but increases only once every 365 days and not during a fixed term, 3 months written notice for a month-to-month rent increase (12 weeks weekly, 90 days other periodic), security deposits capped at one month's rent, and the deposit or balance returned with a statement or estimate of deductions within 10 days, with any final statement within 30 days"
                   width={1200}
                   height={630}
                   loading="lazy"

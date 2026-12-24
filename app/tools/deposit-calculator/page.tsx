@@ -39,7 +39,7 @@ const schema = {
   provider: { "@type": "Organization", name: "LeasePlain", url: "https://leaseplain.com" },
   featureList: [
     "Deposit return amount calculation",
-    "Province-specific return deadlines (7–21 days)",
+    "Province-specific return deadlines (7 to 15 days)",
     "Wear-and-tear deduction warnings",
     "Landlord overcharge detection",
   ],

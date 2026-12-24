@@ -704,7 +704,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Nova Scotia?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one month's written notice using Form C, received before the day rent is due. Year-to-year tenancies need about three months' notice before the anniversary date.",
+      "For a month-to-month tenancy, at least one month's written notice using Form C, received before the day rent is due. Year-to-year tenancies need at least three months' notice before the anniversary date.",
     blocks: [
       { type: "p", text: "In specific situations — fleeing domestic violence or needing long-term care — you can end a fixed-term tenancy early using Form G or Form H with the required confirmation." },
     ],

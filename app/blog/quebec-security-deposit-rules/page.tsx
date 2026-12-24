@@ -128,7 +128,7 @@ export default function QuebecSecurityDepositRulesPage() {
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Deposits Are Illegal in Quebec</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">Under <strong>article 1904 of the Civil Code of Québec</strong>, a landlord <strong>cannot require any deposit</strong> or advance payment beyond the <strong>first month&apos;s rent</strong>. That means no damage deposit, no last month&apos;s rent, no pet deposit, no key deposit, and no requirement to hand over post-dated cheques for the year.</p>
-                  <p className="text-slate-700 leading-relaxed">The most a landlord can ask before you move in is the <strong>first month&apos;s rent</strong> — and only once the lease has started, not as a condition of applying.</p>
+                  <p className="text-slate-700 leading-relaxed">Under art. 1904, a landlord can require rent in advance for no more than the <strong>first payment period</strong> (usually the first month), and nothing beyond that.</p>
                 </div>
 
                 <div>

@@ -77,7 +77,7 @@ export default function GuestsClausePage() {
           "@context": "https://schema.org",
           "@type": "DefinedTerm",
           "name": "Guest Clause",
-          "description": "A guest clause is a lease provision that defines who counts as a temporary visitor versus a permanent occupant, and sets limits on how long guests may stay in a rental unit. In Ontario, overly restrictive guest clauses that interfere with a tenant's right to peaceful enjoyment are generally unenforceable.",
+          "description": "A guest clause is a lease provision that defines who counts as a temporary visitor versus a permanent occupant, and sets limits on how long guests may stay in a rental unit. In Ontario, the province's guide to the standard lease lists a term that does not allow guests, roommates or any additional occupants among the extra terms that are void and unenforceable.",
           "url": "https://leaseplain.com/lease-clause/guests",
           "inDefinedTermSet": {
             "@type": "DefinedTermSet",

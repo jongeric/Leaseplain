@@ -31,7 +31,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much notice do I give to move out in Nova Scotia?",
-    a: "For a month-to-month tenancy, at least one month's written notice on Form C, received before the day rent is due. Year-to-year tenancies need about three months' notice before the anniversary date.",
+    a: "For a month-to-month tenancy, at least one month's written notice on Form C, received before the day rent is due. Year-to-year tenancies need at least three months' notice before the anniversary date.",
   },
   {
     q: "What is Form C in Nova Scotia?",
@@ -116,7 +116,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Monthly tenants give at least <strong>one month's written notice on Form C</strong>, received before the day rent is due.",
-                  "<strong>Year-to-year</strong> tenancies need about <strong>3 months' notice</strong> before the anniversary date.",
+                  "<strong>Year-to-year</strong> tenancies need at least <strong>3 months' notice</strong> before the anniversary date.",
                   "Form C is the <strong>Tenant's Notice to Quit</strong> — dated, in writing, ending on the correct date.",
                   "You can end a fixed term early for <strong>domestic violence or care needs</strong>, using Form G or Form H with confirmation.",
                   "A landlord's unpaid-rent notice is <strong>10 days (Form D)</strong>, served once rent is 3 days late — paying within 10 days cancels it.",
@@ -132,7 +132,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Year-to-Year and Fixed Terms</h2>
-                  <p className="text-slate-700 leading-relaxed"><strong>Year-to-year</strong> tenancies need longer notice (generally three months before the anniversary date). A <strong>fixed-term lease</strong> ends on its end date; Nova Scotia has specific forms and timelines for leaving at the end of a term — use the right one.</p>
+                  <p className="text-slate-700 leading-relaxed"><strong>Year-to-year</strong> tenancies need at least three months' notice before the anniversary date. A <strong>fixed-term lease</strong> ends on its end date; Nova Scotia has specific forms and timelines for leaving at the end of a term — use the right one.</p>
                 </div>
 
                 <div>

@@ -237,6 +237,8 @@ export default function AILeaseReviewVsLawyerPage() {
                 <ul className="flex flex-col gap-2">
                   {[
                     { label: "Free AI Lease Review", href: "/lease-analyzer" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
+                    { label: "How Much Does a Tenant Lawyer Cost?", href: "/blog/tenant-lawyer-cost-canada" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

@@ -136,7 +136,7 @@ export default function PetsClausePage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Are &ldquo;No Pets&rdquo; Clauses Enforceable in Ontario?</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  No — in most cases, they are not. Section 14 of Ontario&apos;s{" "}
+                  No. Section 14 of Ontario&apos;s{" "}
                   <em>Residential Tenancies Act, 2006</em> (RTA) explicitly states:
                 </p>
                 <blockquote className="border-l-4 border-blue-400 pl-4 py-1 mb-5 bg-blue-50 rounded-r-lg">

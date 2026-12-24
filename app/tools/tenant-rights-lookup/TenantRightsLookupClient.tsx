@@ -140,7 +140,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     key_protections: [
       "RTB rent increase approval required above guideline",
       "Deposit must be returned within 14 days",
-      "Free dispute resolution through RTB",
+      "Disputes resolved through the Residential Tenancies Branch (a tenant compensation claim costs $50)",
     ],
   },
   SK: {
@@ -438,7 +438,7 @@ export default function TenantRightsLookupClient({ children }: { children?: Reac
               },
               {
                 q: "What is a tenancy tribunal?",
-                a: "A tenancy tribunal (like Ontario's LTB or BC's RTB) is a specialized administrative body that handles disputes between landlords and tenants. Filing is generally free or low-cost for tenants, and hearings can often be conducted online.",
+                a: "A tenancy tribunal (like Ontario's LTB or BC's RTB) is a specialized administrative body that handles disputes between landlords and tenants. Filing fees vary by province, and several provinces offer fee waivers; hearings can often be conducted online.",
               },
               {
                 q: "Do I need a lawyer to use the tenancy tribunal?",

@@ -13,7 +13,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Renting in British Columbia: Key Numbers, Cities & Guides | LeasePlain",
+  title: "Renting in British Columbia: BC Tenancy Act Key Numbers & Guides",
   description: "BC renting at a glance: the 2.2% rent increase limit for 2027, deposit caps, notice periods and RTB fees, plus Vancouver, Burnaby, Surrey and Victoria guides.",
   path: "/canada/british-columbia",
   image: "/canada/british-columbia/opengraph-image.png",

@@ -697,7 +697,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                       {
                         right: "Right to dispute",
                         detail:
-                          "Your provincial tenancy tribunal is free or low-cost for tenants to access. You do not need a lawyer. The process is designed for self-represented applicants.",
+                          "Your provincial tenancy tribunal handles disputes; filing fees vary by province. You do not need a lawyer. The process is designed for self-represented applicants.",
                       },
                       {
                         right: "Right to not be evicted without a tribunal order",

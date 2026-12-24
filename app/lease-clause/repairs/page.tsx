@@ -143,7 +143,7 @@ export default function RepairsClausePage() {
               <ContextCta variant="lease-check" ctaId="lease_clause_repairs_after_intro" />
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">What Does the Repairs Clause Say?</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Is the Tenant Responsible for Repairs? What the Repairs Clause Says</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   A standard Ontario residential lease distinguishes between the landlord&apos;s
                   maintenance obligations and the tenant&apos;s cleanliness obligations. Typical lease

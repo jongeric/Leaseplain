@@ -18,7 +18,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Landlord Selling the House? Do You Have to Move Out? (2026) | LeasePlain",
+  title: "Landlord Selling the House? Tenant Rights in Ontario, BC & Alberta (2026) | LeasePlain",
   description: "Selling doesn't end your tenancy by itself. A buyer can end it only with a specific notice: Ontario N12 (60 days), BC three-month notice, or Alberta's sale-based notice.",
   path: "/blog/landlord-selling-property-tenant-rights",
   image: "/blog/landlord-selling-property-tenant-rights/opengraph-image.png",

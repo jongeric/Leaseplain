@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "No Written Lease in Ontario? You Still Have Full Rights | LeasePlain",
+  title: "No Lease Agreement? Your Rights Without a Written Lease in Ontario | LeasePlain",
   description: "A handshake or verbal rental deal in Ontario is a real tenancy with full protection under the Residential Tenancies Act. Your rights without a written lease, the Standard Lease rule, and the one-month-rent remedy.",
   path: "/blog/no-written-lease-tenant-rights-ontario",
   ogDescription: "Verbal tenancies are fully covered by the RTA. Your rights without a written lease in Ontario.",

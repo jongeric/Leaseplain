@@ -29,7 +29,7 @@ const hamiltonRights = [
 const hamiltonLeaseIssues = [
   "Older housing stock may have maintenance and habitability issues — ensure your lease includes clear language about who is responsible for major repairs.",
   "Some Hamilton landlords operating older multi-unit buildings include outdated clauses that have been superseded by the RTA.",
-  "Renovation-eviction (\"renoviction\") attempts — a growing issue in Hamilton as landlords seek to upgrade older units. A valid N13 notice requires an LTB order, and tenants have a right of first refusal to return at the same rent.",
+  "Renovation-eviction (\"renoviction\") attempts — a growing issue in Hamilton as landlords seek to upgrade older units. An N13 is only a notice: the landlord must apply to the LTB, and the tenancy doesn't end unless the Board orders it. For renovations or repairs, tenants who give written notice before moving out have a right of first refusal to move back in at the same rent.",
   "Informal month-to-month arrangements without a written lease — you still have full RTA protection, but documenting everything in writing is strongly advised.",
   "Basement apartment leases with clauses that purport to limit the landlord's maintenance obligations — these are void under the RTA.",
 ];

@@ -50,7 +50,7 @@ const faqSchema = {
       name: "How does rent increase work in Laval, Quebec?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In Laval, landlords must send tenants a written notice of any proposed rent increase between 3 and 6 months before the end of a yearly lease. The notice must follow the TAL's prescribed format and calculation method. You have 1 month to respond — you can accept, refuse, or propose different terms. If you refuse and the parties cannot agree, the TAL determines the fair rent.",
+        text: "In Laval, landlords must send tenants a written notice of any proposed rent increase between 3 and 6 months before the end of a yearly lease. The notice must follow the TAL's prescribed format and calculation method. You have 1 month to respond — you can accept, refuse the increase and renew the lease, or not renew and move out. If you refuse and renew, the landlord has one month to apply to the TAL to fix the rent; if the landlord doesn't, the lease renews at the existing rent.",
       },
     },
     {

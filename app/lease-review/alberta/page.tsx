@@ -27,7 +27,7 @@ const checks = [
 const whatWeCheck = [
   "Security deposit clauses — capped at one month's rent (RTA s.43), must be held in trust, and must earn interest at the prescribed rate.",
   "Rent increase clauses — Alberta has no rent control, but increases are limited to once per 365-day period and require at least 3 full months' written notice.",
-  "Mid-term rent increase language — a fixed-term lease cannot allow a rent increase during the term unless the original lease explicitly permits it.",
+  "Mid-term rent increase language — rent can't go up during a fixed term, even if the lease has a clause for an automatic increase mid-term.",
   "Notice provisions — landlord entry, termination for non-payment (14 days), and personal-use termination (3 full months) must match RTA minimums.",
   "Pet deposit and 'admin fee' clauses — flagged if, combined with the security deposit, they push the total above one month's rent.",
   "Self-help eviction language — any clause suggesting a landlord can change locks or remove belongings without going through RTDRS or court is void.",

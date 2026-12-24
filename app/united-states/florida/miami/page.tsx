@@ -64,7 +64,7 @@ const miamiRedFlags = [
   "Hurricane and flood insurance clauses — some Miami leases attempt to shift the cost of hurricane shutter installation, flood preparedness, or storm damage remediation onto tenants. Under Florida law, structural maintenance is the landlord's responsibility.",
   "Vacation rental and subletting restrictions — Miami and Miami Beach have strict short-term rental ordinances; leases may prohibit any subletting or platforms like Airbnb, and violations can result in eviction.",
   "Rent-to-income screening ratios — Miami landlords often require 3x or 4x monthly rent in verifiable income. Review these requirements carefully, as some screening criteria may conflict with Fair Housing Act protections.",
-  "Month-to-month conversion fees — some Miami leases include a premium (sometimes 10–25% above base rent) that automatically kicks in if a fixed-term lease converts to month-to-month. This may be buried in the lease.",
+  "Month-to-month conversion fees — some leases include a higher rent that automatically kicks in if a fixed-term lease converts to month-to-month. This may be buried in the lease.",
   "Late fee structures — Florida law caps late fees only if the lease specifies them; review the grace period and late fee amount to ensure they are clearly stated and reasonable.",
 ];
 

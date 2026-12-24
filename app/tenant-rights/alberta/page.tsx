@@ -187,7 +187,7 @@ export default function AlbertaTenantRightsPage() {
                   {[
                     {
                       type: "Fixed-Term Tenancy",
-                      description: "A lease with a defined start and end date (e.g., September 1 to August 31). The tenancy ends automatically on the end date — no notice is required from either party. It does not convert to a monthly tenancy automatically: it continues only if the landlord and tenant agree, or their conduct shows they intend it to continue, in which case it becomes a monthly periodic tenancy. A landlord cannot increase rent during a fixed term unless the original lease explicitly includes a clause permitting mid-term increases.",
+                      description: "A lease with a defined start and end date (e.g., September 1 to August 31). The tenancy ends automatically on the end date — no notice is required from either party. It does not convert to a monthly tenancy automatically: it continues only if the landlord and tenant agree, or their conduct shows they intend it to continue, in which case it becomes a monthly periodic tenancy. Rent can't go up during a fixed term, even if the lease has a clause for an automatic increase mid-term.",
                     },
                     {
                       type: "Periodic Tenancy (Month-to-Month)",

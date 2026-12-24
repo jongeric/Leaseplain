@@ -168,7 +168,7 @@ const faqs = [
   },
   {
     q: "What is the proper way to break a lease in Ontario?",
-    a: "In Ontario, submit Form N9 (Tenant's Notice to Terminate the Tenancy) to your landlord at least 60 days before the end of a rental period. Continue paying rent until the termination date. The landlord must try to re-rent — if they do, your obligation ends when the new tenant takes over.",
+    a: "In Ontario, an N9 (Tenant's Notice to Terminate the Tenancy) generally can't end a fixed-term lease before its end date. To leave early, you can ask the landlord to agree in writing (Form N11, Agreement to End the Tenancy), ask to assign the tenancy to someone else, or, in cases of abuse or sexual violence, give an N15 with 28 days' notice. If you move out without a legal exit, keep paying rent until the tenancy ends properly. The landlord must try to re-rent — if they do, your obligation ends when the new tenant takes over.",
   },
   {
     q: "Can I sublet instead of breaking the lease?",

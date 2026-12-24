@@ -262,8 +262,8 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "Notice without proper written form may be invalid. Tenant should document all communications.",
     },
     "landlord-entry": {
-      period: "24 hours",
-      legalBasis: "Residential Tenancies Act (New Brunswick) — 24 hours' notice (written for repairs); entry for repairs only between 8 a.m. and 8 p.m., not on Sundays or holidays (gnb.ca).",
+      period: "24 hours; 7 days for routine maintenance",
+      legalBasis: "Residential Tenancies Act (New Brunswick) — at least 24 hours' notice for viewings and inspections, and at least seven days' written notice for routine maintenance or normal repairs; entry for repairs only between 8 a.m. and 8 p.m., not on Sundays or holidays (gnb.ca).",
       nonComplianceNote: "Unauthorized entry may be raised as a complaint with the Tenant and Landlord Relations Office.",
     },
     "tenant-ending": {

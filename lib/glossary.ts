@@ -87,7 +87,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Forgetting that as the original tenant, you remain fully liable even while subletting",
     ],
     provinceConsiderations:
-      "In Ontario, landlords cannot arbitrarily refuse subletting — they can only refuse for specific valid reasons. In BC, tenants generally have the right to sublet with landlord consent. In Alberta, lease terms govern subletting. In the US, rights vary widely: New York City has robust subletting protections; most other US cities follow the lease terms more strictly.",
+      "In Ontario, landlords cannot arbitrarily refuse subletting — they can only refuse for specific valid reasons. In BC, tenants generally have the right to sublet with landlord consent. In Alberta, subletting or assigning needs the landlord's written consent, which can't be refused without reasonable grounds. In the US, rights vary widely: New York City has robust subletting protections; most other US cities follow the lease terms more strictly.",
     faqs: [
       {
         q: "What's the difference between subletting and lease assignment?",
@@ -824,7 +824,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "A common, costly misunderstanding is assuming the landlord's insurance covers your belongings — it doesn't. Liability coverage is the part tenants most underestimate: if you accidentally cause damage to the building, you could be on the hook without it.",
     riskLevel: "low",
     riskExplanation:
-      "Low risk to arrange and inexpensive, but going without it is a real financial exposure. A lease requirement to carry it is generally enforceable.",
+      "Easy to arrange, but going without it is a real financial exposure. A lease requirement to carry it is generally enforceable.",
     exampleClause:
       "The Tenant shall obtain and maintain tenant's liability and contents insurance for the duration of the tenancy and provide proof of coverage to the Landlord on request.",
     commonMistakes: [
@@ -835,7 +835,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     provinceConsiderations:
       "No Canadian province mandates tenant insurance by law, but a lease can require it, and that requirement is generally enforceable. The landlord's policy never covers a tenant's contents or personal liability.",
     faqs: [
-      { q: "Is tenant insurance mandatory?", a: "Not by law, but your landlord can require it in the lease — and that clause is generally enforceable. Either way, it's inexpensive and covers what the landlord's policy doesn't." },
+      { q: "Is tenant insurance mandatory?", a: "Not by law, but your landlord can require it in the lease — and that clause is generally enforceable. Either way, it covers what the landlord's policy doesn't." },
       { q: "Does my landlord's insurance cover my belongings?", a: "No. It covers the building and the landlord's liability. Only your own tenant insurance covers your possessions and personal liability." },
     ],
     relatedTerms: ["habitability", "security-deposit", "maintenance-clause"],

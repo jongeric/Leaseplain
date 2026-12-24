@@ -165,6 +165,10 @@ export default function WashingtonPage() {
                       { label: "Rent Control by State", href: "/united-states/rent-control-by-state" },
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Washington?", href: "/answers/how-much-can-my-landlord-raise-rent-in-washington" },
+                      { label: "What is the security deposit limit in Washington?", href: "/answers/what-is-the-security-deposit-limit-in-washington" },
+                      { label: "Can my landlord enter without notice in Washington?", href: "/answers/can-my-landlord-enter-without-notice-in-washington" },
+                      { label: "How much notice to evict in Washington?", href: "/answers/how-much-notice-to-evict-in-washington" },
                       { label: "California Tenant Rights", href: "/united-states/california" },
                     ].map((l) => (
                       <li key={l.href}>

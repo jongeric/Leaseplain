@@ -186,6 +186,8 @@ export default function RentalApplicationRightsPage() {
                       { label: "Co-signers & Guarantors: Your Rights", href: "/blog/cosigner-guarantor-lease-rights-canada" },
                       { label: "How to Avoid Rental Scams in Canada", href: "/blog/how-to-avoid-rental-scams-canada" },
                       { label: "Lease Red Flags to Watch For", href: "/blog/lease-red-flags-to-watch-for" },
+                      { label: "Can a landlord ask for my SIN?", href: "/answers/can-a-landlord-ask-for-my-sin-canada" },
+                      { label: "Can a landlord run a credit check without permission?", href: "/answers/can-a-landlord-run-a-credit-check-without-permission-canada" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

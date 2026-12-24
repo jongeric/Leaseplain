@@ -166,6 +166,10 @@ export default function TexasPage() {
                     {[
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Texas?", href: "/answers/how-much-can-my-landlord-raise-rent-in-texas" },
+                      { label: "What is the security deposit limit in Texas?", href: "/answers/what-is-the-security-deposit-limit-in-texas" },
+                      { label: "Can my landlord enter without notice in Texas?", href: "/answers/can-my-landlord-enter-without-notice-in-texas" },
+                      { label: "How much notice to evict in Texas?", href: "/answers/how-much-notice-to-evict-in-texas" },
                       { label: "California Tenant Rights", href: "/united-states/california" },
                       { label: "Florida Tenant Rights", href: "/united-states/florida" },
                     ].map((l) => (

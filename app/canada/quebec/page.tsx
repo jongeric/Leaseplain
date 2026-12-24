@@ -255,6 +255,9 @@ export default function QuebecPage() {
                     { label: "Montreal Lease Help", href: "/canada/quebec/montreal" },
                     { label: "Quebec Tenant Rights Guide", href: "/tenant-rights/quebec" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "Can a landlord ask for a deposit in Quebec?", href: "/answers/can-a-landlord-ask-for-a-deposit-in-quebec" },
+                    { label: "Can I refuse a rent increase in Quebec?", href: "/answers/can-i-refuse-a-rent-increase-in-quebec" },
+                    { label: "Can my landlord take back my apartment in Quebec?", href: "/answers/can-my-landlord-take-back-my-apartment-in-quebec" },
                     { label: "Ontario Tenant Rights", href: "/canada/ontario" },
                   ].map((l) => (
                     <li key={l.href}>

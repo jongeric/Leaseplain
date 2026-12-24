@@ -254,6 +254,11 @@ export default function AlbertaPage() {
                     { label: "Edmonton Lease Help", href: "/canada/alberta/edmonton" },
                     { label: "Alberta Tenant Rights Guide", href: "/tenant-rights/alberta" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "Is there rent control in Alberta?", href: "/answers/is-there-rent-control-in-alberta" },
+                    { label: "How much notice for a rent increase in Alberta?", href: "/answers/how-much-notice-for-a-rent-increase-in-alberta" },
+                    { label: "How much deposit can a landlord charge in Alberta?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-alberta" },
+                    { label: "When do I get my deposit back in Alberta?", href: "/answers/when-do-i-get-my-deposit-back-in-alberta" },
+                    { label: "Can my landlord enter without notice in Alberta?", href: "/answers/can-my-landlord-enter-without-notice-alberta" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

@@ -201,6 +201,8 @@ export default function LandlordHeatPage() {
                       { label: "Landlord Repair Obligations in Canada", href: "/blog/landlord-repair-obligations-canada" },
                       { label: "Withholding Rent Over Repairs", href: "/blog/withholding-rent-repairs-ontario" },
                       { label: "Landlord Harassment: Your Rights", href: "/blog/landlord-harassment-ontario" },
+                      { label: "Is my landlord required to provide heat?", href: "/answers/is-my-landlord-required-to-provide-heat-canada" },
+                      { label: "What's the minimum temperature for a rental?", href: "/answers/whats-the-minimum-temperature-for-a-rental-canada" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

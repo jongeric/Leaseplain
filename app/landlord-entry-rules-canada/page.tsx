@@ -170,6 +170,8 @@ export default function LandlordEntryRulesCanadaPage() {
                     { label: "Landlord entry notice: the full guide", href: "/blog/landlord-entry-notice-canada" },
                     { label: "Can my landlord enter without notice? (Ontario)", href: "/answers/can-my-landlord-enter-without-notice-ontario" },
                     { label: "Can my landlord enter without notice? (BC)", href: "/answers/can-my-landlord-enter-without-notice-bc" },
+                    { label: "How much notice does a landlord have to give to enter in Canada?", href: "/answers/how-much-notice-does-a-landlord-need-to-enter-canada" },
+                    { label: "Can my landlord enter without notice in Alberta?", href: "/answers/can-my-landlord-enter-without-notice-alberta" },
                     { label: "Landlord harassment: your rights", href: "/blog/landlord-harassment-ontario" },
                     { label: "Rent increase rules by province", href: "/rent-increase-rules-canada" },
                     { label: "Eviction notice periods by province", href: "/eviction-notice-periods-canada" },

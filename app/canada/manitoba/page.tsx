@@ -236,6 +236,10 @@ export default function ManitobaPage() {
                   {[
                     { label: "Canadian Tenant Rights Guide", href: "/tenant-rights/canada" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "How much can my landlord raise my rent in Manitoba?", href: "/answers/how-much-can-my-landlord-raise-my-rent-in-manitoba" },
+                    { label: "How much deposit can a landlord charge in Manitoba?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-manitoba" },
+                    { label: "How much notice do I give to move out in Manitoba?", href: "/answers/how-much-notice-to-move-out-manitoba" },
+                    { label: "Can my landlord evict me without a reason in Manitoba?", href: "/answers/can-my-landlord-evict-me-without-a-reason-manitoba" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

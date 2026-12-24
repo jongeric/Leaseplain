@@ -196,6 +196,10 @@ export default function NewYorkPage() {
                   {[
                     { label: "New York City Lease Help", href: "/united-states/new-york/new-york-city" },
                     { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in New York?", href: "/answers/how-much-can-my-landlord-raise-rent-in-new-york" },
+                      { label: "What is the security deposit limit in New York?", href: "/answers/what-is-the-security-deposit-limit-in-new-york" },
+                      { label: "Can my landlord enter without notice in New York?", href: "/answers/can-my-landlord-enter-without-notice-in-new-york" },
+                      { label: "How much notice to evict in New York?", href: "/answers/how-much-notice-to-evict-in-new-york" },
                     { label: "California Tenant Rights", href: "/united-states/california" },
                   ].map((l) => (
                     <li key={l.href}>

@@ -165,6 +165,10 @@ export default function PennsylvaniaPage() {
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "Eviction Notice Periods by State", href: "/united-states/eviction-notice-periods-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Pennsylvania?", href: "/answers/how-much-can-my-landlord-raise-rent-in-pennsylvania" },
+                      { label: "What is the security deposit limit in Pennsylvania?", href: "/answers/what-is-the-security-deposit-limit-in-pennsylvania" },
+                      { label: "Can my landlord enter without notice in Pennsylvania?", href: "/answers/can-my-landlord-enter-without-notice-in-pennsylvania" },
+                      { label: "How much notice to evict in Pennsylvania?", href: "/answers/how-much-notice-to-evict-in-pennsylvania" },
                       { label: "New York Tenant Rights", href: "/united-states/new-york" },
                     ].map((l) => (
                       <li key={l.href}>

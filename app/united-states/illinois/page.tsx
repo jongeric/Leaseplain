@@ -165,6 +165,10 @@ export default function IllinoisPage() {
                     {[
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Illinois?", href: "/answers/how-much-can-my-landlord-raise-rent-in-illinois" },
+                      { label: "What is the security deposit limit in Illinois?", href: "/answers/what-is-the-security-deposit-limit-in-illinois" },
+                      { label: "Can my landlord enter without notice in Illinois?", href: "/answers/can-my-landlord-enter-without-notice-in-illinois" },
+                      { label: "How much notice to evict in Illinois?", href: "/answers/how-much-notice-to-evict-in-illinois" },
                       { label: "New York Tenant Rights", href: "/united-states/new-york" },
                       { label: "California Tenant Rights", href: "/united-states/california" },
                     ].map((l) => (

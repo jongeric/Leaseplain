@@ -101,7 +101,7 @@ export default function CondoLeaseGuidePage() {
                 },
                 {
                   title: "Your landlord can sell the unit",
-                  desc: "If your landlord decides to sell the condo while you're living there, your rights depend on local law. In Ontario, tenants generally have the right to stay until the lease ends. In some US states, you may receive notice to vacate if the new owner intends to occupy the unit.",
+                  desc: "If your landlord decides to sell the condo while you're living there, your rights depend on local law. In Ontario, a sale doesn't end your tenancy: it continues with the new owner, and a buyer can end it only with a purchaser's own-use notice (N12) in limited cases. In some US states, you may receive notice to vacate if the new owner intends to occupy the unit.",
                 },
                 {
                   title: "Insurance responsibilities",

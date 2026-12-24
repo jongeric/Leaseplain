@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     q: "Can my landlord evict me for not having tenant insurance?",
-    a: "If your lease requires insurance and you don't maintain it, the landlord could treat it as a breach and, in theory, pursue eviction through the LTB — though the Board weighs the seriousness of the breach. The simpler outcome is to just keep a policy, which is inexpensive.",
+    a: "If your lease requires insurance and you don't maintain it, the landlord could treat it as a breach and, in theory, pursue eviction through the LTB — though the Board weighs the seriousness of the breach. The simpler outcome is to just keep a policy.",
   },
   {
     q: "What does tenant insurance cover?",
@@ -127,7 +127,7 @@ export default function TenantInsuranceOntarioPage() {
                   "If your lease requires it, that's <strong>generally enforceable</strong>, and dropping coverage can be a breach.",
                   "It covers your <strong>belongings, personal liability, and additional living expenses</strong> if a covered event displaces you.",
                   "It does <strong>not cover the building</strong> — that's the landlord's insurance.",
-                  "It's inexpensive, so <strong>keeping a policy</strong> is the simplest path.",
+                  "<strong>Keeping a policy</strong> is the simplest path.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_insurance_ontario_after_takeaways" />
                 <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
@@ -175,7 +175,7 @@ export default function TenantInsuranceOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">
                     If your lease requires insurance and you let it lapse, that&apos;s a breach of the lease.
                     A landlord could raise it at the LTB, though the Board weighs how serious a breach is.
-                    Given that renters&apos; policies often cost only a few dollars a week, the practical
+                    Because a policy protects your belongings and liability, the practical
                     move is simply to keep a policy rather than risk it — and to keep proof you can show
                     the landlord on request.
                   </p>

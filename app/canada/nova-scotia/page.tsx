@@ -236,6 +236,9 @@ export default function NovaScotiaPage() {
                   {[
                     { label: "Canadian Tenant Rights Guide", href: "/tenant-rights/canada" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "How much can my landlord raise my rent in Nova Scotia?", href: "/answers/how-much-can-my-landlord-raise-my-rent-in-nova-scotia" },
+                    { label: "How much deposit can a landlord charge in Nova Scotia?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-nova-scotia" },
+                    { label: "How much notice do I give to move out in Nova Scotia?", href: "/answers/how-much-notice-to-move-out-nova-scotia" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

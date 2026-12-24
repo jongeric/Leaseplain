@@ -241,6 +241,9 @@ export default function SaskatchewanPage() {
                   {[
                     { label: "Canadian Tenant Rights Guide", href: "/tenant-rights/canada" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "Is there rent control in Saskatchewan?", href: "/answers/is-there-rent-control-in-saskatchewan" },
+                    { label: "How much deposit can a landlord charge in Saskatchewan?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-saskatchewan" },
+                    { label: "How much notice do I give to move out in Saskatchewan?", href: "/answers/how-much-notice-to-move-out-saskatchewan" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

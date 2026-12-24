@@ -266,6 +266,8 @@ export default function OntarioPage() {
                     { label: "Toronto Lease Help", href: "/canada/ontario/toronto" },
                     { label: "Ottawa Lease Help", href: "/canada/ontario/ottawa" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "What is the Ontario rent increase guideline for 2027?", href: "/answers/what-is-the-rent-increase-guideline-for-2027-ontario" },
+                    { label: "Why can my landlord raise my rent by any amount in Ontario?", href: "/answers/can-my-landlord-increase-rent-on-a-new-building-ontario" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

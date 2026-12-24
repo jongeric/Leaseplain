@@ -212,6 +212,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
                       { label: "N12 Eviction Ontario", href: "/blog/n12-eviction-ontario" },
                       { label: "Renoviction in Canada", href: "/blog/renoviction-canada-tenant-rights" },
                       { label: "Eviction Notice Checker", href: "/tools/eviction-notice-checker" },
+                      { label: "Can my landlord evict me to move in a family member?", href: "/answers/can-my-landlord-evict-me-to-move-in-a-family-member-canada" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link

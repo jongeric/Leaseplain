@@ -262,6 +262,7 @@ export default function BritishColumbiaPage() {
                     { label: "BC Tenant Rights Guide (Residential Tenancy Act)", href: "/tenant-rights/british-columbia" },
                     { label: "BC Rent Increase Rules (2027)", href: "/blog/bc-rent-increase-rules" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "How much can my landlord raise my rent in BC?", href: "/answers/how-much-can-my-landlord-raise-my-rent-in-bc" },
                     { label: "Ontario Tenant Rights", href: "/canada/ontario" },
                   ].map((l) => (
                     <li key={l.href}>

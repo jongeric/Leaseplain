@@ -164,6 +164,10 @@ export default function GeorgiaPage() {
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "Eviction Notice Periods by State", href: "/united-states/eviction-notice-periods-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Georgia?", href: "/answers/how-much-can-my-landlord-raise-rent-in-georgia" },
+                      { label: "What is the security deposit limit in Georgia?", href: "/answers/what-is-the-security-deposit-limit-in-georgia" },
+                      { label: "Can my landlord enter without notice in Georgia?", href: "/answers/can-my-landlord-enter-without-notice-in-georgia" },
+                      { label: "How much notice to evict in Georgia?", href: "/answers/how-much-notice-to-evict-in-georgia" },
                       { label: "Florida Tenant Rights", href: "/united-states/florida" },
                     ].map((l) => (
                       <li key={l.href}>

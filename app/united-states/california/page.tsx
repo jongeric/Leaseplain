@@ -195,6 +195,10 @@ export default function CaliforniaPage() {
                   {[
                     { label: "Los Angeles Lease Help", href: "/united-states/california/los-angeles" },
                     { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in California?", href: "/answers/how-much-can-my-landlord-raise-rent-in-california" },
+                      { label: "What is the security deposit limit in California?", href: "/answers/what-is-the-security-deposit-limit-in-california" },
+                      { label: "Can my landlord enter without notice in California?", href: "/answers/can-my-landlord-enter-without-notice-in-california" },
+                      { label: "How much notice to evict in California?", href: "/answers/how-much-notice-to-evict-in-california" },
                     { label: "New York Tenant Rights", href: "/united-states/new-york" },
                   ].map((l) => (
                     <li key={l.href}>

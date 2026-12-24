@@ -11,7 +11,16 @@ export const US_STATE_TABLES = [
 
 export const US_CITY_GUIDES = [
   { label: "Los Angeles", href: "/united-states/california/los-angeles" },
+  { label: "San Francisco", href: "/united-states/california/san-francisco" },
+  { label: "San Diego", href: "/united-states/california/san-diego" },
   { label: "New York City", href: "/united-states/new-york/new-york-city" },
+  { label: "Chicago", href: "/united-states/illinois/chicago" },
+  { label: "Houston", href: "/united-states/texas/houston" },
+  { label: "Dallas", href: "/united-states/texas/dallas" },
+  { label: "Austin", href: "/united-states/texas/austin" },
+  { label: "Seattle", href: "/united-states/washington/seattle" },
+  { label: "Atlanta", href: "/united-states/georgia/atlanta" },
+  { label: "Philadelphia", href: "/united-states/pennsylvania/philadelphia" },
   { label: "Miami", href: "/united-states/florida/miami" },
 ];
 

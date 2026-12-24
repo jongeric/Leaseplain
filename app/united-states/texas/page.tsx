@@ -85,7 +85,11 @@ export default function TexasPage() {
                 Property Code still gives tenants real protections around deposit refunds, repairs, and
                 the eviction process. Here&apos;s what Texas law provides.
               </p>
-              <UsStateQuickLinks />
+              <UsStateQuickLinks cities={[
+                { label: "Houston tenant rights", href: "/united-states/texas/houston" },
+                { label: "Dallas tenant rights", href: "/united-states/texas/dallas" },
+                { label: "Austin tenant rights", href: "/united-states/texas/austin" },
+              ]} />
             </div>
           </section>
 

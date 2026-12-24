@@ -85,7 +85,9 @@ export default function WashingtonPage() {
                 just-cause eviction, and a 14-day pay-or-vacate rule, it&apos;s now one of the more
                 tenant-protective states. Here&apos;s what Washington law provides.
               </p>
-              <UsStateQuickLinks />
+              <UsStateQuickLinks cities={[
+                { label: "Seattle tenant rights", href: "/united-states/washington/seattle" },
+              ]} />
             </div>
           </section>
 

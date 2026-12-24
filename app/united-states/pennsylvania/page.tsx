@@ -85,7 +85,9 @@ export default function PennsylvaniaPage() {
                 one, one month after — backed by double damages for a late refund. Here&apos;s what
                 Pennsylvania law provides on deposits, eviction, and rent.
               </p>
-              <UsStateQuickLinks />
+              <UsStateQuickLinks cities={[
+                { label: "Philadelphia tenant rights", href: "/united-states/pennsylvania/philadelphia" },
+              ]} />
             </div>
           </section>
 

@@ -86,7 +86,11 @@ export default function CaliforniaPage() {
               rent increases and requiring just cause for most evictions. Here&apos;s a plain-English guide
               to current California tenant rights.
             </p>
-            <UsStateQuickLinks cities={[{ label: "Los Angeles tenant rights", href: "/united-states/california/los-angeles" }]} />
+            <UsStateQuickLinks cities={[
+              { label: "Los Angeles tenant rights", href: "/united-states/california/los-angeles" },
+              { label: "San Francisco tenant rights", href: "/united-states/california/san-francisco" },
+              { label: "San Diego tenant rights", href: "/united-states/california/san-diego" },
+            ]} />
           </div>
         </section>
 

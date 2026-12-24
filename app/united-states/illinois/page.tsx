@@ -85,7 +85,9 @@ export default function IllinoisPage() {
                 eviction process give tenants real protection — and in Chicago, the RLTO is among the
                 strongest tenant ordinances in the country. Here&apos;s what Illinois law provides.
               </p>
-              <UsStateQuickLinks />
+              <UsStateQuickLinks cities={[
+                { label: "Chicago tenant rights", href: "/united-states/illinois/chicago" },
+              ]} />
             </div>
           </section>
 

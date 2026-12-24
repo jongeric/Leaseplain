@@ -85,7 +85,9 @@ export default function GeorgiaPage() {
                 state&apos;s first deposit cap and a habitability duty. Here&apos;s what Georgia law now
                 provides — deposits, the eviction process, and rent rules.
               </p>
-              <UsStateQuickLinks />
+              <UsStateQuickLinks cities={[
+                { label: "Atlanta tenant rights", href: "/united-states/georgia/atlanta" },
+              ]} />
             </div>
           </section>
 

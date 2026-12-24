@@ -13,15 +13,15 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Saskatchewan Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
-  description: "Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan.",
+  title: "Saskatchewan Tenant Rights (2026–2027): Rent Notice, Deposits & ORT | LeasePlain",
+  description: "Saskatchewan tenant rights under the Residential Tenancies Act, 2006: 12-month vs. 6-month rent increase notice, 1-month security deposit cap (7-business-day return), and ORT hearings.",
   path: "/canada/saskatchewan",
 });
 
 const tenantProtections = [
   "Security deposits are capped at one month's rent and must be held in trust by the landlord — the deposit cannot be commingled with the landlord's personal funds.",
   "If pets are permitted, the landlord may charge an additional pet deposit, but the combined security deposit and pet deposit cannot exceed one month's rent in total.",
-  "Landlords must give at least one month's written notice before any rent increase takes effect for a periodic tenancy.",
+  "For periodic tenancies, non-member landlords must give 12 months' written notice (and wait 18 months from tenancy start, once per 12 months); SKLA or NPHPS landlord-association members must give 6 months' notice (wait 12 months from start, once per 6 months).",
   "Rent cannot be increased during a fixed-term lease unless the lease agreement itself contains an explicit clause permitting it.",
   "The Office of Residential Tenancies (ORT) resolves disputes through hearings conducted by Hearing Officers across the province.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
@@ -92,7 +92,7 @@ export default function SaskatchewanPage() {
               Saskatchewan Tenant Rights: Lease Help Under the Residential Tenancies Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Saskatchewan's <em>Residential Tenancies Act, 2006</em> sets out the rights and obligations
+              Saskatchewan&apos;s <em>Residential Tenancies Act, 2006</em> sets out the rights and obligations
               of renters and landlords across the province. With no rent control but accessible dispute
               resolution through the Office of Residential Tenancies, Saskatchewan tenants in Saskatoon,
               Regina, and beyond need to know exactly what the law requires before signing a lease.
@@ -139,10 +139,10 @@ export default function SaskatchewanPage() {
                 <h3 className="font-semibold text-blue-900 mb-3">Saskatchewan Deposits Explained</h3>
                 <p className="text-sm text-blue-800 leading-relaxed mb-3">
                   Saskatchewan allows landlords to collect a <strong>security deposit</strong> at the
-                  start of a tenancy, capped at one month's rent — this deposit covers damage beyond
+                  start of a tenancy, capped at one month&apos;s rent — this deposit covers damage beyond
                   normal wear and tear at the end of the tenancy. If the landlord permits pets, they
                   may also charge an additional <strong>pet deposit</strong>, but the combined
-                  security deposit and pet deposit cannot exceed one month's rent in total.
+                  security deposit and pet deposit cannot exceed one month&apos;s rent in total.
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Both deposits must be held in trust and returned (with any applicable interest) within

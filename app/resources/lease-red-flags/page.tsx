@@ -51,7 +51,7 @@ const redFlags = [
   {
     flag: "Late fees for overdue rent",
     severity: "High",
-    detail: "Ontario law does not permit late fee charges for overdue rent. The landlord's remedy is the N4 process — not additional fees. Only NSF charges up to $20 are permitted.",
+    detail: "Ontario law does not permit late fee charges for overdue rent. The landlord's remedy is the N4 process — not additional fees. For an NSF cheque, only the bank's NSF charge plus an administration charge of up to $20 are permitted.",
     action: "Do not pay late fees. If forced to, file a T1 application with the LTB.",
     learnMore: { label: "Late Fees Clause", href: "/lease-clause/late-fees" },
   },
@@ -107,8 +107,8 @@ const redFlags = [
   {
     flag: "NSF fee exceeding $20",
     severity: "Low",
-    detail: "Ontario permits landlords to charge up to $20 for a returned cheque or failed payment. Any higher fee is unlawful.",
-    action: "Refuse to pay NSF fees above $20. Request the excess be refunded.",
+    detail: "For an NSF cheque, Ontario lets a landlord recover the NSF charge its bank charged, plus an administration charge of up to $20. Anything beyond that is not allowed.",
+    action: "Ask the landlord to show the bank NSF charge. Beyond that charge plus up to $20 in administration charges, the excess is not allowed.",
     learnMore: null,
   },
   {

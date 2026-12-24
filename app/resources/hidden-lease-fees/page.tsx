@@ -150,7 +150,7 @@ export default function HiddenLeaseFeesPage() {
                     },
                     {
                       fee: "Late payment fees (beyond NSF)",
-                      detail: "Charging late fees for overdue rent is not permitted in Ontario. The only fee related to payment failure that is allowed is an NSF (non-sufficient funds) charge, capped at $20.",
+                      detail: "Charging late fees for overdue rent is not permitted in Ontario. The only charges related to payment failure that are allowed are the NSF charge the landlord's bank charged, plus an administration charge of up to $20 per NSF cheque.",
                     },
                   ].map((item) => (
                     <li key={item.fee} className="flex items-start gap-3">

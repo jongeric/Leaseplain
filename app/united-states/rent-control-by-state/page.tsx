@@ -14,7 +14,7 @@ import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rent Control by State (US) | LeasePlain",
+  title: "Which States Have Rent Control? Rent Control Laws by State | LeasePlain",
   description: "Which US states allow rent control, which ban it, and the annual cap where one exists, across 8 states including California, New York, Texas and Florida, with the governing law for each.",
   path: "/united-states/rent-control-by-state",
   ogDescription: "Rent-control status, annual cap, and governing law for key US states in one table.",

@@ -320,8 +320,7 @@ Sincerely,
                         RTB can order repairs and/or order a rent reduction.
                       </p>
                       <p className="text-slate-700 leading-relaxed">
-                        Average timelines for a hearing in BC are <strong>6 to 8 weeks</strong> from
-                        the date of filing. As in Ontario, you should continue paying rent while your
+                        Hearing timing depends on the RTB's caseload. As in Ontario, you should continue paying rent while your
                         application is pending.
                       </p>
                     </div>

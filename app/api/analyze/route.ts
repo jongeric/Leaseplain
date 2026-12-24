@@ -32,6 +32,30 @@ function classifyApiError(msg: string): string {
   return "Analysis failed. Please try again or paste your lease as text.";
 }
 
+// Emits a clearly-labeled, greppable error log when a genuine Claude/AI call
+// fails and we degrade to the rule-based scanner. These surface in Cloudflare
+// Workers logs / `wrangler tail`. The low-credit / billing case gets its own
+// distinct marker so an exhausted Anthropic balance is easy to alert on.
+// This only logs — it never changes the user-facing fallback behavior.
+function logAiUnavailable(path: "text" | "pdf", err: unknown): void {
+  const msg = err instanceof Error ? err.message : String(err);
+  // The Anthropic SDK throws APIError objects carrying an HTTP `status`.
+  const status =
+    typeof (err as { status?: unknown })?.status === "number"
+      ? (err as { status: number }).status
+      : undefined;
+  const lower = msg.toLowerCase();
+  const isCreditExhausted =
+    lower.includes("credit balance") || lower.includes("billing");
+  const marker = isCreditExhausted
+    ? "[analyze][AI_CREDIT_EXHAUSTED]"
+    : "[analyze][AI_UNAVAILABLE]";
+  console.error(
+    `${marker} path=${path} status=${status ?? "n/a"} — degraded to rule-based fallback:`,
+    msg,
+  );
+}
+
 // Lightweight session lookup directly from D1 — avoids spinning up full auth instance
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 async function getUserIdFromSession(req: NextRequest, d1: any): Promise<string | null> {
@@ -113,8 +137,7 @@ async function handlePOST(req: NextRequest): Promise<NextResponse> {
         analysisData = await analyzeLeaseWithClaude(leaseText, anthropicApiKey);
         usedRealAnalysis = true;
       } catch (err) {
-        const msg = err instanceof Error ? err.message : String(err);
-        console.warn("[analyze] Claude text error — falling back to rule-based:", msg);
+        logAiUnavailable("text", err);
         analysisData = analyzeLeaseRuleBased(leaseText);
         ruleBasedFallback = true;
       }
@@ -201,7 +224,7 @@ async function handlePOST(req: NextRequest): Promise<NextResponse> {
         console.log("[analyze] Analysis complete");
       } catch (err) {
         const msg = err instanceof Error ? err.message : String(err);
-        console.warn("[analyze] Claude PDF error — falling back to rule-based:", msg);
+        logAiUnavailable("pdf", err);
         const textForFallback = extractedText ?? "";
         if (textForFallback.length > 100) {
           analysisData = analyzeLeaseRuleBased(textForFallback);

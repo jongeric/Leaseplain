@@ -143,7 +143,7 @@ const universalRights = [
   },
   {
     right: "Right to Dispute at a Tribunal",
-    detail: "Every province has a tribunal or dispute resolution body where tenants can file complaints against landlords for illegal rent increases, failure to return deposits, unlawful entry, failure to make repairs, and more. Filing fees for tenants are low or free in most provinces.",
+    detail: "Every province has a tribunal or dispute resolution body where tenants can file complaints against landlords for illegal rent increases, failure to return deposits, unlawful entry, failure to make repairs, and more. Filing fees for tenants vary by province, from $20 in Newfoundland and Labrador to $100 in British Columbia, and many provinces offer fee waivers.",
   },
   {
     right: "Protection Against Retaliatory Eviction",

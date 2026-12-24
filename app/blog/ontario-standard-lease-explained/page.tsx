@@ -143,7 +143,7 @@ export default function OntarioStandardLeaseExplainedPage() {
                   "Ontario requires the <strong>Standard Lease (Form 2229E)</strong> for most private residential tenancies.",
                   "Exceptions include <strong>co-op/social housing, student residences, care homes</strong>, and short (under-14-day) vacation rentals.",
                   "No standard lease within <strong>21 days</strong> of a written request? You can withhold one month's rent (s.12.1).",
-                  "Extra clauses are allowed (s.15), but any that <strong>conflict with the RTA are void</strong> even if signed.",
+                  "Extra clauses are allowed (s. 4), but any that <strong>conflict with the RTA are void</strong> even if signed.",
                   "Common void add-ons: <strong>guest bans, all-repairs-on-tenant, and extra deposits</strong> beyond last month's rent.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_standard_lease_explained_after_takeaways" />

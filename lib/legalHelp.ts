@@ -343,7 +343,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the RTB",
       who: "The default at the Residential Tenancy Branch",
-      cost: "Free",
+      cost: "$100 filing fee; fee waivers available",
       detail:
         "The RTB dispute process is designed to be used without a lawyer, and you can bring an agent or advocate to help. Filing is done online; a modest fee applies, with fee waivers available. Preparation and evidence matter more than formal representation.",
     },
@@ -436,7 +436,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Residential Tenancies Branch",
       who: "Free information and dispute resolution",
-      cost: "Free",
+      cost: "Info is free; a tenant claim for compensation costs $50",
       detail:
         "Manitoba's Residential Tenancies Branch (RTB) provides information, mediates disputes, and issues orders on rent, repairs, and deposits. It's the first stop for most tenant questions and claims, with the Residential Tenancies Commission handling appeals.",
     },
@@ -457,7 +457,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the RTB",
       who: "Common at the Branch",
-      cost: "Free",
+      cost: "A tenant claim for compensation costs $50",
       detail:
         "The RTB is designed to be used without a lawyer. Preparation and evidence — your lease, rent records, photos, and written communications — matter more than formal representation.",
     },
@@ -474,7 +474,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Residential Tenancies Program",
       who: "Free information and dispute resolution",
-      cost: "Free",
+      cost: "Filing costs $31.15 (Form J); fee waivers available",
       detail:
         "Nova Scotia's Residential Tenancies Program (Access Nova Scotia) provides information and resolves disputes over rent, deposits, and evictions, with decisions by the Director and appeals to Small Claims Court.",
     },

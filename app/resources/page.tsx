@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import {
   BookOpen,
   CheckSquare,
@@ -178,6 +179,7 @@ export default function ResourcesPage() {
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-7xl mx-auto">
+          <BreadcrumbNav className="mb-5" withSchema={false} items={[{ label: "Home", href: "/" }, { label: "Resources" }]} />
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
               Free Lease Resources

@@ -66,7 +66,7 @@ const faqItems = [
   },
   {
     q: "Are tenants responsible for changing smoke detector batteries in Ontario?",
-    a: "Ontario's Fire Protection and Prevention Act requires landlords to install and maintain working smoke alarms. The duty to test and maintain the alarm is technically split — the landlord has an ongoing obligation to ensure alarms are functional, but tenants should not tamper with or disable them. In practice, many leases include a clause making tenants responsible for battery replacement in battery-operated units — this is a permissible addition under RTA s.15 (additional terms in a standard lease) as long as it does not conflict with the RTA itself.",
+    a: "Ontario's Fire Protection and Prevention Act requires landlords to install and maintain working smoke alarms. The duty to test and maintain the alarm is technically split — the landlord has an ongoing obligation to ensure alarms are functional, but tenants should not tamper with or disable them. In practice, many leases include a clause making tenants responsible for battery replacement in battery-operated units — this is a permissible addition under RTA s. 4, as long as it does not conflict with the RTA itself.",
   },
 ];
 

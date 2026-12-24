@@ -165,7 +165,7 @@ export default function OntarioPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   If a landlord wants to move into your unit (or have a close family member move in),
                   they must serve you a Form N12 with at least 60 days notice and pay you one month's
-                  rent as compensation (under RTA s.48.1, this applies regardless of the length of notice given). If the landlord does not genuinely occupy the unit within a
+                  rent as compensation (RTA s. 48.1), unless the landlord's own-use notice gives at least 120 days' notice (a rule in effect since September 21, 2026); a purchaser's N12 still requires compensation. If the landlord does not genuinely occupy the unit within a
                   reasonable time, you may have grounds for a bad-faith eviction claim at the LTB,
                   which can result in significant financial remedies.
                 </p>

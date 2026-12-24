@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, ChevronRight, Upload } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -36,6 +37,7 @@ export default function LeaseReviewHubPage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
+          <BreadcrumbNav className="mb-5" withSchema={false} items={[{ label: "Home", href: "/" }, { label: "Lease Review" }]} />
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
               Lease Review by Province &amp; City
             </h1>

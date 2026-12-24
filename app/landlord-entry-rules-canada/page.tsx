@@ -37,11 +37,11 @@ const ROWS: Array<{
   note: string;
 }> = [
   { prov: "Ontario", href: "/blog/landlord-entry-notice-canada", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "Notice (RTA s.27) must state the reason, date, and time. No notice needed for genuine emergencies or if you consent." },
-  { prov: "British Columbia", notice: "24 hours, written", hours: "8 a.m. – 9 p.m.", note: "Residential Tenancy Act s.29. Entry is limited to once a week for most routine purposes unless you agree otherwise." },
-  { prov: "Alberta", notice: "24 hours, written", hours: "Daytime (8 a.m. – 8 p.m.)", note: "RTA s.23. After-hours entry is not allowed without an emergency or your consent." },
-  { prov: "Quebec", notice: "24 hours", hours: "7 a.m. – 7 p.m.", note: "Civil Code art.1931; art.1932 prohibits harassment through excessive entry. You can refuse entry outside these hours." },
-  { prov: "Manitoba", notice: "24 hours, written", hours: "Reasonable hours", note: "Residential Tenancies Act s.33. A showing requires 24 hours' notice; the notice must give a time." },
-  { prov: "Saskatchewan", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "Residential Tenancies Act s.47. Entry must be at a reasonable time stated in the notice." },
+  { prov: "British Columbia", notice: "24 hours to 30 days, written", hours: "8 a.m. – 9 p.m.", note: "Residential Tenancy Act s. 29. Routine monthly inspections are limited to once per month unless you agree otherwise." },
+  { prov: "Alberta", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "RTA s. 23. No entry on a holiday or the tenant's day of religious worship without consent or an emergency." },
+  { prov: "Quebec", notice: "24 hours", hours: "7 a.m. – 7 p.m. (work/checks); 9 a.m. – 9 p.m. (visits)", note: "Civil Code art. 1931–1932 set the notice and hours; art. 1902 prohibits harassment. You can refuse entry outside statutory hours." },
+  { prov: "Manitoba", notice: "24 hours, written (up to 2 weeks ahead)", hours: "Reasonable times", note: "Residential Tenancies Act s. 54. Notice must state the proposed time(s) of entry." },
+  { prov: "Saskatchewan", notice: "24 hours to 7 days, written (2 hours for showings after notice)", hours: "Max 4-hour window, 8 a.m. – 8 p.m.", note: "Residential Tenancies Act, 2006 s. 45. Prospective-tenant showings cannot occur on a Sunday or day of religious worship." },
   { prov: "Nova Scotia", notice: "24 hours, written", hours: "9 a.m. – 9 p.m.", note: "Residential Tenancies Act. Entry only for a valid reason; emergencies are the exception." },
   { prov: "New Brunswick", notice: "24 hours (viewings/inspections); 7 days (routine maintenance)", hours: "8 a.m. – 8 p.m. (excl. Sundays & holidays)", note: "GNB rules: 24 hours' notice for viewings/inspections, 7 days' written notice for routine maintenance, or without notice within 2 working days of a tenant's written repair request (24h after that)." },
   { prov: "Prince Edward Island", notice: "24 hours, written", hours: "9 a.m. – 9 p.m.", note: "Residential Tenancy Act s. 23. Written notice required at least 24 hours before entry for repairs, inspections, or showings." },

@@ -371,10 +371,14 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Within 15 days of the later of the day your tenancy ends and the day you give your forwarding address in writing. Within that window the landlord must return the deposit (with interest) or apply to the RTB to keep part of it — otherwise they generally owe you double.",
     blocks: [
-      { type: "p", text: "Give your forwarding address in writing and keep proof of the date — that's what starts the 15-day clock." },
+      { type: "p", text: "Give your forwarding address in writing and keep proof of the date — that is what starts the 15-day clock under section 38 of BC's Residential Tenancy Act. You must provide your forwarding address within 1 year of the tenancy ending (RTA s. 39), or you extinguish your right to the deposit." },
+      { type: "p", text: "Your landlord cannot deduct money for alleged damage unless you agree in writing or the RTB orders it — and if the landlord failed to complete a move-in or move-out condition inspection report, they generally lose the right to claim against the deposit for damage (RTA s. 24 and s. 36). If they miss the 15-day deadline without your written consent or an RTB application, you can apply through the RTB for double the deposit." },
     ],
     related: [
       { label: "BC security deposit rules", href: "/blog/bc-security-deposit-rules" },
+      { label: "British Columbia tenant rights", href: "/canada/british-columbia" },
+      { label: "Deposit return calculator", href: "/tools/deposit-calculator" },
+      { label: "Vancouver tenant legal help", href: "/tenant-lawyer/vancouver" },
     ],
     keywords: ["when do i get my deposit back bc", "deposit return 15 days bc"],
     rule: {

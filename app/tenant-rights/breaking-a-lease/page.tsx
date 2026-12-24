@@ -13,7 +13,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How to Break a Lease in Ontario 2026: N9, Assignment, Costs | LeasePlain",
+  title: "How to Break a Lease in Ontario (2026–2027): N9, N11 & Assignment | LeasePlain",
   description: "To leave an Ontario lease early, assign it, sign an N11 with your landlord, or give an N15 for violence. N9 notice rules, subletting and what you may owe.",
   path: "/tenant-rights/breaking-a-lease",
   ogDescription: "The legal ways to get out of a fixed-term lease early in Ontario — assignment, N11, N15, LTB order — and the landlord's duty to re-rent.",
@@ -188,6 +188,11 @@ const faqs = [
       "There is no centralized 'rental history database' in Ontario — landlords rely on credit reports, references, and their own judgment. Breaking a lease without notice or leaving rent unpaid can result in a collection account on your credit report if the landlord obtains a judgment against you. The safest path is always to give formal written notice, document everything, and try to find a replacement tenant so the landlord's losses are minimal.",
   },
   {
+    question: "Can I back out of a signed lease in Ontario before moving in?",
+    answer:
+      "No — Ontario's Residential Tenancies Act has no automatic cooling-off period once both parties sign a lease. You cannot unilaterally cancel just because you haven't moved in yet. Your legal options are the same as breaking a fixed-term lease: ask the landlord to mutually cancel in writing (Form N11), request permission to assign the lease (if they refuse or ignore you for 7 days, you can give 30 days' notice on Form N9), or rely on the landlord's statutory duty to mitigate losses under RTA s. 16 by re-renting the unit.",
+  },
+  {
     question: "What happens to my security deposit if I break the lease?",
     answer:
       "Ontario does not permit damage deposits — only a last month's rent (LMR) deposit. The LMR must be applied to your final month's rent; the landlord cannot keep it as a lease-break penalty. If the landlord claims you owe additional amounts, those must be pursued through the LTB with evidence of actual loss. Any lease clause purporting to forfeit the LMR as a penalty is unenforceable.",
@@ -233,7 +238,7 @@ export default function BreakingALeasePage() {
         description="You can't end an Ontario fixed-term lease early just by giving notice. The legal exits — assignment, an N11 agreement, an N15 for violence, an LTB order — and what a landlord can recover if you leave."
         url="https://leaseplain.com/tenant-rights/breaking-a-lease"
         datePublished="2026-05-06"
-        dateModified="2026-12-05"
+        dateModified="2026-12-24"
         keywords={["how to break a lease ontario", "breaking a lease early ontario", "assign lease ontario", "N11 agreement to end tenancy", "N15 ontario"]}
       />
       <BreadcrumbSchema items={[

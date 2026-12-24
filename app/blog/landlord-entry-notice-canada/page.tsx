@@ -17,13 +17,13 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Can a Landlord Enter Without Notice in Canada? | LeasePlain",
-  description: "Every province requires 24 hours written notice before a landlord can enter your rental unit. Learn your rights in Ontario, BC, Alberta, Quebec, and more — and what to do if your landlord enters illegally.",
+  title: "Can a Landlord Enter Without Notice in Canada? 24-Hour Entry Rules | LeasePlain",
+  description: "Most Canadian provinces require at least 24 hours' written notice before a landlord can enter (and New Brunswick requires 7 days for routine maintenance). See permitted hours and remedies by province.",
   path: "/blog/landlord-entry-notice-canada",
   image: "/blog/landlord-entry-notice-canada/opengraph-image.png",
   type: "article",
   publishedTime: "2026-06-05T00:00:00Z",
-  modifiedTime: "2026-06-05T00:00:00Z",
+  modifiedTime: "2026-12-24T00:00:00Z",
   keywords: [
     "landlord entry without notice Canada",
     "24 hours notice landlord Ontario",
@@ -75,10 +75,10 @@ export default function LandlordEntryNoticeCanadaPage() {
     <>
       <ArticleSchema
         headline="Can a Landlord Enter Without Notice in Canada? Your Right to Privacy"
-        description="Every province requires 24 hours written notice before a landlord can enter your rental unit. Learn your rights in Ontario, BC, Alberta, Quebec, and more — and what to do if your landlord enters illegally."
+        description="Most Canadian provinces require at least 24 hours' written notice before a landlord can enter (New Brunswick requires 7 days for routine maintenance). Learn permitted hours and remedies across Canada."
         url="https://leaseplain.com/blog/landlord-entry-notice-canada"
         datePublished="2026-06-05"
-        dateModified="2026-06-05"
+        dateModified="2026-12-24"
         keywords={[
           "landlord entry without notice Canada",
           "24 hours notice landlord Ontario",
@@ -101,7 +101,7 @@ export default function LandlordEntryNoticeCanadaPage() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema).replace(/</g, "<") }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema).replace(/</g, "\u003c") }}
       />
       <div className="flex flex-col min-h-full">
         <Navbar />
@@ -135,11 +135,11 @@ export default function LandlordEntryNoticeCanadaPage() {
                 Can a Landlord Enter Without Notice in Canada? Your Right to Privacy
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                In every Canadian province, a landlord must give you at least 24 hours written notice
-                before entering your rental unit — and entry is only permitted during specific hours.
-                Surprise visits are illegal except in genuine emergencies. Here is what the law says
-                in Ontario, BC, Alberta, Quebec, and beyond, and exactly what you can do if your
-                landlord ignores these rules.
+                In most Canadian provinces, a landlord must give you at least 24 hours&apos; written notice
+                before entering your rental unit (and New Brunswick requires 7 days&apos; written notice
+                for routine maintenance) — and entry is only permitted during specific hours.
+                Surprise visits are illegal except in genuine emergencies or with your consent. Here is what the law says
+                across Canada, and what you can do if your landlord ignores these rules.
               </p>
             </div>
           </section>
@@ -168,10 +168,11 @@ export default function LandlordEntryNoticeCanadaPage() {
                     without interference.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    Every province and territory has codified this into statute. The core rule is
-                    consistent: <strong>24 hours written notice</strong> before entry, with entry
-                    permitted only during daytime hours. The notice must state the reason for the visit
-                    and the date and time of entry. Vague notices like &ldquo;inspection sometime next week&rdquo;
+                    Every province and territory has codified this into statute. Across most of Canada,
+                    the baseline rule is <strong>at least 24 hours&apos; written notice</strong> before entry
+                    (New Brunswick requires <strong>7 days&apos; written notice</strong> for routine maintenance),
+                    with entry permitted only during statutory daytime hours. The notice must state the reason
+                    for the visit and the date and time of entry. Vague notices like &ldquo;inspection sometime next week&rdquo;
                     do not meet the legal standard.
                   </p>
                   <p className="text-slate-700 leading-relaxed">
@@ -185,8 +186,9 @@ export default function LandlordEntryNoticeCanadaPage() {
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Province-by-Province Rules</h2>
                   <p className="text-slate-700 leading-relaxed mb-4">
-                    While the 24-hour rule is universal, the specific hours of permitted entry, the
-                    form notice must take, and the remedies available to tenants differ by province.
+                    While 24 hours&apos; written notice is the standard across most provinces, the exact
+                    notice period (such as New Brunswick&apos;s 7-day maintenance rule), permitted hours,
+                    and remedies differ by province.
                     The table below summarizes the key rules.
                   </p>
                   <div className="rounded-xl border border-slate-200 overflow-hidden">
@@ -209,33 +211,39 @@ export default function LandlordEntryNoticeCanadaPage() {
                           },
                           {
                             province: "British Columbia",
-                            notice: "24 hours written (Residential Tenancy Act s.29).",
+                            notice: "24 hours to 30 days written (Residential Tenancy Act s. 29); routine inspections max once per month.",
                             hours: "8 AM – 9 PM",
-                            emergency: "Yes — immediate entry permitted; tenant can apply to RTB if notice is routinely bypassed.",
+                            emergency: "Yes — immediate entry permitted; tenant can apply to RTB if notice is bypassed.",
                           },
                           {
                             province: "Alberta",
-                            notice: "24 hours written (RTAA s.23).",
-                            hours: "Daytime only; after-hours prohibited without emergency.",
-                            emergency: "Yes — immediate entry permitted for genuine emergencies.",
+                            notice: "24 hours written (Residential Tenancies Act s. 23).",
+                            hours: "8 AM – 8 PM (not on a holiday or tenant's day of religious worship).",
+                            emergency: "Yes — immediate entry permitted for genuine emergencies or abandonment.",
                           },
                           {
                             province: "Quebec",
-                            notice: "24 hours (Civil Code art.1931). Art.1932 prohibits harassment through excessive entry.",
-                            hours: "Reasonable hours (no fixed statutory window).",
-                            emergency: "Yes — immediate entry permitted for emergency repairs.",
+                            notice: "24 hours for work or condition checks (Civil Code art. 1931–1932); art. 1902 bars harassment.",
+                            hours: "7 AM – 7 PM (work/checks); 9 AM – 9 PM (prospective tenant/buyer visits).",
+                            emergency: "Yes — immediate entry permitted for urgent and necessary repairs.",
                           },
                           {
                             province: "Manitoba",
-                            notice: "24 hours written (Residential Tenancies Act s.33).",
-                            hours: "Reasonable hours.",
+                            notice: "24 hours written, up to 2 weeks ahead (Residential Tenancies Act s. 54).",
+                            hours: "Reasonable times depending on purpose and tenant's schedule.",
                             emergency: "Yes — immediate entry permitted.",
                           },
                           {
                             province: "Saskatchewan",
-                            notice: "24 hours written generally (STHA s.47).",
-                            hours: "Reasonable hours.",
-                            emergency: "Yes — immediate entry permitted.",
+                            notice: "24 hours to 7 days written (RTA 2006 s. 45); 2 hours for showings after termination notice.",
+                            hours: "Max 4-hour window between 8 AM – 8 PM (no Sunday/worship day for showings).",
+                            emergency: "Yes — immediate entry permitted to protect life or property.",
+                          },
+                          {
+                            province: "New Brunswick",
+                            notice: "24 hours (viewings/inspections); 7 days written (routine maintenance).",
+                            hours: "8 AM – 8 PM (excluding Sundays and holidays).",
+                            emergency: "Yes — immediate entry permitted for genuine emergencies.",
                           },
                         ].map((row) => (
                           <tr key={row.province} className="hover:bg-slate-50 transition-colors">
@@ -269,18 +277,18 @@ export default function LandlordEntryNoticeCanadaPage() {
                     notice requirement.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    Under <strong>s.26</strong>, if a tenant unreasonably refuses access for repairs
-                    after valid notice has been given, the landlord can apply to the Landlord and Tenant
-                    Board for a right-to-enter order. This cuts both ways: the law protects tenants from
-                    unannounced entry, but it also prevents tenants from blocking necessary maintenance
-                    indefinitely.
+                    Under <strong>s.26</strong>, a landlord may enter <em>without</em> written notice only
+                    in narrow situations: a genuine emergency, when the tenant consents at the time of entry,
+                    when the lease requires the landlord to clean the unit, or to show the unit to prospective
+                    tenants after a notice or agreement to end the tenancy has been given (provided the landlord
+                    makes a reasonable effort to let the tenant know and enters between 8 AM and 8 PM).
                   </p>
                   <p className="text-slate-700 leading-relaxed">
-                    Repeated unannounced entry — or a pattern of entries designed to harass — falls
-                    under <strong>s.22</strong> of the RTA, which prohibits a landlord from
-                    substantially interfering with a tenant&apos;s reasonable enjoyment of the unit. This
-                    can ground a <strong>T2 application</strong> (Tenant Application about Landlord
-                    Rights) at the LTB.
+                    Repeated unannounced entry — or a pattern of entries designed to harass — violates
+                    <strong> s.22</strong> of the RTA, which prohibits a landlord from substantially
+                    interfering with a tenant&apos;s reasonable enjoyment of the unit. You can file a
+                    <strong> Form T2</strong> (Application about Tenant Rights) at the LTB for rent abatement
+                    or an order stopping the illegal entries.
                   </p>
                 </div>
 

@@ -139,11 +139,11 @@ export const LETTERS: LetterDef[] = [
       `${header(v)}\nRe: Interest owed on last month's rent deposit — ${val(v, "unitAddress", "[unit address]")}\n\n` +
       `Dear ${val(v, "landlordName", "[Landlord / property manager]")},\n\n` +
       `You are holding a last month's rent deposit of ${val(v, "depositAmount", "[deposit amount]")} for my unit at ${val(v, "unitAddress", "[unit address]")}, held since ${val(v, "sinceWhen", "[date]")}.\n\n` +
-      `Under Ontario's Residential Tenancies Act, a landlord must pay the tenant interest on the rent deposit every 12 months, at the annual rent increase guideline rate (2.1% for 2026). I am requesting payment of the interest owed to date, including for any prior years in which it was not paid.\n\n` +
+      `Under Ontario's Residential Tenancies Act, a landlord must pay the tenant interest on the rent deposit every 12 months, at the annual rent increase guideline rate (2.1% for 2026; 1.9% for 2027). I am requesting payment of the interest owed to date, including for any prior years in which it was not paid.\n\n` +
       `Please pay the outstanding interest, or apply it toward the deposit as permitted, and confirm the amount in writing. Thank you.\n\n` +
       `${signature(v)}`,
     faqs: [
-      { q: "How much interest is owed on my deposit?", a: "Interest is owed every 12 months at that year's rent increase guideline rate — 2.1% for 2026. On a $1,800 deposit, that's roughly $38 for the year, and it can add up across multiple years." },
+      { q: "How much interest is owed on my deposit?", a: "Interest is owed every 12 months at that year's rent increase guideline rate — 2.1% for 2026 and 1.9% for 2027. On a $1,800 deposit, that's roughly $38 for the year, and it can add up across multiple years." },
       { q: "Can my landlord refuse to pay deposit interest?", a: "No. It's a legal requirement. If they refuse, you can file a T1 application with the Landlord and Tenant Board to recover it." },
       { q: "What if I was charged a damage deposit?", a: "Damage and cleaning deposits are illegal in Ontario. You can adapt this letter to request its return, and file a T1 if the landlord refuses." },
     ],
@@ -156,10 +156,10 @@ export const LETTERS: LetterDef[] = [
   },
   {
     slug: "notice-to-end-tenancy-letter",
-    title: "Notice to End Your Tenancy Letter (Ontario)",
+    title: "Notice to End Tenancy Letter Template (60-Day Ontario Move-Out)",
     h1: "Notice to End Your Tenancy Letter Generator",
     metaDescription:
-      "Free template to give your Ontario landlord written notice that you're moving out. Generate a clear notice letter — and a reminder to also file the official LTB Form N9.",
+      "Free 60-day move-out notice letter template for Ontario tenants. Fill in your dates, download a clean letter for your landlord, and see how to pair it with LTB Form N9.",
     intro:
       "Moving out of an Ontario rental means giving proper written notice — generally 60 days, ending on the last day of a rental period. This generates a clear notice letter for your records.",
     note:

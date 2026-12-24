@@ -91,6 +91,10 @@ const S = {
   QC_ASSIGN: { label: "TAL: Assignment of a lease or subleasing (rules effective Feb 21, 2024)", href: "https://www.tal.gouv.qc.ca/en/assignment-of-a-lease-or-subleasing/assignment-of-lease-agreement-and-notice-to-sublet-the-dwelling" },
   BC_JUDICIAL: { label: "Gov. of BC: Review, clarify or correct RTB decisions and orders (judicial review)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/solving-problems/tenancy-dispute-resolution/review-clarify-correct-decisions-orders" },
   MB_G_NONPAY: { label: "Manitoba RTB Guidebook: Notice by a landlord for non-payment of rent", href: "https://www.gov.mb.ca/cca/rtb/ot/gbook/s7noticeoftermination_nbyllnonpaymentrent6.html" },
+  BC_ENTRY: { label: "Gov. of BC: Landlord access to rental units (RTB)", href: "https://www2.gov.bc.ca/gov/content?id=B9791DDB510D47359BAA6CE212CE3ADE" },
+  QC_ENTRY: { label: "TAL Quebec: Access to the dwelling and visiting rights", href: "https://www.tal.gouv.qc.ca/en/the-dwelling/access-to-the-dwelling-and-visiting-rights" },
+  MB_ENTRY: { label: "Manitoba RTB Guidebook: Privacy and landlord entry (s. 54)", href: "https://www.gov.mb.ca/cca/rtb/ot/gbook/s3privacy_geninfo1.html" },
+  SK_ENTRY: { label: "Saskatchewan ORT: Landlord's right to enter a rental property", href: "https://www.saskatchewan.ca/business/housing-development-construction-and-property-management/landlords-and-rental-properties/landlords-rights-on-entering-a-property-or-unit" },
 } satisfies Record<string, Source>;
 
 const CANADA = [S.ON_RTA, S.BC_RTA, S.AB_RTA, S.QC_CCQ, S.MB_RTA, S.NS_RTA, S.NB_RTA, S.NL_RTA];
@@ -139,6 +143,8 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/newfoundland-rent-increase-rules": [S.NL_RTA, S.NL_RT],
   "/canada/newfoundland-and-labrador": [S.NL_RTA, S.NL_RT, S.NL_GUIDE],
   "/canada/nova-scotia": [S.NS_RTA, S.NS_CAP, S.NS_FORM_J],
+  "/blog/landlord-entry-notice-canada": [S.ON_RTA, S.BC_ENTRY, S.AB_DURING, S.QC_ENTRY, S.MB_ENTRY, S.SK_ENTRY, S.NB_ENTRY],
+  "/landlord-entry-rules-canada": [S.ON_RTA, S.BC_ENTRY, S.AB_DURING, S.QC_ENTRY, S.MB_ENTRY, S.SK_ENTRY, S.NB_ENTRY, S.PE_RTA, S.NL_RTA],
   "/canada/prince-edward-island": [S.PE_RTA, S.PEI_2027, S.PE_RO],
   "/canada/saskatchewan": [S.SK_RENT_INC, S.SK_DEPOSITS, S.SK_ACT],
   "/blog/pei-notice-to-end-tenancy": [S.PE_RTA, S.PE_RO, S.PE_FORMS],

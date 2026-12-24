@@ -13,7 +13,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How to Break a Lease in Ontario (2026–2027): N9, N11 & Assignment | LeasePlain",
+  title: "How to Get Out of a Lease Early in Ontario: N9, N11 & Assignment | LeasePlain",
   description: "To leave an Ontario lease early, assign it, sign an N11 with your landlord, or give an N15 for violence. N9 notice rules, subletting and what you may owe.",
   path: "/tenant-rights/breaking-a-lease",
   ogDescription: "The legal ways to get out of a fixed-term lease early in Ontario — assignment, N11, N15, LTB order — and the landlord's duty to re-rent.",

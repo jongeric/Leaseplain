@@ -11,7 +11,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Can a Landlord Say No Pets? Rules by Province | LeasePlain",
+  title: "Can a Landlord Say No Pets? Ontario, Quebec & Province Rules | LeasePlain",
   description: "Whether a landlord can refuse pets or enforce a 'no-pet' clause in every Canadian province — Ontario is the one province where no-pet clauses are void. Pet deposits, service animals, and the rules in one citable table.",
   path: "/pet-rules-by-province-canada",
   ogDescription: "Can a landlord refuse pets? No-pet clauses, pet deposits, and service-animal rules for every Canadian province in one table.",

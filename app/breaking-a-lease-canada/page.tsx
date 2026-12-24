@@ -13,7 +13,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Breaking a Lease in Canada (2026): Rules & Penalties by Province | LeasePlain",
+  title: "Breaking a Lease in Canada: Penalties by Province (2026) | LeasePlain",
   description: "Compare how to break a lease early in all 10 Canadian provinces — assignment, mutual agreement, early-exit exceptions, and the landlord's legal duty to re-rent.",
   path: "/breaking-a-lease-canada",
   ogDescription: "The legal route to end a fixed-term lease early and what you owe, for every Canadian province in one table.",

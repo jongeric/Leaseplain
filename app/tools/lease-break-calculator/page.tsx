@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Lease Break Cost Estimator Canada | LeasePlain",
+  title: "How Much Does It Cost to Break a Lease? Free Estimator | LeasePlain",
   description: "Estimate your cost exposure when breaking a lease early in Canada. See province-specific rules, landlord duty to mitigate, and action steps for Ontario, BC, Alberta, and all provinces.",
   path: "/tools/lease-break-calculator",
   ogDescription: "How much will it cost to break your lease? Enter your province, rent, and months remaining to see your estimated exposure and province-specific rules.",

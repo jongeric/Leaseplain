@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "How do I document a repair problem before filing a T6?",
-    a: "Take dated photographs and videos of the issue. Send a written repair request to your landlord (email is ideal — it creates a timestamped record). If the landlord doesn't respond within a reasonable time (typically 7–10 days for non-emergency issues), contact your local bylaw enforcement or property standards officer. Keep copies of all communications.",
+    a: "Take dated photographs and videos of the issue. Send a written repair request to your landlord (email is ideal — it creates a timestamped record). If the landlord doesn't respond within a reasonable time, contact your local bylaw enforcement or property standards officer. Keep copies of all communications.",
   },
   {
     q: "Who is responsible for pest control in a rental?",
@@ -153,7 +153,7 @@ export default function LandlordRepairObligationsCanadaPage() {
                   "A <strong>T6</strong> can order repairs and a rent abatement — keep paying rent while it's processed.",
                   "A <strong>rent abatement</strong> is a retroactive refund — often 5–25% for moderate issues, up to 100% for severe habitability problems.",
                   "Document with <strong>dated photos and video</strong> and a written (emailed) repair request.",
-                  "No response in about 7–10 days? Contact <strong>bylaw enforcement or property standards</strong>.",
+                  "No response within a reasonable time? Contact <strong>bylaw enforcement or property standards</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_landlord_repair_obligations_canada_after_takeaways" />
                 <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />

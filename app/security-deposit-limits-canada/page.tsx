@@ -41,7 +41,7 @@ const ROWS: Array<{
   { prov: "Alberta", href: "/blog/alberta-security-deposit-rules", max: "1 month", deadline: "10 days (balance/statement); 30 days final", interest: "Yes — interest-bearing trust", note: "No separate pet deposit stacked on top." },
   { prov: "Quebec", href: "/blog/quebec-security-deposit-rules", max: "No deposit allowed — only first month's rent", deadline: "N/A", interest: "N/A", note: "Deposits are banned under article 1904 of the Civil Code." },
   { prov: "Manitoba", href: "/blog/manitoba-security-deposit-rules", max: "½ month (+ up to 1 mo. pet)", deadline: "14 days (28 if claim)", interest: "Yes (set rate)", note: "Calculated on the full rent; separate pet damage deposit up to 1 month's rent allowed if pets permitted (not service animals)." },
-  { prov: "Saskatchewan", max: "1 month", deadline: "7 business days", interest: "Yes", note: "Often collected in instalments over the first months." },
+  { prov: "Saskatchewan", max: "1 month", deadline: "7 business days", interest: "Only if the tenancy lasts 5+ years", note: "Often collected in instalments over the first months." },
   { prov: "Nova Scotia", max: "½ month", deadline: "10 days", interest: "Yes", note: "Disputes go to the Residential Tenancies Program." },
   { prov: "New Brunswick", max: "1 month (most leases); 1 week for weekly", deadline: "~7 days for landlord to claim after you request it", interest: "No (interest goes to the province)", note: "Deposit is held by the Tenant and Landlord Relations Office (Service NB); on a refund request the landlord has about 7 days to file a claim or it's returned." },
   { prov: "Prince Edward Island", max: "1 month", deadline: "15 days", interest: "Yes", note: "Held pending any claim through the tribunal." },
@@ -63,7 +63,7 @@ const faqItems = [
   },
   {
     q: "Do security deposits earn interest?",
-    a: "In most provinces, yes — the landlord must pay interest at a rate set by the province (often small). Ontario pays interest on the last month's rent deposit at the annual rent-increase guideline rate.",
+    a: "In most provinces, yes: Ontario, BC, Alberta, Manitoba, Nova Scotia, PEI and Newfoundland and Labrador require interest at a rate set by the province. Saskatchewan requires it only if the tenancy lasts five years or more, New Brunswick pays no interest to the tenant, and Quebec doesn't allow security deposits. Ontario pays interest on the last month's rent deposit at the annual rent-increase guideline rate.",
   },
 ];
 

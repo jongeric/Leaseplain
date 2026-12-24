@@ -49,7 +49,7 @@ const faqItems = [
   },
   {
     q: "Can a landlord charge a tenant for repairs in Ontario?",
-    a: "Yes. Under Ontario's RTA, if a tenant or their guest damages the rental unit, the landlord can apply to the Landlord and Tenant Board (LTB) using a Form L2 to claim the cost of repairs. The landlord must prove the damage was caused by the tenant and provide evidence of the actual repair cost. A landlord cannot deduct repair costs from a last month's rent deposit in Ontario — any deduction requires an LTB order.",
+    a: "Yes. Under Ontario's RTA, if a tenant or their guest damages the rental unit, the landlord can apply to the Landlord and Tenant Board (LTB) using a Form L2 to claim the cost of repairs while the tenant is still in the unit, or a Form L10 after the tenant has moved out. The landlord must prove the damage was caused by the tenant and provide evidence of the actual repair cost. A landlord cannot deduct repair costs from a last month's rent deposit in Ontario — any deduction requires an LTB order.",
   },
   {
     q: "What happens if a tenant does not clean the rental unit?",
@@ -211,9 +211,10 @@ export default function TenantRepairResponsibilitiesCanadaPage() {
                     In <strong>British Columbia</strong>, section 32 of the{" "}
                     <em>Residential Tenancy Act</em> mirrors this: the landlord must maintain the
                     unit in a state of repair, while tenants must keep the unit reasonably clean
-                    and not cause damage beyond normal use. Section 7(1)(c) of BC&apos;s Act
-                    confirms that the tenant must not significantly interfere with or disturb the
-                    reasonable enjoyment of others — including not causing damage to the property.
+                    and not cause damage beyond normal use. Section 32(3) requires the tenant to repair damage to the
+                    rental unit or common areas caused by the tenant, a person they permitted on the
+                    property, or an occupant, and s. 32(4) says a tenant is not required to repair
+                    reasonable wear and tear.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     In <strong>Alberta</strong>, section 21 of the{" "}
@@ -392,7 +393,7 @@ export default function TenantRepairResponsibilitiesCanadaPage() {
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     The landlord&apos;s correct path in Ontario is to file an{" "}
-                    <strong>L2 application</strong> at the LTB for compensation for damage. They
+                    <strong>L2 application</strong> at the LTB for compensation for damage while the tenant still lives there (after move-out, the landlord files an L10 instead). They
                     must prove on a balance of probabilities that: (1) the damage exists and was not
                     present at the start of tenancy, (2) it was caused by the tenant or their guest,
                     and (3) the claimed repair cost is reasonable.

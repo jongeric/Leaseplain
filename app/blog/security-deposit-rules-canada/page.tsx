@@ -62,7 +62,7 @@ const faqItems = [
   },
   {
     q: "Does my security deposit earn interest?",
-    a: "In Ontario, BC, Manitoba, PEI, Alberta, and Nova Scotia, deposits must be held and returned with interest. In Saskatchewan, New Brunswick, and Newfoundland, no interest is required.",
+    a: "In Ontario, BC, Manitoba, PEI, Alberta, and Nova Scotia, deposits must be held and returned with interest. In Saskatchewan, interest is owed only if the tenancy lasts five years or more, and in New Brunswick no interest is paid to the tenant. Newfoundland and Labrador requires interest at the prescribed rate.",
   },
   {
     q: "Can a landlord use my deposit to cover unpaid rent in BC?",

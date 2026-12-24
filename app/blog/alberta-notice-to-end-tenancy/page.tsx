@@ -18,7 +18,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Notice to Vacate: Tenant & Landlord Rules (2026) | LeasePlain",
+  title: "Notice to Vacate Alberta: How Much Notice to Move Out (2026) | LeasePlain",
   description: "Monthly tenants give one tenancy month's written notice; landlords need 3 tenancy months, or a year for major renovations. Fixed terms end without notice.",
   path: "/blog/alberta-notice-to-end-tenancy",
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Alberta, explained simply.",

@@ -38,7 +38,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     firstMonth: true,
     lastMonthDeposit: false,
     securityDepositCap: 0.5,
-    securityDepositNote: "Capped at 0.5× monthly rent; must be returned within 15 days of move-out",
+    securityDepositNote: "Capped at 0.5× monthly rent; returned within 15 days after the later of the end of the tenancy and the date the landlord receives your forwarding address in writing",
     petDepositCap: 0.5,
     petDepositNote: "Separate pet damage deposit capped at 0.5× monthly rent",
     notAllowed:

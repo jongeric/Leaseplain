@@ -39,11 +39,11 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     name: "British Columbia",
     mitigation: "Legally required. Landlord must make reasonable efforts to re-rent.",
     mitigationRequired: true,
-    realisticExposure: "1–2 months rent typically",
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't make reasonable efforts",
     realisticMonths: 2,
     actionSteps: [
       "Give your landlord at least 1 full rental month's written notice.",
-      "Use the RTB's standard notice form (or a clear written letter referencing the TRAC guidelines).",
+      "Give notice in writing, signed and dated, and keep a copy.",
       "Continue paying rent until the notice period expires.",
       "Request confirmation that the landlord is actively advertising the unit.",
       "Keep copies of all written notices.",
@@ -107,7 +107,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     name: "Nova Scotia",
     mitigation: "Legally required.",
     mitigationRequired: true,
-    realisticExposure: "1–3 months rent typically",
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't mitigate",
     realisticMonths: 3,
     actionSteps: [
       "Give your landlord at least 1 month written notice.",

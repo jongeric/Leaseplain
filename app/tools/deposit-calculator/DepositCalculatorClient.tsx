@@ -27,8 +27,8 @@ export default function DepositCalculatorClient({ children }: { children?: React
 
   const RETURN_DEADLINES: Record<string, { days: number | null; note?: string }> = {
     ON: { days: null, note: "Ontario LMR deposit is applied to last month's rent — no separate return deadline" },
-    BC: { days: 15 }, AB: { days: 10 }, QC: { days: null, note: "Quebec landlords can't require a security deposit (Civil Code art. 1904), so there is no deposit to return. If you paid one, ask for it back and contact the TAL if it isn't returned." }, MB: { days: 14 },
-    SK: { days: 7, note: "7 business days (Saskatchewan RTA, 2006)" }, NS: { days: 10 }, NB: { days: null, note: "New Brunswick deposits are held by the Tenant and Landlord Relations Office. Apply to Service New Brunswick for the return of your deposit; the landlord must file any claim within 7 days from the end of the tenancy." }, PE: { days: 15 }, NL: { days: 10 },
+    BC: { days: 15, note: "The 15 days run from the later of the end of the tenancy and the date the landlord receives your forwarding address in writing (BC RTA s. 38(1))." }, AB: { days: 10 }, QC: { days: null, note: "Quebec landlords can't require a security deposit (Civil Code art. 1904), so there is no deposit to return. If you paid one, ask for it back and contact the TAL if it isn't returned." }, MB: { days: 14 },
+    SK: { days: 7, note: "7 business days (Saskatchewan RTA, 2006)" }, NS: { days: 10 }, NB: { days: null, note: "New Brunswick deposits are held by the Tenant and Landlord Relations Office. Apply to Service New Brunswick for the return of your deposit; the landlord must file any claim within 7 days from the end of the tenancy." }, PE: { days: 15, note: "Within 15 days after the tenancy ends, the landlord must return the deposit with interest or apply to the Director to claim against it (PEI RTA s. 40(1))." }, NL: { days: 10, note: "Not later than 10 days after you vacate, unless the landlord has a claim; a landlord with a claim needs your written agreement or applies to the director (NL RTA, 2018 s. 14(9)-(10))." },
   };
 
   const calculate = () => {
@@ -169,7 +169,7 @@ export default function DepositCalculatorClient({ children }: { children?: React
                     {result.returnDeadlineDays !== null ? (
                       <>
                         <strong>Return deadline ({province}):</strong> Your landlord must return the deposit within{" "}
-                        <strong>{result.returnDeadlineDays} days</strong> of your move-out date, along with an itemized statement of any deductions.
+                        <strong>{result.returnDeadlineDays} days</strong> of your move-out date.{result.returnNote ? " " + result.returnNote : ""}
                       </>
                     ) : (
                       <>

@@ -233,7 +233,7 @@ const SCENARIOS: Scenario[] = [
     explanation:
       "Landlords generally cannot simply decide to end a tenancy without a valid legal reason. The eviction process requires proper forms, notice, and often a tribunal order.",
     whatToDo:
-      "If you receive an eviction notice, check whether the stated reason is a valid ground under your provincial law. If not, dispute the notice. In Ontario, you can file an T2 application. Always get advice from a tenant advocate or legal aid.",
+      "If you receive an eviction notice, check whether the stated reason is a valid ground under your provincial law. If not, dispute the notice. In Ontario, you can file a T2 application. Always get advice from a tenant advocate or legal aid.",
     results: {
       ON: { verdict: "no", detail: "Ontario requires a valid statutory reason (N12 personal use, N13 demolition, etc.) and an LTB order." },
       BC: { verdict: "depends", detail: "BC allows no-fault evictions for personal use or renovations with extended notice." },

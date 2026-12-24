@@ -20,11 +20,11 @@ const PROVINCES: Record<string, { name: string; noticeDays?: number; noticeMonth
   AB: { name: "Alberta", noticeMonths: 3, note: "3 tenancy months' notice for a monthly tenancy. No rent cap, but only once every 12 months." },
   QC: { name: "Quebec", noticeMonths: 3, note: "Notice 3–6 months before the lease ends; you can refuse and have the TAL set a fair rent." },
   MB: { name: "Manitoba", noticeMonths: 3, note: "3 months' written notice; capped at the annual guideline (some units exempt)." },
-  SK: { name: "Saskatchewan", noticeMonths: 6, note: "Longer notice applies for periodic tenancies (commonly ~1 year for some cases); no rent cap. Confirm with the ORT." },
+  SK: { name: "Saskatchewan", noticeMonths: 12, note: "For a periodic tenancy, 12 months' written notice; 6 months if the landlord is a member in good standing of a prescribed landlord association. For a periodic tenancy, an increase can't begin within the first 18 months of the tenancy start date (12 months for association members), so the earliest date above may be too early. No rent cap." },
   NS: { name: "Nova Scotia", noticeMonths: 4, note: "4 months' written notice; increase capped at 5% through end of 2027." },
   NB: { name: "New Brunswick", noticeMonths: 6, note: "Six months' written notice; increases are capped at 3% every 12 months." },
   PE: { name: "Prince Edward Island", noticeMonths: 3, note: "3 months' notice; increase capped at the IRAC allowable amount." },
-  NL: { name: "Newfoundland & Labrador", noticeMonths: 3, note: "Written notice required; no rent cap. Confirm the exact period for your tenancy." },
+  NL: { name: "Newfoundland & Labrador", noticeMonths: 6, note: "At least 6 months' written notice for a month-to-month or fixed-term tenancy (8 weeks for week-to-week), under s. 16(3) of the Residential Tenancies Act, 2018; no rent cap." },
 };
 
 function addMonths(d: Date, m: number) { const x = new Date(d); x.setMonth(x.getMonth() + m); return x; }
@@ -134,7 +134,7 @@ export default function RentIncreaseDateClient({ children }: { children?: React.
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={[
             { q: "How often can my landlord raise my rent?", a: "In most provinces, rent can be increased only once every 12 months, and not during the first 12 months of a tenancy. Quebec works differently: rent is normally revised when the lease is renewed. This tool calculates that earliest date from your move-in or last increase." },
-            { q: "How much notice does my landlord have to give?", a: "It varies by province: 90 days in Ontario, three months in BC, Alberta, Manitoba, PEI, and (as a minimum) Quebec, and four months in Nova Scotia. The notice must be in writing on the correct form." },
+            { q: "How much notice does my landlord have to give?", a: "It varies by province: 90 days in Ontario, three months in BC, Alberta, Manitoba, PEI, and (as a minimum) Quebec, four months in Nova Scotia, six months in New Brunswick and Newfoundland and Labrador, and 12 months for a periodic tenancy in Saskatchewan (6 months if the landlord belongs to a prescribed landlord association). The notice must be in writing on the correct form." },
             { q: "What if my landlord raises rent too early or without notice?", a: "An increase that ignores the once-a-year rule or the notice period generally isn't valid. Keep paying your existing lawful rent, object in writing, and raise it with your provincial tenancy authority if needed." },
             { q: "Does this apply to every unit?", a: "The once-a-year and notice rules apply broadly, but rent-increase caps have exemptions (for example, newer buildings in Ontario and Manitoba, and no cap at all in Alberta, Saskatchewan, and Newfoundland and Labrador). Check the rules for your province." },
           ]} />

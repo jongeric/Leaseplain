@@ -42,7 +42,7 @@ const SCENARIOS: Scenario[] = [
       MB: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
       SK: { verdict: "no", detail: "Reasonable notice required (usually 24 hours); exception: genuine emergency." },
       NS: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
-      NB: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
+      NB: { verdict: "no", detail: "Notice required except in a genuine emergency: at least 24 hours for viewings and inspections, and at least 7 days' written notice for routine maintenance." },
       PE: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
       NL: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
     },

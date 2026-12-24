@@ -516,7 +516,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     faqs: [
       {
         q: "Can my landlord enter my apartment without notice?",
-        a: "Only in genuine emergencies (e.g., fire, flood). For all other purposes — repairs, inspections, showing to prospective tenants — landlords must give advance written notice, usually 24 hours. Repeated unauthorized entry may constitute harassment and a breach of quiet enjoyment.",
+        a: "Only in genuine emergencies (e.g., fire, flood). For all other purposes — repairs, inspections, showing to prospective tenants — landlords must give advance written notice, usually 24 hours (in New Brunswick, at least 7 days' written notice for routine maintenance). Repeated unauthorized entry may constitute harassment and a breach of quiet enjoyment.",
       },
       {
         q: "What can I do if my landlord is violating my right to quiet enjoyment?",

@@ -42,7 +42,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "high",
     flag: "Unrestricted Entry Clause",
     explanation:
-      "Landlords must give written notice (usually 24 hours) before entering. A clause allowing entry 'at any time' or 'without notice' violates provincial law.",
+      "Landlords must give written notice (usually 24 hours; in New Brunswick, at least 7 days for routine maintenance) before entering. A clause allowing entry 'at any time' or 'without notice' violates provincial law.",
   },
   {
     pattern: /increase\s+rent\s+at\s+any\s+time/i,

@@ -32,8 +32,9 @@ const protections = [
 
 const cities = [
   { name: "Miami", href: "/united-states/florida/miami", desc: "Largest Florida rental market; Chapter 83 applies, no local rent control" },
-  { name: "Tampa", desc: "Gulf-coast market under Florida state law" },
-  { name: "Orlando", desc: "High-growth rental market; standard Florida rules apply" },
+  { name: "Tampa", href: "/united-states/florida/tampa", desc: "Gulf-coast market under Florida state law" },
+  { name: "Orlando", href: "/united-states/florida/orlando", desc: "High-growth rental market; standard Florida rules apply" },
+  { name: "Jacksonville", href: "/united-states/florida/jacksonville", desc: "Northeast Florida's largest city; Chapter 83 deposit and eviction rules" },
 ];
 
 const faqItems = [
@@ -86,7 +87,12 @@ export default function FloridaPage() {
                 Chapter 83 still gives tenants firm rules on deposit refunds, entry notice, and the
                 eviction process. Here&apos;s what Florida law provides.
               </p>
-              <UsStateQuickLinks cities={[{ label: "Miami tenant rights", href: "/united-states/florida/miami" }]} />
+              <UsStateQuickLinks cities={[
+                { label: "Miami tenant rights", href: "/united-states/florida/miami" },
+                { label: "Orlando tenant rights", href: "/united-states/florida/orlando" },
+                { label: "Tampa tenant rights", href: "/united-states/florida/tampa" },
+                { label: "Jacksonville tenant rights", href: "/united-states/florida/jacksonville" },
+              ]} />
             </div>
           </section>
 

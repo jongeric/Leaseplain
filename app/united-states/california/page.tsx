@@ -90,6 +90,9 @@ export default function CaliforniaPage() {
               { label: "Los Angeles tenant rights", href: "/united-states/california/los-angeles" },
               { label: "San Francisco tenant rights", href: "/united-states/california/san-francisco" },
               { label: "San Diego tenant rights", href: "/united-states/california/san-diego" },
+              { label: "Oakland tenant rights", href: "/united-states/california/oakland" },
+              { label: "San Jose tenant rights", href: "/united-states/california/san-jose" },
+              { label: "Sacramento tenant rights", href: "/united-states/california/sacramento" },
             ]} />
           </div>
         </section>

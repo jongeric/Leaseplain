@@ -1,0 +1,251 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { MapPin, ChevronRight, Upload, CheckCircle, AlertTriangle } from "lucide-react";
+import FAQAccordion from "@/components/FAQAccordion";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import KeyTakeaways from "@/components/KeyTakeaways";
+import { buildMetadata } from "@/lib/seo";
+import ContextCta from "@/components/ContextCta";
+import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+
+export const dynamic = "force-static";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Tampa Tenant Rights & Lease Review | Florida Statutes Ch. 83, Deposits | LeasePlain",
+  description: "Your rights as a Tampa renter: Florida Statutes Chapter 83 deposit rules (15/30-day deadlines), the three-day nonpayment notice, no rent control, and legal-aid resources in Hillsborough County.",
+  path: "/united-states/florida/tampa",
+});
+
+const faqItems = [
+  {
+    q: "Is there rent control in Tampa?",
+    a: "No. Florida law preempts local rent control, so no Tampa or Hillsborough County ordinance can cap rent increases. At the end of a lease term a landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and eviction.",
+  },
+  {
+    q: "How long does my landlord have to return my deposit?",
+    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and a landlord who misses that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
+  },
+  {
+    q: "How much notice before eviction for unpaid rent?",
+    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, the landlord generally must give a seven-day notice to cure. Only a court can carry out an eviction — a landlord cannot remove you themselves.",
+  },
+  {
+    q: "Can my landlord enter my Tampa apartment without notice?",
+    a: "Generally no. Under Florida Statutes 83.53, the landlord must give reasonable notice — at least 12 hours — and may enter only at reasonable times for repairs, and the tenant cannot unreasonably refuse entry. Entry without notice, except in a genuine emergency, is improper, and repeated unlawful entry can be a basis for the tenant to act.",
+  },
+];
+
+const speakableSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://leaseplain.com/united-states/florida/tampa",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": ["h1", ".speakable-summary"],
+  },
+  "url": "https://leaseplain.com/united-states/florida/tampa",
+};
+
+const protections = [
+                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
+                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
+                      "The tenant has 15 days after a proper claim to object in writing before deductions are made.",
+                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
+                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
+                      "The landlord must comply with health and safety codes and keep the structure, plumbing, and common areas in good repair (83.51).",
+                      "Self-help eviction is prohibited — no utility shutoffs, lock changes, or removal of belongings to force a move-out (83.67).",
+                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+];
+
+const redFlags = [
+                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
+                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
+                      "An eviction threat for unpaid rent with no proper three-day notice.",
+                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
+                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
+                      "A demand to leave immediately with no statutory notice period.",
+];
+
+const resources = [
+  { name: "Bay Area Legal Services", desc: "Free civil legal help for low-income tenants in Hillsborough, Pasco, Pinellas, Manatee, and Sarasota counties, including eviction and deposit cases." },
+  { name: "Hillsborough County Clerk of Court", desc: "Where Tampa-area eviction cases are filed; provides information and forms for responding to an eviction." },
+  { name: "Gulfcoast Legal Services", desc: "Free legal aid for low-income residents of the Tampa Bay region on housing and other civil matters." },
+  { name: "Florida Attorney General — Landlord/Tenant Guide", desc: "Official state guide to Florida landlord-tenant law, rights, and remedies." },
+  { name: "Florida Legal Services", desc: "Statewide nonprofit providing free civil legal help on housing and eviction matters." },
+];
+
+export default function TampaPage() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "\u003c") }} />
+      <div className="flex flex-col min-h-full">
+        <BreadcrumbSchema items={[
+          { name: "Home", href: "https://leaseplain.com" },
+          { name: "United States", href: "https://leaseplain.com/united-states" },
+          { name: "Florida", href: "https://leaseplain.com/united-states/florida" },
+          { name: "Tampa", href: "https://leaseplain.com/united-states/florida/tampa" },
+        ]} />
+        <Navbar />
+        <main>
+          <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
+            <div className="max-w-4xl mx-auto">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+                <Link href="/" className="hover:underline">Home</Link>
+                <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                <Link href="/united-states" className="hover:underline">United States</Link>
+                <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                <Link href="/united-states/florida" className="hover:underline">Florida</Link>
+                <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                <span>Tampa</span>
+              </nav>
+              <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
+                <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
+                Tampa, Florida
+              </div>
+              <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
+                Tampa Tenant Rights: Deposits, Notice &amp; the Eviction Process
+              </h1>
+              <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
+                Florida has no rent control, but Chapter 83 — the Residential Landlord and Tenant Act — gives Tampa renters firm rules on security deposits, notice periods, and eviction. The deposit deadlines are the part most worth knowing.
+              </p>
+              <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/tampa" />
+              <div className="mt-8">
+                <Link href="/upload" className="inline-flex items-center gap-2 bg-blue-600 text-white font-semibold px-6 py-3 rounded-xl hover:bg-blue-700 transition-colors">
+                  <Upload className="w-4 h-4" aria-hidden="true" />
+                  Analyze My Tampa Lease
+                </Link>
+              </div>
+            </div>
+          </section>
+
+          <section className="py-14 px-4 bg-white">
+            <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
+              <div className="lg:col-span-2 space-y-12">
+
+                <KeyTakeaways items={[
+                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
+                  "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
+                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
+                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
+                  "A material lease violation other than nonpayment usually requires a <strong>7-day notice</strong> to cure.",
+                ]} />
+                <ContextCta variant="lease-check" ctaId="united_states_florida_tampa_after_takeaways" />
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Tampa renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing limits the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, if the landlord intends to make no claim on your deposit, it must be returned within <strong>15 days</strong> of the end of the tenancy.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that deadline <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, the landlord must serve a <strong>three-day notice</strong> (not counting weekends or legal holidays) under <strong>§ 83.56(3)</strong>; for other material violations, a seven-day notice to cure generally applies.
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Tampa Tenant Protections</h2>
+                  <ul className="flex flex-col gap-3">
+                    {protections.map((p) => (
+                      <li key={p} className="flex items-start gap-3 text-slate-700 text-sm leading-relaxed">
+                        <CheckCircle className="w-4 h-4 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
+                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But the Deposit Clock Is Real</h3>
+                  <p className="text-sm text-blue-800 leading-relaxed">
+                    Florida preempts local rent control, so there is no cap on a Tampa rent increase, and at lease-end the landlord can raise the rent or decline to renew with proper notice. The provision that most often helps tenants is the deposit timeline: to keep any of your deposit, the landlord must mail written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct. Always leave a written forwarding address and keep proof of when you sent it.
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Tampa Lease Red Flags</h2>
+                  <ul className="flex flex-col gap-3">
+                    {redFlags.map((r) => (
+                      <li key={r} className="flex items-start gap-3 text-sm leading-relaxed">
+                        <AlertTriangle className="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" aria-hidden="true" />
+                        <span className="text-slate-700">{r}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Local Resources for Tampa Tenants</h2>
+                  <ul className="flex flex-col gap-4">
+                    {resources.map((r) => (
+                      <li key={r.name} className="flex items-start gap-2 text-sm text-slate-700">
+                        <span className="text-blue-600 font-bold flex-shrink-0">→</span>
+                        <span><strong>{r.name}</strong> — {r.desc}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <ContextCta variant="lease-check" ctaId="united_states_florida_tampa_before_faq" />
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
+                  <FAQAccordion items={faqItems} />
+                </div>
+
+              </div>
+
+              <aside className="flex flex-col gap-5">
+                <div className="bg-blue-600 rounded-2xl p-6 text-white">
+                  <h3 className="font-bold text-lg mb-2">Check your Tampa lease</h3>
+                  <p className="text-blue-100 text-sm mb-5 leading-relaxed">
+                    Our AI reviews your lease against Florida and local Tampa rules, flagging illegal terms, missing disclosures, and unenforceable clauses.
+                  </p>
+                  <Link href="/upload" className="inline-flex items-center gap-2 bg-white text-blue-700 font-semibold px-4 py-2.5 rounded-xl hover:bg-blue-50 transition-colors text-sm w-full justify-center">
+                    <Upload className="w-4 h-4" aria-hidden="true" />
+                    Analyze My Lease
+                  </Link>
+                  <p className="text-xs text-blue-200 mt-3 text-center">Not legal advice</p>
+                </div>
+
+                <div className="bg-white border border-slate-100 rounded-2xl p-5 shadow-sm">
+                  <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Pages</h3>
+                  <ul className="flex flex-col gap-2">
+                    {[
+                      { label: "Florida Tenant Rights", href: "/united-states/florida" },
+                      { label: "Miami Tenant Rights", href: "/united-states/florida/miami" },
+                      { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
+                      { label: "United States Overview", href: "/united-states" },
+                    ].map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">
+                          <ChevronRight className="w-3 h-3" aria-hidden="true" />
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <section className="py-16 px-4 bg-blue-600">
+            <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+              <div>
+                <h2 className="text-3xl font-bold text-white mb-3">Renting in Tampa?</h2>
+                <p className="text-blue-100 leading-relaxed max-w-xl">
+                  Upload your lease and get a plain-English breakdown before you sign.
+                </p>
+              </div>
+              <Link href="/upload" className="inline-flex items-center gap-2 bg-white text-blue-700 font-semibold px-7 py-3.5 rounded-xl hover:bg-blue-50 transition-colors whitespace-nowrap flex-shrink-0">
+                <Upload className="w-4 h-4" aria-hidden="true" />
+                Analyze My Lease
+              </Link>
+            </div>
+          </section>
+        </main>
+        <Footer />
+      </div>
+    </>
+  );
+}

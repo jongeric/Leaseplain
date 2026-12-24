@@ -22,6 +22,16 @@ export const US_CITY_GUIDES = [
   { label: "Atlanta", href: "/united-states/georgia/atlanta" },
   { label: "Philadelphia", href: "/united-states/pennsylvania/philadelphia" },
   { label: "Miami", href: "/united-states/florida/miami" },
+  { label: "Orlando", href: "/united-states/florida/orlando" },
+  { label: "Tampa", href: "/united-states/florida/tampa" },
+  { label: "Jacksonville", href: "/united-states/florida/jacksonville" },
+  { label: "Oakland", href: "/united-states/california/oakland" },
+  { label: "San Jose", href: "/united-states/california/san-jose" },
+  { label: "Sacramento", href: "/united-states/california/sacramento" },
+  { label: "San Antonio", href: "/united-states/texas/san-antonio" },
+  { label: "Fort Worth", href: "/united-states/texas/fort-worth" },
+  { label: "Tacoma", href: "/united-states/washington/tacoma" },
+  { label: "Pittsburgh", href: "/united-states/pennsylvania/pittsburgh" },
 ];
 
 interface LinkItem {

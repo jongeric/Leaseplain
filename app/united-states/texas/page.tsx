@@ -89,6 +89,8 @@ export default function TexasPage() {
                 { label: "Houston tenant rights", href: "/united-states/texas/houston" },
                 { label: "Dallas tenant rights", href: "/united-states/texas/dallas" },
                 { label: "Austin tenant rights", href: "/united-states/texas/austin" },
+                { label: "San Antonio tenant rights", href: "/united-states/texas/san-antonio" },
+                { label: "Fort Worth tenant rights", href: "/united-states/texas/fort-worth" },
               ]} />
             </div>
           </section>

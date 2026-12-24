@@ -87,6 +87,7 @@ export default function WashingtonPage() {
               </p>
               <UsStateQuickLinks cities={[
                 { label: "Seattle tenant rights", href: "/united-states/washington/seattle" },
+                { label: "Tacoma tenant rights", href: "/united-states/washington/tacoma" },
               ]} />
             </div>
           </section>

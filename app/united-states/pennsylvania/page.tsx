@@ -87,6 +87,7 @@ export default function PennsylvaniaPage() {
               </p>
               <UsStateQuickLinks cities={[
                 { label: "Philadelphia tenant rights", href: "/united-states/pennsylvania/philadelphia" },
+                { label: "Pittsburgh tenant rights", href: "/united-states/pennsylvania/pittsburgh" },
               ]} />
             </div>
           </section>

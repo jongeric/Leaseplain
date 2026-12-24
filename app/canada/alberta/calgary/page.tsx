@@ -109,8 +109,11 @@ export default function CalgaryPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   Unlike Ontario and BC, Alberta has no rent control. A Calgary landlord can raise your
-                  rent to any amount when you renew — but they can only do it once per year, with 3
-                  months written notice. This makes lease negotiations and understanding your rights
+                  rent to any amount — but not until at least 365 days have passed since the last
+                  increase or the start of the tenancy, and not during a fixed term. For a periodic
+                  tenancy, the landlord must give written notice: 3 full tenancy months for
+                  month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other
+                  periodic tenancy. This makes lease negotiations and understanding your rights
                   at renewal time especially important.
                 </p>
               </div>

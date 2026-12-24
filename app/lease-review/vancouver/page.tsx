@@ -24,8 +24,8 @@ const checks = [
 ];
 
 const whatWeCheck = [
-  "Security deposit and pet damage deposit — each capped at half (0.5x) of one month's rent under the BC Residential Tenancy Act, and they cannot be combined to exceed that limit.",
-  "Rent increase clauses — compared against the province's allowable annual increase, which is 2.3% for 2026, down from 3% in 2025.",
+  "Security deposit and pet damage deposit — each capped at half (0.5x) of one month's rent under the BC Residential Tenancy Act, so together they can total up to one month's rent.",
+  "Rent increase clauses — compared against the province's allowable annual increase, which is 2.3% for 2026 and 2.2% for 2027.",
   "Move-in cost stacking — flagged when a lease bundles deposits, fees, and first month's rent in a way that exceeds what's legally collectible upfront.",
   "Fixed-term \"vacate at end of term\" clauses — generally unenforceable since BC's 2021 RTA amendment, unless a specific statutory exception applies.",
   "Language about ending the tenancy for renovations, demolition or conversion — checked against BC's rules (an RTB order for renovations, a Four Month Notice for demolition or conversion).",
@@ -35,7 +35,7 @@ const whatWeCheck = [
 const faqItems = [
   { q: "How does a Vancouver lease review work?", a: "Upload your lease as a PDF or paste the text. LeasePlain reads every clause, compares it against BC's Residential Tenancy Act, and returns a plain-English report with a risk score, flagged clauses, and suggested questions for your landlord." },
   { q: "What is the maximum security deposit a Vancouver landlord can charge?", a: "Under BC's Residential Tenancy Act, a security deposit cannot exceed half a month's rent. A separate pet damage deposit of up to half a month's rent is also allowed, but the two together cannot be used to get around the cap." },
-  { q: "What is BC's rent increase cap for 2026?", a: "The allowable annual rent increase for 2026 is 2.3%, down from 3% in 2025. Landlords must give at least 3 months' written notice on the approved RTB form before any increase takes effect." },
+  { q: "What is BC's rent increase cap for 2027?", a: "The allowable annual rent increase is 2.2% for 2027, down from 2.3% in 2026. Landlords must give at least 3 months' written notice on the approved RTB form before any increase takes effect." },
   { q: "Can a Vancouver landlord evict me with a Four Month Notice for renovations?", a: "No. Since July 2021, a BC landlord can't end a tenancy for renovations by notice: they need the permits and an order from the Residential Tenancy Branch, which takes effect at least 4 months after it's made, with one month's rent in compensation. A Four Month Notice (RTB-29) is only for demolition or conversion. In buildings with 5 or more units, you can keep a right of first refusal by giving form RTB-28 before you move out." },
   { q: "How much does a Vancouver lease review cost?", a: "A basic lease summary and risk indicators are free. The full risk assessment, illegal clause detection, and negotiation suggestions are all free too — LeasePlain is completely free, with no paywall." },
 ];
@@ -70,11 +70,11 @@ export default function VancouverLeaseReviewPage() {
         <main>
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
                 <Link href="/lease-review" className="hover:underline">Lease Review</Link>
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>Vancouver</span>
-              </div>
+              </nav>
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                 Vancouver Lease Review

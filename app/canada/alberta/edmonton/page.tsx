@@ -20,26 +20,26 @@ export const metadata: Metadata = buildMetadata({
 const edmontonRights = [
   "Alberta's Residential Tenancies Act (RTA) applies fully to all private residential rentals in Edmonton.",
   "Security deposits are capped at one month's rent — no exceptions regardless of market conditions.",
-  "Landlords can only raise rent once per year with at least 3 months written notice — no rent control cap applies.",
-  "Edmonton tenants can apply to the RTDRS — there is a dedicated Edmonton office for in-person hearings.",
-  "Landlords must provide an itemized accounting of any deposit deductions within 10 days of tenancy end.",
+  "Landlords can only raise rent once every 365 days, and not during a fixed term; there is no limit on the amount. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy.",
+  "Edmonton tenants can apply to the RTDRS. Hearings are scheduled by telephone; a party can ask for an in-person hearing at the Edmonton or Calgary RTDRS office if the other party consents and the Tenancy Dispute Officer agrees.",
+  "If there are deductions, within 10 days of the tenant giving up possession the landlord must return the balance with a statement of account or give an estimated statement; any final statement and money owing are due within 30 days after the tenancy ends.",
   "Tenant obligations must be specified in writing; landlords cannot impose new obligations mid-tenancy without mutual agreement.",
 ];
 
 const edmontonLeaseIssues = [
   "\"Damage deposits\" framed separately from security deposits to collect more than one month's rent total — not permitted under the Alberta RTA.",
-  "Student leases in Oliver, Garneau, or Whyte Avenue neighbourhoods with end-of-term vacate clauses — fixed-term leases convert to month-to-month unless proper notice is given.",
+  "Student leases in Oliver, Garneau, or Whyte Avenue neighbourhoods with end-of-term vacate clauses. In Alberta a fixed-term lease ends on its end date unless both sides agree to continue, so check what your lease says about staying on.",
   "Clauses that permit landlord entry without notice — Alberta requires written notice (24 hours for most purposes).",
   "Short-term furnished suites marketed as \"corporate housing\" attempting to avoid RTA protections — most private residential rentals are covered regardless of furnishing.",
   "Rental agreements drafted as \"license agreements\" or \"room rental agreements\" to evade the RTA — Alberta courts look at the substance of the arrangement, not the label.",
 ];
 
 const faqItems = [
-                  { q: "Does Edmonton have rent control?", a: "No. Like all of Alberta, Edmonton has no rent control. Landlords can increase rent by any amount, but must provide at least 3 months' written notice before any increase takes effect." },
+                  { q: "Does Edmonton have rent control?", a: "No. Like all of Alberta, Edmonton has no rent control. Landlords can increase rent by any amount, but not until at least 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy." },
                   { q: "What security deposit rules apply in Edmonton?", a: "Edmonton landlords can collect a security deposit of up to one month's rent. They must provide a receipt and conduct a move-in inspection with the tenant before the tenancy starts." },
                   { q: "How do Edmonton students handle off-campus leases?", a: "Students at the University of Alberta and other institutions renting off-campus have the same rights as any Alberta tenant. Watch for clauses with unusual damage fees, automatic renewal, or penalties for early departure — LeasePlain can flag these." },
                   { q: "What is the RTDRS and how does it help Edmonton tenants?", a: "The Residential Tenancy Dispute Resolution Service (RTDRS) in Edmonton provides fast, inexpensive hearings for deposit disputes, illegal lockouts, lease breaches, and eviction challenges. Decisions are legally binding." },
-                  { q: "Can an Edmonton landlord keep my deposit for normal wear and tear?", a: "No. Under the Alberta Residential Tenancies Act, landlords can only deduct from a deposit for damages beyond normal wear and tear, unpaid rent, and unpaid utilities. A move-out inspection report supports any deduction claims." }
+                  { q: "Can an Edmonton landlord keep my deposit for normal wear and tear?", a: "No. Under the Alberta Residential Tenancies Act, landlords can deduct from a deposit for damages beyond normal wear and tear, unpaid rent, cleaning, repairs, or other costs such as unpaid utilities, late fees or legal fees, but not for normal wear and tear. A move-out inspection report supports any deduction claims." }
 ];
 
 const speakableSchema = {
@@ -111,7 +111,7 @@ export default function EdmontonPage() {
                   The early 2020s brought rising rents to Edmonton as interprovincial migration
                   accelerated and the construction pipeline lagged demand. Without rent control,
                   tenants in Edmonton face potentially significant rent increases at renewal — though
-                  the 3-month notice requirement gives them some lead time to plan.
+                  the notice requirement for periodic tenancies (3 full tenancy months for month-to-month) gives them some lead time to plan.
                 </p>
               </div>
 
@@ -132,8 +132,9 @@ export default function EdmontonPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Because Alberta has no rent control, Edmonton landlords can — and sometimes do —
                   use renewal time to dramatically increase rents. Your protection is procedural:
-                  the landlord must give you at least 3 months written notice before the increase
-                  takes effect. If they fail to provide adequate notice, the increase is invalid.
+                  for a periodic tenancy, the landlord must give you written notice
+                  (3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy) before the increase
+                  takes effect. Rent cannot be increased during a fixed term. If they fail to provide adequate notice, the increase is invalid.
                   Receiving a rent increase notice is also an opportunity to negotiate — in a
                   soft rental market, a well-timed counter-offer may result in a lower increase
                   or additional lease concessions.
@@ -160,7 +161,7 @@ export default function EdmontonPage() {
                 <ul className="flex flex-col gap-2 text-sm text-slate-700">
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>RTDRS Edmonton Office</strong> — in-person and phone hearings for tenancy disputes</span>
+                    <span><strong>RTDRS</strong> — apply online, by fax or by mail; hearings are scheduled by telephone, with in-person hearings at the Edmonton or Calgary office only if both parties agree and the Tenancy Dispute Officer decides to hold one</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>

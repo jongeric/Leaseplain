@@ -162,7 +162,7 @@ export default function QuestionsBeforeSigningPage() {
                 <ol className="space-y-3" start={16}>
                   {[
                     "What payment methods do you accept? Is e-transfer or pre-authorized debit available?",
-                    "Are there any NSF (non-sufficient funds) fees? (In Ontario, these are capped at $20.)",
+                    "Are there any NSF (non-sufficient funds) fees? (In Ontario, the landlord can recover the NSF charge its bank charged, plus an administration charge of up to $20 per NSF cheque.)",
                     "What does the last month's rent deposit cover? Will it earn interest?",
                     "Are there any fees not listed in the lease — move-in fees, amenity charges, or admin fees?",
                     "Has the rent been increased recently? When was the last increase and by how much?",

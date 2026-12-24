@@ -152,7 +152,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                   "Any increase still needs <strong>90 days' notice</strong> and must follow the guideline for rent-controlled units.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_month_to_month_vs_fixed_term_lease_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -224,7 +224,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Alberta</td>
-                          <td className="px-4 py-3 text-slate-700">60 days (monthly tenancy)</td>
+                          <td className="px-4 py-3 text-slate-700">1 tenancy month (monthly tenancy)</td>
                           <td className="px-4 py-3 text-slate-600">Written notice</td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
@@ -258,9 +258,10 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                       eviction notice simply because your lease end date has arrived.
                     </p>
                     <p className="text-amber-800 leading-relaxed">
-                      The same principle applies in all Canadian provinces: <strong>lease expiry alone
-                      is never sufficient grounds to evict a tenant</strong>. A landlord who wants to
-                      end a tenancy must have a valid statutory reason — non-payment of rent, personal
+                      The same is true in provinces such as BC and Quebec, but not everywhere: <strong>in
+                      Alberta a fixed-term tenancy ends on its agreed end date</strong>, and neither side has to
+                      give notice, even if the lease says otherwise. Where a tenancy does continue, a landlord who
+                      wants to end it must have a valid statutory reason — non-payment of rent, personal
                       use, demolition, or another prescribed ground — and must go through the proper
                       process with the relevant tribunal.
                     </p>
@@ -318,35 +319,32 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Alberta</td>
                           <td className="px-4 py-3 text-slate-700">
-                            No automatic conversion (RTAA s.11); tenancy ends unless renewed
+                            No automatic conversion (RTA); fixed-term tenancy ends on its end date unless renewed
                           </td>
-                          <td className="px-4 py-3 text-slate-600">60 days</td>
+                          <td className="px-4 py-3 text-slate-600">None for fixed-term; 1 tenancy month for monthly</td>
                           <td className="px-4 py-3 text-slate-600">
-                            Yes, if no renewal agreement — but proper notice is still required
+                            Fixed term ends automatically with no notice; periodic tenancies need statutory grounds (3 tenancy months for monthly)
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Quebec</td>
                           <td className="px-4 py-3 text-slate-700">
-                            Tenant has right to renew (Civil Code art.1941); landlord must give notice
-                            of non-renewal
+                            Automatic renewal (Civil Code art. 1941); landlord cannot simply refuse renewal
                           </td>
-                          <td className="px-4 py-3 text-slate-600">3 months (1+ year lease)</td>
+                          <td className="px-4 py-3 text-slate-600">3–6 months before end (12+ mo lease)</td>
                           <td className="px-4 py-3 text-slate-600">
-                            Only for specific permitted reasons; notice of non-renewal (3–6 months)
-                            required
+                            Only for repossession or statutory eviction (6 months&apos; notice for leases over 6 months)
                           </td>
                         </tr>
                       </tbody>
                     </table>
                   </div>
                   <p className="text-slate-700 leading-relaxed mt-4">
-                    <strong>A note on Alberta:</strong> While Alberta&apos;s RTAA s.11 does not provide
-                    automatic conversion, this does not mean a landlord can simply send a text saying
-                    &quot;leave by June 30.&quot; Proper written notice is still required, and landlords
-                    must comply with all RTAA procedural requirements. If a tenant continues to occupy
-                    the unit after the fixed term expires and the landlord accepts rent, a month-to-month
-                    tenancy may arise by conduct.
+                    <strong>A note on Alberta:</strong> Under Alberta&apos;s Residential Tenancies Act (RTA),
+                    a fixed-term lease ends automatically on its agreed end date — neither side has to give notice,
+                    even if the lease says otherwise. However, if you stay past the end date and the landlord accepts
+                    rent, a periodic (usually month-to-month) tenancy is created by conduct, which the landlord can
+                    then end only for statutory reasons with at least 3 tenancy months&apos; written notice.
                   </p>
                   <p className="text-slate-700 leading-relaxed mt-3">
                     <strong>A note on BC vacate clauses:</strong> A clause in a BC fixed-term lease

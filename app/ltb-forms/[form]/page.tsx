@@ -40,15 +40,17 @@ export async function generateMetadata({
   });
 }
 
-function formFaqs(code: string, name: string, isTenantFiled: boolean) {
+function formFaqs(code: string, name: string, isTenantFiled: boolean, isTenantNotice = false) {
   return [
     {
       q: `What is the Ontario LTB ${code} form?`,
-      a: `The ${code} is the "${name}" form used at Ontario's Landlord and Tenant Board. ${isTenantFiled ? "It's a form a tenant files." : "It's typically a form a tenant receives from a landlord."}`,
+      a: `The ${code} is the "${name}" form used at Ontario's Landlord and Tenant Board. ${isTenantNotice ? "It's a form a tenant gives to the landlord." : isTenantFiled ? "It's a form a tenant files." : "It's typically a form a tenant receives from a landlord."}`,
     },
     {
-      q: isTenantFiled ? `How do I file an ${code}?` : `What should I do if I receive an ${code}?`,
-      a: isTenantFiled
+      q: isTenantNotice ? `How do I use an ${code}?` : isTenantFiled ? `How do I file an ${code}?` : `What should I do if I receive an ${code}?`,
+      a: isTenantNotice
+        ? `Get the official ${code} form from Tribunals Ontario, complete it carefully, and give it to your landlord before your deadline. Keep a copy and proof of when and how you gave it. Free legal help is available if you need it.`
+        : isTenantFiled
         ? `Get the official ${code} form from Tribunals Ontario, complete it carefully with your evidence, and file it with the LTB before any deadline. Free legal help is available if you need it.`
         : `Don't panic and don't move out just because you received an ${code} — it isn't an eviction on its own. Read it carefully, note any deadline, keep it, and get advice. You have the right to respond at the LTB.`,
     },
@@ -78,7 +80,7 @@ export default async function LTBFormPage({
   if (!f) notFound();
 
   const isTenantFiled = f.group === "tenant-notice" || f.group === "tenant-application";
-  const faqs = formFaqs(f.code, f.name, isTenantFiled);
+  const faqs = formFaqs(f.code, f.name, isTenantFiled, f.group === "tenant-notice");
 
 
   const [ctaFirst, ctaSecond] = formCtas(f.code, f.group);
@@ -123,7 +125,7 @@ export default async function LTBFormPage({
 
           <section className="py-12 px-4 bg-surface">
             <div className="max-w-3xl mx-auto">
-              <div className="mb-8"><ReviewedByline updated="August 2026" /></div>
+              <div className="mb-8"><ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" /></div>
 
               <div className="space-y-4 mb-8">
                 {(() => {

@@ -13,7 +13,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How to Break a Lease in Ontario 2026: N9, Assignment, Costs | LeasePlain",
+  title: "How to Get Out of a Lease Early in Ontario: N9, N11 & Assignment | LeasePlain",
   description: "To leave an Ontario lease early, assign it, sign an N11 with your landlord, or give an N15 for violence. N9 notice rules, subletting and what you may owe.",
   path: "/tenant-rights/breaking-a-lease",
   ogDescription: "The legal ways to get out of a fixed-term lease early in Ontario — assignment, N11, N15, LTB order — and the landlord's duty to re-rent.",
@@ -32,7 +32,7 @@ const legalPaths = [
     description:
       "Subletting means you temporarily hand your unit to another person (the subtenant) for a defined period, then return and resume the tenancy. You remain the tenant of record and remain responsible for rent and any damage the subtenant causes.",
     keyPoints: [
-      "Landlord must consent, but cannot arbitrarily or unreasonably refuse (RTA s. 97(4)).",
+      "Landlord must consent, but cannot arbitrarily or unreasonably refuse (RTA s. 97(2)).",
       "If the landlord refuses without a valid reason, you can apply to the LTB for an order permitting the sublet.",
       "You stay on the hook — if the subtenant doesn't pay, the landlord looks to you.",
       "Best for work secondments, travel, or medical absences where you plan to return.",
@@ -127,7 +127,7 @@ const provincialComparison = [
     province: "British Columbia",
     flag: "BC",
     rules: [
-      "Assignment and subletting governed by RTA s. 34 — landlord consent required, cannot be unreasonably withheld.",
+      "Assignment and subletting governed by RTA s. 34 — the landlord must consent in writing, and in a fixed-term tenancy with 6 months or more remaining cannot unreasonably withhold consent.",
       "Tenant can dispute refusal to the Residential Tenancy Branch (RTB).",
       "Landlord has a duty to mitigate losses.",
       "Domestic violence: 1-month notice with supporting documents.",
@@ -188,6 +188,11 @@ const faqs = [
       "There is no centralized 'rental history database' in Ontario — landlords rely on credit reports, references, and their own judgment. Breaking a lease without notice or leaving rent unpaid can result in a collection account on your credit report if the landlord obtains a judgment against you. The safest path is always to give formal written notice, document everything, and try to find a replacement tenant so the landlord's losses are minimal.",
   },
   {
+    question: "Can I back out of a signed lease in Ontario before moving in?",
+    answer:
+      "No — Ontario's Residential Tenancies Act has no automatic cooling-off period once both parties sign a lease. You cannot unilaterally cancel just because you haven't moved in yet. Your legal options are the same as breaking a fixed-term lease: ask the landlord to mutually cancel in writing (Form N11), request permission to assign the lease (if they refuse or ignore you for 7 days, you can give 30 days' notice on Form N9), or rely on the landlord's statutory duty to mitigate losses under RTA s. 16 by re-renting the unit.",
+  },
+  {
     question: "What happens to my security deposit if I break the lease?",
     answer:
       "Ontario does not permit damage deposits — only a last month's rent (LMR) deposit. The LMR must be applied to your final month's rent; the landlord cannot keep it as a lease-break penalty. If the landlord claims you owe additional amounts, those must be pursued through the LTB with evidence of actual loss. Any lease clause purporting to forfeit the LMR as a penalty is unenforceable.",
@@ -233,7 +238,7 @@ export default function BreakingALeasePage() {
         description="You can't end an Ontario fixed-term lease early just by giving notice. The legal exits — assignment, an N11 agreement, an N15 for violence, an LTB order — and what a landlord can recover if you leave."
         url="https://leaseplain.com/tenant-rights/breaking-a-lease"
         datePublished="2026-05-06"
-        dateModified="2026-12-05"
+        dateModified="2026-12-24"
         keywords={["how to break a lease ontario", "breaking a lease early ontario", "assign lease ontario", "N11 agreement to end tenancy", "N15 ontario"]}
       />
       <BreadcrumbSchema items={[
@@ -272,11 +277,11 @@ export default function BreakingALeasePage() {
           {/* Hero */}
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
                 <Link href="/tenant-rights" className="hover:underline">Tenant Rights</Link>
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>Breaking a Lease in Ontario</span>
-              </div>
+              </nav>
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
                 Tenant Rights Guide
@@ -549,7 +554,7 @@ export default function BreakingALeasePage() {
                   </p>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="tenant_rights_breaking_a_lease_before_faq" />
+                <ContextCta variant="lawyer" ctaId="tenant_rights_breaking_a_lease_lawyer_before_faq" />
                 {/* FAQ */}
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-6">

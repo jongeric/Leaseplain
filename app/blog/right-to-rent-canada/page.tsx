@@ -17,10 +17,10 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Your Right to Rent in Canada: When Can a Landlord Refuse You? | LeasePlain",
-  description: "Canadian landlords cannot refuse you housing based on race, citizenship, family status, disability, or receiving public assistance. Here is exactly what is illegal in tenant screening — and what to do if you are turned away.",
+  description: "Canadian landlords cannot refuse you housing based on race, citizenship, family status or disability; Ontario also protects receiving public assistance. Here is exactly what is illegal in tenant screening — and what to do if you are turned away.",
   path: "/blog/right-to-rent-canada",
   image: "/blog/right-to-rent-canada/opengraph-image.png",
-  ogDescription: "Canadian landlords cannot refuse you housing based on race, citizenship, family status, disability, or receiving public assistance. Here is what is illegal in tenant screening.",
+  ogDescription: "Canadian landlords cannot refuse you housing based on race, citizenship, family status or disability; Ontario also protects receiving public assistance. Here is what is illegal in tenant screening.",
   type: "article",
   publishedTime: "2026-07-14T00:00:00Z",
   modifiedTime: "2026-07-14T00:00:00Z",
@@ -36,7 +36,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Can a landlord in Canada refuse to rent to me because I'm on social assistance?",
-    a: "No. Receipt of public assistance is a protected ground under Ontario's Human Rights Code, and similar protections exist in every other province's human rights legislation. This covers Ontario Works, ODSP, OSAP, Employment Insurance, and Old Age Security. A landlord who refuses your application because your income comes from social assistance is engaging in illegal discrimination, and you can file a human rights complaint.",
+    a: "In Ontario, no. Receipt of public assistance is a protected ground under Ontario's Human Rights Code, which covers Ontario Works, ODSP, OSAP, Employment Insurance, and Old Age Security. A landlord who refuses your application because your income comes from social assistance is engaging in illegal discrimination, and you can file a human rights complaint. Other provinces and territories have their own lists of protected grounds, so check the human rights law where you live.",
   },
   {
     q: "Can a landlord refuse to rent to families with children in Canada?",
@@ -68,7 +68,7 @@ const protectedGrounds = [
   "Age (including being a young adult renting for the first time)",
   "Marital status and family status (including having children)",
   "Disability, including mental health disabilities and addictions",
-  "Receipt of public assistance (Ontario Works, ODSP, OSAP, EI, OAS)",
+  "Receipt of public assistance (a protected ground in Ontario, covering Ontario Works, ODSP, OSAP, EI, OAS)",
 ];
 
 export default function RightToRentCanadaPage() {
@@ -144,8 +144,8 @@ export default function RightToRentCanadaPage() {
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 In Canada, landlords can choose their tenants — but not on any basis they like.
                 Every province&apos;s human rights legislation prohibits refusing housing based on
-                race, citizenship, family status, disability, receipt of public assistance, and
-                other protected grounds. This guide explains exactly where the legal line sits in
+                protected grounds such as race, citizenship, family status and disability
+                (Ontario also protects receipt of public assistance), and each province has its own list. This guide explains exactly where the legal line sits in
                 tenant screening, and what to do if you believe you were refused illegally.
               </p>
             </div>
@@ -155,14 +155,14 @@ export default function RightToRentCanadaPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
                 <KeyTakeaways items={[
-                  "A landlord <strong>can't refuse you for being on social assistance</strong> (OW, ODSP, EI, OAS) — it's a protected ground.",
+                  "In Ontario, a landlord <strong>can't refuse you for being on social assistance</strong> (such as OW or ODSP) — receipt of public assistance is a protected ground. Other provinces have their own lists.",
                   "<strong>Family status is protected</strong> — &ldquo;adult-only&rdquo; buildings and refusing families with children are illegal (narrow seniors'-housing exception).",
                   "Rejecting you <strong>just for thin or no credit history</strong> can amount to discrimination.",
                   "Landlords should assess <strong>other evidence</strong> — employment letters, bank statements, or a guarantor.",
                   "You can file a <strong>human rights complaint</strong> if you're refused on a protected ground.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_right_to_rent_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

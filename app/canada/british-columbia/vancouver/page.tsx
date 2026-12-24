@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const vancouverRights = [
   "The BC Residential Tenancy Act applies to all private residential rentals in Vancouver, including condominiums and basement suites.",
-  "Security deposits are capped at 0.5x one month's rent — no exceptions.",
+  "Security deposits are capped at half of one month's rent, and a landlord who allows pets may also charge a separate pet damage deposit of up to half of one month's rent.",
   "Annual rent increases are limited to the allowable percentage set by the BC provincial government (CPI-based).",
   "Landlords must give at least one month's written notice to end a tenancy. Landlords must give at least 3 months' written notice using form RTB-32L if the reason is personal use by the landlord or close family member (reduced from 4 months effective June 18, 2025).",
   "Fixed-term leases cannot require you to vacate at end of term unless specific statutory conditions are met.",
@@ -158,7 +158,7 @@ export default function VancouverPage() {
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The Residential Tenancy Branch handles disputes through a written or telephone
                   arbitration process. Vancouver-area applications are filed online or by phone.
-                  Hearings are typically conducted by telephone within 30 to 60 days of filing.
+                  Hearings are often held by telephone.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   For complex disputes, the Vancouver Tenants Union and the Tenant Resource Advisory

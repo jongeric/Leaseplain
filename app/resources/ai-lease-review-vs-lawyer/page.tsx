@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   { q: "When should I use AI lease review vs. a lawyer?", a: "Use AI review for a quick check before signing a standard residential lease. Use a lawyer when you face eviction, have a complex multi-year commercial lease, need advice on a specific legal situation, or require someone who can represent you." },
-  { q: "How much does a lawyer charge to review a lease in Canada?", a: "Lawyers typically charge $150–$350/hour for lease review. A basic residential lease review may take 1–2 hours. Free tenant legal clinics exist in most provinces for those who qualify based on income." },
+  { q: "How much does a lawyer charge to review a lease in Canada?", a: "Lawyer fees for lease review vary by lawyer and province, and some charge a flat fee, so ask for a quote upfront. Free tenant legal clinics exist in most provinces for those who qualify based on income." },
   { q: "Can LeasePlain catch the same problems a lawyer would?", a: "LeasePlain is effective at flagging common red flags, illegal clauses, and one-sided terms. Lawyers provide deeper analysis, professional accountability, and can advise on negotiation strategy and legal remedies — things AI cannot do." },
   { q: "What are free legal resources for Canadian tenants?", a: "Each province has legal aid and tenant clinics: Ontario's Community Legal Clinics, BC's TRAC, Alberta's Student Legal Services, and others. Many offer free or subsidized lease review and LTB/RTB application help." },
   { q: "Is there a middle ground between AI review and a full lawyer?", a: "Yes. Many tenants use LeasePlain first to understand their lease, then consult a legal clinic or lawyer only for the most serious flagged issues. This saves time and money while ensuring the biggest risks are professionally reviewed." },
@@ -165,7 +165,7 @@ export default function AILeaseReviewVsLawyerPage() {
                     <tbody>
                       {[
                         ["Speed", "Seconds", "Days or weeks"],
-                        ["Cost", "Free to low cost", "$200–500+/hr"],
+                        ["Cost", "Free to low cost", "Varies; ask for a quote"],
                         ["Legal advice", "No", "Yes"],
                         ["Court / LTB representation", "No", "Yes"],
                         ["Plain-English summary", "Yes", "Depends on lawyer"],
@@ -237,6 +237,8 @@ export default function AILeaseReviewVsLawyerPage() {
                 <ul className="flex flex-col gap-2">
                   {[
                     { label: "Free AI Lease Review", href: "/lease-analyzer" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
+                    { label: "How Much Does a Tenant Lawyer Cost?", href: "/blog/tenant-lawyer-cost-canada" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

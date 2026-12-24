@@ -103,7 +103,7 @@ export default function NovaScotiaSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Nova Scotia Security Deposit Rules: Half a Month &amp;amp; Refunds
+                Nova Scotia Security Deposit Rules: Half a Month &amp; Refunds
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Nova Scotia caps what a landlord can hold and sets a tight deadline to return it. Here&apos;s what a landlord can charge, what they can keep, and how to recover your deposit through the Residential Tenancies Program.
@@ -122,7 +122,7 @@ export default function NovaScotiaSecurityDepositRulesPage() {
                   "Dispute an unfair hold through the <strong>Residential Tenancies Program</strong> — move-in/move-out photos help.",
                 ]} />
                 <ContextCta variant="deposit" province="NS" ctaId="blog_nova_scotia_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

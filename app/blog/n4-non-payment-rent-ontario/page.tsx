@@ -141,7 +141,7 @@ export default function N4NonPaymentRentOntarioPage() {
                   "At the hearing you can propose a <strong>repayment plan</strong> instead of eviction.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_n4_non_payment_rent_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

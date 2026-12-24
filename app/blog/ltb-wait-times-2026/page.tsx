@@ -141,7 +141,7 @@ export default function LTBWaitTimes2026Page() {
                   "File anyway — it preserves your rights, and many cases settle faster through <strong>LTB mediation</strong>. (Check Tribunals Ontario for current figures.)",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_ltb_wait_times_2026_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

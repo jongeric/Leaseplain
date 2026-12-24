@@ -25,7 +25,7 @@ const protections = [
   "Deposits must be returned within 30 days of move-out, with an itemized written statement of any deductions.",
   "HB 404 also added a statutory duty of habitability — landlords must keep units fit for human habitation.",
   "No rent control: state law preempts any Georgia city or county from capping rent.",
-  "Eviction is a court process (a 'dispossessory' action). A landlord must demand possession before filing, and only a court order can remove a tenant.",
+  "Eviction is a court process (a 'dispossessory' action). Under HB 404 (O.C.G.A. § 44-7-50(c)), for non-payment of rent a landlord must give a 3-business-day written notice to pay or vacate before filing, and only a court order can remove a tenant.",
   "No statutory notice period is fixed for routine landlord entry — the lease governs.",
   "For a month-to-month tenancy, a landlord must give 60 days' notice to terminate; a tenant must give 30 days.",
 ];
@@ -166,6 +166,10 @@ export default function GeorgiaPage() {
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "Eviction Notice Periods by State", href: "/united-states/eviction-notice-periods-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Georgia?", href: "/answers/how-much-can-my-landlord-raise-rent-in-georgia" },
+                      { label: "What is the security deposit limit in Georgia?", href: "/answers/what-is-the-security-deposit-limit-in-georgia" },
+                      { label: "Can my landlord enter without notice in Georgia?", href: "/answers/can-my-landlord-enter-without-notice-in-georgia" },
+                      { label: "How much notice to evict in Georgia?", href: "/answers/how-much-notice-to-evict-in-georgia" },
                       { label: "Florida Tenant Rights", href: "/united-states/florida" },
                     ].map((l) => (
                       <li key={l.href}>

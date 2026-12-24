@@ -87,7 +87,7 @@ const options = [
       "No knowledge of current provincial tenancy law",
       "No structured output — requires you to know what to ask",
       "High hallucination risk for specific legal rules",
-      "Cannot identify Ontario-specific violations (e.g. illegal key deposits)",
+      "Cannot identify Ontario-specific violations (e.g. key deposits above the replacement cost)",
       "Conversation data may be used for training",
     ],
     bestFor:

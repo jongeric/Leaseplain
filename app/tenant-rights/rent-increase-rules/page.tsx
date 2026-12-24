@@ -41,7 +41,7 @@ const ontarioGuidelines = [
 
 const ontarioRules = [
   "Rent can only be increased once every 12 months for the same tenant.",
-  "The landlord must give at least 90 days written notice using Form N1 (within-guideline) or Form N2 (above-guideline application).",
+  "The landlord must give at least 90 days written notice using Form N1, or Form N2 for a unit partly exempt from the guideline (such as one first occupied for residential purposes after November 15, 2018).",
   "The increase must not exceed the annual Rent Increase Guideline unless a legal exemption applies.",
   "Units first occupied for residential purposes after November 15, 2018 have no rent control — the guideline does not apply.",
   "Non-profit housing and some care homes may also be exempt from the guideline.",
@@ -61,7 +61,7 @@ const provincialTable = [
   {
     province: "Ontario",
     rentControl: "Yes (pre-Nov 15, 2018 units)",
-    currentCap: "2.1% (2026)",
+    currentCap: "2.1% (2026); 1.9% (2027)",
     noticePeriod: "90 days minimum",
     form: "Form N1 / N2",
     disputeBody: "Landlord and Tenant Board (LTB)",
@@ -69,9 +69,9 @@ const provincialTable = [
   {
     province: "British Columbia",
     rentControl: "Yes (all units)",
-    currentCap: "2.3% (2026)",
+    currentCap: "2.3% (2026); 2.2% (2027)",
     noticePeriod: "3 full rental months",
-    form: "RTB-7 or letter",
+    form: "RTB-7",
     disputeBody: "Residential Tenancy Branch (RTB)",
   },
   {
@@ -93,7 +93,7 @@ const provincialTable = [
   {
     province: "Manitoba",
     rentControl: "Yes",
-    currentCap: "1.8% (2026)",
+    currentCap: "1.8% (2026); 3.0% (2027)",
     noticePeriod: "3 months minimum",
     form: "Written notice",
     disputeBody: "Residential Tenancies Branch",
@@ -102,7 +102,7 @@ const provincialTable = [
     province: "Saskatchewan",
     rentControl: "No",
     currentCap: "No cap",
-    noticePeriod: "1 month (monthly); 3 months (annual)",
+    noticePeriod: "12 months (6 months for SKLA/NPHPS members)",
     form: "Written notice",
     disputeBody: "Office of Residential Tenancies (ORT)",
   },
@@ -110,9 +110,9 @@ const provincialTable = [
     province: "New Brunswick",
     rentControl: "Yes (since Feb 2025)",
     currentCap: "3% per year",
-    noticePeriod: "3 months",
+    noticePeriod: "6 months",
     form: "Written notice",
-    disputeBody: "Residential Tenancy Tribunal (RTT)",
+    disputeBody: "Tenant and Landlord Relations Office",
   },
   {
     province: "Nova Scotia",
@@ -125,7 +125,7 @@ const provincialTable = [
   {
     province: "PEI",
     rentControl: "Yes",
-    currentCap: "2% (2026)",
+    currentCap: "2.0% (2026); 2.1% (2027)",
     noticePeriod: "3 months",
     form: "Written notice",
     disputeBody: "Director of Residential Tenancy (IRAC)",
@@ -135,7 +135,7 @@ const provincialTable = [
 const faqItems = [
   {
     q: "What is the Ontario rent increase guideline for 2026?",
-    a: "The Ontario rent increase guideline for 2026 is 2.1%. This is the maximum a landlord can raise rent for most existing tenants without applying to the Landlord and Tenant Board (LTB) for an above-guideline increase. The guideline is published each fall by the Ministry of Municipal Affairs and Housing and takes effect January 1 of the following year. It is based on the Ontario Consumer Price Index.",
+    a: "The Ontario rent increase guideline is 2.1% for 2026 and 1.9% for 2027. This is the maximum a landlord can raise rent for most existing rent-controlled tenants without applying to the Landlord and Tenant Board (LTB) for an above-guideline increase. The guideline is published each fall by the Ministry of Municipal Affairs and Housing and takes effect January 1 of the following year. It is based on the Ontario Consumer Price Index.",
   },
   {
     q: "Is my apartment exempt from rent control in Ontario?",
@@ -143,11 +143,11 @@ const faqItems = [
   },
   {
     q: "Can my landlord raise rent above the guideline?",
-    a: "In Ontario, a landlord can apply to the LTB for an above-guideline increase (AGI) if they have experienced extraordinary increases in property taxes, municipal utility costs, or have made significant capital expenditures (major repairs or improvements). The landlord must serve you with a copy of the AGI application, and you have the right to contest it at a hearing. Even if an AGI is granted, the increase is phased in over three years.",
+    a: "In Ontario, a landlord can apply to the LTB for an above-guideline increase (AGI) for extraordinary increases in municipal taxes and charges, eligible capital expenditures (major repairs or replacements), or operating costs related to third-party security services (utility costs are no longer an eligible ground). The landlord must serve you with a copy of the AGI application, and you have the right to contest it at a hearing. Even if an AGI is granted, the increase is phased in over three years.",
   },
   {
     q: "How do I dispute a rent increase in BC?",
-    a: "In British Columbia, if your landlord gives you a rent increase that exceeds the annual allowable increase set by the provincial government (2.3% for 2026, down from 3% in 2025), you can dispute it with the Residential Tenancy Branch (RTB). File a dispute resolution application online at gov.bc.ca/tenants. The landlord must give you at least 3 full rental months notice in writing before the increase takes effect, and it can only happen once every 12 months. Keep all written notices as evidence.",
+    a: "In British Columbia, if your landlord gives you a rent increase that exceeds the annual allowable increase set by the provincial government (2.3% for 2026 and 2.2% for 2027), you can dispute it with the Residential Tenancy Branch (RTB). File a dispute resolution application online at gov.bc.ca/tenants. The landlord must give you at least 3 full rental months notice in writing before the increase takes effect, and it can only happen once every 12 months. Keep all written notices as evidence.",
   },
   {
     q: "Which Canadian provinces have no rent control?",
@@ -196,11 +196,11 @@ export default function RentIncreaseRulesPage() {
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
               <Link href="/tenant-rights" className="hover:underline">Tenant Rights</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Rent Increase Rules</span>
-            </div>
+            </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <TrendingUp className="w-3.5 h-3.5" aria-hidden="true" />
               Tenant Rights Guide
@@ -292,9 +292,9 @@ export default function RentIncreaseRulesPage() {
                 </p>
                 <ul className="flex flex-col gap-2.5 text-sm text-slate-700 mb-4">
                   {[
-                    "Extraordinary increases in property taxes or municipal utility costs",
+                    "Extraordinary increases in municipal taxes and charges (utility costs are no longer an eligible AGI ground)",
                     "Significant capital expenditures — major repairs or improvements to the building",
-                    "Increases in operating costs for security services",
+                    "Operating costs related to third-party security services",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <CheckCircle className="w-4 h-4 text-slate-300 mt-0.5 flex-shrink-0" aria-hidden="true" />
@@ -334,13 +334,13 @@ export default function RentIncreaseRulesPage() {
                 <p className="text-sm text-slate-500 mb-5">Residential Tenancy Act · Residential Tenancy Branch (RTB)</p>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "BC rent control applies to ALL residential units — there is no new-unit exemption like Ontario.",
-                    "The annual allowable increase is set each fall by the provincial government and takes effect January 1.",
-                    "2025 allowable increase: 3.0%. 2026 allowable increase: 2.3% (announced by BC government).",
-                    "The increase was previously tied to BC CPI, but the formula was restructured — now it is simply the government-announced figure.",
+                    "BC's annual limit has no new-building exemption like Ontario's. It doesn't apply to tenancies outside the Act, such as co-op housing or non-profit housing where rent is geared to income.",
+                    "The province announces each year's limit in advance (the 2027 limit was announced August 27, 2026), and it takes effect January 1.",
+                    "2025 allowable increase: 3.0%. 2026: 2.3%. 2027: 2.2%.",
+                    "Since 2019 the limit equals BC inflation (the formula used to add 2% on top). In some years, such as 2021 and 2023, the province set it below inflation.",
                     "Rent can only be increased once every 12 months for the same tenant in the same unit.",
-                    "Landlords must give at least 3 full rental months written notice before the increase takes effect. The effective date must be the last day of a rental period.",
-                    "Proper notice can be given using RTB-7 form or a written letter that includes the amount of the increase and the date it takes effect.",
+                    "Landlords must give written notice of a rent increase at least 3 months before the effective date of the increase.",
+                    "The notice must be in the approved form (RTB-7, Notice of Rent Increase).",
                     "If the notice does not meet legal requirements, the increase is not enforceable.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
@@ -374,10 +374,9 @@ export default function RentIncreaseRulesPage() {
                 </div>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "Rent can only be increased once every 12 months for the same tenant (in force since 2023 amendments to the Residential Tenancies Statutes Amendment Act).",
-                    "For annual (fixed-term) tenancies: at least 3 full months written notice required.",
-                    "For periodic (month-to-month) tenancies: one full rental period written notice required.",
-                    "Notice must state the new rent amount and the date it takes effect.",
+                    "Rent can only be increased once every 365 days for the same tenant (RTA s. 14(4)).",
+                    "On a periodic tenancy, written notice is required: at least 3 full tenancy months (monthly), 12 full tenancy weeks (weekly), or 90 days (any other periodic tenancy).",
+                    "The notice must be dated and signed by the landlord and state the date the increase takes effect. An increase during a fixed term is not allowed unless the 365 days have passed and the term has ended.",
                     "Tenants cannot challenge the amount of an increase at the RTDRS — only procedural violations (improper notice, more than one increase in 12 months) can be disputed.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
@@ -402,11 +401,11 @@ export default function RentIncreaseRulesPage() {
                   {[
                     "For leases of 12 months or more, the landlord must send written notice of lease renewal (with any proposed rent change) between 3 and 6 months before the lease expires.",
                     "For leases shorter than 12 months, notice must be given between 1 and 2 months before expiry.",
-                    "The tenant has 1 month from receipt of the renewal notice to: (a) accept the proposed rent, (b) refuse the proposed rent and propose a different amount, or (c) refuse to renew the lease.",
-                    "If the tenant refuses the proposed increase, the landlord can apply to the TAL to fix the rent. If the landlord does not apply within 1 month, the lease renews at the tenant's proposed rent.",
-                    "Typical TAL-guided increases vary by building type — recent years have seen suggested increases of 4–8% depending on property expenses, taxes, and operating costs.",
+                    "The tenant has 1 month from receipt of the renewal notice to: (a) accept the proposed rent, (b) refuse the increase and renew the lease, or (c) not renew the lease and move out.",
+                    "If the tenant refuses the increase and renews, the landlord can apply to the TAL to fix the rent. If the landlord does not apply within 1 month, the lease renews at the existing rent.",
+                    "The TAL publishes an annual estimate of reasonable increases based on factors such as inflation, taxes, insurance and building expenses; its basic percentage for 2026 is 3.1%.",
                     "Security deposits of any kind are illegal in Quebec.",
-                    "Any tenant can challenge a proposed increase at the TAL without paying a filing fee.",
+                    "A tenant who refuses a proposed increase can contest it at the TAL, which charges a filing fee (lower for some rent-modification applications).",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
                       <CheckCircle className="w-4 h-4 text-indigo-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
@@ -422,12 +421,12 @@ export default function RentIncreaseRulesPage() {
                 <p className="text-sm text-slate-500 mb-5">The Residential Tenancies Act · Residential Tenancies Branch</p>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "Manitoba has provincial rent control through the Rent Stabilization Program.",
-                    "The annual guideline was 3% for 2025; for 2026 it dropped to 1.8%.",
+                    "Manitoba has provincial rent regulation: most units can only go up by the annual guideline unless the RTB approves more.",
+                    "The annual guideline was 1.8% for 2026 and is 3.0% for 2027.",
                     "Landlords must give at least 3 months written notice before a rent increase takes effect.",
                     "Rent can only be raised once every 12 months.",
                     "Landlords may apply to the Residential Tenancies Branch for an above-guideline increase in exceptional circumstances.",
-                    "Tenants can dispute improper increases with the Residential Tenancies Branch — there is no filing fee for tenants.",
+                    "Tenants can dispute an improper increase with the Residential Tenancies Branch; contact the Branch to confirm any fee before filing.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
                       <CheckCircle className="w-4 h-4 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
@@ -449,9 +448,9 @@ export default function RentIncreaseRulesPage() {
                 </div>
                 <ul className="flex flex-col gap-3">
                   {[
-                    "Rent can only be raised once every 12 months for an existing tenant.",
-                    "For month-to-month tenancies: at least 1 full rental month written notice required.",
-                    "For annual fixed-term tenancies: at least 3 months written notice required.",
+                    "On a periodic tenancy, landlords who are not members of a prescribed association must give 12 months' written notice; landlords in good standing with a prescribed association (SKLA or NPHPS) give 6 months.",
+                    "A periodic increase can't take effect until the later of 18 months after the tenancy began and 12 months after the last increase (s. 54).",
+                    "During a fixed term, rent can rise only as the written agreement specifies; for a renewal the landlord uses the ORT's Two Month Notice of Intention.",
                     "Tenants can file with the ORT if procedural notice rules are violated, but cannot challenge the amount of the increase.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
@@ -469,11 +468,11 @@ export default function RentIncreaseRulesPage() {
                 <div className="space-y-6">
                   <div className="border border-slate-100 rounded-xl p-5">
                     <h3 className="font-semibold text-slate-900 mb-1">New Brunswick</h3>
-                    <p className="text-xs text-slate-500 mb-3">Residential Tenancies Act · Residential Tenancy Tribunal (RTT)</p>
+                    <p className="text-xs text-slate-500 mb-3">Residential Tenancies Act · Tenant and Landlord Relations Office</p>
                     <p className="text-sm text-slate-700 leading-relaxed">
                       A 3% annual cap on rent increases has been in place since February 2025. Landlords must
-                      give at least 3 months written notice. Tenants can file a dispute with the Residential
-                      Tenancy Tribunal (RTT) at no cost — the RTT is free for tenants.
+                      give at least 6 months written notice. Tenants can request a review through the
+                      Tenant and Landlord Relations Office within 60 days of the notice; there is no fee.
                     </p>
                   </div>
 
@@ -483,17 +482,17 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed">
                       Nova Scotia's Interim Residential Rental Increase Cap Act set a 5% annual cap, which has
                       been extended through 2027. Landlords must give at least 4 months written notice.
-                      Disputes are handled by the Residential Tenancies Program — free for tenants.
+                      Disputes go to the Residential Tenancies Program; applying costs $31.15 (Form J), which can be waived on income grounds.
                     </p>
                   </div>
 
                   <div className="border border-slate-100 rounded-xl p-5">
                     <h3 className="font-semibold text-slate-900 mb-1">Prince Edward Island</h3>
-                    <p className="text-xs text-slate-500 mb-3">Rental of Residential Property Act · Director of Residential Tenancy (IRAC)</p>
+                    <p className="text-xs text-slate-500 mb-3">Residential Tenancy Act · Director of Residential Tenancy (IRAC)</p>
                     <p className="text-sm text-slate-700 leading-relaxed">
                       The Director of Residential Tenancy (part of the Island Regulatory and Appeals Commission)
-                      sets annual increase caps. The cap was 3% for both 2024 and 2025, dropping to 2% for
-                      2026. Landlords must give 3 months written notice. Disputes are filed with IRAC at no cost.
+                      sets annual increase caps. The allowable increase was 3% for 2024, 2.3% for 2025 and
+                      2% for 2026, and is 2.1% for 2027. Landlords must give 3 months written notice. Disputes are filed with the Residential Tenancy Office (IRAC).
                     </p>
                   </div>
                 </div>
@@ -510,8 +509,8 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed mb-3">
                       NYC's Rent Stabilization system covers approximately 1 million apartments, primarily in
                       buildings built before 1974 with 6+ units. The Rent Guidelines Board sets annual
-                      increases: for leases commencing October 1, 2025 through September 30, 2026, the increases
-                      are <strong>3% for 1-year leases</strong> and <strong>4.5% for 2-year leases</strong>. Landlords must renew
+                      increases: for leases commencing October 1, 2026 through September 30, 2027, Rent Guidelines Board Order #58 sets the increase at
+                      <strong>0% for both 1-year and 2-year leases</strong>. Landlords must renew
                       stabilized leases at the legal regulated rent. Rent-controlled units (a separate,
                       older category) have even stronger protections.
                     </p>
@@ -544,9 +543,9 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed">
                       The LA Rent Stabilization Ordinance (RSO) covers most residential units in buildings
                       constructed on or before October 1, 1978. The allowable annual increase for the
-                      July 1, 2025–June 30, 2026 period is 3%. The Housing and Community Investment Department (HCIDLA) administers the
+                      July 1, 2026–June 30, 2027 period is 3%. The Los Angeles Housing Department (LAHD) administers the
                       RSO. Landlords must register RSO units and cannot raise rent above the allowable amount
-                      without HCIDLA approval. San Francisco, Oakland, and San Jose each have their own
+                      without LAHD approval. San Francisco, Oakland, and San Jose each have their own
                       separate local rent control ordinances with distinct rules.
                     </p>
                   </div>
@@ -586,7 +585,7 @@ export default function RentIncreaseRulesPage() {
                 </p>
               </div>
 
-              <ContextCta variant="lease-check" ctaId="tenant_rights_rent_increase_rules_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_rent_increase_rules_lawyer_before_faq" />
               {/* ── FAQ ── */}
               <div id="faq">
                 <h2 className="text-2xl font-bold text-slate-900 mb-5">Frequently Asked Questions</h2>

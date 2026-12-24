@@ -19,12 +19,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Manitoba Notice to End Tenancy: How Much Notice? (2026) | LeasePlain",
-  description: "Manitoba tenants must give one full rental period's written notice, ending on the last day of a period. Landlord notice periods and fixed terms explained.",
+  description: "Manitoba tenants give notice on or before the last day of a rental period, effective the last day of the next one. Landlords give 3 to 5 months for own use, by vacancy rate.",
   path: "/blog/manitoba-notice-to-end-tenancy",
-  ogDescription: "Tenant and landlord notice periods to end a tenancy in Manitoba, explained.",
+  ogDescription: "Tenant and landlord notice periods in Manitoba: monthly tenancies, fixed-term renewals, vacancy-rate tiers, unpaid rent.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-12-06T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/manitoba-notice-to-end-tenancy/opengraph-image.png",
   keywords: ["how much notice to move out manitoba", "notice to end tenancy manitoba", "one month notice manitoba", "landlord notice manitoba", "ending tenancy manitoba"],
 });
@@ -32,19 +32,23 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much notice do I give to move out in Manitoba?",
-    a: "For a month-to-month tenancy, at least one full month's written notice ending on the last day of a rental period. A fixed-term lease ends on its end date and otherwise continues month-to-month.",
+    a: "For a month-to-month tenancy, give notice on or before the last day of a rental period, to take effect no earlier than the last day of the following rental period (Residential Tenancies Act, s. 87(2)). If rent is due on the 1st, notice on or before March 31 ends the tenancy April 30.",
   },
   {
-    q: "How much notice does my landlord have to give in Manitoba?",
-    a: "For owner-occupation, 3 to 5 months, depending on the local rental vacancy rate (3 months where it is 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%), under the Residential Tenancies Regulation. For unpaid rent, once rent is three days overdue, a notice with a move-out date that you can stop by paying the full amount in the notice by that date (s. 95.1). Other reasons have their own set notice periods, and the notice must state the reason.",
+    q: "Can I give notice verbally in Manitoba?",
+    a: "The Residential Tenancies Branch's guide says a tenant may give notice orally, but a landlord can ask you to sign a notice to confirm you're moving, and if you refuse to sign you haven't given proper notice and the tenancy continues. Put your notice in writing and keep a copy.",
+  },
+  {
+    q: "How much notice does a Manitoba landlord have to give?",
+    a: "For own use, demolition, renovation that needs the unit vacant, or a change to non-residential use: 3 months where the vacancy rate is 3% or higher, 4 months at 2% to 2.9%, and 5 months below 2% (Residential Tenancies Regulation, s. 13). For a sale to a buyer who will move in: 1 or 3 months (Regulation, s. 12). For unpaid rent, a notice can be given once rent is three days overdue — on the fifth day of the rental payment period (for example, May 5 when rent was due May 1, per the RTB Guidebook and Act s. 95.1).",
   },
   {
     q: "Do I have to move out when my fixed-term lease ends in Manitoba?",
-    a: "Not necessarily. If you stay past the end date without signing a new term, the tenancy usually continues month-to-month. You can't be evicted just because the fixed term ended — the landlord still needs a valid reason and proper notice.",
+    a: "Not automatically. The landlord must give you a renewal agreement at least 3 months before the end date, and you have until 2 months before the end date to sign and return it; if you don't, the tenancy ends on the end date. If the landlord fails to give you the renewal and you stay, the agreement is deemed renewed for the same term or 12 months, whichever is shorter (Act, s. 21).",
   },
   {
-    q: "Can I be evicted for unpaid rent in Manitoba?",
-    a: "Yes. If rent is still unpaid three days after it's due, the landlord can give a notice that states the amount owed and a move-out date (Residential Tenancies Act, s. 95.1). Paying the full amount in the notice, plus any allowed costs, by that date avoids termination. Only the Residential Tenancies Branch process — not the landlord directly — can force you out.",
+    q: "Can a Manitoba landlord evict me for unpaid rent?",
+    a: "A landlord can give a notice once rent is three days overdue, stating the amount owed and the date you must vacate; paying the full amount in the notice before that date avoids termination (Act, s. 95.1). Only an order of possession, enforced through the court, lets the landlord actually regain possession (s. 80(2), s. 157(2)).",
   },
 ];
 
@@ -53,10 +57,10 @@ export default function ManitobaNoticeToEndTenancyPage() {
     <>
       <ArticleSchema
         headline={"How Much Notice to End a Tenancy in Manitoba?"}
-        description={"How much notice you must give to move out of a Manitoba rental, and how much notice your landlord must give you. Monthly tenancy notice, owner-occupation, fixed terms, and what makes a notice valid."}
+        description={"Manitoba tenants on month-to-month tenancies give notice on or before the last day of a rental period, effective the last day of the next one. Landlords must give 3, 4 or 5 months for own use, demolition or renovation, depending on the local vacancy rate."}
         url="https://leaseplain.com/blog/manitoba-notice-to-end-tenancy"
         datePublished="2026-09-11"
-        dateModified="2026-12-06"
+        dateModified="2026-12-14"
         keywords={["how much notice to move out manitoba", "notice to end tenancy manitoba", "one month notice manitoba"]}
       />
       <BreadcrumbSchema items={[
@@ -107,7 +111,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
                 How Much Notice to End a Tenancy in Manitoba?
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Ending a tenancy in Manitoba depends on the type of tenancy and who&apos;s ending it. Getting the timing right is what makes a notice count. Here&apos;s how it works.
+                A Manitoba tenant on a month-to-month tenancy gives notice on or before the last day of a rental period, to take effect no earlier than the last day of the next one — in practice, one full period. A landlord who needs the unit for own use, demolition or renovation must give 3, 4 or 5 months, depending on the local vacancy rate.
               </p>
             </div>
           </section>
@@ -116,44 +120,42 @@ export default function ManitobaNoticeToEndTenancyPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Monthly tenants give <strong>one full month's written notice</strong> ending on the last day of a rental period.",
-                  "A fixed-term lease <strong>continues month-to-month</strong> after its end date — you can't be evicted just because the term ended.",
-                  "Landlord owner-occupation needs <strong>3 to 5 months' notice</strong>, depending on the local vacancy rate; an unpaid-rent notice can be given once rent is three days overdue.",
-                  "An unpaid-rent notice can usually be <strong>stopped by paying</strong> what you owe.",
-                  "Only the <strong>Residential Tenancies Branch</strong> process — not the landlord directly — can force you out.",
+                  "Month-to-month tenants give notice <strong>on or before the last day of a rental period</strong>, effective the last day of the next one (s. 87(2)).",
+                  "A written fixed term ends on its end date, but the landlord must offer a <strong>renewal at least 3 months before</strong> it; you must sign and return it at least 2 months before.",
+                  "Own use, demolition, renovation or non-residential use: <strong>3, 4 or 5 months</strong> depending on the vacancy rate (Regulation, s. 13).",
+                  "Unpaid rent: a notice can be given once rent is <strong>three days overdue</strong> (on the fifth day of the rental period, e.g., May 5 if due May 1); paying the full amount before the move-out date stops it (s. 95.1).",
+                  "A notice isn't an eviction: a landlord can't take possession without an <strong>order of possession</strong> that is enforced through the court.",
                 ]} />
                 <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline updated="December 2026" jurisdiction="Manitoba's Residential Tenancies Act and Regulation" />
                 <TableOfContents />
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">If You Want to Move Out</h2>
-                  <p className="text-slate-700 leading-relaxed">For a <strong>month-to-month tenancy</strong>, you must give at least <strong>one full month&apos;s written notice</strong>, ending on the last day of a rental period. So to leave at the end of a month, give notice before that month begins.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How much notice do I give to move out of a Manitoba rental?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">On a month-to-month tenancy you give notice <strong>on or before the last day of a rental period</strong>, and it takes effect no earlier than the <strong>last day of the following rental period</strong> (<em>Residential Tenancies Act</em>, s. 87(2)). In practice that is one full rental period. The RTB&apos;s guide gives two examples: if rent is due on the 1st, give notice on or before March 31 to move out April 30; if rent is due on the 15th, give notice on or before March 14 to move out April 14.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">The RTB&apos;s guide says a tenant may give notice orally, but a landlord can ask you to sign a notice confirming you&apos;re leaving — and if you won&apos;t sign, you haven&apos;t given proper notice and the tenancy continues. So put it in writing, date it, and keep a copy.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">Shorter notice is possible only in narrow cases. The guide says a tenant can give <strong>five days&apos; notice</strong> if their health or safety is at risk, and a tenant who didn&apos;t get possession of the unit on the day the tenancy was to begin may end it without notice (s. 88(1)).</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Fixed-Term Leases</h2>
-                  <p className="text-slate-700 leading-relaxed">A <strong>fixed-term lease</strong> ends on its end date. If you stay past it (and don&apos;t sign a new term), it usually continues as a <strong>month-to-month</strong> tenancy with the same one-month notice rules. You can&apos;t be forced out simply because the fixed term ended.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What happens when a fixed-term lease ends in Manitoba?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">A written fixed-term tenancy ends on its end date if the tenant doesn&apos;t renew (s. 86). But the landlord must, <strong>at least 3 months before the end date</strong>, give you a new agreement for the same term with the same benefits and obligations, subject to any lawful rent increase (s. 21(1)). To renew, you sign and return it <strong>at least 2 months before the end date</strong>; if you don&apos;t, the tenancy ends on the date specified (s. 21(3)–(4)).</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">If the landlord <em>doesn&apos;t</em> give you the renewal on time and you stay, the existing agreement is deemed renewed for the <strong>same term or 12 months, whichever is shorter</strong> (s. 21(5)). If a fixed term isn&apos;t in writing but has an end date, you can end it on that date with at least one rental payment period&apos;s notice (s. 87(1)).</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">When the Landlord Ends a Tenancy</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">A landlord needs a valid reason and the right notice:</p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Landlord or family owner-occupation:</strong> <strong>3 to 5 months&apos; notice</strong>, depending on the local vacancy rate (3 months at 3% or higher, 4 months at 2% to 2.9%, 5 months below 2%; Residential Tenancies Regulation, s. 13).</li>
-                    <li><strong>Major renovations or other permitted reasons:</strong> set notice periods apply.</li>
-                    <li>The notice must be in writing, signed and dated, state the reason, and give the correct end date.</li>
-                  </ul>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How much notice does a Manitoba landlord have to give?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">It depends on the reason. For the landlord (or a spouse, parent, spouse&apos;s parent, or adult child of the landlord or spouse) moving in (s. 98(1)(b)), and for demolition, renovations that require the unit to be vacant, or a change to non-residential use (s. 99), the Residential Tenancies Regulation (s. 13) sets the notice by the local vacancy rate:</p>
+                  <div className="overflow-x-auto rounded-xl border border-slate-200 mb-3"><table className="w-full text-left text-sm border-collapse bg-white"><thead><tr className="bg-slate-50 border-b border-slate-200"><th className="px-4 py-2 font-bold text-slate-700">Vacancy rate</th><th className="px-4 py-2 font-bold text-slate-700">Notice required</th></tr></thead><tbody><tr className="border-b border-slate-100"><td className="px-4 py-2">3% or higher</td><td className="px-4 py-2">3 months</td></tr><tr className="border-b border-slate-100"><td className="px-4 py-2">2% to 2.9%</td><td className="px-4 py-2">4 months</td></tr><tr><td className="px-4 py-2">Less than 2%</td><td className="px-4 py-2">5 months</td></tr></tbody></table></div>
+                  <p className="text-slate-700 leading-relaxed mb-3">The vacancy rate is taken from the most recent fall CMHC Rental Market Report: for Winnipeg, Brandon, Portage la Prairie, Steinbach or Thompson, that centre&apos;s rate; elsewhere, the Manitoba average for centres of 10,000 or more (Regulation, s. 11).</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">If the landlord has sold the building to a buyer who wants to move in (s. 98(1)(a)), Regulation s. 12 sets <strong>1 month</strong> for a tenancy with no end date where the vacancy rate is 3% or higher, and <strong>3 months</strong> otherwise or for a fixed-term tenancy. A notice can&apos;t take effect before a fixed term ends, and a tenant who lives with a child attending a school reasonably accessible to the unit can&apos;t be required to leave before the end of the school year (June 30) (s. 98(2), s. 99(2)).</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Problems Have Shorter Notice</h2>
-                  <p className="text-slate-700 leading-relaxed">For <strong>unpaid rent</strong>, once rent is three days overdue the landlord can give a notice stating the amount owed and a move-out date; paying the full amount in the notice by that date stops it (s. 95.1). For a breach of the tenancy agreement, the notice is at least one rental payment period, after a written warning you didn&apos;t fix (s. 96). In serious cases (significant safety risks, extraordinary damage or disturbance) a notice can take effect after as little as <strong>5 days</strong> (s. 96(3)).</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How much notice does a landlord need for unpaid rent or a breach?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3"><strong>Unpaid rent:</strong> if rent isn&apos;t paid within three days after it&apos;s due, the landlord may give a notice on the prescribed form stating the total owed (split into rent and any tenant services charge), the date you must vacate, and that you can avoid termination by paying the full amount before that date (s. 95.1). The Act doesn&apos;t fix a minimum number of days for the move-out date, and the director can void the notice if you pay in full before an order of possession is made, unless you&apos;ve been habitually late without reasonable cause (s. 95.1(5)).</p>
+                  <p className="text-slate-700 leading-relaxed mb-3"><strong>Breach of the Act or agreement:</strong> a notice must be at least one rental payment period, effective on the last day of a period, and only after you got written notice to fix the problem and didn&apos;t within a reasonable time (s. 96(1)–(2)). <strong>Serious cases</strong> — a significant risk to health or safety, extraordinary damage, or an extraordinary disturbance — can take effect after as little as five days (s. 96(3)).</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What Makes a Notice Valid</h2>
-                  <p className="text-slate-700 leading-relaxed">Any notice must be <strong>in writing</strong>, properly dated, name the rental, give the correct termination date, and (for a landlord) state the reason. A notice with the wrong date or missing details can be disputed through the Residential Tenancies Branch — so read it carefully before acting.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What makes a Manitoba termination notice valid?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">A landlord&apos;s notice must be on the prescribed form and state the reason; the RTB guide says a notice that isn&apos;t on the prescribed form may not be valid and enforceable. The landlord should deliver it to you in person or hand it to an adult at the unit, with every tenant named on it.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">A notice doesn&apos;t end the tenancy by itself if you disagree. A landlord can&apos;t take possession unless you&apos;ve left or abandoned the unit, or a writ of possession has been issued on an order of possession (s. 80(2)). If you get a notice, contact the Residential Tenancies Branch before you act on it.</p>
                 </div>
 
                 <ContextCta variant="lawyer" province="MB" ctaId="blog_manitoba_notice_to_end_tenancy_before_faq" />

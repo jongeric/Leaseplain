@@ -63,7 +63,7 @@ const usStates: {
     name: "Washington",
     href: "/united-states/washington",
     law: "RCW 59.18 + HB 1217 rent cap",
-    summary: "Statewide rent-increase cap (9.683% for 2026), just-cause eviction, and 90 days' notice of increases.",
+    summary: "Statewide rent-increase cap (9.683% for 2026, 10% for 2027), just-cause eviction, and 90 days' notice of increases.",
   },
   {
     name: "Georgia",

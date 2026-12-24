@@ -42,7 +42,7 @@ const SCENARIOS: Scenario[] = [
       MB: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
       SK: { verdict: "no", detail: "Reasonable notice required (usually 24 hours); exception: genuine emergency." },
       NS: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
-      NB: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
+      NB: { verdict: "no", detail: "Notice required except in a genuine emergency: at least 24 hours for viewings and inspections, and at least 7 days' written notice for routine maintenance." },
       PE: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
       NL: { verdict: "no", detail: "24 hours written notice required; exception: genuine emergency." },
     },
@@ -57,13 +57,13 @@ const SCENARIOS: Scenario[] = [
     results: {
       ON: { verdict: "no", detail: "12-month minimum between increases required." },
       BC: { verdict: "no", detail: "12-month minimum between increases required." },
-      AB: { verdict: "depends", detail: "No provincial cap, but most leases specify terms. 3 months notice required." },
+      AB: { verdict: "no", detail: "Alberta has no rent cap, but rent can't be increased until 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. A periodic tenancy needs written notice: 3 full tenancy months month-to-month, 12 full tenancy weeks week-to-week, or 90 days for other periodic tenancies." },
       QC: { verdict: "no", detail: "TAL controls rent increase process — once per year." },
       MB: { verdict: "no", detail: "12-month minimum between increases required." },
       SK: { verdict: "depends", detail: "No provincial cap, but increases must follow lease terms." },
       NS: { verdict: "no", detail: "12-month minimum between increases required." },
-      NB: { verdict: "depends", detail: "No provincial cap, but increases must follow lease terms and notice requirements." },
-      PE: { verdict: "no", detail: "Increases require IRAC approval — effectively limited to once per year." },
+      NB: { verdict: "no", detail: "New Brunswick caps rent increases at 3% every 12 months and requires six months' written notice." },
+      PE: { verdict: "no", detail: "An increase needs at least 3 months' written notice on the approved form and can't exceed the allowable annual increase set by the Director unless the Rental Office approves a larger increase." },
       NL: { verdict: "depends", detail: "No rent control, but increases must follow lease terms and notice requirements." },
     },
   },
@@ -123,7 +123,7 @@ const SCENARIOS: Scenario[] = [
       SK: { verdict: "depends", detail: "Security deposit capped at 1x monthly rent — allowed but regulated." },
       NS: { verdict: "depends", detail: "Security deposit capped at 0.5x monthly rent — allowed but regulated." },
       NB: { verdict: "depends", detail: "Security deposit capped at 1x monthly rent — allowed but regulated." },
-      PE: { verdict: "depends", detail: "Security deposit capped at 2x monthly rent — allowed but regulated." },
+      PE: { verdict: "depends", detail: "Security deposit capped at 1x monthly rent — allowed but regulated." },
       NL: { verdict: "depends", detail: "Security deposit capped at 75% of monthly rent — allowed but regulated." },
     },
   },
@@ -131,16 +131,16 @@ const SCENARIOS: Scenario[] = [
     id: 6,
     title: "Raise my rent during a fixed-term lease",
     explanation:
-      "The rent in a fixed-term lease is locked until the lease ends. The landlord can only raise rent at renewal, and must still follow provincial notice requirements and increase limits.",
+      "In most provinces, the rent in a fixed-term lease is locked until the lease ends, and the landlord can only raise rent at renewal while following provincial notice requirements and increase limits. In Saskatchewan, a fixed-term landlord can increase rent during the term by the percentage or dollar amount set out in the written tenancy agreement.",
     whatToDo:
-      "If your landlord tries to raise rent mid-lease, inform them in writing that the fixed-term rent cannot be changed. If they insist, file with your provincial tenancy tribunal.",
+      "If your landlord tries to raise rent mid-lease, check whether your written lease sets out that increase (in Saskatchewan it can). Otherwise, inform them in writing that the fixed-term rent cannot be changed. If they insist, file with your provincial tenancy tribunal.",
     results: {
       ON: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       BC: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       AB: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       QC: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       MB: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
-      SK: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
+      SK: { verdict: "depends", detail: "Rent can be increased during a fixed term by the percentage or dollar amount set out in the written tenancy agreement." },
       NS: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       NB: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
       PE: { verdict: "no", detail: "Rent is locked for the duration of the fixed term." },
@@ -197,7 +197,7 @@ const SCENARIOS: Scenario[] = [
     results: {
       ON: { verdict: "no", detail: "Application fees are illegal in Ontario." },
       BC: { verdict: "no", detail: "Application fees are illegal in BC." },
-      AB: { verdict: "no", detail: "Application fees are generally not permitted in Alberta." },
+      AB: { verdict: "yes", detail: "Alberta's Residential Tenancies Act doesn't prohibit rental application fees. Check whether the application says the fee is refundable." },
       QC: { verdict: "no", detail: "Application fees are not permitted in Quebec." },
       MB: { verdict: "no", detail: "Application fees are generally not permitted in Manitoba." },
       SK: { verdict: "no", detail: "Application fees are generally not permitted in Saskatchewan." },
@@ -233,7 +233,7 @@ const SCENARIOS: Scenario[] = [
     explanation:
       "Landlords generally cannot simply decide to end a tenancy without a valid legal reason. The eviction process requires proper forms, notice, and often a tribunal order.",
     whatToDo:
-      "If you receive an eviction notice, check whether the stated reason is a valid ground under your provincial law. If not, dispute the notice. In Ontario, you can file an T2 application. Always get advice from a tenant advocate or legal aid.",
+      "If you receive an eviction notice, check whether the stated reason is a valid ground under your provincial law. If not, dispute the notice. In Ontario, you can file a T2 application. Always get advice from a tenant advocate or legal aid.",
     results: {
       ON: { verdict: "no", detail: "Ontario requires a valid statutory reason (N12 personal use, N13 demolition, etc.) and an LTB order." },
       BC: { verdict: "depends", detail: "BC allows no-fault evictions for personal use or renovations with extended notice." },
@@ -263,7 +263,7 @@ const SCENARIOS: Scenario[] = [
       SK: { verdict: "no", detail: "Security deposit capped at 1x monthly rent." },
       NS: { verdict: "no", detail: "Security deposit capped at 0.5x monthly rent." },
       NB: { verdict: "no", detail: "Security deposit capped at 1x monthly rent." },
-      PE: { verdict: "no", detail: "Security deposit capped at 2x monthly rent." },
+      PE: { verdict: "no", detail: "Security deposit capped at 1x monthly rent." },
       NL: { verdict: "no", detail: "Security deposit capped at 75% of monthly rent." },
     },
   },
@@ -467,7 +467,7 @@ export default function LandlordQuizClient({ children }: { children?: React.Reac
               },
               {
                 q: "What if my landlord insists they're allowed to do something?",
-                a: "Politely point them to the relevant section of your provincial tenancy legislation. If they continue, file a complaint with your provincial tenancy tribunal — most are free for tenants.",
+                a: "Politely point them to the relevant section of your provincial tenancy legislation. If they continue, file a complaint with your provincial tenancy tribunal. Filing fees vary by province, and several provinces offer fee waivers.",
               },
               {
                 q: "Do these rules apply to all types of rentals?",

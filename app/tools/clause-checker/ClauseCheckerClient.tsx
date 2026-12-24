@@ -42,14 +42,14 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "high",
     flag: "Unrestricted Entry Clause",
     explanation:
-      "Landlords must give written notice (usually 24 hours) before entering. A clause allowing entry 'at any time' or 'without notice' violates provincial law.",
+      "Landlords must give written notice (usually 24 hours; in New Brunswick, at least 7 days for routine maintenance) before entering. A clause allowing entry 'at any time' or 'without notice' violates provincial law.",
   },
   {
     pattern: /increase\s+rent\s+at\s+any\s+time/i,
     risk: "high",
     flag: "Unlimited Rent Increase",
     explanation:
-      "This violates provincial rent increase guidelines. Landlords can only raise rent once per 12 months with proper notice and within provincial limits.",
+      "In most provinces a landlord can raise rent only once every 12 months, with the required written notice, and in provinces with rent control within the annual limit. A clause letting the landlord raise rent at any time cannot override those rules.",
   },
   {
     pattern: /tenant\s+(is\s+)?(responsible|liable)\s+for\s+all\s+repairs/i,
@@ -70,7 +70,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "high",
     flag: "Automatic Renewal / Rollover",
     explanation:
-      "Watch for clauses that automatically convert your lease to a longer fixed term. In most provinces, a fixed-term lease converts to month-to-month by default — not a new fixed term.",
+      "Watch for clauses that automatically convert your lease to a longer fixed term. In most provinces, a fixed-term lease converts to month-to-month by default — not a new fixed term. In Alberta and New Brunswick, a fixed-term lease ends on its end date.",
   },
   {
     pattern: /evict\s+without\s+notice/i,
@@ -92,7 +92,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "medium",
     flag: "No Pets Clause",
     explanation:
-      "Pet prohibition clauses are unenforceable in some provinces (e.g. Ontario). If you already have a pet, this clause may not be legally binding — but verify for your province.",
+      "In Ontario, a lease term prohibiting animals is void under Residential Tenancies Act s. 14. In most other provinces, a no-pets clause in the lease can be enforceable.",
   },
   {
     pattern: /no\s+subletting?/i,
@@ -120,7 +120,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "medium",
     flag: "Non-Refundable Deposit or Fee",
     explanation:
-      "Non-refundable deposits are illegal in most Canadian provinces. The only exception is a non-refundable pet deposit in some provinces (check yours).",
+      "Canadian provinces generally require deposits to be refundable, less lawful deductions. In Ontario, pet deposits are not allowed at all.",
   },
   {
     pattern: /inspect\s+(at\s+)?any\s+time/i,

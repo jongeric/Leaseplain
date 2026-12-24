@@ -13,15 +13,15 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Saskatchewan Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
-  description: "Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan.",
+  title: "Saskatchewan Tenant Rights (2026–2027): Rent Notice, Deposits & ORT | LeasePlain",
+  description: "Saskatchewan tenant rights under the Residential Tenancies Act, 2006: 12-month vs. 6-month rent increase notice, 1-month security deposit cap (7-business-day return), and ORT hearings.",
   path: "/canada/saskatchewan",
 });
 
 const tenantProtections = [
   "Security deposits are capped at one month's rent and must be held in trust by the landlord — the deposit cannot be commingled with the landlord's personal funds.",
   "If pets are permitted, the landlord may charge an additional pet deposit, but the combined security deposit and pet deposit cannot exceed one month's rent in total.",
-  "Landlords must give at least one month's written notice before any rent increase takes effect for a periodic tenancy.",
+  "For periodic tenancies, non-member landlords must give 12 months' written notice (and wait 18 months from tenancy start, once per 12 months); SKLA or NPHPS landlord-association members must give 6 months' notice (wait 12 months from start, once per 6 months).",
   "Rent cannot be increased during a fixed-term lease unless the lease agreement itself contains an explicit clause permitting it.",
   "The Office of Residential Tenancies (ORT) resolves disputes through hearings conducted by Hearing Officers across the province.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
@@ -92,7 +92,7 @@ export default function SaskatchewanPage() {
               Saskatchewan Tenant Rights: Lease Help Under the Residential Tenancies Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Saskatchewan's <em>Residential Tenancies Act, 2006</em> sets out the rights and obligations
+              Saskatchewan&apos;s <em>Residential Tenancies Act, 2006</em> sets out the rights and obligations
               of renters and landlords across the province. With no rent control but accessible dispute
               resolution through the Office of Residential Tenancies, Saskatchewan tenants in Saskatoon,
               Regina, and beyond need to know exactly what the law requires before signing a lease.
@@ -116,7 +116,7 @@ export default function SaskatchewanPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   The ORT handles applications related to security deposits, rent disputes, repair orders,
-                  illegal lockouts, and eviction proceedings. Both landlords and tenants pay a modest
+                  illegal lockouts, and eviction proceedings. Both landlords and tenants pay a $50
                   filing fee to bring applications. Hearings are generally conducted in person or by
                   telephone and are designed to be accessible without legal representation. ORT orders
                   are legally binding and can be filed in court for enforcement.
@@ -139,16 +139,16 @@ export default function SaskatchewanPage() {
                 <h3 className="font-semibold text-blue-900 mb-3">Saskatchewan Deposits Explained</h3>
                 <p className="text-sm text-blue-800 leading-relaxed mb-3">
                   Saskatchewan allows landlords to collect a <strong>security deposit</strong> at the
-                  start of a tenancy, capped at one month's rent — this deposit covers damage beyond
+                  start of a tenancy, capped at one month&apos;s rent — this deposit covers damage beyond
                   normal wear and tear at the end of the tenancy. If the landlord permits pets, they
                   may also charge an additional <strong>pet deposit</strong>, but the combined
-                  security deposit and pet deposit cannot exceed one month's rent in total.
+                  security deposit and pet deposit cannot exceed one month&apos;s rent in total.
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Both deposits must be held in trust and returned (with any applicable interest) within
                   7 business days if there is no dispute, or within 30 days with an itemized statement
-                  of any claimed deductions. Interest at the prescribed rate applies to deposits held for
-                  12 or more months. Tenants can apply to the ORT to recover deposits that are not
+                  of any claimed deductions. Interest is payable to the tenant only if the tenancy lasts
+                  five years or more. Tenants can apply to the ORT to recover deposits that are not
                   returned properly.
                 </p>
               </div>
@@ -206,10 +206,10 @@ export default function SaskatchewanPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="SK" ctaId="canada_saskatchewan_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
-                  { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must provide at least one full rental period's written notice (e.g., one month for monthly leases) before the increase takes effect." },
+                  { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must give written notice well in advance: for periodic tenancies, 12 months (6 months if the landlord is a member of an approved landlord association), and a fixed-term increase must be set out in the lease or agreed in writing." },
                   { q: "What is the security deposit limit in Saskatchewan?", a: "Saskatchewan caps security deposits at one month's rent. Landlords must provide a receipt and return the deposit within 7 business days of the tenancy ending, or within 30 days with an itemized statement of any claimed deductions." },
                   { q: "How do I file a dispute in Saskatchewan?", a: "Contact the Office of Residential Tenancies (ORT), which operates offices in Saskatoon and Regina and handles applications province-wide. Hearings are conducted in person, by phone, or by written submission." },
                   { q: "Can a Saskatchewan landlord refuse to rent to a tenant with pets?", a: "Yes, Saskatchewan landlords may include pet-restriction clauses in leases. However, service animals and guide dogs cannot be refused under The Saskatchewan Human Rights Code." },
@@ -241,6 +241,9 @@ export default function SaskatchewanPage() {
                   {[
                     { label: "Canadian Tenant Rights Guide", href: "/tenant-rights/canada" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "Is there rent control in Saskatchewan?", href: "/answers/is-there-rent-control-in-saskatchewan" },
+                    { label: "How much deposit can a landlord charge in Saskatchewan?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-saskatchewan" },
+                    { label: "How much notice do I give to move out in Saskatchewan?", href: "/answers/how-much-notice-to-move-out-saskatchewan" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

@@ -50,11 +50,11 @@ export const DIRECTORY_CITIES: DirectoryCity[] = [
   // New Brunswick
   { slug: "moncton", name: "Moncton", province: "NB", region: "New Brunswick", blurb: "New Brunswick's largest city, where deposits are held by the Tenant and Landlord Relations Office." },
   { slug: "fredericton", name: "Fredericton", province: "NB", region: "New Brunswick", blurb: "New Brunswick's capital, with a large student and government-worker rental population." },
-  { slug: "saint-john", name: "Saint John", province: "NB", region: "New Brunswick", blurb: "A historic port city covered by the same Residential Tenancies Tribunal." },
+  { slug: "saint-john", name: "Saint John", province: "NB", region: "New Brunswick", blurb: "A historic port city served by the same province-wide Tenant and Landlord Relations Office." },
   // Prince Edward Island
   { slug: "charlottetown", name: "Charlottetown", province: "PE", region: "Prince Edward Island", blurb: "PEI's capital and largest rental market, home to the IRAC Residential Tenancy Office." },
   // Newfoundland & Labrador
-  { slug: "st-johns", name: "St. John's", province: "NL", region: "Newfoundland & Labrador", blurb: "Newfoundland's capital and largest rental market, covered by Residential Tenancies (Service NL)." },
+  { slug: "st-johns", name: "St. John's", province: "NL", region: "Newfoundland & Labrador", blurb: "Newfoundland's capital and largest rental market, covered by Residential Tenancies (Government Services)." },
 ];
 
 export function getCity(slug: string): DirectoryCity | undefined {
@@ -163,7 +163,7 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
   NS: {
     code: "NS",
     name: "Nova Scotia",
-    tribunal: "Residential Tenancies",
+    tribunal: "Residential Tenancies Program",
     tribunalFull: "Residential Tenancies Program",
     lawSociety: "Nova Scotia Barristers' Society",
     legalAid: "Nova Scotia Legal Aid",
@@ -195,11 +195,11 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
   NB: {
     code: "NB",
     name: "New Brunswick",
-    tribunal: "RTT",
-    tribunalFull: "Residential Tenancies Tribunal",
+    tribunal: "TLRO",
+    tribunalFull: "Tenant and Landlord Relations Office",
     lawSociety: "Law Society of New Brunswick",
     legalAid: "Legal Aid New Brunswick",
-    systemNote: "New Brunswick's tenant-help system is province-wide, run through the Residential Tenancies Tribunal (Service New Brunswick), which also holds deposits.",
+    systemNote: "New Brunswick's tenant-help system is province-wide, run through the Tenant and Landlord Relations Office, which holds security deposits and takes tenant applications (including at Service New Brunswick centres). A landlord seeking an eviction applies to the Tenant and Landlord Relations Office.",
     guides: [
       { label: "New Brunswick rent increase rules", href: "/blog/new-brunswick-rent-increase-rules" },
       { label: "The New Brunswick eviction process", href: "/blog/new-brunswick-eviction-process" },
@@ -227,11 +227,11 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
   NL: {
     code: "NL",
     name: "Newfoundland & Labrador",
-    tribunal: "Residential Tenancies",
-    tribunalFull: "Residential Tenancies (Service NL)",
+    tribunal: "Residential Tenancies Office",
+    tribunalFull: "Residential Tenancies (Government Services)",
     lawSociety: "Law Society of Newfoundland and Labrador",
     legalAid: "Newfoundland and Labrador Legal Aid",
-    systemNote: "Newfoundland and Labrador's tenant-help system is province-wide, run through Residential Tenancies (Service NL).",
+    systemNote: "Newfoundland and Labrador's tenant-help system is province-wide, run through Residential Tenancies (Government Services).",
     guides: [
       { label: "Newfoundland rent increase rules", href: "/blog/newfoundland-rent-increase-rules" },
       { label: "The Newfoundland eviction process", href: "/blog/newfoundland-eviction-process" },
@@ -343,9 +343,9 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the RTB",
       who: "The default at the Residential Tenancy Branch",
-      cost: "Free",
+      cost: "$100 filing fee; fee waivers available",
       detail:
-        "The RTB dispute process is designed to be used without a lawyer, and you can bring an agent or advocate to help. Filing is done online; a modest fee applies, with fee waivers available. Preparation and evidence matter more than formal representation.",
+        "The RTB dispute process is designed to be used without a lawyer, and you can bring an agent or advocate to help. Filing is done online; the filing fee is $100, with fee waivers available. Preparation and evidence matter more than formal representation.",
     },
     {
       title: "Tenant lawyers",
@@ -381,16 +381,16 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the RTDRS",
       who: "A faster, lower-cost alternative to court",
-      cost: "Low fee (waivers available)",
+      cost: "$75–$150 (fee waivers available)",
       detail:
-        "Most Alberta tenancy disputes can go to the Residential Tenancy Dispute Resolution Service instead of Provincial Court. You can bring an agent or advocate to represent you. Filing fees are modest, and evidence is what wins.",
+        "Most Alberta tenancy disputes can go to the Residential Tenancy Dispute Resolution Service instead of the Alberta Court of Justice. You can bring an agent or advocate to represent you. The filing fee is $75 for claims of $7,500 or less and $150 for claims over $7,500, and evidence is what wins.",
     },
     {
       title: "Tenant lawyers",
       who: "For complex disputes and large claims",
       cost: "Paid (varies)",
       detail:
-        "For complex matters, large claims, or Provincial Court, a lawyer may be the right call. The Law Society of Alberta's Lawyer Referral Service can connect you for a short initial consultation.",
+        "For complex matters, large claims, or the Alberta Court of Justice, a lawyer may be the right call. The Law Society of Alberta's Lawyer Referral Service can connect you for a short initial consultation.",
       contact: "Law Society of Alberta Lawyer Referral Service",
     },
   ],
@@ -419,9 +419,9 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the TAL",
       who: "Common at the housing tribunal",
-      cost: "Low fee (waivers available)",
+      cost: "$60–$94 filing fee",
       detail:
-        "Many tenants present their own case at the TAL, often with a housing committee's help to prepare. Filing carries a modest fee, and evidence — your lease, photos, and written communications — is what decides the case.",
+        "Many tenants present their own case at the TAL, often with a housing committee's help to prepare. Most tenant applications cost $94, and rent-related ones cost $60, $72 or $94. Evidence — your lease, photos, and written communications — is what decides the case.",
     },
     {
       title: "Tenant lawyers",
@@ -435,8 +435,8 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   MB: [
     {
       title: "Residential Tenancies Branch",
-      who: "Free information and dispute resolution",
-      cost: "Free",
+      who: "Information and dispute resolution",
+      cost: "Info is free; a tenant claim for compensation costs $50",
       detail:
         "Manitoba's Residential Tenancies Branch (RTB) provides information, mediates disputes, and issues orders on rent, repairs, and deposits. It's the first stop for most tenant questions and claims, with the Residential Tenancies Commission handling appeals.",
     },
@@ -457,7 +457,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the RTB",
       who: "Common at the Branch",
-      cost: "Free",
+      cost: "A tenant claim for compensation costs $50",
       detail:
         "The RTB is designed to be used without a lawyer. Preparation and evidence — your lease, rent records, photos, and written communications — matter more than formal representation.",
     },
@@ -473,8 +473,8 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   NS: [
     {
       title: "Residential Tenancies Program",
-      who: "Free information and dispute resolution",
-      cost: "Free",
+      who: "Information and dispute resolution",
+      cost: "Filing costs $31.15 (Form J); fee waivers available",
       detail:
         "Nova Scotia's Residential Tenancies Program (Access Nova Scotia) provides information and resolves disputes over rent, deposits, and evictions, with decisions by the Director and appeals to Small Claims Court.",
     },
@@ -495,7 +495,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself",
       who: "Common in the Residential Tenancies Program",
-      cost: "Low fee (waivers available)",
+      cost: "$31.15 (fee waivers available)",
       detail:
         "The Program is designed to be used without a lawyer. Your lease, rent records, photos, and written communications are what decide a case.",
     },
@@ -511,8 +511,8 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   SK: [
     {
       title: "Office of Residential Tenancies (ORT)",
-      who: "Free information and dispute resolution",
-      cost: "Free info; low filing fee",
+      who: "Information and dispute resolution",
+      cost: "Free info; $50 filing fee",
       detail:
         "Saskatchewan's Office of Residential Tenancies handles most tenancy disputes — rent, deposits, and evictions — with hearings and binding orders. Its website has plain-language guides and forms.",
     },
@@ -533,7 +533,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the ORT",
       who: "Common at the Office",
-      cost: "Low fee (waivers available)",
+      cost: "$50 (fee waivers available)",
       detail:
         "The ORT is built to be accessible without a lawyer. Preparation and evidence — your lease, payment records, and inspection photos — matter most.",
     },
@@ -548,18 +548,18 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   ],
   NB: [
     {
-      title: "Residential Tenancies Tribunal",
-      who: "Free information and dispute resolution",
+      title: "Tenant and Landlord Relations Office",
+      who: "Information and dispute resolution",
       cost: "Free",
       detail:
-        "New Brunswick's Residential Tenancies Tribunal (Service New Brunswick) provides information, holds deposits, mediates, and issues decisions on rent, deposits, and evictions. It's the first stop for most tenant questions.",
+        "New Brunswick's Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca) holds security deposits and takes tenant applications such as rent-increase reviews; landlords apply to the Tenant and Landlord Relations Office for an eviction. It's the first stop for most tenant questions.",
     },
     {
       title: "PLEIS-NB & community legal info",
       who: "Free plain-language legal information",
       cost: "Free",
       detail:
-        "The Public Legal Education and Information Service of New Brunswick (PLEIS-NB) publishes clear guides on tenant rights and the Tribunal process, in English and French.",
+        "The Public Legal Education and Information Service of New Brunswick (PLEIS-NB) publishes clear guides on tenant rights and the tenancy process, in English and French.",
     },
     {
       title: "Legal Aid New Brunswick",
@@ -580,7 +580,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   PE: [
     {
       title: "Residential Tenancy Office (IRAC)",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Free info; low filing fee",
       detail:
         "PEI's Residential Tenancy Office, part of the Island Regulatory and Appeals Commission (IRAC), sets the allowable rent increase, provides forms, and decides disputes on rent, deposits, and evictions.",
@@ -610,11 +610,11 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   ],
   NL: [
     {
-      title: "Residential Tenancies (Service NL)",
-      who: "Free information and dispute resolution",
-      cost: "Free info; low filing fee",
+      title: "Residential Tenancies (Government Services)",
+      who: "Information and dispute resolution",
+      cost: "Free info; $20 filing fee",
       detail:
-        "Newfoundland and Labrador's Residential Tenancies section (Service NL) provides information and forms and decides disputes on rent, deposits, and evictions.",
+        "Newfoundland and Labrador's Residential Tenancies section (Government Services) provides information and forms and decides disputes on rent, deposits, and evictions.",
     },
     {
       title: "Public Legal Information (PLIAN)",

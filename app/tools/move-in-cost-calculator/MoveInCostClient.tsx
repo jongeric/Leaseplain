@@ -38,7 +38,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     firstMonth: true,
     lastMonthDeposit: false,
     securityDepositCap: 0.5,
-    securityDepositNote: "Capped at 0.5× monthly rent; must be returned within 15 days of move-out",
+    securityDepositNote: "Capped at 0.5× monthly rent; returned within 15 days after the later of the end of the tenancy and the date the landlord receives your forwarding address in writing",
     petDepositCap: 0.5,
     petDepositNote: "Separate pet damage deposit capped at 0.5× monthly rent",
     notAllowed:
@@ -52,7 +52,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     petDepositCap: null,
     petDepositNote: "Included within the security deposit cap — no separate pet deposit",
     notAllowed:
-      "Alberta landlords cannot charge a separate pet deposit beyond the security deposit cap of 1× monthly rent. Application fees and last month's rent deposits are not permitted.",
+      "Alberta landlords cannot charge a separate pet deposit beyond the security deposit cap of 1× monthly rent. Last month's rent deposits are not permitted. Alberta's Residential Tenancies Act doesn't prohibit rental application fees.",
   },
   QC: {
     firstMonth: true,
@@ -69,18 +69,18 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     lastMonthDeposit: false,
     securityDepositCap: 0.5,
     securityDepositNote: "Capped at 0.5× monthly rent",
-    petDepositCap: null,
-    petDepositNote: "No separate pet deposit permitted in Manitoba",
+    petDepositCap: 1.0,
+    petDepositNote: "Separate pet damage deposit up to 1× monthly rent permitted if pets are allowed (not for service animals)",
     notAllowed:
-      "Manitoba landlords cannot charge last month's rent as a deposit, a pet deposit, or more than 0.5× monthly rent as a security deposit.",
+      "Manitoba landlords cannot charge last month's rent as a deposit, cleaning/key deposits, a pet deposit for a service animal, or more than 0.5× monthly rent as a security deposit.",
   },
   SK: {
     firstMonth: true,
     lastMonthDeposit: false,
     securityDepositCap: 1.0,
     securityDepositNote: "Capped at 1× monthly rent",
-    petDepositCap: 0.5,
-    petDepositNote: "Pet deposit permitted up to half a month's rent if pets are allowed (Saskatchewan RTA, 2006 s.33)",
+    petDepositCap: null,
+    petDepositNote: "Any pet deposit counts toward the overall 1× monthly rent security deposit cap (Saskatchewan RTA, 2006 s. 25)",
     notAllowed:
       "Saskatchewan landlords cannot charge a last month's rent deposit. The security deposit is capped at 1× monthly rent.",
   },
@@ -107,12 +107,12 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
   PE: {
     firstMonth: true,
     lastMonthDeposit: false,
-    securityDepositCap: 2.0,
-    securityDepositNote: "PEI allows up to 2× monthly rent as a security deposit",
+    securityDepositCap: 1.0,
+    securityDepositNote: "PEI allows up to 1× monthly rent as a security deposit (one week's rent for weekly tenancies)",
     petDepositCap: null,
     petDepositNote: "No separate pet deposit permitted in PEI",
     notAllowed:
-      "PEI landlords cannot charge a last month's rent deposit or a separate pet deposit. The security deposit is capped at 2× monthly rent.",
+      "PEI landlords cannot charge a last month's rent deposit or a separate pet deposit. The security deposit is capped at 1× monthly rent (one week's rent for weekly tenancies).",
   },
   NL: {
     firstMonth: true,
@@ -340,7 +340,7 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
             },
             {
               q: "Can a landlord charge separate fees for a key deposit, parking deposit, or application fee?",
-              a: "Application fees are illegal in most Canadian provinces. Key deposits are allowed in some provinces but must be refundable. Parking deposits vary. Any charge not permitted by provincial law is illegal and should be refused in writing.",
+              a: "Whether an application fee is allowed depends on the province (in Ontario, for example, the standard lease provides only for a rent deposit and a limited key deposit). Key deposits are allowed in some provinces but must be refundable. Parking deposits vary. Any charge not permitted by provincial law is illegal and should be refused in writing.",
             },
           ]} />
         </div>

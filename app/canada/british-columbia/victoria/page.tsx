@@ -11,7 +11,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Lease Help in Victoria, BC | Tenant Rights & Lease Review | LeasePlain",
+  title: "Victoria Tenant Rights & Rental Regulations (BC) | LeasePlain",
   description: "Victoria renters: understand your rights under BC's Residential Tenancy Act. Learn about UVic and Camosun housing, rental market conditions, and the RTB in Victoria.",
   path: "/canada/british-columbia/victoria",
 });
@@ -150,8 +150,7 @@ export default function VictoriaPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">Victoria's Tight Market and RTB Applications</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  RTB applications from the Victoria region have increased alongside rising rents and
-                  renovation pressure. If you receive a notice to end tenancy, you are not required to
+                  If you receive a notice to end tenancy, you are not required to
                   vacate until an RTB order is made — simply receiving a notice does not end your tenancy.
                   UVic's Off-Campus Housing office provides resources for students navigating lease issues.
                   TRAC (tenants.bc.ca) offers multilingual guidance for all Victoria renters.

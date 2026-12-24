@@ -28,14 +28,14 @@ const whatWeCheck = [
   "Standard lease form (bail) compliance — checked against the mandatory TAL form, since custom leases cannot reduce tenant rights below the statutory minimum.",
   "Rent increase notice timing — verified against the required window (3 to 6 months before renewal for 12-month-plus leases; 1 to 2 months for shorter leases) and your right to refuse.",
   "Waiver language — clauses that try to waive your right to maintain occupancy or to contest a repossession or eviction are flagged.",
-  "Lease assignment and subletting clauses — checked against the rule that a landlord generally cannot unreasonably refuse an assignment or sublease.",
+  "Lease assignment and subletting clauses — checked against Quebec's 15-day response rule, serious-reason rule for subletting, and post–Feb 21, 2024 assignment refusal rules.",
   "Language requirements — leases must be available in French by default; an English-only lease with no French version available is flagged.",
 ];
 
 const faqItems = [
   { q: "How does a Quebec lease review work?", a: "Upload your bail (lease) as a PDF or paste the text. LeasePlain reads every clause, compares it against the Civil Code of Quebec and the rules applied by the Tribunal administratif du logement (TAL), and returns a plain-English report with a risk score, flagged clauses, and suggested questions for your landlord." },
   { q: "Can my landlord ask for a security deposit in Quebec?", a: "No. Under article 1904 of the Civil Code of Quebec, landlords are prohibited from collecting a security deposit, damage deposit, or key deposit of any kind. If your lease includes a deposit clause, LeasePlain will flag it as likely unenforceable." },
-  { q: "Can I sublet or assign my Quebec lease?", a: "Generally yes. Quebec tenants have a right to assign their lease or sublet, and a landlord cannot unreasonably refuse — though the landlord can refuse for serious reasons and may have a right of first refusal in certain assignment situations. LeasePlain checks your lease's assignment and subletting clauses against these rules." },
+  { q: "Can I sublet or assign my Quebec lease?", a: "Yes, with written notice to your landlord, who has 15 days to respond (silence counts as consent). For subletting, a landlord cannot refuse without a serious reason. For lease assignments given on or after February 21, 2024, a landlord may refuse for a serious reason or for a non-serious reason — if they refuse for a non-serious reason, your lease is resiliated (terminated) on the proposed assignment date. LeasePlain checks your lease's assignment and subletting clauses against TAL rules." },
   { q: "What if my landlord and I disagree about a rent increase?", a: "Quebec does not impose a hard rent cap, but it does give tenants the right to refuse a proposed rent increase. If you refuse, the landlord must apply to the Tribunal administratif du logement (TAL) to have the increase authorized, where it is assessed using an annual calculation guide based on the building's actual costs." },
   { q: "How much does a Quebec lease review cost?", a: "A basic lease summary and risk indicators are free. The full risk assessment, illegal clause detection, and negotiation suggestions are all free too — LeasePlain is completely free, with no paywall." },
 ];
@@ -70,11 +70,11 @@ export default function QuebecLeaseReviewPage() {
         <main>
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
                 <Link href="/lease-review" className="hover:underline">Lease Review</Link>
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>Quebec</span>
-              </div>
+              </nav>
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                 Quebec Lease Review
@@ -85,7 +85,7 @@ export default function QuebecLeaseReviewPage() {
               <p className="speakable-summary text-lg text-slate-600 max-w-2xl leading-relaxed mb-8">
                 Upload your bail and LeasePlain checks it against the Civil Code of Quebec —
                 flagging illegal deposit demands, non-standard clauses, and landlord red flags
-                specific to Quebec's tenancy framework and the TAL.
+                specific to Quebec&apos;s tenancy framework and the TAL.
               </p>
               <Link
                 href="/upload"

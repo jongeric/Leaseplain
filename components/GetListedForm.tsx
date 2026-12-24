@@ -5,7 +5,33 @@ import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
 import { submitForm } from "@/lib/submitForm";
 import { track } from "@/lib/analytics";
 
-export default function GetListedForm() {
+export interface GetListedFormProps {
+  defaultCity?: string;
+  defaultProvince?: string;
+  lawSociety?: string;
+  defaultTier?: "Basic Listing (Free)" | "Featured Placement (Founding Cohort)" | "City Sponsor (Founding Cohort)";
+}
+
+const PROVINCE_OPTIONS = [
+  "Ontario",
+  "British Columbia",
+  "Alberta",
+  "Quebec",
+  "Manitoba",
+  "Nova Scotia",
+  "Saskatchewan",
+  "New Brunswick",
+  "Prince Edward Island",
+  "Newfoundland & Labrador",
+  "Other / United States",
+];
+
+export default function GetListedForm({
+  defaultCity = "",
+  defaultProvince = "",
+  lawSociety,
+  defaultTier = "Basic Listing (Free)",
+}: GetListedFormProps) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -31,7 +57,9 @@ export default function GetListedForm() {
       <div className="rounded-2xl border border-green-200 bg-green-50 p-6 text-center">
         <CheckCircle className="w-8 h-8 text-green-600 mx-auto mb-3" aria-hidden="true" />
         <p className="font-semibold text-green-900">Thanks — we&apos;ve received your listing request.</p>
-        <p className="text-sm text-green-800 mt-1">We review each submission before it goes live and will be in touch.</p>
+        <p className="text-sm text-green-800 mt-1">
+          We verify standing against your provincial law society or clinic directory before publishing and will be in touch.
+        </p>
       </div>
     );
   }
@@ -48,7 +76,7 @@ export default function GetListedForm() {
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
         </div>
         <div>
-          <label htmlFor="gl-firm" className="block text-xs font-semibold text-slate-700 mb-1">Firm / practice name</label>
+          <label htmlFor="gl-firm" className="block text-xs font-semibold text-slate-700 mb-1">Firm / clinic name</label>
           <input id="gl-firm" name="firm"
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
         </div>
@@ -59,35 +87,64 @@ export default function GetListedForm() {
           <label htmlFor="gl-role" className="block text-xs font-semibold text-slate-700 mb-1">I am a…</label>
           <select id="gl-role" name="role"
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100">
-            <option>Licensed paralegal</option>
             <option>Lawyer</option>
+            <option>Licensed paralegal (Ontario)</option>
             <option>Community legal clinic</option>
-            <option>Other tenant advocate</option>
+            <option>Tenant advocate / housing organization</option>
           </select>
         </div>
         <div>
-          <label htmlFor="gl-lso" className="block text-xs font-semibold text-slate-700 mb-1">Law Society (LSO) number</label>
-          <input id="gl-lso" name="lso_number" placeholder="For verification"
+          <label htmlFor="gl-lso" className="block text-xs font-semibold text-slate-700 mb-1">
+            {lawSociety ? `${lawSociety} licence / bar #` : "Law society / bar number"}
+          </label>
+          <input id="gl-lso" name="lso_number" placeholder="Optional — for verification"
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
         </div>
       </div>
 
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="gl-email" className="block text-xs font-semibold text-slate-700 mb-1">Email</label>
+          <label htmlFor="gl-email" className="block text-xs font-semibold text-slate-700 mb-1">Work email</label>
           <input id="gl-email" name="email" type="email" required
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
         </div>
         <div>
-          <label htmlFor="gl-cities" className="block text-xs font-semibold text-slate-700 mb-1">Cities / regions you serve</label>
-          <input id="gl-cities" name="cities" placeholder="e.g. Toronto, Mississauga"
+          <label htmlFor="gl-website" className="block text-xs font-semibold text-slate-700 mb-1">Website or profile URL</label>
+          <input id="gl-website" name="website" type="url" placeholder="https://"
+            className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+        </div>
+      </div>
+
+      <div className="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label htmlFor="gl-province" className="block text-xs font-semibold text-slate-700 mb-1">Province / region</label>
+          <select id="gl-province" name="province" defaultValue={defaultProvince || "Ontario"}
+            className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100">
+            {PROVINCE_OPTIONS.map((prov) => (
+              <option key={prov} value={prov}>{prov}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="gl-cities" className="block text-xs font-semibold text-slate-700 mb-1">Cities you serve</label>
+          <input id="gl-cities" name="cities" defaultValue={defaultCity} placeholder="e.g. Toronto, Vancouver, Calgary"
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
         </div>
       </div>
 
       <div>
-        <label htmlFor="gl-msg" className="block text-xs font-semibold text-slate-700 mb-1">Anything else we should know?</label>
-        <textarea id="gl-msg" name="message" rows={3}
+        <label htmlFor="gl-tier" className="block text-xs font-semibold text-slate-700 mb-1">Listing option</label>
+        <select id="gl-tier" name="tier" defaultValue={defaultTier}
+          className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100">
+          <option value="Basic Listing (Free)">Basic Listing — Free</option>
+          <option value="Featured Placement (Founding Cohort)">Featured Placement — Founding cohort</option>
+          <option value="City Sponsor (Founding Cohort)">City Sponsor — Founding cohort</option>
+        </select>
+      </div>
+
+      <div>
+        <label htmlFor="gl-msg" className="block text-xs font-semibold text-slate-700 mb-1">Practice focus &amp; anything else we should know</label>
+        <textarea id="gl-msg" name="message" rows={3} placeholder="e.g. Evictions (N12/N13/RTB), rent disputes, repairs, languages spoken, free consultations"
           className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
       </div>
 
@@ -102,7 +159,7 @@ export default function GetListedForm() {
         {status === "sending" ? (<><Loader2 className="w-4 h-4 animate-spin" /> Sending…</>) : "Request a listing"}
       </button>
       <p className="text-xs text-slate-400 text-center">
-        We verify licensing before publishing any listing. Free during launch.
+        We verify licensing with your provincial law society before publishing. Basic listings are free.
       </p>
     </form>
   );

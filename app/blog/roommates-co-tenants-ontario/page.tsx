@@ -130,7 +130,7 @@ export default function RoommatesCoTenantsOntarioPage() {
                   "Roommate-vs-roommate money fights go to <strong>Small Claims Court</strong>, not the LTB.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_roommates_co_tenants_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

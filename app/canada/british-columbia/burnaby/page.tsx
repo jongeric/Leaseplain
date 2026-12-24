@@ -11,7 +11,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Lease Help in Burnaby, BC | Tenant Rights & Lease Review | LeasePlain",
+  title: "Burnaby Tenant Rights & Tenant Protection Bylaw | LeasePlain",
   description: "Burnaby renters: understand your rights under BC's Residential Tenancy Act. Learn about SFU and BCIT housing, condo leases, and the RTB in Burnaby.",
   path: "/canada/british-columbia/burnaby",
 });
@@ -63,6 +63,13 @@ const faqSchema = {
     },
     {
       "@type": "Question",
+      name: "What is the Burnaby tenant protection bylaw?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Burnaby's Tenant Protection Bylaw applies to redevelopments submitted on or after July 1, 2026 of privately owned rental buildings with five or more purpose-built rental units. Eligible tenants who must leave because of the redevelopment can get help finding a new rental, moving support, rent top-up or lump-sum compensation, and the right to a replacement unit in the new building with the same number of bedrooms at the same rent, plus any RTA-approved increases. Eligibility is set on the day the Four Month Notice to End Tenancy is issued. Earlier redevelopment applications stay under the Tenant Assistance Policy.",
+      },
+    },
+    {
       name: "How does rent control work in Burnaby condos?",
       acceptedAnswer: {
         "@type": "Answer",
@@ -166,6 +173,17 @@ export default function BurnabyPage() {
                     </li>
                   ))}
                 </ul>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">What is Burnaby&apos;s Tenant Protection Bylaw?</h2>
+                <p className="text-slate-700 text-sm leading-relaxed mb-3">
+                  Burnaby&apos;s Tenant Protection Bylaw applies to redevelopments submitted to the City on or after July 1, 2026. It covers redevelopments of privately owned rental buildings with five or more purpose-built rental units (and smaller rental buildings combined into a larger redevelopment that includes such a building). Eligible households can get help finding a new rental, financial support for moving, rent top-up payments or a lump sum to bridge the gap to market rents, and the right to a replacement unit in the redeveloped building with the same number of bedrooms at the same rent, plus any Residential Tenancy Act-approved rent increases.
+                </p>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Under the bylaw, a household is eligible if it lives at the site on the day the Four Month Notice to End Tenancy for the redevelopment is issued. Households that move out before that notice, or that are evicted for cause, are not eligible. Redevelopments submitted before June 30, 2026 stay under the earlier Tenant Assistance Policy. The City&apos;s Burnaby Renters Office handles questions.{" "}
+                  <a href="https://www.burnaby.ca/our-city/programs-and-policies/housing/tenant-protection" className="text-blue-600 hover:underline" rel="noopener">City of Burnaby: Tenant Protection</a>
+                </p>
               </div>
 
               <div>

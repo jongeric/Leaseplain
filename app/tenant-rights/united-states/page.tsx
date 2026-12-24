@@ -32,11 +32,11 @@ const faqItems = [
   },
   {
     question: "What is Good Cause Eviction in New York?",
-    answer: "The Good Cause Eviction Law, enacted as part of New York's 2024 budget, applies automatically in New York City and allows municipalities statewide to opt in. For covered tenants, landlords must have a valid legal reason (good cause) to evict or to refuse lease renewal. For no-fault non-renewals (such as the landlord wanting the unit back without fault by the tenant), landlords may only raise rent by the lesser of 8.82% or 5% plus CPI. The law applies to buildings with four or more units but has exemptions for small landlords (owner-occupied buildings of 10 or fewer units), owner-occupied buildings of four or fewer units, and buildings less than 30 years old.",
+    answer: "The Good Cause Eviction Law, enacted as part of New York's 2024 budget, applies automatically in New York City and allows municipalities statewide to opt in. For covered tenants, landlords must have a valid legal reason (good cause) to evict or to refuse lease renewal. For no-fault non-renewals (such as the landlord wanting the unit back without fault by the tenant), landlords may only raise rent by the lesser of 5% plus CPI or 10% (8.38% in New York City for 2026). The law applies to buildings with four or more units but has exemptions for small landlords (owner-occupied buildings of 10 or fewer units), owner-occupied buildings of four or fewer units, and buildings less than 30 years old.",
   },
   {
     question: "Can a landlord raise rent by any amount in Florida?",
-    answer: "Yes. Florida has no statewide rent control, and since HB 1417 took effect in July 2023, no local government in Florida can enact or maintain a rent control ordinance. This law expressly preempted Miami-Dade County's rent stabilization measure that voters had approved in 2022. A Florida landlord can raise rent by any amount — 10%, 50%, or more — with proper notice. The required notice period depends on the tenancy type: 15 days for month-to-month, 30 days for tenancies over one year, 60 days if over two years, and 90 days if over three years.",
+    answer: "Yes. Florida has no statewide rent control, and since HB 1417 took effect in July 2023, no local government in Florida can enact or maintain a rent control ordinance. This law expressly preempted Miami-Dade County's rent stabilization measure that voters had approved in 2022. A Florida landlord can raise rent by any amount — 10%, 50%, or more — and Florida law sets no specific notice period for a rent increase. The notice periods of at least 30 days (month-to-month) and 60 days (year-to-year) apply to ending a tenancy without a specific term, so check your lease for any terms about increases.",
   },
 ];
 
@@ -305,7 +305,7 @@ export default function UnitedStatesTenantRightsPage() {
                   <ul className="flex flex-col gap-2">
                     {[
                       "Maximum: 1 month's rent for both furnished and unfurnished units",
-                      "Small-landlord exception: landlords who own no more than 2 residential properties with a combined total of 4 or fewer units may charge up to 2 months' rent for unfurnished units",
+                      "Small-landlord exception: landlords who own no more than 2 residential properties with a combined total of 4 or fewer units may charge up to 2 months' rent",
                       "Before July 1, 2024: limit was 2 months (unfurnished) or 3 months (furnished)",
                       "Return deadline: 21 days after tenant vacates, with itemized statement",
                     ].map((item) => (
@@ -394,7 +394,7 @@ export default function UnitedStatesTenantRightsPage() {
                       "HSTPA eliminated luxury decontrol — apartments can no longer be deregulated when rent exceeds a threshold or when a high-income tenant vacates",
                       "Major Capital Improvement (MCI) rent increases are now capped at 2% per year and must be removed from the rent after 30 years",
                       "Individual Apartment Improvement (IAI) increases are capped at $89/month per $15,000 of improvements (reset each tenancy)",
-                      "RGB annual guidelines for leases commencing Oct 1, 2025–Sept 30, 2026: 3% (one-year lease), 4.5% (two-year lease)",
+                      "RGB guideline for one- and two-year leases starting Oct 1, 2026–Sept 30, 2027: 0% (Order #58)",
                       "Security deposit: capped at 1 month's rent statewide for all residential tenancies",
                     ].map((item) => (
                       <li key={item} className="flex items-start gap-2 text-sm text-slate-700 leading-relaxed">
@@ -415,7 +415,7 @@ export default function UnitedStatesTenantRightsPage() {
                   <ul className="flex flex-col gap-2">
                     {[
                       "Landlords must have a legitimate reason (good cause) to commence eviction proceedings or to refuse to renew a lease",
-                      "For no-fault non-renewals: landlord may only raise rent by the lesser of 8.82% or 5% plus CPI; if the proposed increase exceeds this, the tenant can contest it in court",
+                      "For no-fault non-renewals: landlord may only raise rent by the lesser of 5% plus CPI or 10% (8.38% in New York City for 2026); if the proposed increase exceeds this, the tenant can contest it in court",
                       "Applies to buildings with 4 or more units; owner-occupied buildings of 10 or fewer units are exempt",
                       "Exemptions: buildings less than 30 years old (rolling), buildings subject to existing rent stabilization, subsidized housing, dormitories, co-ops",
                     ].map((item) => (
@@ -649,7 +649,7 @@ export default function UnitedStatesTenantRightsPage() {
             <div className="flex flex-col gap-3">
               {[
                 "Lease waiving your right to a habitable unit — unenforceable in all 50 states (implied warranty of habitability)",
-                "Excessive late fees beyond what state law permits (many states cap late fees at $50–$100 or 5% of rent)",
+                "Excessive late fees beyond what state law permits (limits vary by state; some states set a dollar or percentage cap)",
                 "Lease purporting to allow eviction without court process — landlords must use courts in all US states",
                 "Failure to disclose lead-based paint in pre-1978 buildings — a federal violation",
                 "Discrimination based on a protected class in lease application or terms",

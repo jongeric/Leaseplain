@@ -192,7 +192,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                   "<strong>Dated move-in and move-out photos</strong> are your best defence.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_normal_wear_and_tear_vs_damage_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -323,7 +323,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                     of life left).
                   </p>
                   <div className="bg-blue-50 border border-blue-100 rounded-xl p-5">
-                    <p className="font-semibold text-blue-900 text-sm mb-2">Typical Useful Life Estimates Used by Canadian Tribunals</p>
+                    <p className="font-semibold text-blue-900 text-sm mb-2">Typical Useful Life Estimates (Illustrative Only — Tribunals Decide Case by Case)</p>
                     <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-blue-800">
                       {[
                         ["Carpet", "10–15 years"],
@@ -396,7 +396,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                     {[
                       {
                         province: "Ontario",
-                        detail: "No security deposit — landlords can only collect last month's rent (LMR). The LMR cannot be used for damage claims without an LTB order. A landlord must file a Form L2 at the LTB to claim compensation for tenant-caused damage. Tenants can dispute damage claims at the LTB via a T1 if the LMR is wrongly applied.",
+                        detail: "No security deposit — landlords can only collect last month's rent (LMR). The LMR cannot be used for damage claims without an LTB order. A landlord claims compensation for tenant-caused damage at the LTB, with a Form L2 while the tenant still lives there or a Form L10 after move-out. Tenants can dispute damage claims at the LTB via a T1 if the LMR is wrongly applied.",
                       },
                       {
                         province: "British Columbia",
@@ -404,7 +404,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                       },
                       {
                         province: "Alberta",
-                        detail: "Security deposit capped at one month's rent (RTA s.43). Both parties must complete the move-in inspection for the landlord to claim against the deposit. If no inspection occurs, the landlord forfeits their right to deductions. Disputes go to the RTDRS or Provincial Court.",
+                        detail: "Security deposit capped at one month's rent (RTA s.43). Both parties must complete the move-in inspection for the landlord to claim against the deposit. If no inspection occurs, the landlord forfeits their right to deductions. Disputes go to the RTDRS or the Alberta Court of Justice.",
                       },
                       {
                         province: "Quebec",

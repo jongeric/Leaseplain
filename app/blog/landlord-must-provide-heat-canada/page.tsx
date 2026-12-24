@@ -16,7 +16,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Is My Landlord Required to Provide Heat? Minimum Temperatures in Canada | LeasePlain",
+  title: "Is a Landlord Required to Provide Heat? Minimum Temperatures in Canada (2026) | LeasePlain",
   description: "Heat is a vital service your landlord must maintain. The minimum indoor temperatures and heating-season dates for major Canadian cities — Toronto 21°C, Ottawa 20°C, Vancouver 22°C — and what to do if it's too cold.",
   path: "/blog/landlord-must-provide-heat-canada",
   ogDescription: "Minimum indoor temperatures and heating-season dates by city, and what to do if your landlord won't provide heat.",
@@ -136,7 +136,7 @@ export default function LandlordHeatPage() {
                 <TableOfContents />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Heat Is a Vital Service</h2>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is It Illegal for a Landlord Not to Provide Heat?</h2>
                   <p className="text-slate-700 leading-relaxed">Across Canada, heat is treated as a <strong>vital service</strong>. A landlord generally can&apos;t shut it off or let it fail — not even if you owe rent. Where the landlord supplies heat, they must keep the unit at or above the local minimum during the heating season. Cutting off heat to pressure a tenant is an illegal act that can amount to <Link href="/blog/landlord-harassment-ontario" className="text-blue-600 hover:underline">harassment or an illegal eviction</Link>.</p>
                 </div>
 
@@ -176,7 +176,7 @@ export default function LandlordHeatPage() {
                   </ol>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="blog_landlord_must_provide_heat_canada_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_landlord_must_provide_heat_canada_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -201,6 +201,8 @@ export default function LandlordHeatPage() {
                       { label: "Landlord Repair Obligations in Canada", href: "/blog/landlord-repair-obligations-canada" },
                       { label: "Withholding Rent Over Repairs", href: "/blog/withholding-rent-repairs-ontario" },
                       { label: "Landlord Harassment: Your Rights", href: "/blog/landlord-harassment-ontario" },
+                      { label: "Is my landlord required to provide heat?", href: "/answers/is-my-landlord-required-to-provide-heat-canada" },
+                      { label: "What's the minimum temperature for a rental?", href: "/answers/whats-the-minimum-temperature-for-a-rental-canada" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

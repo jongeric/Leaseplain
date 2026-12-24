@@ -8,38 +8,41 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "BC Tenant Rights: Guide to the Residential Tenancy Act | LeasePlain",
-  description: "A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution.",
+  title: "BC Tenant Rights: Residential Tenancy Act Guide (2026) | LeasePlain",
+  description: "Your rights as a BC tenant under the Residential Tenancy Act: deposits, rent increases (2.2% for 2027), notice to end a tenancy, evictions and RTB disputes.",
   path: "/tenant-rights/british-columbia",
-  keywords: ["BC tenant rights", "Residential Tenancy Act BC", "British Columbia renter rights", "BC rent increase rules", "RTB British Columbia"],
+  keywords: ["BC tenant rights", "Residential Tenancy Act BC", "landlord and tenant act BC", "renter rights BC", "RTB British Columbia"],
 });
 
 const depositRules = [
   "Security deposit: maximum one-half of one month's rent",
   "Pet damage deposit: maximum one-half of one month's rent (separate from security deposit)",
-  "Deposits must be returned within 15 days of end of tenancy (if no dispute) or within 15 days of a mutual written agreement or arbitration order",
-  "Interest must be paid on deposits at a rate prescribed by regulation",
-  "Landlord must provide a condition inspection report at start of tenancy or forfeits the right to make a claim against the deposit",
+    "After the tenancy ends and you give your forwarding address in writing, the landlord has 15 days to return the deposit with any interest, or apply to the RTB to keep it",
+  "If the landlord does nothing within 15 days, you can apply for its return and the landlord may be ordered to pay double",
+  "Interest is owed at the rate the province sets each year (0% for 2026, 0.95% for 2025)",
+  "A landlord who doesn't offer the move-out inspection properly (at least 2 opportunities) and complete the Condition Inspection Report may lose the right to claim against the deposit",
 ];
 
 const rentIncreaseRules = [
   "Rent can only be increased once in any 12-month period",
   "Landlord must give at least 3 full months written notice before any rent increase takes effect",
-  "The maximum annual increase is tied to the BC Consumer Price Index (CPI), set by the government each year",
-  "For 2026 the BC rent increase cap is 2.3% (down from 3.0% in 2025 and 3.5% in 2024)",
-  "Additional rent increase applications can be made to the RTB for extraordinary circumstances (significant cost increases)",
+    "The limit is 2.2% for increases taking effect in 2027 (2.3% in 2026), set from BC inflation",
+  "The notice must be on Form RTB-7 and state the exact dollar amount and start date",
+  "Above the limit only if you agree in a signed written agreement or the RTB approves an additional rent increase",
 ];
 
 const noticeToEndTenancy = [
-  { who: "Tenant", period: "1 month", reason: "Any reason, effective on the last day of a rental period" },
+  { who: "Tenant", period: "1 month", reason: "Any reason. Must be received before the day rent is due, a full rental month before the move-out date. Also needed to leave when a fixed term ends." },
   { who: "Landlord", period: "3 months", reason: "Landlord or close family member will occupy the unit (RTB-32L form; reduced from 4 months effective June 18, 2025)" },
   { who: "Landlord", period: "3 months", reason: "Sale of the property (buyer intends to occupy) (RTB-32P form)" },
   { who: "Landlord", period: "4 months", reason: "Demolition or conversion (with permits; Four Month Notice, RTB-29). Renovations need an RTB order that takes effect at least 4 months after it's made." },
-  { who: "Landlord", period: "10 days", reason: "Non-payment of rent (can be disputed by tenant)" },
+  { who: "Landlord", period: "1 month", reason: "Cause, such as disturbing others, damage or not following the tenancy agreement (One Month Notice, RTB-33). You have 10 days to dispute." },
+  { who: "Landlord", period: "10 days", reason: "Unpaid rent or utilities (10 Day Notice, RTB-30). You have 5 days to pay in full or dispute it." },
 ];
 
 const bcRedFlags = [
@@ -51,9 +54,10 @@ const bcRedFlags = [
 ];
 
 const faqItems = [
-  { q: "How much can a BC landlord charge for a security deposit?", a: "BC landlords can charge a security deposit of up to half a month's rent, plus a separate pet damage deposit of up to half a month's rent. Both must be returned within 15 days of the tenancy ending, with interest." },
-  { q: "How much can a BC landlord raise rent in 2026?", a: "The 2026 BC rent increase cap is 2.3% (down from 3.0% in 2025). Landlords must give at least 3 full months' written notice on the approved RTB form, and rent can only be raised once every 12 months. The cap is set each year by the BC government based on the Consumer Price Index." },
-  { q: "What is the BC Residential Tenancy Branch?", a: "The Residential Tenancy Branch (RTB) is the provincial body that resolves disputes between landlords and tenants in BC. Tenants can apply for dispute resolution online, and most hearings are conducted by phone or video conference at low or no cost." },
+  { q: "How much can a BC landlord charge for a security deposit?", a: "Up to half of the first month's rent, plus a pet damage deposit of up to another half month's rent. After the tenancy ends and you've given your forwarding address in writing, the landlord has 15 days to return them with any interest owed, or apply to the RTB to keep them." },
+  { q: "How much can a BC landlord raise rent in 2027?", a: "Up to 2.2% for increases that take effect in 2027 (it was 2.3% in 2026). Landlords must give three full months' written notice on Form RTB-7, and rent can only be raised once every 12 months. Our BC rent increase rules page has worked examples and the dispute steps." },
+  { q: "What is the BC Residential Tenancy Branch?", a: "The Residential Tenancy Branch (RTB) is the provincial office that resolves disputes between landlords and tenants in BC. You can apply for dispute resolution online. The filing fee is $100, and it can be waived for low income or recent extraordinary expenses." },
+  { q: "Is the BC Landlord and Tenant Act the same as the Residential Tenancy Act?", a: "Yes. BC's landlord and tenant law for most homes is the Residential Tenancy Act (SBC 2002, c. 78), often searched as the \"Landlord and Tenant Act\". Manufactured home park tenancies have a separate Act." },
   { q: "How much notice must a BC landlord give to end a tenancy?", a: "It depends on the reason: 3 months for landlord's or buyer's use of the property, 4 months for demolition or conversion (renovations need an RTB order that takes effect at least 4 months after it's made), and 10 days for unpaid rent (which the tenant can dispute or pay to cancel)." },
   { q: "Can a BC landlord keep my deposit for normal wear and tear?", a: "No. Landlords can only deduct from a deposit for damage beyond normal wear and tear, unpaid rent, or other amounts owed under the tenancy agreement — and only with proper documentation, such as a move-in/move-out condition inspection report." },
 ];
@@ -63,11 +67,11 @@ export default function BritishColumbiaTenantRightsPage() {
     <>
       <ArticleSchema
         headline="BC Tenant Rights: Guide to the Residential Tenancy Act"
-        description="A complete guide to tenant rights in British Columbia under the Residential Tenancy Act. Covers security deposits, rent increases, notice periods, and dispute resolution."
+        description="Your rights as a BC tenant under the Residential Tenancy Act: deposits, rent increases (2.2% for 2027), notice to end a tenancy, evictions and RTB disputes."
         url="https://leaseplain.com/tenant-rights/british-columbia"
         datePublished="2026-05-06"
-        dateModified="2026-12-06"
-        keywords={["BC tenant rights", "Residential Tenancy Act BC", "British Columbia renter rights", "BC rent increase rules", "RTB British Columbia"]}
+        dateModified="2026-12-14"
+        keywords={["BC tenant rights", "Residential Tenancy Act BC", "landlord and tenant act BC", "renter rights BC", "RTB British Columbia"]}
       />
       <BreadcrumbSchema items={[
         { name: "Home", href: "https://leaseplain.com" },
@@ -105,10 +109,10 @@ export default function BritishColumbiaTenantRightsPage() {
               BC Tenant Rights: Guide to the Residential Tenancy Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              British Columbia tenants are protected by the{" "}
-              <em>Residential Tenancy Act</em> (RTA) and the Residential Tenancy Branch (RTB),
-              which resolves disputes between landlords and tenants. Here&apos;s what BC law
-              provides — and what to watch for in your lease.
+              In BC, the <em>Residential Tenancy Act</em> (often searched as the BC Landlord and Tenant
+              Act) sets your rights as a tenant. Your landlord can take a deposit of up to half a
+              month&apos;s rent, raise rent once a year (by up to 2.2% in 2027), and end your tenancy only
+              for a reason the Act allows. The Residential Tenancy Branch (RTB) decides disputes.
             </p>
           </div>
         </section>
@@ -130,9 +134,9 @@ export default function BritishColumbiaTenantRightsPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The <strong>Residential Tenancy Branch (RTB)</strong> is the government body
-                  responsible for resolving disputes under the RTA. Unlike Ontario&apos;s LTB (which
-                  holds in-person hearings), BC&apos;s RTB primarily resolves disputes through telephone
-                  arbitration. Applications can be made online at <em>gov.bc.ca/tenants</em>.
+                  responsible for resolving disputes under the RTA. You can apply for dispute resolution
+                  online or in person; the filing fee is $100 and can be waived for low income or recent
+                  extraordinary expenses.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   BC tenants have strong protections around security deposits, rent increases,
@@ -167,7 +171,9 @@ export default function BritishColumbiaTenantRightsPage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Rent Increases in BC</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  BC&apos;s rent increase rules are more protective than many other provinces:
+                  BC limits both how much and how often rent can rise. For worked examples, the
+                  year-by-year limits and how to dispute an increase, see{" "}
+                  <Link href="/blog/bc-rent-increase-rules" className="text-blue-600 hover:underline">BC rent increase rules for 2027</Link>.
                 </p>
                 <ul className="flex flex-col gap-3">
                   {rentIncreaseRules.map((rule) => (
@@ -208,8 +214,9 @@ export default function BritishColumbiaTenantRightsPage() {
                   </table>
                 </div>
                 <p className="text-xs text-slate-500 mt-2">
-                  Note: For fixed-term leases, specific rules apply at the end of the term. Always
-                  check the RTB website for the most current notice requirements.
+                  Fixed-term leases usually continue month to month when the term ends; a landlord can
+                  only require you to leave at the end of a term for a sublet or if they or a close family
+                  member will move in.
                 </p>
               </div>
 
@@ -225,7 +232,7 @@ export default function BritishColumbiaTenantRightsPage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" province="BC" ctaId="tenant_rights_british_columbia_before_faq" />
+              <ContextCta variant="lawyer" province="BC" ctaId="tenant_rights_british_columbia_lawyer_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
@@ -254,12 +261,13 @@ export default function BritishColumbiaTenantRightsPage() {
                 <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Pages</h3>
                 <ul className="flex flex-col gap-2">
                   {[
-                    { label: "BC Rent Increase Rules (2026)", href: "/blog/bc-rent-increase-rules" },
+                    { label: "BC Rent Increase Rules (2027)", href: "/blog/bc-rent-increase-rules" },
                     { label: "BC Security Deposit Rules", href: "/blog/bc-security-deposit-rules" },
                     { label: "How Much Notice to End a Tenancy in BC", href: "/blog/bc-notice-to-end-tenancy" },
                     { label: "Rent Increase Rules by Province", href: "/rent-increase-rules-canada" },
                     { label: "Security Deposit Limits by Province", href: "/security-deposit-limits-canada" },
-                    { label: "BC Tenant Rights Hub", href: "/canada/british-columbia" },
+                    { label: "Renting in BC: Key Numbers & City Guides", href: "/canada/british-columbia" },
+                    { label: "BC Rent Increase History (2003–2027)", href: "/bc-rent-increase-history" },
                     { label: "Canadian Tenant Rights", href: "/tenant-rights/canada" },
                   ].map((l) => (
                     <li key={l.href}>
@@ -284,6 +292,7 @@ export default function BritishColumbiaTenantRightsPage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/tenant-rights/british-columbia" />
       </main>
 
       <Footer />

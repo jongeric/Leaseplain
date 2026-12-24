@@ -36,15 +36,15 @@ const faqItems = [
   },
   {
     q: "Who holds my deposit in New Brunswick?",
-    a: "The landlord must send it to the Tenant and Landlord Relations Office (Service New Brunswick) within 15 days — they can't hold it themselves. It earns interest while held.",
+    a: "The landlord must send it to the Tenant and Landlord Relations Office (Service New Brunswick) within 15 days — they can't hold it themselves.",
   },
   {
     q: "How do I get my deposit back in New Brunswick?",
-    a: "Apply to Service New Brunswick for your refund. The landlord then has about 7 days to file a claim; if they don't, the deposit (with interest) is returned to you. Deductions are only for unpaid rent or damage beyond normal wear and tear, and the Tribunal decides any dispute.",
+    a: "Apply to Service New Brunswick for your refund. The landlord must file any claim against the deposit within seven days from the end of the tenancy. Claims can be for unpaid rent, unpaid utilities, unpaid late payment fees, and cleaning or repairs, and if you disagree, you tell the Tenant and Landlord Relations Office.",
   },
   {
     q: "Can my landlord keep my deposit for cleaning?",
-    a: "No — not for routine cleaning or normal wear and tear. Only genuine damage or unpaid rent can be claimed, and the Tribunal decides disputes.",
+    a: "The Government of New Brunswick lists cleaning and/or repairs among the items a landlord can claim against a security deposit, along with unpaid rent, unpaid utilities and unpaid late payment fees. If you disagree with a cleaning claim, tell the Tenant and Landlord Relations Office and be ready to explain why and provide evidence, such as move-in and move-out photos.",
   },
 ];
 
@@ -118,32 +118,32 @@ export default function NewBrunswickSecurityDepositRulesPage() {
                 <KeyTakeaways items={[
                   "New Brunswick caps the deposit at <strong>one month's rent</strong> (one week for weekly tenancies) — no stacked extras.",
                   "The landlord must send it to the <strong>Tenant and Landlord Relations Office (Service NB) within 15 days</strong> — they can't hold it themselves.",
-                  "It <strong>earns interest</strong> while held by the office.",
-                  "To get it back, apply to Service NB; the landlord then has about <strong>7 days to file a claim</strong> or it's returned with interest.",
-                  "Deductions are only for <strong>unpaid rent or damage beyond normal wear</strong> — the Tribunal decides disputes.",
+                  "Interest earned on deposits held by the province is paid to the Crown, not to the tenant (Residential Tenancies Act, s. 8.1).",
+                  "To get it back, apply to Service NB; the landlord must file any claim within <strong>7 days from the end of the tenancy</strong>.",
+                  "A landlord can claim for <strong>unpaid rent, unpaid utilities, unpaid late payment fees, and cleaning or repairs</strong> — if you disagree, you tell the Tenant and Landlord Relations Office.",
                 ]} />
                 <ContextCta variant="deposit" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="New Brunswick's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">How Much Can They Charge?</h2>
-                  <p className="text-slate-700 leading-relaxed">In New Brunswick a security deposit is capped at <strong>one month&apos;s rent</strong> for most leases (one week&apos;s rent for a weekly tenancy; higher for a mobile-home site). A landlord can&apos;t demand more or add extra deposits on top.</p>
+                  <p className="text-slate-700 leading-relaxed">In New Brunswick a security deposit is capped at <strong>one month&apos;s rent</strong> for most leases (one week&apos;s rent for a week-to-week lease; up to three months&apos; rent for a mobile home site lease). A landlord can&apos;t demand more or add extra deposits on top.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Deposit Is Held by the Government</h2>
-                  <p className="text-slate-700 leading-relaxed">This is the key difference: a landlord who collects a deposit must <strong>remit it to the Tenant and Landlord Relations Office</strong> (part of Service New Brunswick) within <strong>15 days</strong> — they don&apos;t hold it themselves. It earns interest while held.</p>
+                  <p className="text-slate-700 leading-relaxed">This is the key difference: a landlord who collects a deposit must <strong>remit it to the Tenant and Landlord Relations Office</strong> (part of Service New Brunswick) within <strong>15 days</strong> — they don&apos;t hold it themselves.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Getting It Back</h2>
-                  <p className="text-slate-700 leading-relaxed">At the end of the tenancy you apply to Service New Brunswick for your refund. The <strong>landlord then has about 7 days to file a claim</strong> against the deposit — if they don&apos;t, the money (with interest) is returned to you. A landlord can only claim it for unpaid rent or damage beyond normal wear and tear, and the Residential Tenancies Tribunal decides any dispute.</p>
+                  <p className="text-slate-700 leading-relaxed">At the end of the tenancy you apply to Service New Brunswick for your refund. The landlord must file any claim against the deposit <strong>within seven days from the end of the tenancy</strong>. The Government of New Brunswick lists what can be claimed: unpaid rent, unpaid utilities, unpaid late payment fees, and cleaning and/or repairs. If you disagree with a claim, you tell the Tenant and Landlord Relations Office.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If There&apos;s a Dispute</h2>
-                  <p className="text-slate-700 leading-relaxed">Because the money is held by the government, a landlord can&apos;t simply keep it. If you disagree with a claim, the <strong>Residential Tenancies Tribunal</strong> decides. Move-in and move-out photos are your strongest evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">Because the money is held by the government, a landlord can&apos;t simply keep it. If you disagree with a claim, tell the <strong>Tenant and Landlord Relations Office</strong> and be ready to explain why and provide evidence. Move-in and move-out photos are your strongest evidence.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="NB" ctaId="blog_new_brunswick_security_deposit_rules_before_faq" />

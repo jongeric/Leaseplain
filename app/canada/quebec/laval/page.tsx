@@ -17,7 +17,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const lavalRights = [
-  "Quebec's Civil Code and Act Respecting the Rental of Immovables apply to all Laval residential rentals.",
+  "Quebec's Civil Code and the Act respecting the Administrative Housing Tribunal apply to all Laval residential rentals.",
   "Laval tenants have the right to lease renewal unless the landlord has a valid legal reason (repossession, or eviction to subdivide, enlarge or change the use).",
   "Rent increase proposals must be delivered in writing at least 3 months before lease renewal using the TAL's calculation method.",
   "Tenants who receive a renewal notice can refuse the proposed rent increase by responding in writing within 1 month.",
@@ -50,7 +50,7 @@ const faqSchema = {
       name: "How does rent increase work in Laval, Quebec?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In Laval, landlords must send tenants a written notice of any proposed rent increase between 3 and 6 months before the end of a yearly lease. The notice must follow the TAL's prescribed format and calculation method. You have 1 month to respond — you can accept, refuse, or propose different terms. If you refuse and the parties cannot agree, the TAL determines the fair rent.",
+        text: "In Laval, landlords must send tenants a written notice of any proposed rent increase between 3 and 6 months before the end of a yearly lease. The notice must follow the TAL's prescribed format and calculation method. You have 1 month to respond — you can accept, refuse the increase and renew the lease, or not renew and move out. If you refuse and renew, the landlord has one month to apply to the TAL to fix the rent; if the landlord doesn't, the lease renews at the existing rent.",
       },
     },
     {
@@ -150,8 +150,7 @@ export default function LavalPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Laval — like all of Quebec — operates under the Civil Code of Quebec, not the
                   common-law residential tenancy acts used in Ontario, BC, Alberta, and other
-                  provinces. Key differences: Quebec prohibits all security deposits (except for
-                  keys or access devices), leases renew automatically by default, and the TAL uses
+                  provinces. Key differences: Quebec prohibits all security deposits (including key deposits), leases renew automatically by default, and the TAL uses
                   a fixed calculation methodology for rent increases rather than a political guideline.
                   If you have rented in another province, be aware that many rules you know do not
                   apply in Laval.

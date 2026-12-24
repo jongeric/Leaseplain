@@ -56,7 +56,7 @@ const weaknesses = [
   {
     title: "Cannot flag Ontario-specific illegal clauses",
     detail:
-      "Under Ontario's RTA, many seemingly normal clauses are actually illegal — key deposits, 'first and last plus security deposit' demands, no-pet clauses in standard apartments. ChatGPT frequently misses these because it lacks jurisdiction-specific training.",
+      "Under Ontario's RTA, many seemingly normal clauses are actually illegal — key deposits above the cost of replacing the keys, 'first and last plus security deposit' demands, no-pet clauses in standard apartments. ChatGPT frequently misses these because it lacks jurisdiction-specific training.",
   },
   {
     title: "Hallucination risk on specific legal rules",
@@ -127,7 +127,7 @@ const comparisonRows = [
     feature: "Cost",
     chatgpt: "Free (Plus tier for file upload)",
     leaseplain: "Free",
-    lawyer: "$150–350+/hour",
+    lawyer: "Varies; ask for a quote",
   },
   {
     feature: "Speed",
@@ -140,7 +140,7 @@ const comparisonRows = [
 const faqs = [
   {
     q: "Can I just paste my Ontario lease into ChatGPT?",
-    a: "You can, and ChatGPT will give you a response. But it will likely miss key Ontario-specific issues: illegal key deposits, invalid no-pet clauses, above-guideline rent increase rules, and the requirement to use the mandatory standard lease form. Whatever tool you use, check its points against Ontario's Residential Tenancies Act or our free Ontario tenant-rights guide, which links to official sources.",
+    a: "You can, and ChatGPT will give you a response. But it will likely miss key Ontario-specific issues: key deposits above the replacement cost, invalid no-pet clauses, above-guideline rent increase rules, and the requirement to use the mandatory standard lease form. Whatever tool you use, check its points against Ontario's Residential Tenancies Act or our free Ontario tenant-rights guide, which links to official sources.",
   },
   {
     q: "Does ChatGPT know Canadian tenancy law?",
@@ -225,8 +225,8 @@ export default function CanChatGPTReviewALeasePage() {
                   </p>
                   <p className="text-slate-600 leading-relaxed">
                     For a standard Canadian residential lease, a purpose-built tool like LeasePlain
-                    will catch significantly more relevant issues — illegal fees, RTA violations,
-                    jurisdiction-specific red flags — than ChatGPT will on its own.
+                    is built to look for relevant issues — illegal fees, RTA violations,
+                    jurisdiction-specific red flags — rather than relying on ChatGPT on its own.
                   </p>
                 </section>
 
@@ -272,9 +272,8 @@ export default function CanChatGPTReviewALeasePage() {
                   <div>
                     <p className="font-semibold mb-1">The hallucination problem is real</p>
                     <p className="leading-relaxed">
-                      We tested ChatGPT-4 with a standard Ontario lease. It correctly identified
-                      several unusual clauses. But it also told us a $400 key deposit was
-                      &ldquo;standard in Ontario&rdquo; — it is not; a key deposit exceeding the actual replacement cost of the key is prohibited under the Ontario RTA (s.105) — only a fully refundable deposit equal to actual key replacement cost is permitted, so an arbitrary $400 charge is not legal. Confident wrong answers about provincial law are the most
+                      For example, a general chatbot may describe a $400 key deposit as
+                      &ldquo;standard in Ontario&rdquo;, but it is not: under O. Reg. 516/06, s. 17, para. 3, a refundable key deposit can be no greater than the expected direct replacement cost of the key, so a flat $400 charge is not allowed unless that is the replacement cost. Confident wrong answers about provincial law are the most
                       dangerous failure mode.
                     </p>
                   </div>
@@ -363,6 +362,10 @@ export default function CanChatGPTReviewALeasePage() {
                     <Link href="/upload" className="text-indigo-600 hover:underline">
                       Upload your lease to LeasePlain
                     </Link>
+                    <span className="text-slate-300">·</span>
+                    <Link href="/tenant-lawyer" className="text-indigo-600 hover:underline">
+                      Find a Tenant Lawyer or Paralegal
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -389,7 +392,7 @@ export default function CanChatGPTReviewALeasePage() {
                   <h3 className="font-semibold text-slate-900 mb-2 text-sm">What LeasePlain catches that ChatGPT misses</h3>
                   <ul className="space-y-2 text-sm text-slate-700">
                     {[
-                      "Illegal key deposits (Ontario)",
+                      "Key deposits above replacement cost (Ontario)",
                       "Void no-pet clauses in apartments",
                       "Above-guideline rent increase risks",
                       "Mandatory standard lease violations",

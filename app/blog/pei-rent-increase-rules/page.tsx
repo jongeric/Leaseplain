@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -19,7 +20,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "PEI Rent Increase Rules: The IRAC Allowable Increase | LeasePlain",
-  description: "PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond.",
+  description: "PEI sets an annual allowable rent increase through IRAC — 2.1% for 2027 (2% in 2026), capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond.",
   path: "/blog/pei-rent-increase-rules",
   ogDescription: "PEI's 2026 allowable rent increase (2%), the once-a-year rule, and the 3-month notice.",
   type: "article",
@@ -61,7 +62,7 @@ export default function PeiRentIncreaseRulesPage() {
     <>
       <ArticleSchema
         headline={"PEI Rent Increase Rules: The IRAC Allowable Increase and Your Rights"}
-        description={"PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond."}
+        description={"PEI sets an annual allowable rent increase through IRAC — 2.1% for 2027 (2% in 2026), capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond."}
         url="https://leaseplain.com/blog/pei-rent-increase-rules"
         datePublished="2026-09-11"
         dateModified="2026-12-06"
@@ -132,7 +133,7 @@ export default function PeiRentIncreaseRulesPage() {
                   "Rules are set by the <strong>Residential Tenancy Office (IRAC)</strong>, which also decides disputes.",
                 ]} />
                 <ContextCta variant="rent-increase" province="PE" ctaId="blog_pei_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -158,6 +159,10 @@ export default function PeiRentIncreaseRulesPage() {
                 <RentIncreaseDeepDive id="PE" />
 
                 <ContextCta variant="lease-check" province="PE" ctaId="blog_pei_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -196,6 +201,7 @@ export default function PeiRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/pei-rent-increase-rules" />
         </main>
 
         <Footer />

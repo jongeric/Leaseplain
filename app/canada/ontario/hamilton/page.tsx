@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const hamiltonRights = [
   "The Ontario Residential Tenancies Act (RTA) applies fully to all private residential rentals in Hamilton.",
-  "Rent increases are limited to the Ontario annual guideline — no exceptions without an LTB above-guideline application.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are limited to the Ontario annual guideline, unless the LTB approves an above-guideline increase. Units first occupied after that date are exempt from the guideline.",
   "Landlords must use the Ontario standard lease form for most residential tenancies.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications (T1, T2, T6) cost $53 to file, and fee waivers are available for low-income applicants.",
   "Hamilton tenants have the right to request repairs; failure to maintain a unit allows tenants to apply for a rent abatement.",
@@ -29,7 +29,7 @@ const hamiltonRights = [
 const hamiltonLeaseIssues = [
   "Older housing stock may have maintenance and habitability issues — ensure your lease includes clear language about who is responsible for major repairs.",
   "Some Hamilton landlords operating older multi-unit buildings include outdated clauses that have been superseded by the RTA.",
-  "Renovation-eviction (\"renoviction\") attempts — a growing issue in Hamilton as landlords seek to upgrade older units. A valid N13 notice requires an LTB order, and tenants have a right of first refusal to return at the same rent.",
+  "Renovation-eviction (\"renoviction\") attempts — a growing issue in Hamilton as landlords seek to upgrade older units. An N13 is only a notice: the landlord must apply to the LTB, and the tenancy doesn't end unless the Board orders it. For renovations or repairs, tenants who give written notice before moving out have a right of first refusal to move back in at the same rent.",
   "Informal month-to-month arrangements without a written lease — you still have full RTA protection, but documenting everything in writing is strongly advised.",
   "Basement apartment leases with clauses that purport to limit the landlord's maintenance obligations — these are void under the RTA.",
 ];
@@ -40,6 +40,7 @@ const faqItems = [
                   { q: "What should I look for in a Hamilton lease?", a: "Check whether utilities are included or separate, what the parking situation is, whether the unit is in a legal building, what the notice period is, and whether there are any extra fees for amenities. LeasePlain can flag problem clauses automatically." },
                   { q: "Does Hamilton have a tenant support organization?", a: "Yes. The Hamilton Community Legal Clinic offers free support to tenants facing eviction or maintenance issues, and ACORN Hamilton is an active tenant-organizing group. The Ontario LTB also accepts applications from Hamilton tenants." },
                   { q: "How do I report a maintenance problem to the City of Hamilton?", a: "Call the City of Hamilton (311) to reach Municipal Law Enforcement / Property Standards. An officer can inspect and order your landlord to fix property-standards violations like no heat, pests, or unsafe conditions. You can do this alongside an LTB T6 maintenance application — a city order is useful evidence at the Board." },
+                  { q: "Does Hamilton have a renoviction by-law?", a: "Yes. Hamilton's Renovation Licence and Relocation By-law 24-055, in effect since January 1, 2025, applies when a landlord serves an N13 notice and the tenant must move out for extensive repairs or renovations. The landlord must apply for a Renovation Licence within seven days of serving the N13, and the work can't begin until a licence is issued. N13 disputes are still decided by the Landlord and Tenant Board." },
                   { q: "Can a Hamilton landlord refuse to rent to someone on ODSP or Ontario Works?", a: "No. Under the Ontario Human Rights Code, source-of-income discrimination (including refusing ODSP or Ontario Works recipients) is prohibited. Landlords cannot reject a tenant solely because their income comes from social assistance." }
 ];
 
@@ -167,6 +168,14 @@ export default function HamiltonPage() {
                     <span><strong>Heat and pests</strong> are the landlord&apos;s responsibility. Pair a 311 complaint with an LTB <strong>T6 (maintenance)</strong> application for a rent abatement.</span>
                   </li>
                 </ul>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Hamilton&apos;s Renovation Licence and Relocation By-law</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Hamilton&apos;s Renovation Licence and Relocation By-law 24-055 came into effect on January 1, 2025. It applies when a landlord serves an N13 notice and the tenant must move out for extensive repairs or renovations. The landlord must apply for a Renovation Licence within seven days of serving the N13, and the work can&apos;t begin until the City&apos;s requirements are met and a licence is issued. The by-law works alongside the Residential Tenancies Act, and disputes about N13 notices are still handled by the Landlord and Tenant Board.{" "}
+                  <a href="https://www.hamilton.ca/build-invest-grow/starting-small-business/business-licences/renovation-licence-and-relocation-by" className="text-blue-600 hover:underline" rel="noopener">City of Hamilton: Renovation Licence and Relocation By-law</a>
+                </p>
               </div>
 
               <div>

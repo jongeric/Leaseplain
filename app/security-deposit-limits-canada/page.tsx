@@ -40,11 +40,11 @@ const ROWS: Array<{
   { prov: "British Columbia", href: "/blog/bc-security-deposit-rules", max: "½ month (+ ½ month pet deposit)", deadline: "15 days after end + forwarding address", interest: "Yes (prescribed rate)", note: "Miss the 15-day deadline and the landlord may owe double." },
   { prov: "Alberta", href: "/blog/alberta-security-deposit-rules", max: "1 month", deadline: "10 days (balance/statement); 30 days final", interest: "Yes — interest-bearing trust", note: "No separate pet deposit stacked on top." },
   { prov: "Quebec", href: "/blog/quebec-security-deposit-rules", max: "No deposit allowed — only first month's rent", deadline: "N/A", interest: "N/A", note: "Deposits are banned under article 1904 of the Civil Code." },
-  { prov: "Manitoba", href: "/blog/manitoba-security-deposit-rules", max: "½ month", deadline: "14 days", interest: "Yes (set rate)", note: "Calculated on the full rent, not a promotional rate." },
-  { prov: "Saskatchewan", max: "1 month", deadline: "7 business days", interest: "Yes", note: "Often collected in instalments over the first months." },
+  { prov: "Manitoba", href: "/blog/manitoba-security-deposit-rules", max: "½ month (+ up to 1 mo. pet)", deadline: "14 days (28 if claim)", interest: "Yes (set rate)", note: "Calculated on the full rent; separate pet damage deposit up to 1 month's rent allowed if pets permitted (not service animals)." },
+  { prov: "Saskatchewan", max: "1 month", deadline: "7 business days", interest: "Only if the tenancy lasts 5+ years", note: "Often collected in instalments over the first months." },
   { prov: "Nova Scotia", max: "½ month", deadline: "10 days", interest: "Yes", note: "Disputes go to the Residential Tenancies Program." },
-  { prov: "New Brunswick", max: "1 month (most leases); 1 week for weekly", deadline: "~7 days for landlord to claim after you request it", interest: "Yes", note: "Deposit is held by the Tenant and Landlord Relations Office (Service NB); on a refund request the landlord has about 7 days to file a claim or it's returned." },
-  { prov: "Prince Edward Island", max: "1 month", deadline: "15 days", interest: "Yes", note: "Held pending any claim through the tribunal." },
+  { prov: "New Brunswick", max: "1 month (most leases); 1 week for weekly", deadline: "Landlord must claim within 7 days from the end of the tenancy", interest: "No (interest goes to the province)", note: "Deposit is held by the Tenant and Landlord Relations Office (Service NB); the landlord must file any claim within 7 days from the end of the tenancy, for unpaid rent, unpaid utilities, unpaid late payment fees, or cleaning and/or repairs." },
+  { prov: "Prince Edward Island", max: "1 month", deadline: "15 days", interest: "Yes", note: "Held by the landlord in trust in an interest-bearing account; IRAC decides deposit disputes." },
   { prov: "Newfoundland & Labrador", max: "¾ of first month (monthly); 2 weeks (weekly)", deadline: "10 days", interest: "Yes", note: "Return unless the landlord has a claim." },
 ];
 
@@ -63,7 +63,7 @@ const faqItems = [
   },
   {
     q: "Do security deposits earn interest?",
-    a: "In most provinces, yes — the landlord must pay interest at a rate set by the province (often small). Ontario pays interest on the last month's rent deposit at the annual rent-increase guideline rate.",
+    a: "In most provinces, yes: Ontario, BC, Alberta, Manitoba, Nova Scotia, PEI and Newfoundland and Labrador require interest at a rate set by the province. Saskatchewan requires it only if the tenancy lasts five years or more, New Brunswick pays no interest to the tenant, and Quebec doesn't allow security deposits. Ontario pays interest on the last month's rent deposit at the annual rent-increase guideline rate.",
   },
 ];
 
@@ -94,7 +94,7 @@ export default function SecurityDepositLimitsCanadaPage() {
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 How much deposit can a landlord actually charge — and how fast must they give it back? The
-                rules differ sharply across Canada, and two provinces ban security deposits entirely.
+                rules differ sharply across Canada: Quebec bans security deposits entirely, and Ontario allows only a last month's rent deposit.
                 Here&apos;s every province in one table.
               </p>
             </div>
@@ -102,7 +102,7 @@ export default function SecurityDepositLimitsCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="September 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="September 2026" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white text-sm">
@@ -145,9 +145,10 @@ export default function SecurityDepositLimitsCanadaPage() {
                 <p className="text-slate-700 leading-relaxed">
                   Two provinces stand apart: <strong>Ontario and Quebec don&apos;t allow a security or damage
                   deposit at all</strong>. Ontario permits only a last month&apos;s rent deposit; Quebec bans
-                  deposits outright. Everywhere else, the cap is either <strong>half a month&apos;s rent</strong>{" "}
-                  (BC, Manitoba, Nova Scotia) or <strong>one month&apos;s rent</strong> (Alberta, Saskatchewan,
-                  PEI, most New Brunswick leases), with return deadlines from 7 days to 15 days.
+                  deposits outright. Everywhere else, the cap ranges from <strong>half a month&apos;s rent</strong>{" "}
+                  (BC, Manitoba, Nova Scotia) to <strong>three-quarters of a month&apos;s rent</strong> in
+                  Newfoundland and Labrador and <strong>one month&apos;s rent</strong> (Alberta, Saskatchewan,
+                  PEI, most New Brunswick leases).
                 </p>
                 <p className="text-sm text-slate-400">
                   Last reviewed: September 2026. Rules and rates change — confirm the current figure with your

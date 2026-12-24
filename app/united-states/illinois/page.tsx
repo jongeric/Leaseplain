@@ -24,7 +24,7 @@ const protections = [
   "No statewide cap on security deposits; the Rent Control Preemption Act (50 ILCS 825) also bars Illinois cities from enacting rent control.",
   "Under the Security Deposit Return Act (765 ILCS 710), landlords of 5+ units must give an itemized statement of damages within 30 days and refund the balance within 45 days of move-out.",
   "The Security Deposit Interest Act (765 ILCS 715) requires interest on deposits for buildings with 25+ units.",
-  "Eviction must go through the courts under the Forcible Entry and Detainer Act — typically a 5-day notice for non-payment and a 10-day notice for a lease violation.",
+  "Eviction must go through the courts under the Illinois Eviction Act (735 ILCS 5/Art. IX) — typically a 5-day notice for non-payment and a 10-day notice for a lease violation.",
   "Self-help evictions (lockouts, utility shutoffs, removing belongings) are illegal; the Residential Tenants' Right to Repair Act lets tenants repair-and-deduct for certain minor repairs.",
   "Chicago's Residential Landlord and Tenant Ordinance (RLTO) adds much stronger protections — deposit interest, strict deadlines, and penalties up to twice the deposit for violations.",
   "Landlords generally cannot retaliate against tenants for complaining to a government agency or exercising their legal rights.",
@@ -38,8 +38,8 @@ const cities = [
 
 const faqItems = [
   { q: "Does Illinois have rent control?", a: "No. The Illinois Rent Control Preemption Act (50 ILCS 825) prohibits municipalities from enacting rent control, and there is no statewide cap. Rent increases are governed by your lease and notice terms. (There have been repeated legislative efforts to repeal the preemption, but it remains in force.)" },
-  { q: "What is the security deposit limit in Illinois?", a: "Illinois sets no statewide cap on the deposit amount. For landlords with 5 or more units, the Security Deposit Return Act requires an itemized statement within 30 days and a refund within 45 days of move-out. Chicago's RLTO adds interest and stricter rules, and caps are set locally rather than statewide." },
-  { q: "How much notice does an Illinois landlord give before eviction?", a: "Typically a 5-day written notice for non-payment of rent and a 10-day notice for a lease violation, after which the landlord must file a court case under the Forcible Entry and Detainer Act. Only a court can order an eviction — lockouts are illegal." },
+  { q: "What is the security deposit limit in Illinois?", a: "Illinois sets no statewide cap on the deposit amount. For landlords with 5 or more units, the Security Deposit Return Act requires an itemized statement within 30 days and a refund within 45 days of move-out. Chicago's RLTO adds interest, receipt and deadline rules." },
+  { q: "How much notice does an Illinois landlord give before eviction?", a: "Typically a 5-day written notice for non-payment of rent and a 10-day notice for a lease violation, after which the landlord must file a court case under the Illinois Eviction Act (735 ILCS 5/Art. IX). Only a court can order an eviction — lockouts are illegal." },
   { q: "What extra protections does Chicago give tenants?", a: "Chicago's Residential Landlord and Tenant Ordinance (RLTO) is one of the strongest in the country: it requires interest on security deposits, imposes strict deadlines and disclosures, limits late fees, and lets tenants recover up to twice the deposit (plus attorney's fees) for certain landlord violations." },
   { q: "Can an Illinois tenant withhold rent or repair and deduct?", a: "In limited situations. The Residential Tenants' Right to Repair Act allows repair-and-deduct for certain minor repairs (up to a statutory limit) after proper written notice. Chicago's RLTO provides broader remedies. Outright rent withholding is risky — follow the statute or local ordinance precisely." },
 ];
@@ -107,7 +107,7 @@ export default function IllinoisPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Illinois Tenancy Law Overview</h2>
                   <p className="text-slate-700 leading-relaxed mb-4">
                     Illinois residential tenancies are governed by a set of state statutes — the Security
-                    Deposit Return Act, the Security Deposit Interest Act, the Forcible Entry and Detainer
+                    Deposit Return Act, the Security Deposit Interest Act, the Illinois Eviction
                     Act, and others — layered under <strong>strong local ordinances in Chicago</strong> and
                     some suburbs.
                   </p>
@@ -167,6 +167,10 @@ export default function IllinoisPage() {
                     {[
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Illinois?", href: "/answers/how-much-can-my-landlord-raise-rent-in-illinois" },
+                      { label: "What is the security deposit limit in Illinois?", href: "/answers/what-is-the-security-deposit-limit-in-illinois" },
+                      { label: "Can my landlord enter without notice in Illinois?", href: "/answers/can-my-landlord-enter-without-notice-in-illinois" },
+                      { label: "How much notice to evict in Illinois?", href: "/answers/how-much-notice-to-evict-in-illinois" },
                       { label: "New York Tenant Rights", href: "/united-states/new-york" },
                       { label: "California Tenant Rights", href: "/united-states/california" },
                     ].map((l) => (

@@ -20,25 +20,25 @@ export const metadata: Metadata = buildMetadata({
 const calgaryRights = [
   "Alberta's Residential Tenancies Act (RTA) applies fully to all private residential rentals in Calgary.",
   "Security deposits cannot exceed one month's rent — a landlord cannot charge more even in a tight market.",
-  "Rent can only be increased once per year with at least 3 months written notice — no exceptions.",
+  "Rent can only be increased once every 365 days, and not during a fixed term. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy.",
   "Calgary tenants can apply to the RTDRS for disputes — the service is faster and cheaper than court.",
-  "Landlords must return deposits within 10 days of tenancy end and provide an itemized statement for any deductions.",
+  "Within 10 days of the tenant giving up possession, the landlord must return the deposit plus interest, or return the balance with a statement of account (or an estimate of deductions). Any final statement and money owing are due within 30 days after the tenancy ends.",
   "A landlord can only enter your unit with proper notice except in genuine emergencies.",
 ];
 
 const calgaryLeaseIssues = [
   "Deposits above one month's rent framed as \"first and last month's rent\" — Alberta law permits only one month as a security deposit.",
-  "Lease clauses permitting rent increases more than once per year or without 3 months notice — not permitted under the Alberta RTA.",
+  "Lease clauses permitting rent increases more than once every 365 days, during a fixed term, or without the required written notice for a periodic tenancy — not permitted under the Alberta RTA.",
   "Early termination clauses with large flat fees — while Alberta lacks a statutory cap, courts require landlords to mitigate losses.",
   "Oil-industry worker leases with non-standard terms tied to employment — these are still fully subject to the RTA.",
   "Pet deposits structured as non-refundable fees — Alberta RTA security deposits must be refundable subject to damages.",
 ];
 
 const faqItems = [
-                  { q: "Is there rent control in Calgary?", a: "No. Alberta has no rent control, so Calgary landlords can raise rent by any amount. They must give at least 3 months' written notice before a rent increase takes effect." },
-                  { q: "What is the security deposit limit in Calgary?", a: "Alberta caps security deposits at one month's rent. This applies in Calgary and throughout the province. Landlords must return the deposit within 10 days of tenancy end with an itemized statement of any deductions." },
-                  { q: "Can a Calgary landlord evict me without cause?", a: "No immediate without-cause eviction is allowed. For a periodic (month-to-month) tenancy, landlords can terminate by giving 3 months' written notice. For cause (e.g., non-payment), shorter notice periods apply." },
-                  { q: "Where do Calgary tenants file a dispute?", a: "File with the Residential Tenancy Dispute Resolution Service (RTDRS) in Calgary — it is faster than Provincial Court and free for most applications. The RTDRS can order the return of deposits, end illegal rent increases, and more." },
+                  { q: "Is there rent control in Calgary?", a: "No. Alberta has no rent control, so Calgary landlords can raise rent by any amount. They cannot raise rent until at least 365 days have passed since the last increase or the start of the tenancy, and cannot raise it during a fixed term. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy." },
+                  { q: "What is the security deposit limit in Calgary?", a: "Alberta caps security deposits at one month's rent. This applies in Calgary and throughout the province. If there are no deductions, the landlord must return the deposit plus interest within 10 days of the tenant giving up possession. If there are deductions, within those 10 days the landlord must return the balance with a statement of account or give an estimated statement; any final statement and money owing are due within 30 days after the tenancy ends." },
+                  { q: "Can a Calgary landlord evict me without cause?", a: "A landlord can't end a tenancy just because they want to. For a periodic (month-to-month) tenancy, a landlord can end it only for a reason the Act allows, such as the landlord or a relative moving in, with at least 3 tenancy months' written notice (one year for major renovations or a condo conversion). A fixed-term lease ends on its end date. For cause (e.g., non-payment), shorter notice periods apply." },
+                  { q: "Where do Calgary tenants file a dispute?", a: "Apply online (RTDRS eFiling), by fax, or by mail to the Residential Tenancy Dispute Resolution Service (RTDRS), or file in the Alberta Court of Justice. The RTDRS filing fee is $75 for claims of $7,500 or less ($150 over $7,500), with fee waivers available based on income." },
                   { q: "Is a verbal lease valid in Calgary?", a: "Yes, Alberta law recognizes verbal tenancy agreements, but they are very difficult to enforce if a dispute arises. A written lease clearly documenting rent, deposits, and responsibilities is strongly recommended." }
 ];
 
@@ -86,7 +86,7 @@ export default function CalgaryPage() {
               Lease Help in Calgary, Alberta | Tenant Rights
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Calgary's rental market is tightly linked to the energy sector — when oil prices fall,
+              Calgary&apos;s rental market is tightly linked to the energy sector — when oil prices fall,
               vacancy rates rise; when they climb, rents follow. In either environment, knowing the
               Alberta RTA protects you from illegal deposits, improper rent hikes, and unfair lease terms.
             </p>
@@ -99,9 +99,9 @@ export default function CalgaryPage() {
               <ContextCta variant="lease-check" province="AB" ctaId="canada_alberta_calgary_after_intro" />
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">Calgary's Rental Market Overview</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Calgary&apos;s Rental Market Overview</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  Calgary's rental market has historically experienced wide swings driven by oil and
+                  Calgary&apos;s rental market has historically experienced wide swings driven by oil and
                   gas industry cycles. During boom periods, vacancy rates drop sharply and rents surge.
                   During downturns, vacancies spike and landlords compete for tenants with incentives
                   and below-market rates. The late 2010s saw prolonged softness; the early 2020s
@@ -109,8 +109,11 @@ export default function CalgaryPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   Unlike Ontario and BC, Alberta has no rent control. A Calgary landlord can raise your
-                  rent to any amount when you renew — but they can only do it once per year, with 3
-                  months written notice. This makes lease negotiations and understanding your rights
+                  rent to any amount — but not until at least 365 days have passed since the last
+                  increase or the start of the tenancy, and not during a fixed term. For a periodic
+                  tenancy, the landlord must give written notice: 3 full tenancy months for
+                  month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other
+                  periodic tenancy. This makes lease negotiations and understanding your rights
                   at renewal time especially important.
                 </p>
               </div>
@@ -130,8 +133,9 @@ export default function CalgaryPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">The RTDRS in Calgary</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  The Residential Tenancy Dispute Resolution Service (RTDRS) offers in-person and
-                  telephone hearings in Calgary. Filing fees are modest and the process is designed
+                  The Residential Tenancy Dispute Resolution Service (RTDRS) schedules hearings by
+                  telephone; a party can ask for an in-person hearing at the Calgary or Edmonton RTDRS
+                  office if the other party consents and the Tenancy Dispute Officer agrees. Filing fees are $75 for claims of $7,500 or less and $150 for claims over $7,500, and the process is designed
                   to be accessible without a lawyer. RTDRS orders are enforceable as court judgments.
                   Common Calgary disputes involve security deposit deductions, abandoned property,
                   early lease termination claims, and landlord entry violations. The RTDRS website

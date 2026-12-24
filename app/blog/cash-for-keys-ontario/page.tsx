@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     q: "How much should I ask for in a cash-for-keys deal?",
-    a: "There's no fixed amount — it's a negotiation. Consider what you'd lose: moving costs, a higher market rent elsewhere (the gap between your current rent and today's rates, multiplied over time), first and last month's rent on a new place, and the value of your security of tenure. Tenants often negotiate several months' rent or more, especially in tight markets.",
+    a: "There's no fixed amount — it's a negotiation. Consider what you'd lose: moving costs, a higher market rent elsewhere (the gap between your current rent and today's rates, multiplied over time), first and last month's rent on a new place, and the value of your security of tenure. The amount depends on your situation and what you and the landlord agree to.",
   },
   {
     q: "Do I have to accept a cash-for-keys offer?",
@@ -126,11 +126,11 @@ export default function CashForKeysOntarioPage() {
                   "Cash for keys is <strong>legal</strong> — a voluntary offer to end your tenancy, usually on a Form N11; it's illegal only if coercive.",
                   "You <strong>don't have to accept</strong> — you have security of tenure and can't be forced out without an LTB order.",
                   "There's <strong>no fixed amount</strong> — weigh moving costs, the rent gap at today's market rates, and first/last on a new place.",
-                  "Tenants often negotiate <strong>several months' rent or more</strong>, especially in tight markets.",
+                  "There's <strong>no set amount</strong> — it's a negotiation based on your costs and your security of tenure.",
                   "Harassment or pressure after you decline can support a <strong>T2</strong> application.",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_cash_for_keys_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -170,7 +170,7 @@ export default function CashForKeysOntarioPage() {
                     <li><strong>The hassle</strong> of finding housing in a tight market.</li>
                   </ul>
                   <p className="text-slate-700 leading-relaxed mt-3">
-                    Tenants commonly negotiate several months&apos; rent or more. Start higher than your
+                    There&apos;s no set amount. Work out what leaving would cost you. Start higher than your
                     floor, and don&apos;t feel rushed — time pressure is the landlord&apos;s problem, not yours.
                   </p>
                 </div>
@@ -179,7 +179,7 @@ export default function CashForKeysOntarioPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Watch for a Bad-Faith N12 in Disguise</h2>
                   <p className="text-slate-700 leading-relaxed">
                     Sometimes a landlord frames an N12 (&quot;I need the unit for myself or a buyer&quot;) as a
-                    take-it-or-leave-it deal. Remember: an N12 requires genuine intent, one month&apos;s compensation (unless a landlord&apos;s own-use notice gives 120+ days), and — if you leave and they don&apos;t actually move in — may entitle you to
+                    take-it-or-leave-it deal. Remember: an N12 requires genuine intent, one month&apos;s compensation (unless a landlord&apos;s own-use notice gives 120+ days, for notices given on or after September 21, 2026), and — if you leave and they don&apos;t actually move in — may entitle you to
                     a <Link href="/blog/bad-faith-n12-t5-compensation-ontario" className="text-blue-600 hover:underline">bad-faith compensation claim (T5)</Link>.
                     Don&apos;t accept a lowball cash offer just because an N12 was waved at you.
                   </p>

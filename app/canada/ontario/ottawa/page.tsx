@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const ottawaRights = [
   "The Ontario Residential Tenancies Act (RTA) applies in full to all private residential rentals in Ottawa.",
-  "Rent increases are capped at the Ontario provincial guideline — no exceptions without an LTB above-guideline application.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are capped at the Ontario provincial guideline, unless the LTB approves an above-guideline increase. Units first occupied after that date are exempt from the guideline.",
   "Landlords must use the Ontario standard lease form for most residential tenancies.",
   "Ottawa tenants can file applications with the LTB — most tenant applications (T1, T2, T6) cost $53 to file, and fee waivers are available for low-income applicants.",
   "Tenants cannot be evicted mid-lease without a valid LTB order — even if they fail to pay rent, the LTB process must be followed.",
@@ -35,12 +35,13 @@ const ottawaLeaseIssues = [
 ];
 
 const faqItems = [
-                  { q: "What rent-control rules apply in Ottawa?", a: "Ottawa follows Ontario's provincial rent-control rules: units first occupied before November 15, 2018 are subject to the annual guideline increase. Newer units are exempt. The LTB enforces these rules." },
+                  { q: "What rent-control rules apply in Ottawa?", a: "Ottawa follows Ontario's provincial rent-control rules: units first occupied on or before November 15, 2018 are subject to the annual guideline increase. Newer units are exempt. The LTB enforces these rules." },
                   { q: "Is Ottawa cheaper to rent than Toronto?", a: "Yes, Ottawa's rental market is significantly more affordable than Toronto's, though it has tightened in recent years. Government employment helps support a stable rental demand, keeping vacancy rates relatively low." },
                   { q: "How do Ottawa bilingualism rights affect my lease?", a: "You have the right to request government services in French, but private leases are governed by contract law. A lease written only in English is still valid; however, if your landlord is a government body or federally regulated, French services must be available." },
                   { q: "What are Ottawa-specific tenant resources?", a: "In addition to the Ontario LTB, Ottawa has Ottawa Community Housing and several legal aid clinics — Community Legal Services Ottawa Centre and other neighbourhood clinics offer free advice to low-income tenants. For maintenance and property-standards problems, call 311 to reach the City of Ottawa's Property Standards and By-law Services." },
                   { q: "How do I report a bad landlord to the City of Ottawa?", a: "Call 311 (or use the City of Ottawa's online service requests) to report property-standards and maintenance violations — things like no heat, pests, or unsafe conditions. By-law Services can inspect and order the landlord to comply. This runs separately from an LTB application, and you can pursue both at once." },
-                  { q: "Can an Ottawa landlord charge for parking separately?", a: "Parking can be listed as a separate charge or included in rent. If parking is included in rent at the time of tenancy commencement, it becomes part of the rent and is subject to the same rent-increase rules as base rent." }
+                  { q: "Can an Ottawa landlord charge for parking separately?", a: "Parking can be listed as a separate charge or included in rent. If parking is included in rent at the time of tenancy commencement, it becomes part of the rent and is subject to the same rent-increase rules as base rent." },
+                  { q: "Does Ottawa have a renoviction by-law?", a: "Yes. Ottawa City Council approved a Rental Renovation Licence By-law on July 15, 2026, and it comes into effect on January 1, 2027. A landlord seeking to evict a tenant for renovation or repair work must get a building permit before issuing the eviction notice, give the tenant a City eviction education guide with the notice, and apply to the City for a licence within 7 days of issuing the notice. The Landlord and Tenant Board still decides evictions." }
 ];
 
 const speakableSchema = {
@@ -135,7 +136,7 @@ export default function OttawaPage() {
                   Many Ottawa landlords near universities offer one-year leases from May to April,
                   aligned with the academic calendar. Once the fixed term ends, the lease automatically
                   becomes a month-to-month tenancy under the Ontario RTA — the landlord cannot require
-                  you to vacate simply because the original term has ended. No notice is required by either party at the point of natural expiry. To end the resulting month-to-month tenancy, a tenant must give 60 days notice (Form N9), or the landlord must follow the proper LTB process for a valid reason.
+                  you to vacate simply because the original term has ended. If you want to leave at the end of the fixed term, you still need to give at least 60 days' written notice (RTA s. 47); if neither side ends it, the tenancy continues month-to-month. To end the resulting month-to-month tenancy, a tenant must give 60 days notice (Form N9), or the landlord must follow the proper LTB process for a valid reason.
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed mt-3">
                   Signed a lease but need to leave before the term is up (a co-op term, a job change)? See{" "}
@@ -166,6 +167,14 @@ export default function OttawaPage() {
                     <span>Pursue a city complaint and an LTB <strong>T6 (maintenance)</strong> application at the same time — a city order is strong evidence at the Board.</span>
                   </li>
                 </ul>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Ottawa&apos;s Rental Renovation Licence By-law</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  On July 15, 2026, Ottawa City Council approved a Rental Renovation Licence By-law (a &ldquo;renovictions&rdquo; by-law) that comes into effect on January 1, 2027. Under it, a landlord seeking to evict a tenant for renovation or repair work must get a building permit for the work before issuing the eviction notice, give the tenant a City-produced eviction education guide along with the notice, and apply to the City for a licence to do the work within 7 days of issuing the notice. The by-law does not replace the provincial eviction process: landlords must still get an eviction order from the Landlord and Tenant Board when one is required.{" "}
+                  <a href="https://ottawa.ca/en/living-ottawa/laws-licences-and-permits/law-reviews/current-law-reviews/rental-renovation-licence-law" className="text-blue-600 hover:underline" rel="noopener">City of Ottawa: Rental Renovation Licence By-law</a>
+                </p>
               </div>
 
               <div>

@@ -27,6 +27,13 @@ export default function TenantHelpCities({ province, city }: { province: Provinc
             </li>
           ))}
         </ul>
+        <p className="text-xs text-slate-600 mt-3">
+          Tenant lawyer or paralegal?{" "}
+          <Link href="/for-lawyers" className="font-medium text-indigo-700 hover:underline">
+            Get listed free in our directory
+          </Link>
+          .
+        </p>
       </div>
     </section>
   );

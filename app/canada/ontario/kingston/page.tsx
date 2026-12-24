@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
 
 const cityRights = [
   "Ontario RTA applies fully in Kingston, including all student rentals near Queen's University and St. Lawrence College.",
-  "Rent increases are capped at the annual Ontario guideline even for student housing.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are capped at the annual Ontario guideline, including in student housing. Units first occupied after that date are exempt from the guideline.",
   "Queen's Law students and Queen's student legal services can assist Kingston tenants with RTA questions at no cost.",
   "A no-pets clause in a Kingston lease is void under s. 14 of the RTA — with exceptions for some condo buildings.",
   "Landlords in Kingston must give 24 hours written notice before entering a rental unit.",
@@ -205,7 +205,7 @@ export default function KingstonPage() {
                         name: "How do I apply to the LTB from Kingston, Ontario?",
                         acceptedAnswer: {
                           "@type": "Answer",
-                          text: "File your application online at tribunalsontario.ca. Kingston is served by the East region of the LTB. Hearings are typically held by videoconference. Most tenant applications have no filing fee. Free legal assistance from Tenant Duty Counsel is available at hearings. Queen's Student Legal Services can also help you prepare your application.",
+                          text: "File your application online at tribunalsontario.ca. Kingston is served by the East region of the LTB. Hearings are typically held by videoconference. Most tenant applications cost $53 to file, or $48 through the Tribunals Ontario Portal. Free legal assistance from Tenant Duty Counsel is available at hearings. Queen's Student Legal Services can also help you prepare your application.",
                         },
                       },
                     ],

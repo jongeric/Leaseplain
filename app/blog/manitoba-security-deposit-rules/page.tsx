@@ -31,7 +31,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much can a landlord charge for a deposit in Manitoba?",
-    a: "No more than half of one month's rent, calculated on the full rent. Landlords can't charge additional cleaning, key, or pet deposits on top of the security deposit.",
+    a: "No more than half of one month's rent for the security deposit, calculated on the full rent. If the landlord allows a pet, they may also charge a separate pet damage deposit of up to one full month's rent (collected on or after August 1, 2014; not allowed for service animals). Extra cleaning or key deposits are not permitted.",
   },
   {
     q: "When do I get my deposit back in Manitoba?",
@@ -103,7 +103,7 @@ export default function ManitobaSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Manitoba Security Deposit Rules: Half a Month &amp;amp; Getting It Back
+                Manitoba Security Deposit Rules: Half a Month &amp; Getting It Back
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Manitoba caps what a landlord can hold and gives them a tight deadline to give it back. Here&apos;s exactly what a landlord can charge, what they can keep, and how to recover your deposit.
@@ -115,19 +115,19 @@ export default function ManitobaSecurityDepositRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Manitoba caps the deposit at <strong>half a month's rent</strong> — no extra cleaning, key, or pet deposits.",
+                  "Manitoba caps the security deposit at <strong>half a month's rent</strong>; landlords who allow pets may also charge a <strong>pet damage deposit up to one month's rent</strong> (not for service animals).",
                   "It must be <strong>returned within 14 days</strong> of the tenancy ending if the landlord has no claim.",
                   "To keep any of it, the landlord must <strong>make a claim</strong> — not just withhold it; deductions only for unpaid rent or damage.",
                   "The deposit is <strong>held in trust and earns interest</strong> at the province's set rate.",
                   "Dispute an unfair hold through the <strong>Residential Tenancies Branch (RTB)</strong> — photos and inspection notes are strong evidence.",
                 ]} />
                 <ContextCta variant="deposit" province="MB" ctaId="blog_manitoba_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Manitoba's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">How Much Can They Charge?</h2>
-                  <p className="text-slate-700 leading-relaxed">In Manitoba a <strong>security deposit can&apos;t be more than half of one month&apos;s rent</strong>, calculated on the full rent — not a discounted or promotional rate. A landlord can&apos;t demand extra cleaning, key, or pet deposits on top.</p>
+                  <p className="text-slate-700 leading-relaxed">In Manitoba a <strong>security deposit can&apos;t be more than half of one month&apos;s rent</strong>, calculated on the full rent — not a discounted or promotional rate. If a landlord permits a pet, Manitoba&apos;s Residential Tenancies Act also allows a <strong>separate pet damage deposit of up to one full month&apos;s rent</strong> (one per unit, not permitted for service animals). Extra cleaning or key deposits are not allowed.</p>
                 </div>
 
                 <div>

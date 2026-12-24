@@ -11,7 +11,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Can a Landlord Say No Pets? Rules by Province | LeasePlain",
+  title: "Can a Landlord Say No Pets? Ontario, Quebec & Province Rules | LeasePlain",
   description: "Whether a landlord can refuse pets or enforce a 'no-pet' clause in every Canadian province — Ontario is the one province where no-pet clauses are void. Pet deposits, service animals, and the rules in one citable table.",
   path: "/pet-rules-by-province-canada",
   ogDescription: "Can a landlord refuse pets? No-pet clauses, pet deposits, and service-animal rules for every Canadian province in one table.",
@@ -27,7 +27,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 // Verified against provincial residential-tenancy authorities (Oct 2026).
-// Ontario is the notable outlier: no-pet clauses are void once a lease is signed.
+// Ontario is the notable outlier: no-pet clauses are void (RTA s. 14).
 const ROWS: Array<{
   prov: string;
   href?: string;
@@ -35,11 +35,11 @@ const ROWS: Array<{
   deposit: string;
   note: string;
 }> = [
-  { prov: "Ontario", href: "/blog/no-pet-clause-ontario", canRefuse: "No — 'no-pet' clauses are void", deposit: "No pet deposit allowed", note: "Under RTA s.14 a no-pet clause is void once the lease is signed. A landlord can still refuse an applicant, and can seek eviction if a pet causes damage, allergic reactions, or is a dangerous breed." },
+  { prov: "Ontario", href: "/blog/no-pet-clause-ontario", canRefuse: "No — 'no-pet' clauses are void", deposit: "No pet deposit allowed", note: "Under RTA s. 14, a provision in a tenancy agreement prohibiting animals in or about the residential complex is void. A landlord can still refuse an applicant, and can seek eviction if a pet causes damage, allergic reactions, or is a dangerous breed." },
   { prov: "British Columbia", canRefuse: "Yes — if stated in the lease", deposit: "Pet damage deposit up to ½ month's rent", note: "Landlords may ban pets or limit type/size/number if written into the tenancy agreement. The pet deposit is on top of the security deposit." },
   { prov: "Alberta", canRefuse: "Yes — if stated in the lease", deposit: "No separate pet deposit (one deposit cap)", note: "Landlords can enforce no-pet clauses and set rules on breed, size, and number. Any pet-related damage comes out of the single security deposit." },
   { prov: "Quebec", canRefuse: "Yes — no-pet clauses are generally enforceable", deposit: "No deposits allowed at all", note: "A signed no-pet clause is binding. (A 2026 TAL ruling questioned such clauses on Charter grounds, but the law is unchanged — treat a no-pet clause as enforceable for now.)" },
-  { prov: "Manitoba", canRefuse: "Yes — if stated in the lease", deposit: "Pet deposit allowed (counts toward the ½-month cap)", note: "Landlords may prohibit or restrict pets; a pet damage deposit is permitted within the overall deposit limit." },
+  { prov: "Manitoba", canRefuse: "Yes — if stated in the lease", deposit: "Up to 1 month's rent (separate from ½-month security deposit)", note: "Landlords may prohibit or restrict pets; if allowed, a separate pet damage deposit up to 1 full month's rent is permitted (since Aug 2014; not for service animals)." },
   { prov: "Saskatchewan", canRefuse: "Yes — if stated in the lease", deposit: "Within the one-month deposit cap", note: "No-pet clauses and pet restrictions are enforceable." },
   { prov: "Nova Scotia", canRefuse: "Yes — if stated in the lease", deposit: "No separate pet deposit", note: "Landlords may set a no-pet policy; damage is covered by the standard deposit." },
   { prov: "New Brunswick", canRefuse: "Yes — if stated in the lease", deposit: "Within the standard deposit", note: "No-pet clauses are enforceable." },
@@ -50,7 +50,11 @@ const ROWS: Array<{
 const faqItems = [
   {
     q: "Can a landlord say no to pets in Canada?",
-    a: "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's in the lease. Ontario is the key exception: under the Residential Tenancies Act, a no-pet clause is void once you've signed, so you generally can't be evicted just for having a pet (unless it causes damage, serious disturbance, or allergic reactions, or is a dangerous breed).",
+    a: "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's in the lease. Ontario is the key exception: under the Residential Tenancies Act, a provision in a tenancy agreement prohibiting animals is void under RTA s. 14, so you generally can't be evicted just for having a pet (unless it causes damage, serious disturbance, or allergic reactions, or is a dangerous breed).",
+  },
+  {
+    q: "Are landlords allowed to say no pets in Quebec?",
+    a: "Yes. In Quebec a no-pet clause written into a signed lease is generally enforceable, so a landlord can refuse pets or rely on that clause. Quebec also doesn't allow security or pet deposits.",
   },
   {
     q: "Are no-pet clauses legal?",
@@ -58,7 +62,7 @@ const faqItems = [
   },
   {
     q: "Can a landlord charge a pet deposit?",
-    a: "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent. Most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
+    a: "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent, and Manitoba allows a separate pet damage deposit of up to one month's rent if pets are permitted (not for service animals). Most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
   },
   {
     q: "Can a landlord refuse a service animal?",
@@ -101,7 +105,7 @@ export default function PetRulesByProvinceCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="October 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="October 2026" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white text-sm">
@@ -140,8 +144,8 @@ export default function PetRulesByProvinceCanadaPage() {
               <div className="prose-none space-y-4">
                 <h2 className="text-2xl font-bold text-slate-900">The big picture</h2>
                 <p className="text-slate-700 leading-relaxed">
-                  <strong>Ontario stands alone:</strong> once you&apos;ve signed, a no-pet clause there is
-                  void. Everywhere else in Canada, a no-pet clause written into the lease is generally
+                  <strong>Ontario stands alone:</strong> there, a provision in a tenancy agreement prohibiting
+                  animals is void (RTA s. 14), even if you signed it. Everywhere else in Canada, a no-pet clause written into the lease is generally
                   enforceable, and a landlord can decline a pet-owning applicant before signing. Two rules
                   are nationwide: <strong>certified service animals are always protected</strong> under
                   human-rights law, and a pet that causes real damage or disturbance can lead to eviction

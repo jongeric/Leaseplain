@@ -42,7 +42,7 @@ const faqItems = [
   },
   {
     q: "If my unit is exempt, can my landlord raise rent by any amount?",
-    a: "Yes. For an exempt unit there's no percentage cap on the increase. The landlord can raise rent by any amount as long as they still follow the other rules: proper written notice on Form N1, at least 90 days in advance, and no more than once every 12 months.",
+    a: "Yes. For an exempt unit there's no percentage cap on the increase. The landlord can raise rent by any amount as long as they still follow the other rules: proper written notice on Form N2 (the notice for units partly exempt from the guideline), at least 90 days in advance, and no more than once every 12 months.",
   },
   {
     q: "Does the exemption mean I have fewer rights overall?",
@@ -57,7 +57,7 @@ const faqItems = [
     a: "Ask your landlord directly, check building records or the occupancy permit date for newer buildings, or contact the LTB. For a unit created by converting non-residential space, the relevant date is when it was first used as a residential rental.",
   },
   {
-    q: "Does a post-2018 unit still need Form N1 and 90 days' notice?",
+    q: "Does a post-2018 unit still need a notice form and 90 days' notice?",
     a: "Yes. The exemption removes only the percentage cap. The landlord still needs to give written notice on the proper LTB form at least 90 days ahead, and can raise rent only once every 12 months.",
   },
   {
@@ -143,14 +143,14 @@ export default function Post2018ExemptionOntarioPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "The key date is <strong>November 15, 2018</strong>: units first occupied before it follow the guideline; after it are exempt.",
-                  "An exempt unit has <strong>no percentage cap</strong> — but the landlord still needs Form N1, <strong>90 days' notice</strong>, once per 12 months.",
+                  "The key date is <strong>November 15, 2018</strong>: units first occupied on or before it follow the guideline; after it are exempt.",
+                  "An exempt unit has <strong>no percentage cap</strong> — but the landlord still needs Form N2, <strong>90 days' notice</strong>, once per 12 months.",
                   "The exemption is <strong>only from the guideline</strong> — every other RTA protection still applies.",
                   "<strong>Vacancy decontrol</strong>: between tenants a landlord can set any starting rent (this applies to nearly all units).",
                   "Confirm your unit's first-occupancy date via the landlord, building/occupancy records, or the LTB.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_post_2018_rent_control_exemption_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -179,7 +179,7 @@ export default function Post2018ExemptionOntarioPage() {
                     &quot;exempt from the rules.&quot; The landlord must still:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>Give proper written notice on <strong>Form N1</strong>;</li>
+                    <li>Give proper written notice on <strong>Form N2</strong> (Notice of Rent Increase, Unit Partially Exempt);</li>
                     <li>Provide at least <strong>90 days&apos;</strong> notice before the increase; and</li>
                     <li>Wait at least <strong>12 months</strong> between increases (and between your move-in and the first increase).</li>
                   </ul>

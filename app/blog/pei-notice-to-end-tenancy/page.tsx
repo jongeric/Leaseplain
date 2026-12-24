@@ -40,7 +40,7 @@ const faqItems = [
   },
   {
     q: "Do I have to move out when my fixed-term lease ends in PEI?",
-    a: "Not necessarily — if you stay without a new agreement, the tenancy usually continues. The landlord still needs a valid reason and proper notice to end it.",
+    a: "Not necessarily. If a tenancy agreement ends on a specific date, has no option to renew, and the landlord hasn't ended it under the Act, it is deemed renewed as a monthly tenancy with the same rights and obligations (Residential Tenancy Act, s. 52(1)). A tenant who wants to leave at the end of a fixed term gives at least one month's notice, effective no earlier than the end date (s. 55(3)).",
   },
   {
     q: "Where are tenancy disputes decided in PEI?",
@@ -118,12 +118,12 @@ export default function PeiNoticeToEndTenancyPage() {
                 <KeyTakeaways items={[
                   "Monthly tenants give at least <strong>one month's written notice</strong> before the end of a rental period, on the RTO form.",
                   "Unpaid rent: a <strong>Form 4(A) gives at least 20 days</strong>; paying the overdue rent within 10 days cancels it, or you can dispute it within 10 days.",
-                  "A fixed-term lease <strong>usually continues</strong> if you stay without a new agreement.",
+                  "A fixed-term lease that ends on a set date is <strong>deemed renewed as a monthly tenancy</strong> unless it has been ended in line with the Act (s. 52).",
                   "A landlord still needs a <strong>valid reason and proper notice</strong> to end the tenancy.",
                   "Disputes are decided by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -132,8 +132,8 @@ export default function PeiNoticeToEndTenancyPage() {
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Fixed-Term and Year-to-Year</h2>
-                  <p className="text-slate-700 leading-relaxed">A <strong>fixed-term lease</strong> ends on its end date. <strong>Year-to-year</strong> tenancies require longer notice (typically a few months before the anniversary). If you stay past a fixed term without a new agreement, the tenancy usually continues.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How Much Notice Does a Fixed-Term Tenant Give in PEI?</h2>
+                  <p className="text-slate-700 leading-relaxed">A tenant can end a <strong>fixed-term tenancy</strong> by giving the landlord a notice of termination effective on a date that is not earlier than one month after the landlord receives it, not earlier than the end date in the tenancy agreement, and is the day before the day rent is payable (Residential Tenancy Act, s. 55(3)). If a tenancy agreement ends on a specific date, has no option to renew, and the landlord hasn&apos;t ended it under the Act, the landlord and tenant are deemed to renew it on that date as a <strong>monthly tenancy</strong> with the same rights and obligations, subject to any rent increase that complies with the Act (s. 52(1)).</p>
                 </div>
 
                 <div>

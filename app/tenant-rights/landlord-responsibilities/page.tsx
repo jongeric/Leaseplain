@@ -36,7 +36,7 @@ const otherProvincesLandlord = [
   {
     province: "Alberta",
     body: "RTDRS (Residential Tenancy Dispute Resolution Service)",
-    detail: "RTDRS handles most landlord-tenant disputes quickly and cheaply. For larger claims, the Court of King's Bench has jurisdiction. Alberta landlords have similar heat and maintenance obligations.",
+    detail: "RTDRS handles most landlord-tenant disputes quickly and cheaply. Tenants can also apply to the Alberta Court of Justice. Alberta landlords have similar heat and maintenance obligations.",
   },
   {
     province: "Quebec",
@@ -64,7 +64,7 @@ const faqItems = [
   },
   {
     q: "Can a landlord increase rent whenever they want?",
-    a: "No. In Ontario, most landlords can only raise rent once every 12 months, and only up to the annual rent increase guideline set by the provincial government (typically 2–2.5% in recent years). The landlord must give 90 days written notice using Form N1 before any increase takes effect. Above-guideline increases require an LTB application and a hearing. Units first occupied for residential purposes after November 15, 2018 are exempt from rent control, but landlords still must give 90 days notice.",
+    a: "No. In Ontario, most landlords can only raise rent once every 12 months, and only up to the annual rent increase guideline set by the provincial government (2.1% for 2026 and 1.9% for 2027). The landlord must give 90 days written notice using Form N1 before any increase takes effect. Above-guideline increases require an LTB application and a hearing. Units first occupied for residential purposes after November 15, 2018 are exempt from rent control, but landlords still must give 90 days notice.",
   },
 ];
 
@@ -206,7 +206,7 @@ export default function LandlordResponsibilitiesPage() {
                     <ul className="flex flex-col gap-2 text-sm text-orange-800">
                       <li className="flex items-start gap-2">
                         <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-orange-600 flex-shrink-0" aria-hidden="true" />
-                        Minimum <strong>21°C</strong> from <strong>September 15 to June 1</strong>
+                        Minimum <strong>21°C</strong> from <strong>October 1 to May 15</strong>
                       </li>
                       <li className="flex items-start gap-2">
                         <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-orange-600 flex-shrink-0" aria-hidden="true" />
@@ -250,8 +250,8 @@ export default function LandlordResponsibilitiesPage() {
                 <div className="flex flex-col gap-3 mb-4">
                   {[
                     { rule: "Repairs and maintenance", detail: "24 hours written notice required; entry must be between 8 a.m. and 8 p.m." },
-                    { rule: "Routine inspections", detail: "24 hours written notice; limited to twice per year unless there are specific grounds." },
-                    { rule: "Showing to prospective tenants or buyers", detail: "24 hours written notice; once the unit is being actively sold, landlord can show up to once per day with proper notice." },
+                    { rule: "Routine inspections", detail: "24 hours written notice; the RTA sets no fixed number of inspections per year, but the inspection must be reasonable." },
+                    { rule: "Showing to prospective tenants or buyers", detail: "24 hours written notice to show the unit to prospective buyers. To show it to prospective tenants, the landlord needs 24 hours written notice, unless you or the landlord have already given notice to end the tenancy — then the landlord must inform you or make a reasonable effort to, and can enter between 8 a.m. and 8 p.m." },
                     { rule: "Emergency entry", detail: "No notice required in genuine emergencies (flooding, fire, gas leak). Landlord must still enter at a reasonable time if the emergency permits." },
                     { rule: "Harassment through repeated entries", detail: "Repeated entries — even with notice — can constitute interference with reasonable enjoyment. Tenant can file a T2 application." },
                   ].map((item) => (
@@ -478,7 +478,7 @@ export default function LandlordResponsibilitiesPage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" ctaId="tenant_rights_landlord_responsibilities_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_landlord_responsibilities_lawyer_before_faq" />
               {/* FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

@@ -11,6 +11,7 @@ import { LETTERS, getLetter } from "@/lib/letters";
 import { buildMetadata } from "@/lib/seo";
 
 import ReviewedBy from "@/components/ReviewedBy";
+import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export async function generateStaticParams() {
@@ -91,6 +92,7 @@ export default async function LetterPage({
           <section className="pb-14 px-4">
             <div className="max-w-4xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2">
+                <ContextCta variant="lawyer" ctaId="letters_lawyer_before_faq" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={l.faqs} />
               </div>

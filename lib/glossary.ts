@@ -14,6 +14,7 @@ export interface GlossaryEntry {
   provinceConsiderations: string;
   faqs: Array<{ q: string; a: string }>;
   relatedTerms: string[];
+  seoTitle?: string; // optional search-result title override
   relatedClauses: Array<{ label: string; href: string }>;
 }
 
@@ -24,7 +25,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     definition:
       "A sum of money paid by a tenant to a landlord at the start of a tenancy, held as financial protection against unpaid rent, property damage beyond normal wear and tear, or other lease violations.",
     plainEnglish:
-      "A security deposit is money you pay upfront — usually equal to one or two months' rent — that your landlord holds while you live there. When you move out, you should get it back, minus any deductions for damage you caused (not normal wear). Think of it as a safety net for the landlord: if you trash the place or skip out on rent, they can use the deposit. But they have to follow specific rules about how they hold it, what they can deduct, and when they must return it — rules that vary by province and state.",
+      "A security deposit is money you pay upfront — often equal to up to one month's rent in Canada — that your landlord holds while you live there. When you move out, you should get it back, minus any deductions for damage you caused (not normal wear). Think of it as a safety net for the landlord: if you trash the place or skip out on rent, they can use the deposit. But they have to follow specific rules about how they hold it, what they can deduct, and when they must return it — rules that vary by province and state.",
     whyItMatters:
       "Security deposit disputes are among the most common landlord-tenant conflicts. Knowing how large a deposit can legally be, what counts as a valid deduction versus normal wear, and what deadlines apply for return can be the difference between getting your money back and losing hundreds or thousands of dollars.",
     riskLevel: "medium",
@@ -34,16 +35,16 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Tenant agrees to pay a security deposit in the amount of $2,400 (the \"Deposit\") upon execution of this Agreement. The Deposit shall be held by Landlord in a trust account and returned to Tenant within 21 days of the termination of this tenancy, less any deductions for unpaid rent or damages beyond normal wear and tear, accompanied by an itemized written statement of deductions.",
     commonMistakes: [
       "Not documenting the property's condition with photos at move-in and move-out",
-      "Confusing 'last month's rent' (LMR) with security deposit — they're separate in most provinces",
-      "Missing the deadline to dispute improper deductions (usually 30–60 days after receiving the deduction statement)",
+      "Confusing Ontario's 'last month's rent' (LMR) deposit with a security deposit — in Ontario the LMR deposit can only be applied to the last month's rent, not used for damage",
+      "Waiting too long to dispute improper deductions (deadlines depend on your province)",
       "Accepting verbal promises about the deposit instead of getting terms in writing",
     ],
     provinceConsiderations:
-      "In Ontario, landlords may only collect a last month's rent (LMR) deposit and, optionally, a refundable key deposit capped at the actual replacement cost — damage security deposits are prohibited under the Residential Tenancies Act. BC caps security deposits at half a month's rent; landlords may also collect a separate pet damage deposit also capped at half a month's rent (so a tenant with a pet may pay the equivalent of a full month's rent in deposits). Alberta's cap is one full month's rent. In most US states, deposits are typically capped at 1–2 months' rent, with strict timelines for return. Quebec has a unique system with no security deposits allowed by law.",
+      "In Ontario, landlords may only collect a last month's rent (LMR) deposit and, optionally, a refundable key deposit capped at the actual replacement cost — damage security deposits are prohibited under the Residential Tenancies Act. BC caps security deposits at half a month's rent; landlords may also collect a separate pet damage deposit also capped at half a month's rent (so a tenant with a pet may pay the equivalent of a full month's rent in deposits). Alberta's cap is one full month's rent. In the US, deposit caps and return deadlines vary by state. Quebec has a unique system with no security deposits allowed by law.",
     faqs: [
       {
         q: "Can my landlord use my security deposit for last month's rent?",
-        a: "This depends on your jurisdiction and your lease terms. In Ontario, landlords collect 'last month's rent' separately — and that amount can be used for the last month. In other provinces, a security deposit and last month's rent may both be collected. Check your specific lease and provincial rules.",
+        a: "This depends on your jurisdiction and your lease terms. In Ontario, the deposit a landlord may collect is a last month's rent deposit, and it can only be applied to the last month's rent. In most other provinces the deposit is a security deposit, which is returned at the end of the tenancy (less allowed deductions) rather than applied to rent, and provinces such as New Brunswick don't allow a landlord to ask for both first and last month's rent. Check your specific lease and provincial rules.",
       },
       {
         q: "What counts as 'normal wear and tear' vs. damage?",
@@ -86,7 +87,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Forgetting that as the original tenant, you remain fully liable even while subletting",
     ],
     provinceConsiderations:
-      "In Ontario, landlords cannot arbitrarily refuse subletting — they can only refuse for specific valid reasons. In BC, tenants generally have the right to sublet with landlord consent. In Alberta, lease terms govern subletting. In the US, rights vary widely: New York City has robust subletting protections; most other US cities follow the lease terms more strictly.",
+      "In Ontario, landlords cannot arbitrarily refuse subletting — they can only refuse for specific valid reasons. In BC, tenants generally have the right to sublet with landlord consent. In Alberta, subletting or assigning needs the landlord's written consent, which can't be refused without reasonable grounds. In the US, rights vary widely: New York City has robust subletting protections; most other US cities follow the lease terms more strictly.",
     faqs: [
       {
         q: "What's the difference between subletting and lease assignment?",
@@ -168,11 +169,11 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Missing the deadline to dispute a rent increase (usually within a specific window after receiving notice)",
     ],
     provinceConsiderations:
-      "Ontario publishes an annual rent increase guideline; increases above the guideline require a Landlord and Tenant Board order except for units first occupied after November 15, 2018 (which have no rent control). BC similarly has an annual allowable increase. Alberta has no rent control. Quebec's process involves a rent adjustment committee. Many US cities (New York, San Francisco, Los Angeles) have rent stabilization laws; most US states do not.",
+      "Ontario publishes an annual rent increase guideline; increases above the guideline require a Landlord and Tenant Board order except for units first occupied after November 15, 2018 (which have no rent control). BC similarly has an annual allowable increase. Alberta has no rent control. In Quebec, a tenant can refuse a rent increase, and the landlord must then apply to the Tribunal administratif du logement (TAL) to have the rent fixed. Many US cities (New York, San Francisco, Los Angeles) have rent stabilization laws; most US states do not.",
     faqs: [
       {
         q: "How much notice does my landlord need to give before raising rent?",
-        a: "In most Canadian provinces, landlords must give 90 days' written notice before a rent increase takes effect. In BC, it's also 3 months. US requirements vary by state — often 30–60 days for month-to-month tenancies. Check your jurisdiction's specific rules.",
+        a: "Notice periods for a rent increase vary by province. Ontario and Manitoba require 3 months' written notice, BC requires 3 months on the approved form (RTB-7), and Saskatchewan requires 12 months' notice, or 6 months if the landlord belongs to an approved landlord association. US requirements vary by state — often 30–60 days for month-to-month tenancies. Check your jurisdiction's specific rules.",
       },
       {
         q: "Can my landlord increase rent during a fixed-term lease?",
@@ -216,7 +217,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       },
       {
         q: "What's a typical grace period before late fees apply?",
-        a: "Leases often specify a 3–5 day grace period after the rent due date before late fees kick in. Some jurisdictions also have statutory grace periods. Check your specific lease and local law.",
+        a: "A lease may set a grace period after the rent due date before late fees kick in. Some jurisdictions also have statutory grace periods. Check your specific lease and local law.",
       },
       {
         q: "What if I regularly have trouble paying on the 1st?",
@@ -324,7 +325,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Signing a 'break clause' that commits you to significant penalties for early termination",
     ],
     provinceConsiderations:
-      "In Ontario, a fixed-term lease ends automatically at the term's expiry — tenants do not need to give notice to vacate at the end of a fixed term. For month-to-month tenancies, tenants must give 60 days' written notice, ending on the last day of a rental period. Landlords can only terminate for specific reasons (non-payment, damage, personal use, etc.). In BC, tenants in a month-to-month tenancy give one full rental month's notice; fixed-term leases end at the agreed date without requiring notice. Alberta requires one full tenancy period notice. In the US, notice requirements vary by state, but month-to-month tenancies usually require 30–60 days' notice.",
+      "In Ontario, a fixed-term lease doesn't end the tenancy by itself: if nobody gives notice it continues month-to-month, and a tenant who wants to leave at the end of the term must give at least 60 days' written notice (RTA s. 47). For month-to-month tenancies, tenants must give 60 days' written notice, ending on the last day of a rental period. Landlords can only terminate for specific reasons (non-payment, damage, personal use, etc.). In BC, tenants in a month-to-month tenancy give one full rental month's notice; a fixed-term tenancy usually continues month-to-month after the end date unless there is a valid vacate clause. Alberta requires one full tenancy period notice. In the US, notice requirements vary by state, but month-to-month tenancies usually require 30–60 days' notice.",
     faqs: [
       {
         q: "Can my landlord evict me without cause?",
@@ -347,6 +348,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
 
   "lease-renewal": {
     slug: "lease-renewal",
+    seoTitle: "What Does Renew Lease Mean? Lease Renewal Meaning & Rules | LeasePlain",
     term: "Lease Renewal",
     definition:
       "The process by which an existing lease is extended for an additional term, either automatically or through the mutual agreement of landlord and tenant.",
@@ -366,11 +368,11 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not knowing your rights if you want to continue month-to-month rather than renew for a fixed term",
     ],
     provinceConsiderations:
-      "In Ontario, after a fixed term, the lease automatically continues month-to-month under the same terms — not as a new fixed term. Landlords cannot force tenants to sign a new fixed-term lease. In BC, similar rules apply. In Alberta, leases can convert to periodic tenancy. In the US, state law varies widely on automatic renewal enforceability.",
+      "In Ontario, after a fixed term, the lease automatically continues month-to-month under the same terms — not as a new fixed term. Landlords cannot force tenants to sign a new fixed-term lease. In BC, similar rules apply. In Alberta and New Brunswick, a fixed-term lease ends on its end date, and continuing needs the landlord's agreement. In the US, state law varies widely on automatic renewal enforceability.",
     faqs: [
       {
         q: "Do I have to sign a new lease when my current one ends?",
-        a: "In most Canadian provinces, no. After your fixed term ends, you have the right to continue on a month-to-month basis under the same terms. You cannot be forced to sign a new fixed-term lease to continue your tenancy.",
+        a: "In most Canadian provinces, no. After your fixed term ends, you have the right to continue on a month-to-month basis under the same terms. You cannot be forced to sign a new fixed-term lease to continue your tenancy. Alberta and New Brunswick are exceptions: there, a fixed-term lease ends on its end date.",
       },
       {
         q: "Can my landlord raise rent at renewal?",
@@ -402,7 +404,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Letting the grace period lapse into a pattern of late payment",
     ],
     provinceConsiderations:
-      "Grace periods are not required by law in most provinces or states — they are a lease term. In Ontario, a landlord can give an N4 notice (non-payment) as soon as rent is a day late, regardless of any grace period. In BC, a landlord can serve notice after the 5th day of the month. Grace periods offer practical flexibility but limited legal protection.",
+      "Grace periods are not required by law in most provinces or states — they are a lease term. In Ontario, a landlord can give an N4 notice (non-payment) as soon as rent is a day late, regardless of any grace period. In BC, a landlord can serve a 10 Day Notice to End Tenancy for unpaid rent on any day after the day rent is due (RTA s. 46). Grace periods offer practical flexibility but limited legal protection.",
     faqs: [
       {
         q: "Does a grace period protect me from eviction notices?",
@@ -438,7 +440,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not knowing that in most Canadian provinces, the law overrides harsh holdover clauses",
     ],
     provinceConsiderations:
-      "In most Canadian provinces, a holdover after a fixed-term lease results in a month-to-month tenancy by operation of law — harsh holdover penalties in leases are generally unenforceable. In Ontario, the Residential Tenancies Act governs, and lease clauses cannot create punitive holdover provisions. In the US, holdover law varies significantly: some states allow automatic renewal for a full year; others default to month-to-month.",
+      "In most Canadian provinces, a holdover after a fixed-term lease results in a month-to-month tenancy by operation of law (rules differ by province, so check yours) — harsh holdover penalties in leases are generally unenforceable. In Ontario, the Residential Tenancies Act governs, and lease clauses cannot create punitive holdover provisions. In Alberta and New Brunswick, though, a fixed-term lease ends on its end date. In the US, holdover law varies significantly: some states allow automatic renewal for a full year; others default to month-to-month.",
     faqs: [
       {
         q: "What happens if I stay in my Ontario apartment after my lease ends?",
@@ -510,11 +512,11 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Confusing quiet enjoyment with noise regulations — they're different concepts",
     ],
     provinceConsiderations:
-      "All Canadian provinces have statutory quiet enjoyment protections as part of their tenancy legislation. In Ontario, landlords must give 24 hours' written notice before entry (with exceptions for emergencies). BC requires 24 hours. Alberta requires reasonable notice. In the US, the implied covenant of quiet enjoyment exists in all states, with varying rules on notice for entry.",
+      "All Canadian provinces have statutory quiet enjoyment protections as part of their tenancy legislation. In Ontario, landlords must give 24 hours' written notice before entry (with exceptions for emergencies). BC requires 24 hours. Alberta requires at least 24 hours' written notice. In the US, the implied covenant of quiet enjoyment exists in all states, with varying rules on notice for entry.",
     faqs: [
       {
         q: "Can my landlord enter my apartment without notice?",
-        a: "Only in genuine emergencies (e.g., fire, flood). For all other purposes — repairs, inspections, showing to prospective tenants — landlords must give advance written notice, usually 24 hours. Repeated unauthorized entry may constitute harassment and a breach of quiet enjoyment.",
+        a: "Only in genuine emergencies (e.g., fire, flood). For all other purposes — repairs, inspections, showing to prospective tenants — landlords must give advance written notice, usually 24 hours (in New Brunswick, at least 7 days' written notice for routine maintenance). Repeated unauthorized entry may constitute harassment and a breach of quiet enjoyment.",
       },
       {
         q: "What can I do if my landlord is violating my right to quiet enjoyment?",
@@ -643,7 +645,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     definition:
       "The transfer of a tenant's entire interest in a lease to a new tenant, who takes over all rights and obligations, generally releasing the original tenant from future liability.",
     plainEnglish:
-      "Assigning your lease means handing it off completely to someone else. Unlike subletting — where you stay on the hook — a proper assignment gets you out for good: the new tenant steps into your shoes and you're released from future obligations. In most provinces the landlord's consent is needed but can't be unreasonably refused, and in Quebec (cession de bail) the landlord has only a short window to object for a serious reason.",
+      "Assigning your lease means handing it off completely to someone else. Unlike subletting — where you stay on the hook — a proper assignment gets you out for good: the new tenant steps into your shoes and you're released from future obligations. In most provinces the landlord's consent is needed but can't be unreasonably refused, and in Quebec (cession de bail) the landlord has 15 days to respond (silence means consent); for assignments notified on or after February 21, 2024, a refusal for a non-serious reason ends your lease on the proposed assignment date.",
     whyItMatters:
       "Assignment is usually the cleanest way to leave a fixed-term lease early without owing the rest of the rent. Knowing the landlord can't unreasonably refuse — and the difference from subletting — can save you months of rent.",
     riskLevel: "medium",
@@ -657,7 +659,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not getting the landlord's consent and your release in writing",
     ],
     provinceConsiderations:
-      "In Ontario, a landlord can't arbitrarily refuse an assignment; if they refuse unreasonably or don't respond within seven days, the tenant may give 30 days' notice to end. Quebec's cession de bail requires notifying the landlord, who has 15 days to refuse for a serious reason (silence means consent). BC and Alberta also require consent that generally can't be unreasonably withheld.",
+      "In Ontario, a landlord can't arbitrarily refuse an assignment; if they refuse unreasonably or don't respond within seven days, the tenant may give 30 days' notice to end. Quebec's cession de bail requires notifying the landlord, who has 15 days to respond (silence means consent); for assignments notified on or after February 21, 2024, the landlord may refuse for a serious reason, and a refusal for a non-serious reason ends (resiliates) your lease on the proposed assignment date. BC also requires consent that generally can't be unreasonably withheld. In Alberta, subletting or assigning requires the landlord's written consent, which can't be refused without reasonable grounds.",
     faqs: [
       { q: "What's the difference between assigning and subletting?", a: "Assignment transfers the whole lease and releases you from future obligations. Subletting puts someone in temporarily while you remain the tenant and stay responsible to the landlord." },
       { q: "Can my landlord refuse to let me assign my lease?", a: "Generally only for a reasonable or serious reason. An unreasonable refusal often gives you the right to end the tenancy on shorter notice — check your province's rules." },
@@ -686,7 +688,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Assuming the full requested increase is automatic — the tribunal often grants less",
     ],
     provinceConsiderations:
-      "Ontario landlords must apply to the Landlord and Tenant Board for an AGI, usually for capital work, security costs, or municipal tax hikes. BC and Manitoba have their own limited above-guideline processes. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent cap, so there's no AGI concept. Post-2018 Ontario units are exempt from the guideline entirely.",
+      "Ontario landlords must apply to the Landlord and Tenant Board for an AGI, usually for capital work, security costs, or municipal tax hikes. BC and Manitoba have their own limited above-guideline processes. Alberta, Saskatchewan, and Newfoundland and Labrador have no rent cap, so there's no AGI concept, and New Brunswick applies a flat 3% cap. Post-2018 Ontario units are exempt from the guideline entirely.",
     faqs: [
       { q: "Do I have to pay an above-guideline increase?", a: "Not unless the tribunal approves it. The landlord must apply and justify the increase, and you can dispute it. Don't pay the portion above the guideline until there's an order." },
       { q: "What reasons justify an AGI?", a: "Typically major capital repairs, large increases in municipal taxes, or significant new security-service costs — not ordinary maintenance or a desire for higher rent." },
@@ -715,9 +717,9 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Confusing 'rent control' with a total freeze — it's a cap, not a freeze",
     ],
     provinceConsiderations:
-      "Ontario, BC, Manitoba, and PEI set annual guidelines; Nova Scotia has a temporary cap; Quebec has no fixed cap but lets tenants refuse increases. Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent control. Ontario exempts units first occupied after November 15, 2018.",
+      "Ontario, BC, Manitoba and PEI set annual guidelines; New Brunswick caps increases at 3% and Nova Scotia at 5% (temporary); Quebec has no fixed cap but lets tenants refuse increases. Alberta, Saskatchewan and Newfoundland and Labrador have no percentage limit. Ontario exempts units first occupied after November 15, 2018.",
     faqs: [
-      { q: "How do I know if my unit is rent-controlled?", a: "Check your province and, in Ontario, when the unit was first occupied (post-Nov 15, 2018 units are exempt). Alberta, Saskatchewan, New Brunswick, and Newfoundland have no rent control at all." },
+      { q: "How do I know if my unit is rent-controlled?", a: "Check your province and, in Ontario, when the unit was first occupied (post-Nov 15, 2018 units are exempt). Alberta, Saskatchewan and Newfoundland and Labrador have no rent control (no percentage limit). New Brunswick has a 3% cap." },
       { q: "Does rent control apply when a new tenant moves in?", a: "Usually no. Most provinces don't have vacancy control, so the landlord can set any starting rent for a new tenancy — the cap applies while you stay." },
     ],
     relatedTerms: ["rent-increase", "above-guideline-increase", "lease-renewal"],
@@ -802,7 +804,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not claiming compensation or challenging a renoviction that looks like a pretext",
     ],
     provinceConsiderations:
-      "Ontario uses Form N13 with compensation and a right to return at the same rent; bad-faith cases can bring a T5 claim. BC requires a four-month notice, permits, and compensation, with a right of first refusal for major renovations. Rules vary elsewhere — get advice before agreeing to leave.",
+      "Ontario uses Form N13 with compensation and a right to return at the same rent; bad-faith cases can bring a T5 claim. For renovations, BC requires an RTB order (effective at least 4 months after it is made) and one month's rent in compensation, with a right of first refusal in buildings with 5 or more units. Rules vary elsewhere — get advice before agreeing to leave.",
     faqs: [
       { q: "Can my landlord evict me to renovate?", a: "Only for genuinely major work that needs the unit empty, with proper notice, permits, and compensation. You often have a right to return at your old rent once the work is finished." },
       { q: "What if the renoviction is a pretext?", a: "If the landlord didn't really renovate, or re-rented at a higher price instead, you may be entitled to significant compensation. Ontario tenants can file a T5; other provinces have similar remedies." },
@@ -822,7 +824,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "A common, costly misunderstanding is assuming the landlord's insurance covers your belongings — it doesn't. Liability coverage is the part tenants most underestimate: if you accidentally cause damage to the building, you could be on the hook without it.",
     riskLevel: "low",
     riskExplanation:
-      "Low risk to arrange and inexpensive, but going without it is a real financial exposure. A lease requirement to carry it is generally enforceable.",
+      "Easy to arrange, but going without it is a real financial exposure. A lease requirement to carry it is generally enforceable.",
     exampleClause:
       "The Tenant shall obtain and maintain tenant's liability and contents insurance for the duration of the tenancy and provide proof of coverage to the Landlord on request.",
     commonMistakes: [
@@ -833,7 +835,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     provinceConsiderations:
       "No Canadian province mandates tenant insurance by law, but a lease can require it, and that requirement is generally enforceable. The landlord's policy never covers a tenant's contents or personal liability.",
     faqs: [
-      { q: "Is tenant insurance mandatory?", a: "Not by law, but your landlord can require it in the lease — and that clause is generally enforceable. Either way, it's inexpensive and covers what the landlord's policy doesn't." },
+      { q: "Is tenant insurance mandatory?", a: "Not by law, but your landlord can require it in the lease — and that clause is generally enforceable. Either way, it covers what the landlord's policy doesn't." },
       { q: "Does my landlord's insurance cover my belongings?", a: "No. It covers the building and the landlord's liability. Only your own tenant insurance covers your possessions and personal liability." },
     ],
     relatedTerms: ["habitability", "security-deposit", "maintenance-clause"],

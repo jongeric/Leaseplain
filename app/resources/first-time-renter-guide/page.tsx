@@ -122,7 +122,7 @@ export default function FirstTimeRenterGuidePage() {
                     },
                     {
                       heading: "Get tenant insurance quotes",
-                      detail: "Many landlords require tenant insurance. It's usually affordable ($15–30/month) and covers your belongings and personal liability.",
+                      detail: "Many landlords require tenant insurance. Get quotes to compare cost, and check that it covers your belongings and personal liability.",
                     },
                   ].map((item) => (
                     <li key={item.heading} className="flex items-start gap-3">
@@ -147,7 +147,7 @@ export default function FirstTimeRenterGuidePage() {
                     { term: "Gross rent", detail: "The total amount you pay each month, including utilities if they're covered by the landlord." },
                     { term: "Net rent", detail: "The base rent, before utilities or other charges. Make sure you know which applies to your unit." },
                     { term: "Term", detail: "How long the lease lasts. Most new leases are one-year fixed terms, after which they become month-to-month." },
-                    { term: "Notice period", detail: "How much warning you must give before moving out. In Ontario, tenants typically need to give 60 days notice before the end of a rental period. This applies to month-to-month tenancies. Tenants in a fixed-term lease who simply vacate on the lease end date do not need to give formal notice." },
+                    { term: "Notice period", detail: "How much warning you must give before moving out. In Ontario, tenants typically need to give 60 days notice before the end of a rental period. This applies to month-to-month tenancies. In Ontario, a tenant who wants to leave at the end of a fixed term also needs to give at least 60 days' written notice; otherwise the tenancy continues month-to-month." },
                     { term: "Last month's rent deposit", detail: "The only legal deposit in Ontario. Equal to one month's rent, applied to your last month. It is not a damage deposit." },
                   ].map((item) => (
                     <li key={item.term} className="flex items-start gap-3">
@@ -207,7 +207,7 @@ export default function FirstTimeRenterGuidePage() {
                   {[
                     "Do a thorough move-in inspection. Walk through every room, checking for existing damage (scuffs, stains, broken fixtures).",
                     "Document the unit with photos and video — date-stamped if possible — on the day you move in.",
-                    "Complete and return the move-in inspection report. Ontario landlords are required to provide one and give you a copy.",
+                    "Do a written move-in inspection with your landlord if possible, and keep a signed copy. Ontario doesn't require an inspection report, but photos and a written record help if there's a damage dispute later.",
                     "Test all appliances and fixtures, including the stove, dishwasher, hot water, HVAC, smoke detectors, and door locks.",
                     "Report any pre-existing issues to your landlord in writing immediately so they're documented.",
                   ].map((item, i) => (
@@ -255,7 +255,7 @@ export default function FirstTimeRenterGuidePage() {
                   { q: "What do I need to rent my first apartment in Canada?", a: "Typically: government-issued ID, proof of income or employment (pay stubs, employment letter), references (personal or professional), and your first and last month's rent. Some landlords also request a credit check." },
                   { q: "What rights do I have as a first-time tenant in Canada?", a: "You have the same rights as any tenant: the right to a habitable unit, protection from illegal rent increases, proper notice before landlord entry, the right to dispute maintenance issues, and protection from illegal eviction." },
                   { q: "How do I know if a lease is fair for a first-time renter?", a: "Compare the rent to similar units nearby, check that deposit rules comply with provincial law, look for unusual fees or penalties, and use LeasePlain to flag any clauses that seem one-sided. When in doubt, ask questions before signing." },
-                  { q: "What is the difference between a month-to-month and a fixed-term lease?", a: "A fixed-term lease runs for a set period (usually 12 months) and converts to month-to-month at the end unless notice is given. A month-to-month tenancy continues indefinitely until either party gives the required notice to terminate." },
+                  { q: "What is the difference between a month-to-month and a fixed-term lease?", a: "A fixed-term lease runs for a set period (usually 12 months) and in most provinces converts to month-to-month at the end unless notice is given (in Alberta and New Brunswick, a fixed-term lease ends on its end date). A month-to-month tenancy continues indefinitely until either party gives the required notice to terminate." },
                   { q: "Can a landlord reject my rental application?", a: "Yes, but not for discriminatory reasons. Landlords cannot reject applicants based on race, gender, religion, disability, family status, sexual orientation, or source of income (in provinces that prohibit it). Rejection based on credit, income, or references is generally permitted." }
                 ]} />
               </div>

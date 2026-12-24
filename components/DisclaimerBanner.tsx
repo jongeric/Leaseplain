@@ -6,7 +6,7 @@ export default function DisclaimerBanner() {
       <AlertCircle className="w-4 h-4 mt-0.5 flex-shrink-0 text-amber-500" />
       <p>
         <strong>Not legal advice.</strong> LeasePlain uses AI to translate lease language into plain English.
-        This is for informational purposes only. Always consult a licensed attorney before signing any lease.
+        This is for informational purposes only. Always consult a licensed lawyer or paralegal before signing any lease.
       </p>
     </div>
   );

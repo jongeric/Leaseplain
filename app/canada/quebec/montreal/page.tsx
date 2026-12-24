@@ -37,7 +37,7 @@ const montrealLeaseIssues = [
 
 const faqItems = [
                   { q: "Is there a security deposit for Montreal rentals?", a: "No. Quebec law prohibits landlords from charging any security deposit or damage deposit. If a Montreal landlord asks for one, this is illegal and you can report it to the Tribunal administratif du logement (TAL)." },
-                  { q: "How do rent increases work for Montreal apartments?", a: "Landlords must send a written notice of any proposed rent change 3–6 months before lease renewal. Tenants can accept, counter-propose, or refuse. If they refuse, the landlord can apply to the TAL to set a reasonable increase." },
+                  { q: "How do rent increases work for Montreal apartments?", a: "Landlords must send a written notice of any proposed rent change 3–6 months before lease renewal. Tenants have one month to respond: they can accept, refuse the increase and renew the lease, or not renew and move out. If the tenant refuses and renews, the landlord has one month to apply to the TAL to fix the rent; otherwise the lease renews at the existing rent." },
                   { q: "What is Montreal's July 1 moving day?", a: "Historically, most Quebec leases expire June 30 and renew July 1, creating the famous July 1 moving day. While less universal today, many Montreal leases still use this cycle. Plan moves early to secure movers and trucks." },
                   { q: "What is the mandatory Quebec lease form (bail)?", a: "Quebec law requires residential leases to use the standard bail form issued by the TAL. Landlords who use a different form must still honor the rights granted by the Civil Code of Quebec and related legislation." },
                   { q: "What are tenant rights regarding repairs in Montreal?", a: "Montreal landlords must keep units in good habitable condition. If repairs are not made within a reasonable time after written notice, tenants can apply to the TAL for a rent reduction or an order requiring the work to be done." }
@@ -132,7 +132,7 @@ export default function MontrealPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Unlike every other Canadian province, Quebec prohibits landlords from collecting
                   security deposits or any deposit that acts as security for the tenant's obligations
-                  (except for keys and access devices). A Montreal landlord who demands first and last
+                  (including key deposits). A Montreal landlord who demands first and last
                   month's rent, or a damage deposit, is violating Quebec law. If you paid such a
                   deposit, you can apply to the TAL to have it returned. This is one of Quebec's
                   most distinctive — and strongest — tenant protections.

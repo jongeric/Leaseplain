@@ -40,14 +40,14 @@ const ROWS: Array<{
 }> = [
   { prov: "Ontario", href: "/blog/n4-non-payment-rent-ontario", notice: "N4 — 7 days", payStay: "Pay in full to void the notice (and often later, 'pay and stay')", body: "Landlord and Tenant Board (LTB)" },
   { prov: "British Columbia", href: "/blog/bc-eviction-notices-rtb", notice: "10-Day Notice", payStay: "Pay within 5 days to cancel it", body: "Residential Tenancy Branch (RTB)" },
-  { prov: "Alberta", href: "/blog/alberta-eviction-process", notice: "14-day notice", payStay: "Pay the arrears before the termination date", body: "RTDRS or Provincial Court" },
+  { prov: "Alberta", href: "/blog/alberta-eviction-process", notice: "14-day notice", payStay: "Pay the arrears by the termination date", body: "RTDRS or Alberta Court of Justice" },
   { prov: "Quebec", href: "/blog/quebec-repossession-eviction", notice: "No fixed notice — landlord applies once rent is 3+ weeks late", payStay: "Pay what's owed (with costs) to stop termination", body: "Tribunal administratif du logement (TAL)" },
   { prov: "Manitoba", href: "/blog/manitoba-eviction-process", notice: "Notice once rent is 3 days late; move-out date set in the notice", payStay: "Pay the total in the notice by the move-out date to stop it", body: "Residential Tenancies Branch" },
   { prov: "Saskatchewan", notice: "Notice once rent is 15 days late", payStay: "Pay the arrears to remedy", body: "Office of Residential Tenancies (ORT)" },
   { prov: "Nova Scotia", notice: "Form D — 10 days (once rent is 3 days late)", payStay: "Pay in full within 10 days to void the notice", body: "Residential Tenancies Program" },
-  { prov: "New Brunswick", notice: "Notice to Vacate — at least 15 days", payStay: "Pay within 7 days to cancel", body: "Residential Tenancies Tribunal (Service NB)" },
+  { prov: "New Brunswick", notice: "Notice to Vacate (pay within 7 days); repeat: Final Notice to Vacate, at least 15 days", payStay: "Pay within 7 days of a first Notice to Vacate", body: "Tenant and Landlord Relations Office" },
   { prov: "Prince Edward Island", notice: "Form 4(A) — at least 20 days", payStay: "Pay within 10 days to void the notice", body: "PEI Rental Office (Director of Residential Tenancy)" },
-  { prov: "Newfoundland & Labrador", notice: "10-day notice (after rent is 5 days late)", payStay: "Pay the arrears to stop the eviction", body: "Residential Tenancies (Service NL)" },
+  { prov: "Newfoundland & Labrador", notice: "10-day notice (after rent is 5 days late)", payStay: "Pay all overdue rent (including any late fee) before the vacate date to void the notice, but only for the first two such notices in 12 months", body: "Residential Tenancies (Government Services)" },
 ];
 
 const faqItems = [
@@ -104,7 +104,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="December 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="December 2026" />
 
               <div className="rounded-xl bg-blue-50 border border-blue-100 p-5 flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" aria-hidden="true" />
@@ -152,12 +152,12 @@ export default function EvictionNoticePeriodsCanadaPage() {
                 <h2 className="text-2xl font-bold text-slate-900">Other eviction grounds</h2>
                 <p className="text-slate-700 leading-relaxed">
                   For a landlord&apos;s own use, renovations, or sale, notice periods are longer — for example,
-                  Ontario&apos;s N12 requires at least 60 days, plus one month&apos;s compensation unless a landlord&apos;s own-use notice gives 120 days or more, BC&apos;s
-                  landlord-use notice is three months, Alberta&apos;s is 90 days, and Quebec repossession
+                  Ontario&apos;s N12 requires at least 60 days, plus one month&apos;s compensation unless a landlord&apos;s own-use notice gives 120 days or more (for notices given on or after September 21, 2026), BC&apos;s
+                  landlord-use notice is three months. In Alberta, a landlord can end a periodic tenancy only for a reason the law allows, with 3 full tenancy months&apos; notice for a month-to-month tenancy (1 full tenancy week week-to-week; for a yearly tenancy, on or before 90 days before the last day of a tenancy year), and major renovations that need the unit empty, or a condo conversion, need one year&apos;s notice. Quebec repossession
                   needs six months. See the province eviction guides for the details that apply to you.
                 </p>
                 <p className="text-sm text-slate-400">
-                  Last reviewed: September 2026. Notice periods and forms change — confirm the current rule
+                  Last reviewed: December 2026. Notice periods and forms change — confirm the current rule
                   with your provincial tenancy authority before relying on it.
                 </p>
               </div>

@@ -123,7 +123,7 @@ export default function BcBreakingALeasePage() {
                   "Assignment or sublet is usually the <strong>cleanest exit</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_breaking_a_lease_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

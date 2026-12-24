@@ -36,15 +36,15 @@ export const metadata: Metadata = buildMetadata({
 
 const provinceRules = [
   { province: "Ontario", max: "Last month's rent only (no damage deposit)", petDeposit: "Not permitted", returnDeadline: "Applied to final month's rent — no separate return step", interest: "Yes — based on rent increase guideline rate" },
-  { province: "British Columbia", max: "0.5× one month's rent", petDeposit: "Additional 0.5× one month's rent", returnDeadline: "15 days after tenancy end or last day of fixed term", interest: "Yes — annual rate set by RTB" },
-  { province: "Alberta", max: "1× one month's rent (includes pet deposit)", petDeposit: "Part of overall 1× cap", returnDeadline: "10 days after tenancy end", interest: "Yes — rate varies annually by regulation" },
+  { province: "British Columbia", max: "0.5× one month's rent", petDeposit: "Additional 0.5× one month's rent", returnDeadline: "15 days after the later of the tenancy end and written forwarding address", interest: "Yes — annual rate set by RTB" },
+  { province: "Alberta", max: "1× one month's rent (includes pet deposit)", petDeposit: "Part of overall 1× cap", returnDeadline: "10 days (deposit or balance with statement/estimate); final statement within 30 days", interest: "Yes — rate varies annually by regulation" },
   { province: "Quebec", max: "No security deposit permitted", petDeposit: "Not permitted", returnDeadline: "N/A", interest: "N/A" },
-  { province: "Manitoba", max: "0.5× one month's rent", petDeposit: "Part of overall 0.5× cap", returnDeadline: "14 days after tenancy end", interest: "Yes — prescribed rate" },
-  { province: "Saskatchewan", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "7 days after tenancy end", interest: "No" },
+  { province: "Manitoba", max: "0.5× one month's rent", petDeposit: "Separate pet damage deposit up to 1× month's rent (not service animals)", returnDeadline: "14 days (28 days if landlord makes a claim)", interest: "Yes — prescribed rate" },
+  { province: "Saskatchewan", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "7 business days after tenancy end", interest: "Only if tenancy lasts 5+ years" },
   { province: "Nova Scotia", max: "0.5× one month's rent", petDeposit: "Not permitted (no separate pet deposit allowed)", returnDeadline: "10 days after tenancy end", interest: "Yes — rate via provincial Security Deposit Interest Calculator" },
-  { province: "New Brunswick", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "7 days after tenancy end", interest: "No" },
-  { province: "PEI", max: "1× one month's rent", petDeposit: "Included in overall cap", returnDeadline: "10 days after tenancy end", interest: "Yes — at prescribed rate" },
-  { province: "Newfoundland & Labrador", max: "75% of one month's rent", petDeposit: "No specific provision", returnDeadline: "15 days after tenancy end", interest: "No" },
+  { province: "New Brunswick", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "Landlord has 7 days from tenancy end to claim; tenant applies for return", interest: "No" },
+  { province: "PEI", max: "1× one month's rent", petDeposit: "Included in overall cap", returnDeadline: "15 days after tenancy end", interest: "Yes — at prescribed rate" },
+  { province: "Newfoundland & Labrador", max: "75% of one month's rent", petDeposit: "Included in overall 75% cap", returnDeadline: "10 days after tenancy end", interest: "Yes — prescribed rate while held (RTA 2018 s. 14)" },
 ];
 
 const faqItems = [
@@ -62,11 +62,11 @@ const faqItems = [
   },
   {
     q: "Does my security deposit earn interest?",
-    a: "In Ontario, BC, Manitoba, PEI, Alberta, and Nova Scotia, deposits must be held and returned with interest. In Saskatchewan, New Brunswick, and Newfoundland, no interest is required.",
+    a: "In Ontario, BC, Manitoba, PEI, Alberta, and Nova Scotia, deposits must be held and returned with interest. In Saskatchewan, interest is owed only if the tenancy lasts five years or more, and in New Brunswick no interest is paid to the tenant. Newfoundland and Labrador requires interest at the prescribed rate.",
   },
   {
     q: "Can a landlord use my deposit to cover unpaid rent in BC?",
-    a: "No. In BC, a security deposit cannot be applied to unpaid rent — it can only be used for damage claims. Unpaid rent must be pursued separately through the RTB.",
+    a: "It can. Under section 38 of BC's Residential Tenancy Act, a landlord may keep an amount from a security or pet damage deposit that the tenant agrees in writing can be kept to pay a liability or obligation of the tenant, or that the director orders the landlord may keep, and may also keep an amount the director previously ordered the tenant to pay that is still unpaid. Our BC security deposit rules guide lists unpaid rent among the amounts that can be deducted.",
   },
 ];
 
@@ -157,7 +157,7 @@ export default function SecurityDepositRulesCanadaPage() {
                   "Dispute a wrongful hold at your provincial tribunal (Ontario T1/LTB, BC RTB, Alberta RTDRS).",
                 ]} />
                 <ContextCta variant="deposit" ctaId="blog_security_deposit_rules_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

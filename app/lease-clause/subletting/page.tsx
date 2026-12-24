@@ -22,7 +22,7 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Subletting Clause Explained – Your Rights to Sublet in Ontario | LeasePlain",
+  title: "Subletting & Assignment Clause: Ontario Tenant Rights (RTA s. 95–97) | LeasePlain",
   description: "Understand subletting and assignment clauses in your lease. Learn when your landlord can and cannot refuse a sublet request in Ontario.",
   path: "/lease-clause/subletting",
   keywords: ["subletting clause Ontario", "tenant right to sublet Canada", "lease assignment Ontario", "landlord refuse sublet RTA", "sublease agreement Ontario"],
@@ -97,11 +97,13 @@ export default function SublettingPage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <Link href="/" className="hover:underline">Home</Link>
+              <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <Link href="/lease-clauses" className="hover:underline">Lease Clauses</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Subletting</span>
-            </div>
+            </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <Users className="w-3.5 h-3.5" aria-hidden="true" />
               Lease Clause Explained
@@ -241,6 +243,7 @@ export default function SublettingPage() {
                     { label: "How to Break a Lease in Ontario", href: "/tenant-rights/breaking-a-lease" },
                     { label: "Early Termination Clause", href: "/lease-clause/early-termination" },
                     { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

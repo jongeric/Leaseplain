@@ -13,24 +13,24 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Manitoba Tenant Rights 2026: Rent Guideline, Deposits, RTB | LeasePlain",
-  description: "Manitoba caps security deposits at half a month's rent and limits most rent increases to an annual guideline. How the RTB handles notice and disputes.",
+  title: "Manitoba Tenant Rights (2026–2027): 3.0% Rent Guideline, Deposits & RTB | LeasePlain",
+  description: "Manitoba's rent increase guideline is 1.8% in 2026 and 3.0% for 2027 (with 3 months' notice), and security deposits are capped at half a month's rent. How RTB rules protect tenants.",
   path: "/canada/manitoba",
 });
 
 const tenantProtections = [
   "Rent increases are limited to an annual guideline set by the provincial government, calculated using the Consumer Price Index (CPI).",
   "Landlords must give at least three months' written notice before a rent increase takes effect, and may only raise rent once per 12-month period.",
-  "Security deposits are capped at half a month's rent and must be held in trust; landlords cannot charge additional pet deposits.",
+  "Security deposits are capped at half a month's rent (held by the landlord); if pets are allowed, a separate pet damage deposit of up to one full month's rent is permitted (not for service animals).",
   "Tenants have the right to file complaints with the Residential Tenancies Branch (RTB) at low cost, with hearings conducted by Residential Tenancies Officers.",
-  "A landlord must provide at least one month's written notice to end a month-to-month tenancy, and the reason must be lawful under The Residential Tenancies Act.",
+  "A landlord can only end a tenancy for a reason allowed by The Residential Tenancies Act. For own use, demolition, renovation that needs the unit vacant, or a change to non-residential use, the landlord must give 3 months' notice where the vacancy rate is 3% or higher, 4 months at 2% to 2.9%, and 5 months below 2%.",
   "Landlords are required to keep rental units in a good state of repair and comply with all health, safety, and housing standards.",
   "Tenants cannot be evicted in retaliation for exercising their legal rights, including filing complaints with the RTB.",
   "Any clause in a lease that waives a tenant's rights under The Residential Tenancies Act is void and unenforceable, even if both parties signed it.",
 ];
 
 const watchInLeases = [
-  "Clauses requiring additional deposits beyond the permitted half-month security deposit — separate pet deposits are prohibited under Manitoba law.",
+  "Clauses requiring illegal extra deposits (such as cleaning or key deposits) or pet deposits above one month's rent (or for a service animal).",
   "Rent increase provisions that do not comply with the annual CPI-based guideline or the required three-month notice period.",
   "Lease terms stating the tenant is responsible for repairs that are the landlord's statutory obligation under the Act.",
   "No-pets clauses that purport to impose penalties exceeding what the Act permits — understand your specific lease terms carefully.",
@@ -42,11 +42,11 @@ const cities = [
 ];
 
 const faqItems = [
-                  { q: "Does Manitoba have rent control?", a: "Yes. Manitoba applies an annual rent increase guideline set each year by the Residential Tenancies Branch. Landlords generally cannot raise rent above the guideline without branch approval." },
-                  { q: "What is the security deposit limit in Manitoba?", a: "Manitoba limits security deposits to half a month's rent. In Manitoba, landlords hold security deposits in trust. The deposit must be returned within 14 days of move-out if there is no dispute." },
-                  { q: "How do I file a tenancy dispute in Manitoba?", a: "Contact the Residential Tenancies Branch (RTB) in person, by phone, or online. The RTB handles rent increases, deposits, maintenance complaints, evictions, and other landlord-tenant disputes throughout Manitoba." },
-                  { q: "What notice is required to end a month-to-month tenancy in Manitoba?", a: "In Manitoba, tenants must give one full rental period notice (e.g., one month for monthly rentals). Landlords must give at least one rental period's notice unless evicting for cause, which may require a shorter or longer period." },
-                  { q: "Can I get my Manitoba security deposit back?", a: "Yes, provided you have no outstanding rent or damages above normal wear and tear. The Residential Tenancies Branch holds deposits and releases them after the tenancy ends, usually within 14–28 days of a claim." }
+                  { q: "Does Manitoba have rent control?", a: "Yes. Manitoba's Residential Tenancies Branch sets an annual rent increase guideline — 1.8% for 2026 and 3.0% for 2027 (effective January 1, 2027) — with at least 3 months' written notice required. Exemptions include buildings first occupied after March 7, 2005 (for 20 years) and units renting at $1,670+ in 2026 ($2,000+ from 2027)." },
+                  { q: "What is the security deposit limit in Manitoba?", a: "Manitoba limits security deposits to half a month's rent (calculated on the full rent), plus a separate pet damage deposit of up to one month's rent if the landlord allows a pet (not for service animals). Landlords hold the deposit and must return it with interest within 14 days of move-out if there is no claim (or send notice of a claim within 28 days)." },
+                  { q: "How do I file a tenancy dispute in Manitoba?", a: "Contact Manitoba's Residential Tenancies Branch (RTB) at 1-800-782-8403 (the single province-wide phone line from January 1, 2027) or online. The RTB handles rent increases, deposits, maintenance complaints, evictions, and other landlord-tenant disputes across Manitoba." },
+                  { q: "What notice is required to end a month-to-month tenancy in Manitoba?", a: "In Manitoba, tenants must give one full rental period notice (e.g., one month for monthly rentals). A landlord's notice depends on the reason: 3 to 5 months for own use, demolition, renovation that needs the unit vacant, or a change to non-residential use, depending on the local vacancy rate; 1 or 3 months for a sale to a buyer who will move in; and, for unpaid rent, a notice can be given once rent is three days overdue." },
+                  { q: "Can I get my Manitoba security deposit back?", a: "Yes, provided you have no outstanding rent or damages above normal wear and tear. In Manitoba, the landlord holds the deposit during the tenancy and must return it with interest within 14 days of the tenancy ending if there is no claim (or notify you of a claim within 28 days; disputes go to the RTB)." }
 ];
 
 const speakableSchema = {
@@ -91,7 +91,7 @@ export default function ManitobaPage() {
               Manitoba Tenant Rights: Lease Help Under the Residential Tenancies Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Manitoba's <em>Residential Tenancies Act</em> gives renters across the province meaningful
+              Manitoba&apos;s <em>Residential Tenancies Act</em> gives renters across the province meaningful
               protections — from annual rent increase guidelines tied to CPI to low-cost dispute resolution
               through the Residential Tenancies Branch. Whether you rent in Winnipeg or a smaller
               Manitoba community, knowing the law is your first line of defence before signing any lease.
@@ -117,7 +117,7 @@ export default function ManitobaPage() {
                 <p className="text-slate-700 leading-relaxed">
                   The RTB provides information services, mediates disputes, and conducts formal hearings
                   through Residential Tenancies Officers. Either a landlord or a tenant can file an
-                  application with the RTB. The filing fees are modest, and hearing officers have broad
+                  application with the RTB. A tenant claim for compensation costs $50, and hearing officers have broad
                   authority to order remedies including rent abatements, repairs, and in appropriate cases,
                   the termination of a tenancy. The RTB also publishes the annual rent increase guideline
                   each year and provides landlords and tenants with standard lease forms.
@@ -145,7 +145,7 @@ export default function ManitobaPage() {
                   calendar year.
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  Landlords who wish to increase rent must give at least <strong>three months' written notice</strong>{" "}
+                  Landlords who wish to increase rent must give at least <strong>three months&apos; written notice</strong>{" "}
                   before the increase takes effect, and may only increase rent once in any 12-month period (Residential Tenancies Act, ss. 25(1) and 118(1)).
                   A landlord who wants to raise rent above the guideline must apply to the RTB and demonstrate
                   extraordinary circumstances such as significant capital improvements or unusually high operating
@@ -207,7 +207,7 @@ export default function ManitobaPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="MB" ctaId="canada_manitoba_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_manitoba_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
@@ -236,6 +236,10 @@ export default function ManitobaPage() {
                   {[
                     { label: "Canadian Tenant Rights Guide", href: "/tenant-rights/canada" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "How much can my landlord raise my rent in Manitoba?", href: "/answers/how-much-can-my-landlord-raise-my-rent-in-manitoba" },
+                    { label: "How much deposit can a landlord charge in Manitoba?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-manitoba" },
+                    { label: "How much notice do I give to move out in Manitoba?", href: "/answers/how-much-notice-to-move-out-manitoba" },
+                    { label: "Can my landlord evict me without a reason in Manitoba?", href: "/answers/can-my-landlord-evict-me-without-a-reason-manitoba" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

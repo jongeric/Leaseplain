@@ -10,6 +10,7 @@ export interface AnswerBlock {
 }
 
 export interface AnswerDef {
+  seoTitle?: string; // optional search-result title override (H1 stays the question)
   slug: string;
   question: string;
   category: "Rent" | "Eviction" | "Deposits" | "Repairs" | "Privacy" | "Moving" | "Pets";
@@ -33,10 +34,10 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much can my landlord raise my rent in Ontario?",
     category: "Rent",
     shortAnswer:
-      "For most units, no more than the annual guideline — 2.1% for 2026 — with at least 90 days' written notice on Form N1, and only once every 12 months. Units first occupied after November 15, 2018 are exempt from the guideline, so there's no percentage cap, but the notice and once-a-year rules still apply.",
+      "For most units, no more than the annual guideline — 2.1% for 2026 and 1.9% for 2027 — with at least 90 days' written notice on Form N1, and only once every 12 months. Units first occupied after November 15, 2018 are exempt from the guideline, so there's no percentage cap, but the notice and once-a-year rules still apply.",
     blocks: [
       { type: "p", text: "Ontario sets a rent increase guideline each year. For 2026 it's 2.1%. A landlord of a rent-controlled unit can't exceed that without approval from the Landlord and Tenant Board (LTB) for an above-guideline increase." },
-      { type: "p", text: "Three rules always apply, guideline or not: at least 90 days' written notice on Form N1, no more than one increase every 12 months, and the increase can't take effect until 12 months after you moved in." },
+      { type: "p", text: "Three rules always apply, guideline or not: at least 90 days' written notice on Form N1 (or Form N2 for a unit partly exempt from the guideline), no more than one increase every 12 months, and the increase can't take effect until 12 months after you moved in." },
     ],
     related: [
       { label: "2026 rent increase guideline", href: "/blog/ontario-rent-increase-guideline-2026" },
@@ -101,7 +102,7 @@ export const ANSWERS: AnswerDef[] = [
       "No. Ontario only allows a last month's rent deposit. Damage deposits, cleaning deposits, and pet deposits are illegal, and you can apply to the LTB to recover any you were charged.",
     blocks: [
       { type: "p", text: "The one permitted deposit — last month's rent — can only be applied to your final month of rent, never to damage or cleaning. A refundable key deposit capped at the actual replacement cost is the only other allowed charge." },
-      { type: "p", text: "Your landlord also owes you interest on the rent deposit every year, at the guideline rate (2.1% for 2026)." },
+      { type: "p", text: "Your landlord also owes you interest on the rent deposit every year, at the guideline rate (2.1% for 2026; 1.9% for 2027)." },
     ],
     related: [
       { label: "Last month's rent deposit rules", href: "/blog/last-months-rent-deposit-ontario" },
@@ -366,15 +367,20 @@ export const ANSWERS: AnswerDef[] = [
   },
   {
     slug: "when-do-i-get-my-deposit-back-in-bc",
+    seoTitle: "How Long Does a Landlord Have to Return a Deposit in BC? | LeasePlain",
     question: "When does my landlord have to return my deposit in BC?",
     category: "Deposits",
     shortAnswer:
       "Within 15 days of the later of the day your tenancy ends and the day you give your forwarding address in writing. Within that window the landlord must return the deposit (with interest) or apply to the RTB to keep part of it — otherwise they generally owe you double.",
     blocks: [
-      { type: "p", text: "Give your forwarding address in writing and keep proof of the date — that's what starts the 15-day clock." },
+      { type: "p", text: "Give your forwarding address in writing and keep proof of when the landlord receives it — under section 38(1) of BC's Residential Tenancy Act, the 15 days run from the later of the date the tenancy ends and the date the landlord receives your forwarding address in writing. You must provide your forwarding address within 1 year of the tenancy ending (RTA s. 39), or you extinguish your right to the deposit." },
+      { type: "p", text: "Your landlord cannot deduct money for alleged damage unless you agree in writing or the RTB orders it — and if the landlord failed to complete a move-in or move-out condition inspection report, they generally lose the right to claim against the deposit for damage (RTA s. 24 and s. 36). If they miss the 15-day deadline without your written consent or an RTB application, you can apply through the RTB for double the deposit." },
     ],
     related: [
       { label: "BC security deposit rules", href: "/blog/bc-security-deposit-rules" },
+      { label: "British Columbia tenant rights", href: "/canada/british-columbia" },
+      { label: "Deposit return calculator", href: "/tools/deposit-calculator" },
+      { label: "Vancouver tenant legal help", href: "/tenant-lawyer/vancouver" },
     ],
     keywords: ["when do i get my deposit back bc", "deposit return 15 days bc"],
     rule: {
@@ -466,7 +472,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice does my landlord need to raise rent in Alberta?",
     category: "Rent",
     shortAnswer:
-      "For a month-to-month tenancy, at least three full tenancy months' written notice. For a weekly tenancy, at least 12 tenancy weeks' notice. Rent can't be raised at all during a fixed term, and only once every 12 months.",
+      "For a month-to-month tenancy, at least three full tenancy months' written notice. For a weekly tenancy, at least 12 tenancy weeks' notice. For any other periodic tenancy, such as a yearly one, at least 90 days' notice. Rent can't be raised at all during a fixed term, and only once every 12 months.",
     blocks: [
       { type: "p", text: "There's no cap on the amount in Alberta, so the timing and notice rules — plus your option to move at the end of the term — are your main protections." },
     ],
@@ -480,7 +486,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Alberta?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one full tenancy month's written notice, received before the first day of that month. A weekly tenancy needs one tenancy week. A fixed-term lease ends on its last day without notice, unless your agreement says otherwise.",
+      "For a month-to-month tenancy, at least one full tenancy month's written notice, served on or before the first day of that tenancy month. A weekly tenancy needs one tenancy week. A fixed-term lease ends on its last day without notice, even if your agreement says notice is required.",
     blocks: [
       { type: "p", text: "Leaving a fixed term early is breaking the lease — you'll want to assign, sublet, or agree with the landlord to limit what you owe." },
     ],
@@ -497,7 +503,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "No more than one month's rent as of the start of the tenancy. Alberta doesn't allow a separate additional pet deposit on top — the total security (damage) deposit is capped at one month's rent, and it must be held in an interest-bearing trust account.",
     blocks: [
-      { type: "p", text: "The landlord must pay interest at the prescribed rate, and generally return the deposit or provide a written statement of deductions within 10 days of move-out." },
+      { type: "p", text: "The landlord must pay interest at the prescribed rate. Within 10 days of the tenant giving up possession, the landlord must return the full deposit plus interest if there are no deductions, or the balance with a statement of account or an estimate of deductions. Any final statement and money owing are due within 30 days." },
     ],
     related: [
       { label: "Alberta security deposit rules", href: "/blog/alberta-security-deposit-rules" },
@@ -509,9 +515,9 @@ export const ANSWERS: AnswerDef[] = [
     question: "When do I get my security deposit back in Alberta?",
     category: "Deposits",
     shortAnswer:
-      "Generally within 10 days of moving out, your landlord must either return the deposit (with interest) or give you a written statement of any deductions along with the remaining balance. Deductions are only allowed for unpaid rent or damage beyond normal wear and tear.",
+      "Within 10 days of you giving up possession, your landlord must return the full deposit plus interest if there are no deductions, or the balance with a statement of account listing the deductions (or an estimate of deductions, returning any money that won't be used). If an estimate was given, you must receive a final statement and any money owing within 30 days after the tenancy ends. Deductions can include unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not normal wear and tear.",
     blocks: [
-      { type: "p", text: "If you disagree with a deduction, ask for the itemized statement and file a claim through the RTDRS or Provincial Court. Move-out photos and the inspection report are strong evidence." },
+      { type: "p", text: "If you disagree with a deduction, ask for the itemized statement and file a claim through the RTDRS or the Alberta Court of Justice. Move-out photos and the inspection report are strong evidence." },
     ],
     related: [
       { label: "Alberta security deposit rules", href: "/blog/alberta-security-deposit-rules" },
@@ -523,7 +529,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me without a reason in Alberta?",
     category: "Eviction",
     shortAnswer:
-      "For a periodic tenancy, a landlord can end it for specified reasons (like moving in, major renovation, or sale to an occupying buyer) with the required notice — usually 90 days. For non-payment or a substantial breach, shorter notice applies. Only a court order and a bailiff can actually remove you.",
+      "For a monthly periodic tenancy, a landlord can end it only for reasons the Act allows (like the landlord or a relative moving in, or a completed sale where the buyer asks in writing), with at least three tenancy months' notice, or one year for major renovations that need the unit empty. For non-payment or a substantial breach, shorter notice applies. Only a court order and a bailiff can actually remove you.",
     blocks: [
       { type: "p", text: "A fixed-term lease simply ends on its last day. In all cases, a landlord can't lock you out or remove your belongings without an order from the RTDRS or the Court." },
     ],
@@ -553,7 +559,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can I refuse a rent increase in Quebec?",
     category: "Rent",
     shortAnswer:
-      "Yes. Within one month of receiving the notice, you can refuse a rent increase in writing and stay in your home. Your tenancy continues at the existing rent, and the landlord must apply to the TAL to have the rent fixed — which is often set lower than they asked.",
+      "Yes. Within one month of receiving the notice, you can refuse a rent increase in writing and stay in your home. Your tenancy continues at the existing rent, and the landlord must apply to the TAL to have the rent fixed.",
     blocks: [
       { type: "p", text: "Quebec has no fixed percentage cap; the TAL sets a fair increase based on the landlord's documented costs. Note that units in buildings five years old or newer may carry an 'F' clause that removes the right to contest for that period." },
     ],
@@ -584,7 +590,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Only in limited cases. An individual landlord can repossess (reprise de logement) to house themselves or a close family member, with six months' notice for a lease over six months. You can refuse, and the landlord must then get the TAL's approval — and bad-faith repossession can lead to damages in your favour.",
     blocks: [
-      { type: "p", text: "Eviction to subdivide, substantially enlarge, or change the use of a dwelling is separate and entitles you to compensation. Long-term senior tenants with modest income often have added protection from repossession and eviction." },
+      { type: "p", text: "Eviction to subdivide, substantially enlarge, or change the use of a dwelling is separate and entitles you to compensation. These evictions have been banned under a moratorium since June 6, 2024, and the ban now runs until June 6, 2029. Long-term senior tenants with modest income often have added protection from repossession and eviction." },
     ],
     related: [
       { label: "Repossession & eviction in Quebec", href: "/blog/quebec-repossession-eviction" },
@@ -596,7 +602,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can I sublet or assign my lease in Quebec?",
     category: "Moving",
     shortAnswer:
-      "Yes. You notify the landlord with the proposed tenant's details, and they have 15 days to respond. They can only refuse for a serious reason — and if they don't respond in 15 days, they're deemed to consent. Assigning (cession de bail) releases you from the lease; subletting keeps you responsible.",
+      "Yes. You notify the landlord with the proposed tenant's details, and they have 15 days to respond (no response means deemed consent). Under Bill 31 (eff. Feb 21, 2024, art. 1978.2 C.C.Q.), if the landlord refuses a lease assignment for a non-serious reason, your lease automatically ends (resiliates) on the proposed assignment date; for a sublet, they can only refuse for a serious reason. Assigning releases you from future obligations; subletting keeps you responsible.",
     blocks: [
       { type: "p", text: "The landlord can only charge reasonable expenses (like a credit check), not a fee or higher rent for agreeing. For a permanent move, assignment is usually the better choice because it ends your obligations." },
     ],
@@ -612,7 +618,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much can my landlord raise my rent in Manitoba?",
     category: "Rent",
     shortAnswer:
-      "For most units, no more than the annual rent increase guideline — 1.8% for 2026 — once every 12 months, with at least three months' written notice. Some newer buildings and higher-rent units are exempt from the guideline.",
+      "For most units, no more than the annual rent increase guideline — 3.0% for 2027 (1.8% for 2026) — once every 12 months, with at least three months' written notice. Some newer buildings and higher-rent units are exempt from the guideline.",
     blocks: [
       { type: "p", text: "A landlord who wants more than the guideline must apply to the Residential Tenancies Branch and justify it. You can object, and shouldn't pay above the guideline unless it's approved." },
     ],
@@ -628,7 +634,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "No more than half of one month's rent, calculated on the full rent. It must be held in trust and earn interest, and returned within 14 days of the tenancy ending if the landlord has no claim against it.",
     blocks: [
-      { type: "p", text: "Landlords can't charge extra cleaning, key, or pet deposits on top. If your deposit isn't returned, contact the Residential Tenancies Branch." },
+      { type: "p", text: "Landlords can't charge extra cleaning or key deposits, but if they allow a pet they may charge a separate pet damage deposit of up to one month's rent (not for service animals). If your deposit isn't returned, contact the Residential Tenancies Branch." },
     ],
     related: [
       { label: "Manitoba security deposit rules", href: "/blog/manitoba-security-deposit-rules" },
@@ -640,7 +646,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Manitoba?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one full month's written notice, ending on the last day of a rental period. A fixed-term lease ends on its end date and otherwise continues month-to-month.",
+      "For a month-to-month tenancy, at least one full month's written notice, ending on the last day of a rental period. A written fixed-term tenancy ends on its end date if you don't renew; the landlord must offer you a renewal at least 3 months before it ends.",
     blocks: [
       { type: "p", text: "Give notice in writing and keep a copy. To leave at the end of a month, the landlord must receive your notice before that month begins." },
     ],
@@ -654,7 +660,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me without a reason in Manitoba?",
     category: "Eviction",
     shortAnswer:
-      "No. A landlord can only end a tenancy for a permitted reason with the correct notice — about five days for unpaid rent (which you can usually stop by paying), or at least three months for owner-occupation. Only the Residential Tenancies Branch process can force you out.",
+      "No. A landlord can only end a tenancy for a permitted reason with the correct notice — a notice for unpaid rent, which can be given once rent is three days overdue and which you can usually stop by paying in full before the move-out date, or at least three months for owner-occupation. Only the Residential Tenancies Branch process can force you out.",
     blocks: [
       { type: "p", text: "A landlord can't lock you out or remove your belongings without going through the Branch (and the Residential Tenancies Commission on appeal)." },
     ],
@@ -698,7 +704,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Nova Scotia?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one month's written notice using Form C, received before the day rent is due. Year-to-year tenancies need about three months' notice before the anniversary date.",
+      "For a month-to-month tenancy, at least one month's written notice using Form C, received before the day rent is due. Year-to-year tenancies need at least three months' notice before the anniversary date.",
     blocks: [
       { type: "p", text: "In specific situations — fleeing domestic violence or needing long-term care — you can end a fixed-term tenancy early using Form G or Form H with the required confirmation." },
     ],
@@ -714,7 +720,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Is there rent control in Saskatchewan?",
     category: "Rent",
     shortAnswer:
-      "No. Saskatchewan has no rent control, so there's no percentage cap on rent increases. However, rent can only be increased once every 12 months, not during a fixed term, and only with proper written notice.",
+      "No. Saskatchewan has no rent control, so there's no percentage cap on rent increases. However, on a periodic tenancy a landlord must give long written notice (12 months, or 6 months if the landlord is in good standing with a prescribed landlord association), and increases are limited in how soon and how often they can take effect.",
     blocks: [
       { type: "p", text: "A fixed-term lease locks your rent for the whole term, which can be valuable protection in a rising market." },
     ],
@@ -742,7 +748,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Saskatchewan?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one full month's written notice, received before the last day of the preceding month. A fixed-term lease ends on its end date and otherwise continues month-to-month.",
+      "For a month-to-month tenancy, at least one full month's written notice, received before the last day of the preceding month. A fixed-term lease doesn't end your tenancy by itself: if you stay after the end date, it usually continues month-to-month.",
     blocks: [
       { type: "p", text: "Give notice in writing and keep a copy. For a landlord to end a tenancy for owner occupancy, at least two months' notice is required, served through the ORT process." },
     ],
@@ -756,9 +762,9 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can a landlord say no to pets in Canada?",
     category: "Pets",
     shortAnswer:
-      "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's written into the lease. Ontario is the key exception: there a no-pet clause is void once you've signed, so you generally can't be evicted just for having a pet unless it causes damage, a serious disturbance, or allergic reactions, or is a dangerous breed.",
+      "In most provinces, yes — a landlord can refuse pets or enforce a 'no-pet' clause if it's written into the lease. Ontario is the key exception: there a provision in a tenancy agreement prohibiting animals is void under RTA s. 14, so you generally can't be evicted just for having a pet unless it causes damage, a serious disturbance, or allergic reactions, or is a dangerous breed.",
     blocks: [
-      { type: "p", text: "Ontario stands alone. Under the Residential Tenancies Act a no-pet clause has no effect once the lease is signed, though a landlord can still decline a pet-owning applicant before signing." },
+      { type: "p", text: "Ontario stands alone. Under the Residential Tenancies Act a provision in a tenancy agreement prohibiting animals is void (RTA s. 14), though a landlord can still decline a pet-owning applicant before signing." },
       { type: "p", text: "In BC, Alberta, Quebec, and the rest of Canada, a no-pet clause in the lease is generally enforceable. One rule is nationwide: certified service animals are protected under human-rights law and can't be refused or charged a fee." },
     ],
     related: [
@@ -772,7 +778,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can a landlord charge a pet deposit in Canada?",
     category: "Pets",
     shortAnswer:
-      "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent. Most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
+      "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent. Manitoba allows a separate pet damage deposit of up to one month's rent when pets are permitted (not for service animals), while most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
     blocks: [
       { type: "p", text: "In BC the pet damage deposit is on top of the regular security deposit, but still capped at half a month's rent. In provinces with a single deposit cap (like Alberta), pet damage simply comes out of that one deposit." },
       { type: "p", text: "A landlord can never charge a deposit or fee for a certified service animal." },
@@ -806,9 +812,9 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice does a landlord have to give to enter in Canada?",
     category: "Privacy",
     shortAnswer:
-      "In every Canadian province the standard is 24 hours' written notice, stating the reason and the time of entry, and entry is only allowed during set daytime hours. The two exceptions are a genuine emergency and your own consent at the time.",
+      "In most Canadian provinces the standard is 24 hours' written notice, stating the reason and the time of entry (New Brunswick requires 7 days' written notice for routine maintenance), and entry is only allowed during set daytime hours. The two exceptions are a genuine emergency and your own consent at the time.",
     blocks: [
-      { type: "p", text: "The permitted-hours window varies: 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC, 9 a.m.–9 p.m. in Nova Scotia, and 7 a.m.–7 p.m. in Quebec, for example." },
+      { type: "p", text: "The permitted-hours window varies: 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC, 8 a.m.–8 p.m. in Nova Scotia, and 7 a.m.–7 p.m. in Quebec, for example." },
       { type: "p", text: "A routine repair or inspection that simply wasn't scheduled is not an 'emergency.' Repeatedly claiming an emergency to skip notice can amount to harassment." },
     ],
     related: [
@@ -822,7 +828,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord enter without notice in Alberta?",
     category: "Privacy",
     shortAnswer:
-      "No. In Alberta a landlord must give at least 24 hours' written notice before entering, and entry must be during daytime hours (generally 8 a.m. to 8 p.m.). The exceptions are a genuine emergency or your consent at the time.",
+      "No. In Alberta a landlord must give at least 24 hours' written notice before entering, and entry must be between 8 a.m. and 8 p.m. The exceptions are a genuine emergency or your consent at the time.",
     blocks: [
       { type: "p", text: "The notice must state why the landlord is entering. After-hours entry isn't allowed without an emergency or your agreement." },
       { type: "p", text: "If a landlord enters repeatedly without proper notice, keep a dated log — it can support a complaint about interference with your right to peaceful enjoyment." },
@@ -854,6 +860,7 @@ export const ANSWERS: AnswerDef[] = [
   },
   {
     slug: "can-a-landlord-ask-for-my-sin-canada",
+    seoTitle: "SIN Number on a Rental Application in Canada: Can a Landlord Ask? | LeasePlain",
     question: "Can a landlord ask for my SIN on a rental application?",
     category: "Privacy",
     shortAnswer:
@@ -920,7 +927,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me to move in a family member?",
     category: "Eviction",
     shortAnswer:
-      "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with at least 60 days' notice and one month's rent, unless a landlord's own-use notice gives 120 days or more; in BC it's 3 months' notice and one month's rent.",
+      "Yes — in every province a landlord can end a tenancy for their own use or a close family member's, but only in good faith, with the required written notice and (in most provinces) compensation. In Ontario that's an N12 with at least 60 days' notice and one month's rent, unless a landlord's own-use notice gives 120 days or more (for notices given on or after September 21, 2026); in BC it's 3 months' notice and one month's rent.",
     blocks: [
       { type: "p", text: "The person moving in must genuinely intend to live there — in Ontario and BC, for at least 12 months. If they never move in, or the unit is re-rented at a higher price soon after, that's bad faith." },
       { type: "p", text: "For a bad-faith own-use eviction you can claim substantial compensation — a T5 application in Ontario (filed within one year after you move out; since September 21, 2026, bad faith is presumed if no one named in a landlord's own-use N12 moves in within 60 days), and up to 12 months' rent in BC. Keep evidence like new listings." },

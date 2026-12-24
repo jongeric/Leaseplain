@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import {
   FileText, AlertTriangle, DollarSign, Lightbulb, HelpCircle, Handshake,
   ShieldCheck, Zap, ChevronRight, CheckCircle, XCircle, Lock, Scale, MapPin,
@@ -144,6 +145,7 @@ export default function LeaseAnalyzerPage() {
         {/* Hero: the upload box is above the fold so the page converts on its own */}
         <section className="bg-slate-50 border-b border-slate-100 py-10 sm:py-14 px-4">
           <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+            <BreadcrumbNav className="mb-5" items={[{ label: "Home", href: "/" }, { label: "AI Lease Analyzer" }]} />
             <div>
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <Zap className="w-3.5 h-3.5" aria-hidden="true" />

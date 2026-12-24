@@ -17,7 +17,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Notice Do You Have to Give to Move Out in Ontario? | LeasePlain",
+  title: "How Much Notice to Move Out in Ontario? (60-Day Form N9 Rule) | LeasePlain",
   description: "Moving out of an Ontario rental? Learn how much notice you must give (Form N9), why it's 60 days, the fixed-term trap that catches tenants, and how to time your termination date correctly.",
   path: "/blog/notice-to-move-out-ontario",
   ogDescription: "The 60-day rule, Form N9, and the fixed-term trap — how to give proper notice to end your Ontario tenancy.",
@@ -140,7 +140,7 @@ export default function NoticeToMoveOutOntarioPage() {
                   "Deliver the signed N9 and <strong>keep a copy</strong> for your records.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_notice_to_move_out_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -222,7 +222,7 @@ export default function NoticeToMoveOutOntarioPage() {
                   </p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_notice_to_move_out_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_notice_to_move_out_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

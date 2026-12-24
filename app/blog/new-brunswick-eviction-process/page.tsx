@@ -20,32 +20,32 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "The New Brunswick Eviction Process: Notices & Your Rights | LeasePlain",
-  description: "An eviction notice in New Brunswick isn't an automatic removal. The notice types, the 15-day/7-day pay window for unpaid rent, and how the Residential Tenancies Tribunal decides disputes.",
+  description: "In New Brunswick only a Residential Tenancies Officer or a Court of King's Bench judge can evict you. How the Tenant and Landlord Relations Office handles evictions, unpaid rent notices and retaliation.",
   path: "/blog/new-brunswick-eviction-process",
-  ogDescription: "New Brunswick eviction notice types, pay windows, and the Residential Tenancies Tribunal process.",
+  ogDescription: "New Brunswick eviction notice types, 7-day pay windows, and how the Tenant and Landlord Relations Office handles eviction applications.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/new-brunswick-eviction-process/opengraph-image.png",
   keywords: ["new brunswick eviction process", "notice to vacate new brunswick", "how to fight eviction new brunswick", "residential tenancies tribunal nb", "eviction nb"],
 });
 
 const faqItems = [
   {
-    q: "Can my landlord evict me without the Tribunal in New Brunswick?",
-    a: "No. A landlord can serve a notice, but removing you over your objection goes through the Residential Tenancies Tribunal. Locking you out or removing your belongings is illegal.",
+    q: "Can my landlord evict me without an order in New Brunswick?",
+    a: "No. Only a Residential Tenancies Officer or a judge of the Court of King's Bench can evict a tenant, and a sheriff only acts under such an order. Locks can only be changed with an officer's written permission or with a sheriff present during an eviction.",
   },
   {
-    q: "How long is an eviction notice for unpaid rent in New Brunswick?",
-    a: "A Notice to Vacate of at least 15 days, which you can usually cancel by paying the overdue rent within 7 days of being served.",
+    q: "How much time do I get for unpaid rent in New Brunswick?",
+    a: "A Notice to Vacate gives you seven days to pay the rent owed; if you pay, you don't have to leave. If rent goes unpaid again, a Final Notice to Vacate sets a move-out date at least 15 days after service and can't be cancelled by paying.",
   },
   {
     q: "How do I fight an eviction in New Brunswick?",
-    a: "Respond before the deadline and make your case to the Residential Tenancies Tribunal, with your lease, payment records, and evidence. For unpaid rent, paying within the window cancels the notice.",
+    a: "When the Tenant and Landlord Relations Office contacts you about the landlord's application, provide your evidence (lease, rent records, messages, photos). The Office investigates and decides whether the eviction proceeds.",
   },
   {
     q: "Who runs residential tenancies in New Brunswick?",
-    a: "The Residential Tenancies Tribunal, part of Service New Brunswick, which also holds security deposits and resolves disputes.",
+    a: "The Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca) handles applications, holds security deposits and decides eviction applications; only a Residential Tenancies Officer or a Court of King's Bench judge can order an eviction.",
   },
 ];
 
@@ -53,11 +53,11 @@ export default function NewBrunswickEvictionProcessPage() {
   return (
     <>
       <ArticleSchema
-        headline={"The New Brunswick Eviction Process: Notices, the Tribunal & Your Rights"}
-        description={"An eviction notice in New Brunswick isn't an automatic removal. The notice types, the 15-day/7-day pay window for unpaid rent, and how the Residential Tenancies Tribunal decides disputes."}
+        headline={"The New Brunswick Eviction Process: Notices, Officers & Your Rights"}
+        description={"How evictions work in New Brunswick: the Landlord Application for Assistance, the tenant's chance to respond, Notice to Vacate and Final Notice to Vacate for unpaid rent, and protection from retaliatory evictions."}
         url="https://leaseplain.com/blog/new-brunswick-eviction-process"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-14"
         keywords={["new brunswick eviction process", "notice to vacate new brunswick", "how to fight eviction new brunswick"]}
       />
       <BreadcrumbSchema items={[
@@ -105,10 +105,10 @@ export default function NewBrunswickEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The New Brunswick Eviction Process: Notices &amp;amp; Your Rights
+                The New Brunswick Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                A notice to vacate in New Brunswick is the start of a process, not the end of your tenancy. Knowing the notice types and your right to pay or dispute can change the outcome.
+                In New Brunswick a landlord can&apos;t evict you on their own: only a Residential Tenancies Officer or a judge of the Court of King&apos;s Bench can. The landlord applies to the Tenant and Landlord Relations Office, which contacts you for your side and decides. For unpaid rent, paying within seven days of a Notice to Vacate means you don&apos;t have to leave.
               </p>
             </div>
           </section>
@@ -117,39 +117,31 @@ export default function NewBrunswickEvictionProcessPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Removing you over your objection goes through the <strong>Residential Tenancies Tribunal</strong>; lockouts and removing belongings are illegal.",
-                  "An unpaid-rent <strong>Notice to Vacate is at least 15 days</strong>, usually cancellable by paying within 7 days of service.",
-                  "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
-                  "Paying the overdue rent <strong>within the window cancels</strong> the notice.",
-                  "The Tribunal (Service NB) also <strong>holds deposits</strong> and resolves disputes.",
+                  "Only a <strong>Residential Tenancies Officer</strong> or a <strong>Court of King's Bench judge</strong> can evict a tenant.",
+                  "The landlord applies to the <strong>Tenant and Landlord Relations Office</strong>, which contacts you so you can give evidence, then decides.",
+                  "Unpaid rent: pay within <strong>seven days</strong> of a Notice to Vacate and you don't have to leave; a Final Notice to Vacate gives at least <strong>15 days</strong>.",
+                  "Locks can't be changed without an officer's written permission or a sheriff present; your belongings can't be withheld.",
+                  "Retaliation notice? Apply to the Office <strong>within 15 days</strong> of being served.",
                 ]} />
                 <ContextCta variant="notice-check" province="NB" ctaId="blog_new_brunswick_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" jurisdiction="New Brunswick's Residential Tenancies Act" />
                 <TableOfContents />
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">A Notice Is Not an Eviction</h2>
-                  <p className="text-slate-700 leading-relaxed">In New Brunswick, a landlord can serve a notice, but they <strong>can&apos;t remove you themselves</strong>. The <strong>Residential Tenancies Tribunal</strong> (Service New Brunswick) decides disputes and issues orders. Only that process — not the landlord — can end your tenancy over your objection.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can a New Brunswick landlord evict you on their own?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">No. According to the Government of New Brunswick, an eviction is a legal proceeding: only a <strong>Residential Tenancies Officer</strong> or a judge of the <strong>Court of King&apos;s Bench</strong> can evict a tenant, and a sheriff only acts under such an order. Locks can only be changed with a Residential Tenancies Officer&apos;s written permission or in the presence of a sheriff during an eviction, and a landlord can&apos;t withhold or dispose of your belongings.</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> a Notice to Vacate of at least <strong>15 days</strong>; you can usually cancel it by paying within <strong>7 days</strong>.</li>
-                    <li><strong>Other cause</strong> (breach, damage): set notice periods apply.</li>
-                    <li><strong>Owner use or other grounds:</strong> longer notice, with the reason stated.</li>
-                  </ul>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How does an eviction work in New Brunswick?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">If a tenant doesn&apos;t move out after a rental agreement ends, the landlord can apply for an eviction:</p>
+<ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3"><li><strong>Step 1:</strong> the landlord files a Landlord Application for Assistance with the Tenant and Landlord Relations Office, with a copy of the Notice of Termination, Notice to Vacate, Final Notice to Vacate or Notice to Quit that was served.</li><li><strong>Step 2:</strong> the Office contacts the tenant, who can provide evidence to disagree with the eviction.</li><li><strong>Step 3:</strong> the Office investigates and decides whether the eviction will proceed.</li></ul>                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What happens if you don&apos;t pay rent?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">The landlord can serve a <strong>Notice to Vacate</strong> showing the amount owed. If you pay within <strong>seven days</strong>, you don&apos;t need to leave. If rent goes unpaid again, the landlord may serve a <strong>Final Notice to Vacate</strong>: it can&apos;t be cancelled by paying, and the move-out date must be at least <strong>15 days</strong> after you are served.</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How to Respond</h2>
-                  <p className="text-slate-700 leading-relaxed">Don&apos;t just move out. For unpaid rent, paying within the window cancels the notice. Otherwise, you can dispute it with the <strong>Residential Tenancies Tribunal</strong>, which reviews the evidence from both sides.</p>
-                </div>
-
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Build Your Evidence</h2>
-                  <p className="text-slate-700 leading-relaxed">Keep the notice, your rent records, texts and emails, photos, and any witnesses. Documentation is what decides a disputed eviction.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can you be evicted for complaining about your landlord?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">No. If you get a notice after making a complaint, file a Tenant Application for Assistance with the Tenant and Landlord Relations Office, with the notice, <strong>within 15 days</strong> of being served. Staff will assess the case. Contact: 1-888-762-8600 or renting@gnb.ca.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">For the notice periods a tenant or landlord must give, see <Link href="/blog/new-brunswick-notice-to-end-tenancy" className="text-blue-600 hover:underline">notice to end a tenancy in New Brunswick</Link>.</p>
                 </div>
 
                 <ContextCta variant="lawyer" province="NB" ctaId="blog_new_brunswick_eviction_process_before_faq" />

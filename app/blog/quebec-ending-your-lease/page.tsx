@@ -43,7 +43,7 @@ const faqItems = [
   },
   {
     q: "What's the difference between assigning and subletting in Quebec?",
-    a: "Assigning (cession de bail) transfers the lease entirely and releases you from future obligations. Subletting puts someone in temporarily while you remain responsible. For a permanent exit, assignment is usually better — and the landlord can only refuse for a serious reason.",
+    a: "Assigning (cession de bail) transfers the lease entirely and releases you from future obligations. Subletting puts someone in temporarily while you remain responsible. For a permanent exit, assignment is usually better — under Bill 31 (art. 1978.2 C.C.Q.), if the landlord refuses an assignment for a non-serious reason, your lease automatically ends on the proposed assignment date.",
   },
 ];
 
@@ -103,7 +103,7 @@ export default function QuebecEndingYourLeasePage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Ending a Lease in Quebec: Renewal, Notice &amp;amp; Early Exit
+                Ending a Lease in Quebec: Renewal, Notice &amp; Early Exit
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Quebec leases don&apos;t just end on the last day — they renew themselves. If you want to leave, the burden is on you to give notice at the right time. Miss the window and you&apos;re locked in for another term.
@@ -119,10 +119,10 @@ export default function QuebecEndingYourLeasePage() {
                   "Notice: <strong>3 to 6 months</strong> (lease of 12 months+), or 1 to 2 months (fixed term under 12 months, or month-to-month).",
                   "You generally <strong>can't break a fixed term by notice alone</strong> — assign or sublet instead.",
                   "Early termination is allowed in specific cases: <strong>subsidized housing, a seniors'/care residence, or violence/safety</strong>.",
-                  "<strong>Assignment (cession de bail)</strong> releases you from future obligations; the landlord can only refuse for a serious reason.",
+                  "<strong>Assignment (cession de bail)</strong> releases you from future obligations — under Bill 31, if the landlord refuses for a non-serious reason, the lease automatically ends on the proposed assignment date.",
                 ]} />
                 <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_ending_your_lease_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="the Civil Code of Québec and Tribunal administratif du logement rules" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -158,10 +158,10 @@ export default function QuebecEndingYourLeasePage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Assignment Often Beats Subletting</h2>
-                  <p className="text-slate-700 leading-relaxed">If you need out for good, <strong>assigning</strong> the lease (cession de bail) transfers it entirely and releases you from future obligations — usually the cleanest exit. Subletting keeps you on the hook. Either way, the landlord can only refuse for a serious reason.</p>
+                  <p className="text-slate-700 leading-relaxed">If you need out for good, <strong>assigning</strong> the lease (cession de bail) transfers it entirely and releases you from future obligations — usually the cleanest exit. Subletting keeps you on the hook. For a sublet, the landlord can only refuse for a serious reason; for an assignment, under Bill 31 (effective February 21, 2024), a refusal for a non-serious reason automatically ends (resiliates) your lease on the proposed assignment date.</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_ending_your_lease_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_quebec_ending_your_lease_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -71,7 +71,7 @@ export default function LtbFeesTimelinePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-4xl mx-auto space-y-10">
-              <ReviewedByline updated="December 2026" />
+              <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Filing fees by application</h2>

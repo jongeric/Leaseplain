@@ -106,7 +106,7 @@ export const LETTERS: LetterDef[] = [
       `I would prefer to resolve this directly and amicably. Thank you for your attention.\n\n` +
       `${signature(v)}`,
     faqs: [
-      { q: "What is the 2026 rent increase guideline in Ontario?", a: "For 2026 the guideline is 2.1%. Units first occupied after November 15, 2018 are exempt from the guideline, but proper notice and the once-every-12-months rule still apply." },
+      { q: "What is the rent increase guideline in Ontario?", a: "The guideline is 2.1% for 2026 and 1.9% for 2027. Units first occupied after November 15, 2018 are exempt from the guideline, but proper notice and the once-every-12-months rule still apply." },
       { q: "Do I have to pay a rent increase I'm disputing?", a: "You must keep paying the lawful rent. If the increase is invalid, you generally continue paying the current amount; if you've already overpaid, you can file a T1 with the LTB to recover it." },
       { q: "Is this letter enough to stop the increase?", a: "It's a strong first step that creates a record, but if your landlord insists, the dispute may need to go to the Landlord and Tenant Board." },
     ],
@@ -122,9 +122,9 @@ export const LETTERS: LetterDef[] = [
     title: "Last Month's Rent Interest Request Letter (Ontario)",
     h1: "Last Month's Rent Interest Request Letter",
     metaDescription:
-      "Free letter template for Ontario tenants to request the annual interest owed on their last month's rent deposit — a payment most tenants never claim.",
+      "Free letter template for Ontario tenants to request the annual interest owed on their last month's rent deposit.",
     intro:
-      "In Ontario, your landlord must pay interest on your last month's rent deposit every year, at the rent increase guideline rate (2.1% for 2026). Most tenants never claim it. This letter requests the interest you're owed, including for past years.",
+      "In Ontario, your landlord must pay interest on your last month's rent deposit every year, at the rent increase guideline rate (2.1% for 2026; 1.9% for 2027). This letter requests the interest you're owed, including for past years.",
     note:
       "The deposit itself is applied to your final month of rent — this letter is specifically about the annual interest. It can also be adapted to request the return of an illegal damage or cleaning deposit.",
     fields: [
@@ -139,11 +139,11 @@ export const LETTERS: LetterDef[] = [
       `${header(v)}\nRe: Interest owed on last month's rent deposit — ${val(v, "unitAddress", "[unit address]")}\n\n` +
       `Dear ${val(v, "landlordName", "[Landlord / property manager]")},\n\n` +
       `You are holding a last month's rent deposit of ${val(v, "depositAmount", "[deposit amount]")} for my unit at ${val(v, "unitAddress", "[unit address]")}, held since ${val(v, "sinceWhen", "[date]")}.\n\n` +
-      `Under Ontario's Residential Tenancies Act, a landlord must pay the tenant interest on the rent deposit every 12 months, at the annual rent increase guideline rate (2.1% for 2026). I am requesting payment of the interest owed to date, including for any prior years in which it was not paid.\n\n` +
+      `Under Ontario's Residential Tenancies Act, a landlord must pay the tenant interest on the rent deposit every 12 months, at the annual rent increase guideline rate (2.1% for 2026; 1.9% for 2027). I am requesting payment of the interest owed to date, including for any prior years in which it was not paid.\n\n` +
       `Please pay the outstanding interest, or apply it toward the deposit as permitted, and confirm the amount in writing. Thank you.\n\n` +
       `${signature(v)}`,
     faqs: [
-      { q: "How much interest is owed on my deposit?", a: "Interest is owed every 12 months at that year's rent increase guideline rate — 2.1% for 2026. On a $1,800 deposit, that's roughly $38 for the year, and it can add up across multiple years." },
+      { q: "How much interest is owed on my deposit?", a: "Interest is owed every 12 months at that year's rent increase guideline rate — 2.1% for 2026 and 1.9% for 2027. On a $1,800 deposit, that's roughly $38 for the year, and it can add up across multiple years." },
       { q: "Can my landlord refuse to pay deposit interest?", a: "No. It's a legal requirement. If they refuse, you can file a T1 application with the Landlord and Tenant Board to recover it." },
       { q: "What if I was charged a damage deposit?", a: "Damage and cleaning deposits are illegal in Ontario. You can adapt this letter to request its return, and file a T1 if the landlord refuses." },
     ],
@@ -156,10 +156,10 @@ export const LETTERS: LetterDef[] = [
   },
   {
     slug: "notice-to-end-tenancy-letter",
-    title: "Notice to End Your Tenancy Letter (Ontario)",
+    title: "Letter to Landlord for Moving Out: Free Ontario Notice Template",
     h1: "Notice to End Your Tenancy Letter Generator",
     metaDescription:
-      "Free template to give your Ontario landlord written notice that you're moving out. Generate a clear notice letter — and a reminder to also file the official LTB Form N9.",
+      "Free 60-day move-out notice letter template for Ontario tenants. Fill in your dates, download a clean letter for your landlord, and see how to pair it with LTB Form N9.",
     intro:
       "Moving out of an Ontario rental means giving proper written notice — generally 60 days, ending on the last day of a rental period. This generates a clear notice letter for your records.",
     note:

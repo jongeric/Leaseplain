@@ -139,7 +139,7 @@ export default function NoPetClauseOntarioPage() {
                   "Narrow exception: a <strong>condo's own declaration</strong> can ban a type of animal.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_no_pet_clause_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -251,6 +251,8 @@ export default function NoPetClauseOntarioPage() {
                       { label: "Last Month's Rent Deposit in Ontario", href: "/blog/last-months-rent-deposit-ontario" },
                       { label: "Ontario Standard Lease Explained", href: "/blog/ontario-standard-lease-explained" },
                       { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
+                      { label: "Can a landlord say no to pets in Canada?", href: "/answers/can-a-landlord-say-no-pets-in-canada" },
+                      { label: "Can a landlord charge a pet deposit in Canada?", href: "/answers/can-a-landlord-charge-a-pet-deposit-canada" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

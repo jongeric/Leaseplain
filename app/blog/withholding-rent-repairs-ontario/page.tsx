@@ -142,7 +142,7 @@ export default function WithholdingRentRepairsOntarioPage() {
                   "First steps: request <strong>in writing</strong>, document with dated photos, and call municipal property standards for safety issues.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_withholding_rent_repairs_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>

@@ -62,15 +62,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/tenant-lawyer-cost-canada",
     title: "How Much Does a Tenant Lawyer Cost in Canada?",
     excerpt:
-      "Tenant representation runs from free (legal clinics, duty counsel) to a few hundred dollars for a paralegal to several thousand for a lawyer. What each option really costs — and the free help most renters miss.",
-    date: "October 16, 2026",
-    category: "Canada",
-  },
-  {
-    href: "/blog/subletting-without-permission-canada",
-    title: "Subletting Without the Landlord's Permission: Your Rights",
-    excerpt:
-      "Can you sublet without asking? Usually not — but the landlord can't unreasonably refuse either. How consent works, what happens if you sublet anyway, and subtenant rights with no written agreement.",
+      "Tenant representation runs from free (legal clinics, duty counsel) to paid paralegals and lawyers, whose fees vary. What affects the cost of each option — and the free help most renters miss.",
     date: "October 16, 2026",
     category: "Canada",
   },
@@ -110,7 +102,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/cosigner-guarantor-lease-rights-canada",
     title: "Co-signers & Guarantors on a Lease: Your Rights in Canada",
     excerpt:
-      "What a guarantor is actually on the hook for, how long the obligation lasts, the difference between a guarantor and a co-tenant, and how to limit your risk before you sign.",
+      "What a guarantor is responsible for, how long a guarantee lasts, how a guarantor differs from a co-tenant, and Manitoba's specific guarantee rules.",
     date: "October 3, 2026",
     category: "Canada",
   },
@@ -126,7 +118,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/rental-application-what-landlords-can-ask-canada",
     title: "What Can a Landlord Legally Ask For on a Rental Application in Canada?",
     excerpt:
-      "Can a landlord ask for your SIN, a credit check, bank statements, or a deposit before you sign? What's legal, what you can refuse, and your privacy rights as a rental applicant.",
+      "Can a landlord ask for your SIN, a credit check, proof of income, or a fee before you sign? What you can refuse, what's illegal in Ontario, and your privacy rights.",
     date: "October 3, 2026",
     category: "Canada",
   },
@@ -142,7 +134,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/new-brunswick-rent-increase-rules",
     title: "New Brunswick Rent Increase Rules: Notice & How to Dispute",
     excerpt:
-      "No fixed cap, but rent rises only once a year with notice — and unreasonable increases can be challenged at the Residential Tenancies Tribunal. How the rules work.",
+      "A 3% cap on increases every 12 months, six months' written notice, and the cap maintained for 2027. How the rules work and how to challenge an increase.",
     date: "September 14, 2026",
     category: "New Brunswick",
   },
@@ -150,7 +142,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/new-brunswick-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in New Brunswick?",
     excerpt:
-      "One month if you're leaving month-to-month; 15-day Notice to Vacate (7 days to pay) for unpaid rent. Tenant and landlord notice periods in New Brunswick.",
+      "One full month for month-to-month, one week for week-to-week, three months for year-to-year; fixed terms end automatically. What a notice must include and the reasons a landlord can use.",
     date: "September 14, 2026",
     category: "New Brunswick",
   },
@@ -158,7 +150,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/new-brunswick-eviction-process",
     title: "The New Brunswick Eviction Process: Notices & Your Rights",
     excerpt:
-      "An eviction notice isn't an eviction. The notice types, the 15-day/7-day pay window, and how the Residential Tenancies Tribunal decides disputes.",
+      "Only a Residential Tenancies Officer or a judge can evict. How the Tenant and Landlord Relations Office handles eviction applications, the 7-day Notice to Vacate and the 15-day Final Notice.",
     date: "September 14, 2026",
     category: "New Brunswick",
   },
@@ -174,7 +166,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/pei-rent-increase-rules",
     title: "PEI Rent Increase Rules: The IRAC Allowable Increase",
     excerpt:
-      "PEI sets an annual allowable increase through IRAC — 2% for 2026, capped at 3% by law — once a year with three months' notice. How the cap works and how to respond.",
+      "PEI sets an annual allowable increase through IRAC — 2.1% for 2027 (2% in 2026), capped at 3% by law — once a year with three months' notice. How the cap works and how to respond.",
     date: "September 14, 2026",
     category: "Prince Edward Island",
   },
@@ -214,7 +206,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/newfoundland-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Newfoundland?",
     excerpt:
-      "One month if you're leaving month-to-month; the landlord's no-fault notice is 3 months. Tenant and landlord notice periods and what makes a notice valid.",
+      "One month if you're leaving month-to-month, two months before a fixed term ends; the landlord's no-fault notice is 3 months. Tenant and landlord notice periods and what makes a notice valid.",
     date: "September 14, 2026",
     category: "Newfoundland & Labrador",
   },
@@ -222,7 +214,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/newfoundland-eviction-process",
     title: "The Newfoundland Eviction Process: Notices & Your Rights",
     excerpt:
-      "An eviction notice isn't an eviction. The notice types, the 10-day pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes.",
+      "An eviction notice isn't an eviction. The notice types, the 10-day pay-and-stay window for unpaid rent, and how Residential Tenancies (Government Services) decides disputes.",
     date: "September 14, 2026",
     category: "Newfoundland & Labrador",
   },
@@ -246,7 +238,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/nova-scotia-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Nova Scotia?",
     excerpt:
-      "One month on Form C if you're leaving month-to-month; 15 days (Form D) for unpaid rent. Tenant and landlord notice periods and what makes a notice valid in Nova Scotia.",
+      "One month on Form C if you're leaving month-to-month; 10 days (Form D, served once rent is 3 days late) for unpaid rent. Tenant and landlord notice periods in Nova Scotia.",
     date: "September 14, 2026",
     category: "Nova Scotia",
   },
@@ -262,7 +254,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/saskatchewan-security-deposit-rules",
     title: "Saskatchewan Security Deposit Rules: Damage Deposits & Refunds",
     excerpt:
-      "In Saskatchewan a damage deposit can't exceed one month's rent, can be paid in instalments, and must be returned within 7 business days. Deductions and how to get it back.",
+      "A Saskatchewan security deposit is capped at one month's rent, with no more than half due at signing, and the landlord has 7 business days to repay it or serve a claim. How to get it back.",
     date: "September 14, 2026",
     category: "Saskatchewan",
   },
@@ -302,7 +294,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/manitoba-rent-increase-rules",
     title: "Manitoba Rent Increase Rules: The Guideline & Your Rights",
     excerpt:
-      "Manitoba's 2026 rent guideline is 1.8%, with increases limited to once a year and three months' notice. How the guideline works, what's exempt, and how to object.",
+      "Manitoba's rent guideline is 3.0% for 2027 (1.8% in 2026), with increases limited to once a year and three months' notice. How the guideline works, what's exempt, and how to object.",
     date: "September 13, 2026",
     category: "Manitoba",
   },
@@ -358,7 +350,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/quebec-lease-assignment-sublet",
     title: "Assigning or Subletting Your Lease in Quebec",
     excerpt:
-      "Quebec gives tenants a strong right to assign (cession de bail) or sublet — the landlord can only refuse for a serious reason, and silence for 15 days means consent. Which option releases you.",
+      "How lease assignment (cession de bail) and subletting work in Quebec under Bill 31: the 15-day response rule, automatic lease resiliation on a non-serious refusal, and which option releases you.",
     date: "September 11, 2026",
     category: "Quebec",
   },
@@ -436,9 +428,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     href: "/blog/bc-rent-increase-rules",
-    title: "BC Rent Increase Rules: Limits, Notice & Disputes",
+        title: "BC Rent Increase Rules 2027: The 2.2% Limit, Notice & Disputes",
     excerpt:
-      "In BC rent can rise only once a year, up to the province's annual limit, with three full months' notice. How the cap works, why there's no vacancy control, and how to fight an illegal increase.",
+      "BC's 2027 rent increase limit is 2.2% (2.3% in 2026). Rent can rise only once a year with three full months' notice on Form RTB-7. Worked examples, why there's no vacancy control, and how to fight an illegal increase.",
     date: "September 11, 2026",
     category: "British Columbia",
   },
@@ -462,7 +454,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/alberta-security-deposit-rules",
     title: "Alberta Security Deposit Rules: Damage Deposits & Refunds",
     excerpt:
-      "In Alberta a damage deposit can't exceed one month's rent, must earn interest in a trust account, and has to be returned within 10 days. Deductions, inspections, and how to dispute unfair claims.",
+      "Alberta damage deposits max out at one month's rent. Within 10 days the landlord returns the deposit or balance with a statement; final statement within 30 days.",
     date: "September 11, 2026",
     category: "Alberta",
   },
@@ -478,7 +470,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/alberta-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Alberta?",
     excerpt:
-      "How much notice you must give to move out, and how much your landlord must give you. Periodic notice, the 90-day landlord notice, fixed-term rules, and what makes a notice valid in Alberta.",
+      "How much notice you must give to move out, and how much your landlord must give you. Periodic notice, the three-month and one-year landlord notices, fixed-term rules, and what makes a notice valid in Alberta.",
     date: "September 11, 2026",
     category: "Alberta",
   },
@@ -486,7 +478,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/alberta-eviction-process",
     title: "The Alberta Eviction Process: Notices, RTDRS & Your Rights",
     excerpt:
-      "The notice types (14-day, 24-hour, 90-day), how to respond, the RTDRS vs court, and why only a civil enforcement bailiff — never the landlord — can actually remove you.",
+      "The notice types (14-day, 24-hour, three-month), how to respond, the RTDRS vs court, and why only a civil enforcement bailiff — never the landlord — can actually remove you.",
     date: "September 11, 2026",
     category: "Alberta",
   },
@@ -630,7 +622,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/last-months-rent-deposit-ontario",
     title: "Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back",
     excerpt:
-      "Your Ontario landlord can only collect a last month's rent deposit — never a damage or cleaning deposit. What it can be used for, the interest you're owed every year, and how to recover what you're owed.",
+      "Your Ontario landlord can only collect a last month's rent deposit. What it covers, the interest owed every year (2.1% for 2026, 1.9% for 2027), and how to recover what you're owed.",
     date: "August 3, 2026",
     category: "Ontario",
   },
@@ -734,7 +726,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/landlord-selling-property-tenant-rights",
     title: "Landlord Selling the Property? Here's What Canadian Tenants Need to Know",
     excerpt:
-      "Your lease survives a property sale in almost every Canadian province. Here's exactly what your rights are in Ontario, BC, and Alberta when your landlord sells.",
+      "A sale doesn't end your tenancy by itself. When a buyer can end it, and the notice, compensation and rights that apply in Ontario, BC and Alberta.",
     date: "June 3, 2026",
     category: "Canada",
   },
@@ -742,7 +734,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/n12-eviction-ontario",
     title: "N12 Eviction in Ontario: Your Rights When a Landlord Wants Their Unit Back",
     excerpt:
-      "Received an N12 notice? You're entitled to at least 60 days' notice, usually one month's compensation (not if your landlord gives 120+ days' notice for their own use), and the right to dispute at the LTB. Here's everything you need to know.",
+      "Received an N12 notice? You're entitled to at least 60 days' notice, usually one month's compensation (not if your landlord gives 120+ days' notice for their own use, for notices given on or after September 21, 2026), and the right to dispute at the LTB. Here's everything you need to know.",
     date: "June 3, 2026",
     category: "Ontario",
   },

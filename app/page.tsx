@@ -601,7 +601,7 @@ export default function HomePage() {
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-ink mb-3">Common Lease Red Flags</h2>
               <p className="text-muted max-w-xl mx-auto">
-                These clauses appear in thousands of Canadian leases every year. Most renters sign without noticing them.
+                These clauses show up in many Canadian leases. Most renters sign without noticing them.
               </p>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
@@ -897,7 +897,7 @@ export default function HomePage() {
                 {
                   href: "/blog/n12-eviction-ontario",
                   title: "N12 Eviction in Ontario: Your Rights (2026 Guide)",
-                  desc: "Received an N12 notice? You're entitled to at least 60 days' notice, usually one month's compensation (not if your landlord gives 120+ days' notice for their own use), and the right to dispute at the LTB. Here's everything you need to know.",
+                  desc: "Received an N12 notice? You're entitled to at least 60 days' notice, usually one month's compensation (not if your landlord gives 120+ days' notice for their own use, for notices given on or after September 21, 2026), and the right to dispute at the LTB. Here's everything you need to know.",
                 },
                 {
                   href: "/blog/renoviction-canada-tenant-rights",

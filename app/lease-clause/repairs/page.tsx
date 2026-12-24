@@ -61,7 +61,7 @@ const redFlags = [
 
 const repairSteps = [
   { step: "Document the issue", detail: "Photograph or video the problem with a timestamp. Note when you first noticed it." },
-  { step: "Send a written repair request", detail: "Email or written letter to your landlord detailing the issue and requesting repair within a reasonable timeframe (7-14 days for non-urgent issues; 24 hours for urgent ones like heating or plumbing)." },
+  { step: "Send a written repair request", detail: "Email or written letter to your landlord detailing the issue and requesting repair within a reasonable timeframe (sooner for urgent issues like heating or plumbing)." },
   { step: "Follow up in writing", detail: "If no response or action within the requested timeframe, send a follow-up. Keep all correspondence." },
   { step: "File a T6 application with the LTB", detail: "Use Form T6 (Tenant Application about Maintenance) if your landlord continues to ignore the issue. The LTB can order repairs and award rent abatement." },
   { step: "Contact municipal bylaw enforcement", detail: "Your local municipality has property standards bylaws. A bylaw officer can inspect and order repairs — sometimes faster than the LTB process." },
@@ -143,7 +143,7 @@ export default function RepairsClausePage() {
               <ContextCta variant="lease-check" ctaId="lease_clause_repairs_after_intro" />
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">What Does the Repairs Clause Say?</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Is the Tenant Responsible for Repairs? What the Repairs Clause Says</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   A standard Ontario residential lease distinguishes between the landlord&apos;s
                   maintenance obligations and the tenant&apos;s cleanliness obligations. Typical lease
@@ -271,6 +271,7 @@ export default function RepairsClausePage() {
                     { label: "Landlord Responsibilities", href: "/tenant-rights/landlord-responsibilities" },
                     { label: "Repairs & Maintenance Rights", href: "/tenant-rights/repairs-maintenance" },
                     { label: "All Lease Clauses", href: "/lease-clauses" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

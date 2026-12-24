@@ -1,6 +1,6 @@
 # Full Request Indexing List (all indexable routes)
 
-> Generated 2026-12-06 from the live sitemap (423 URLs) cross-checked against the repo. Excludes /login (auth) and the two cross-canonical alts (/how-leaseplain-works, /legal-disclaimer). Canonical https URLs only, ranked by priority, with a day break every 10 (GSC's ~10/day cap). For the curated short version see gsc-request-indexing-checklist.md.
+> Generated 2026-12-06 from the live sitemap (413 URLs) cross-checked against the repo. Excludes /login (auth) and the two cross-canonical alts (/how-leaseplain-works, /legal-disclaimer). Canonical https URLs only, ranked by priority, with a day break every 10 (GSC's ~10/day cap). For the curated short version see gsc-request-indexing-checklist.md.
 
 ```
 https://leaseplain.com/ — Homepage — the site's strongest page and primary entry point
@@ -48,7 +48,6 @@ https://leaseplain.com/blog/cant-pay-rent-this-winter-canada — Canada comparis
 https://leaseplain.com/blog/security-deposit-return-timeline-by-us-state — Blog, new (recently published): “How Long Does a Landlord Have to Return Your Deposit? (By U.S. State)”
 --- day 5 ---
 https://leaseplain.com/blog/holiday-guests-how-long-can-visitors-stay-canada — Canada comparison data table — high AEO value
-https://leaseplain.com/blog/subletting-without-permission-canada — Canada comparison data table — high AEO value
 https://leaseplain.com/blog/tenant-lawyer-cost-canada — Canada comparison data table — high AEO value
 https://leaseplain.com/answers/can-a-landlord-ask-for-my-sin-canada — Canada comparison data table — high AEO value
 https://leaseplain.com/answers/can-a-landlord-charge-a-pet-deposit-canada — Canada comparison data table — high AEO value
@@ -59,7 +58,6 @@ https://leaseplain.com/answers/how-much-notice-does-a-landlord-need-to-enter-can
 https://leaseplain.com/answers/is-my-landlord-required-to-provide-heat-canada — Canada comparison data table — high AEO value
 --- day 6 ---
 https://leaseplain.com/answers/whats-the-minimum-temperature-for-a-rental-canada — Canada comparison data table — high AEO value
-https://leaseplain.com/answers/whats-the-penalty-for-breaking-a-lease-canada — Canada comparison data table — high AEO value
 https://leaseplain.com/blog/cosigner-guarantor-lease-rights-canada — Canada comparison data table — high AEO value
 https://leaseplain.com/blog/how-to-avoid-rental-scams-canada — Canada comparison data table — high AEO value
 https://leaseplain.com/blog/landlord-must-provide-heat-canada — Canada comparison data table — high AEO value
@@ -181,7 +179,6 @@ https://leaseplain.com/blog/rooming-house-tenant-rights-ontario — Blog, evergr
 --- day 17 ---
 https://leaseplain.com/blog/bed-bugs-pests-landlord-ontario — Blog, evergreen guide: “Bed Bugs and Pests in a Rental: Who's Responsible in Ontario?”
 https://leaseplain.com/blog/cash-for-keys-ontario — Blog, evergreen guide: “Cash for Keys in Ontario: Should You Take the Deal?”
-https://leaseplain.com/blog/how-to-break-a-lease-ontario — Blog, evergreen guide: “How to Break a Lease in Ontario (Legally)”
 https://leaseplain.com/blog/illegal-basement-apartment-ontario — Blog, evergreen guide: “Renting an Illegal Basement Apartment in Ontario: What Are Your Rights?”
 https://leaseplain.com/blog/landlord-harassment-ontario — Blog, evergreen guide: “Landlord Harassment in Ontario: What Counts and How to Stop It”
 https://leaseplain.com/blog/roommates-co-tenants-ontario — Blog, evergreen guide: “Roommates and Co-Tenants in Ontario: Who's Liable for What?”
@@ -229,7 +226,6 @@ https://leaseplain.com/lease-review/quebec — Lease-review landing (Quebec) —
 https://leaseplain.com/lease-review/toronto — Lease-review landing (Toronto) — commercial-intent location page
 https://leaseplain.com/lease-review/vancouver — Lease-review landing (Vancouver) — commercial-intent location page
 https://leaseplain.com/resources/ai-lease-review-vs-lawyer — Resource guide: Ai lease review vs lawyer
-https://leaseplain.com/resources/can-ai-explain-a-lease — Resource guide: Can ai explain a lease
 https://leaseplain.com/resources/can-chatgpt-review-a-lease — Resource guide: Can chatgpt review a lease
 https://leaseplain.com/resources/free-lease-review-online — Resource guide: Free lease review online
 https://leaseplain.com/resources/is-ai-lease-review-accurate — Resource guide: Is ai lease review accurate
@@ -238,16 +234,12 @@ https://leaseplain.com/resources/landlord-guides — Resource guide: Landlord gu
 https://leaseplain.com/resources/landlord-lease-checklist — Resource guide: Landlord lease checklist
 https://leaseplain.com/resources/landlord-lease-mistakes — Resource guide: Landlord lease mistakes
 https://leaseplain.com/resources/lease-agreement-explained — Resource guide: Lease agreement explained
-https://leaseplain.com/resources/lease-basics — Resource guide: Lease basics
 https://leaseplain.com/resources/lease-vs-rental-agreement — Resource guide: Lease vs rental agreement
 https://leaseplain.com/resources/leaseplain-vs-chatgpt — Resource guide: Leaseplain vs chatgpt
 https://leaseplain.com/resources/ontario-standard-lease-guide — Resource guide: Ontario standard lease guide
 https://leaseplain.com/resources/should-you-pay-lawyer-review-lease — Resource guide: Should you pay lawyer review lease
-https://leaseplain.com/resources/tenant-guides — Resource guide: Tenant guides
 --- day 23 ---
 https://leaseplain.com/resources/upload-lease-for-review — Resource guide: Upload lease for review
-https://leaseplain.com/resources/what-is-ai-lease-analyzer — Resource guide: What is ai lease analyzer
-https://leaseplain.com/resources/ai-lease-review — Resource guide: Ai lease review
 https://leaseplain.com/resources/apartment-lease-guide — Resource guide: Apartment lease guide
 https://leaseplain.com/resources/before-you-sign — Resource guide: Before you sign
 https://leaseplain.com/resources/check-before-signing-lease — Resource guide: Check before signing lease
@@ -309,7 +301,6 @@ https://leaseplain.com/answers/can-i-sublet-or-assign-my-lease-in-quebec — Q&A
 https://leaseplain.com/answers/can-my-landlord-take-back-my-apartment-in-quebec — Q&A answer page (AEO): “Can my landlord take back my apartment in quebec”
 https://leaseplain.com/answers/how-much-notice-to-end-my-lease-in-quebec — Q&A answer page (AEO): “How much notice to end my lease in quebec”
 https://leaseplain.com/answers/can-my-landlord-charge-a-late-fee-ontario — Q&A answer page (AEO): “Can my landlord charge a late fee ontario”
-https://leaseplain.com/answers/can-my-landlord-charge-me-for-repairs-ontario — Q&A answer page (AEO): “Can my landlord charge me for repairs ontario”
 --- day 29 ---
 https://leaseplain.com/answers/can-my-landlord-enter-without-notice-bc — Q&A answer page (AEO): “Can my landlord enter without notice bc”
 https://leaseplain.com/answers/can-my-landlord-evict-me-without-a-reason-alberta — Q&A answer page (AEO): “Can my landlord evict me without a reason alberta”
@@ -331,7 +322,6 @@ https://leaseplain.com/answers/what-is-the-rent-increase-guideline-for-2027-onta
 https://leaseplain.com/answers/when-do-i-get-my-deposit-back-in-alberta — Q&A answer page (AEO): “When do i get my deposit back in alberta”
 https://leaseplain.com/answers/when-do-i-get-my-deposit-back-in-bc — Q&A answer page (AEO): “When do i get my deposit back in bc”
 https://leaseplain.com/answers/can-i-sublet-my-apartment-in-ontario — Q&A answer page (AEO): “Can i sublet my apartment in ontario”
-https://leaseplain.com/answers/can-i-withhold-rent-if-my-landlord-wont-repair-ontario — Q&A answer page (AEO): “Can i withhold rent if my landlord wont repair ontario”
 --- day 31 ---
 https://leaseplain.com/answers/can-my-landlord-charge-a-damage-deposit-ontario — Q&A answer page (AEO): “Can my landlord charge a damage deposit ontario”
 https://leaseplain.com/answers/can-my-landlord-enter-without-notice-ontario — Q&A answer page (AEO): “Can my landlord enter without notice ontario”

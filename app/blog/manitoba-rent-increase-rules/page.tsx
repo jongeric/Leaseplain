@@ -20,7 +20,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Manitoba Rent Increase Rules: The Guideline & Your Rights | LeasePlain",
-  description: "Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object.",
+  description: "Manitoba's rent increase guideline is 3.0% for 2027 (1.8% in 2026), and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object.",
   path: "/blog/manitoba-rent-increase-rules",
   ogDescription: "Manitoba's 2026 rent guideline is 1.8%. How the cap, notice, exemptions, and objections work.",
   type: "article",
@@ -62,7 +62,7 @@ export default function ManitobaRentIncreaseRulesPage() {
     <>
       <ArticleSchema
         headline={"Manitoba Rent Increase Rules: The Annual Guideline and Your Rights"}
-        description={"Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object."}
+        description={"Manitoba's rent increase guideline is 3.0% for 2027 (1.8% in 2026), and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object."}
         url="https://leaseplain.com/blog/manitoba-rent-increase-rules"
         datePublished="2026-09-11"
         dateModified="2026-12-06"
@@ -113,7 +113,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Manitoba Rent Increase Rules: The Guideline &amp;amp; Your Rights
+                Manitoba Rent Increase Rules: The Guideline &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Manitoba is a rent-controlled province: most landlords can only raise rent by the annual guideline, once a year, with long notice. Here&apos;s the 2026 figure and how the rules protect you.
@@ -132,7 +132,7 @@ export default function ManitobaRentIncreaseRulesPage() {
                   "Don't pay above the guideline unless the increase has been <strong>approved</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="MB" ctaId="blog_manitoba_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Manitoba's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -163,6 +163,10 @@ export default function ManitobaRentIncreaseRulesPage() {
                 <RentIncreaseDeepDive id="MB" />
 
                 <ContextCta variant="lease-check" province="MB" ctaId="blog_manitoba_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

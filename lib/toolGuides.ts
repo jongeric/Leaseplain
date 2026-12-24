@@ -55,7 +55,7 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
   "deposit-interest-calculator": {
     example: {
       title: "Example: interest on a last month's rent deposit",
-      text: "You paid a $2,000 last month's rent deposit in Ontario. Each year the landlord must pay you interest at the rent increase guideline in effect when the payment is due: 2.1% for 2026, so $42. Instead of paying it out, the landlord may keep the interest to top up the deposit so it matches your new rent after a lawful increase.",
+      text: "You paid a $2,000 last month's rent deposit in Ontario. Each year the landlord must pay you interest at the rent increase guideline in effect when the payment is due: 2.1% for 2026 ($42) or 1.9% for 2027 ($38). Instead of paying it out, the landlord may keep the interest to top up the deposit so it matches your new rent after a lawful increase.",
     },
     sources: [LTB_GUIDE, ON_RENT, ON_RTA],
     guides: [
@@ -66,7 +66,7 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
   "eviction-notice-checker": {
     example: {
       title: "Example: checking an N12",
-      text: "Your Ontario landlord gives you an N12 because they want to move in. The termination date must be at least 60 days after the notice is given and the last day of a rental period (or the end of a fixed term). An N12 alone doesn't make you leave: only a Landlord and Tenant Board order can, and you can keep living there until a hearing. If you do move out under an N12, the landlord owes you one month's rent as compensation (or another acceptable unit), unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice.",
+      text: "Your Ontario landlord gives you an N12 because they want to move in. The termination date must be at least 60 days after the notice is given and the last day of a rental period (or the end of a fixed term). An N12 alone doesn't make you leave: only a Landlord and Tenant Board order can, and you can keep living there until a hearing. If you do move out under an N12, the landlord owes you one month's rent as compensation (or another acceptable unit), unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice (for notices given on or after September 21, 2026).",
     },
     sources: [LTB_GUIDE, ON_RTA],
     guides: [

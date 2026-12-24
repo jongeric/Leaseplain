@@ -13,7 +13,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
+  title: "Ontario Tenant Rights (2026–2027): 1.9% Rent Cap, LTB & Eviction | LeasePlain",
   description: "Understand your rights as an Ontario renter under the Residential Tenancies Act (RTA). Learn about LTB hearings, rent increase guidelines, Form N12, and lease protections.",
   path: "/canada/ontario",
   image: "/canada/ontario/opengraph-image.png",
@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
 
 const tenantProtections = [
   "A fixed-term lease expires on its end date without any notice required — the tenancy automatically converts to month-to-month if neither party acts. If a tenant on a month-to-month tenancy wishes to end the tenancy, they must give 60 days written notice (Form N9).",
-  "Rent increases are limited to the provincial guideline (announced each year by the Ministry of Municipal Affairs and Housing).",
+  "Rent increases for rent-controlled units are limited to the provincial guideline — 2.1% for 2026 and 1.9% for 2027 (announced by the Ministry of Municipal Affairs and Housing).",
   "Landlords must use the standard Ontario lease form for most residential tenancies.",
   "Tenants can file applications with the Landlord and Tenant Board (LTB) — most tenant applications cost $53 (or $48 through the Tribunals Ontario Portal); fee waivers are available for low-income applicants.",
   "A landlord ending a tenancy for personal use must serve a valid Form N12 and pay one month's rent (or offer another acceptable unit), unless the landlord's own-use notice was given on or after September 21, 2026 with at least 120 days' notice. A purchaser's N12 always requires compensation.",
@@ -165,7 +165,7 @@ export default function OntarioPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   If a landlord wants to move into your unit (or have a close family member move in),
                   they must serve you a Form N12 with at least 60 days notice and pay you one month's
-                  rent as compensation (under RTA s.48.1, this applies regardless of the length of notice given). If the landlord does not genuinely occupy the unit within a
+                  rent as compensation (RTA s. 48.1), unless the landlord's own-use notice gives at least 120 days' notice (a rule in effect since September 21, 2026); a purchaser's N12 still requires compensation. If the landlord does not genuinely occupy the unit within a
                   reasonable time, you may have grounds for a bad-faith eviction claim at the LTB,
                   which can result in significant financial remedies.
                 </p>
@@ -235,7 +235,7 @@ export default function OntarioPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="ON" ctaId="canada_ontario_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_ontario_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
@@ -266,6 +266,8 @@ export default function OntarioPage() {
                     { label: "Toronto Lease Help", href: "/canada/ontario/toronto" },
                     { label: "Ottawa Lease Help", href: "/canada/ontario/ottawa" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "What is the Ontario rent increase guideline for 2027?", href: "/answers/what-is-the-rent-increase-guideline-for-2027-ontario" },
+                    { label: "Why can my landlord raise my rent by any amount in Ontario?", href: "/answers/can-my-landlord-increase-rent-on-a-new-building-ontario" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

@@ -60,19 +60,19 @@ const faqItems = [
   },
   {
     question: "How do I dispute a rent increase in Quebec?",
-    answer: "When you receive a rent increase notice, you have one month from the date of receiving the notice to respond in writing. You can: (1) Accept the increase — sign and return the notice; (2) Propose a counter-offer at a different amount — the landlord then has one month to accept or apply to the TAL; (3) Simply refuse (if you do not intend to renew the lease). If the landlord receives a refusal or counter-offer and does not apply to the TAL within one month, they are deemed to have accepted your counter-offer or the lease renews at the existing rent. If the landlord does apply to the TAL, a hearing officer will determine a fair rent increase based on the building's operating costs.",
+    answer: "When you receive a rent increase notice, you have one month from the date of receiving the notice to respond in writing. You can: (1) Accept the increase — sign and return the notice; (2) Refuse the increase and renew your lease — you stay, and the landlord then has one month to apply to the TAL to fix the rent; (3) Tell the landlord you will not renew and move out at the end of the lease. If you refuse the increase and the landlord does not apply to the TAL within one month, the lease renews at the existing rent. If the landlord does apply to the TAL, a hearing officer will determine a fair rent increase based on the building's operating costs.",
   },
   {
     question: "What language must my lease be in Quebec?",
-    answer: "Under the Charter of the French Language, all residential leases must be provided in French by default. However, a tenant has the right to request a lease in English (or another language), and the landlord must accommodate this request if both parties agree. The mandatory TAL lease form is available in both French and English. The French version takes legal precedence if there is any conflict between the two versions.",
+    answer: "Under the Charter of the French Language, residential leases must be drawn up in French, and an English (or other-language) version can be used only if both the landlord and the tenant expressly agree. The mandatory TAL lease form is available in both French and English. The French version takes legal precedence if there is any conflict between the two versions.",
   },
   {
     question: "Can my landlord evict me to renovate in Quebec?",
-    answer: "No. In Quebec, renovations are not a ground for eviction. If major work requires you to leave temporarily, your lease continues: the landlord must give written notice at least 10 days before the work starts, or at least 3 months before if you must leave for more than a week, and offer an indemnity for your reasonable expenses (Civil Code arts. 1922 to 1924). If you refuse to vacate, the landlord must ask the Tribunal administratif du logement (TAL) to rule (art. 1925). A landlord can end your lease only to repossess the dwelling for themselves or a close family member, or to evict you to subdivide it, substantially enlarge it or change its use (arts. 1957 and 1959). For those evictions the indemnity is 1 month's rent per year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (art. 1965), and a three-year moratorium has applied since June 6, 2024, with limited exceptions.",
+    answer: "No. In Quebec, renovations are not a ground for eviction. If major work requires you to leave temporarily, your lease continues: the landlord must give written notice at least 10 days before the work starts, or at least 3 months before if you must leave for more than a week, and offer an indemnity for your reasonable expenses (Civil Code arts. 1922 to 1924). If you refuse to vacate, the landlord must ask the Tribunal administratif du logement (TAL) to rule (art. 1925). A landlord can end your lease only to repossess the dwelling for themselves or a close family member, or to evict you to subdivide it, substantially enlarge it or change its use (arts. 1957 and 1959). For those evictions the indemnity is 1 month's rent per year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (art. 1965), and a moratorium on these evictions has applied since June 6, 2024 and, under a law in force since December 11, 2026, runs until June 6, 2029, with limited exceptions.",
   },
   {
     question: "What is the TAL and how do I file a complaint?",
-    answer: "The Tribunal administratif du logement (TAL), formerly the Régie du logement, is Quebec's specialized administrative tribunal for all residential rental disputes. It handles rent increase disputes, eviction applications, habitability complaints, harassment claims, and requests to recover illegally collected deposits. Tenants can file online at tal.gouv.qc.ca. Filing fees are $82 for most tenant applications; some applications (such as urgent safety matters) are free. Hearings are often conducted by telephone or in person at regional TAL offices across Quebec. Most matters are resolved within a few months. The TAL can award rent reductions, order repairs, award damages for harassment, and invalidate illegal lease clauses.",
+    answer: "The Tribunal administratif du logement (TAL), formerly the Régie du logement, is Quebec's specialized administrative tribunal for all residential rental disputes. It handles rent increase disputes, eviction applications, habitability complaints, harassment claims, and requests to recover illegally collected deposits. Tenants can file online at tal.gouv.qc.ca. As of November 1, 2026, filing fees are $94 for most applications ($60 or $72 for rent-modification or reduction applications where monthly rent is $600 or less), and recipients of last-resort financial assistance are exempt from paying fees. Hearings are often conducted by telephone or in person at regional TAL offices across Quebec. Most matters are resolved within a few months. The TAL can award rent reductions, order repairs, award damages for harassment, and invalidate illegal lease clauses.",
   },
 ];
 
@@ -196,11 +196,10 @@ export default function QuebecTenantRightsPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   <strong>Language of the lease:</strong> Under the Charter of the French Language,
-                  the lease must be provided in French by default. However, a tenant has the right
-                  to request a lease in English or another language; the landlord must accommodate
-                  this if the tenant explicitly requests it before signing. If both French and English
-                  versions exist, the French version takes precedence in case of conflict.
-                </p>
+                  a residential lease, as a contract of adhesion, must be drawn up in French. The
+                  landlord must provide the French version; an English or other-language version can
+                  be used only if both parties expressly agree to it. If both French and English
+                  versions exist, the French version takes precedence in case of conflict.</p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The prescribed bail form includes specific required sections:
                 </p>
@@ -285,8 +284,8 @@ export default function QuebecTenantRightsPage() {
                 <div className="flex flex-col gap-3 mb-5">
                   {[
                     { label: "Accept the increase", detail: "Sign the notice and return it to the landlord. Lease renews at the new rent." },
-                    { label: "Propose a counter-offer", detail: "Submit a written counter-proposal with a different rent amount. The landlord then has 1 month to accept or apply to the TAL. If the landlord does neither within 1 month, they are deemed to have accepted your counter-offer and the lease renews at that amount." },
-                    { label: "Refuse (without counter-offer)", detail: "Treated as giving notice that you are not renewing the lease. You must vacate at the end of the lease term. Be careful: simple refusal without a counter-offer means you are giving up the unit." },
+                    { label: "Refuse the increase and renew your lease", detail: "Tell the landlord in writing that you object to the increase and will renew. You stay in the unit. The landlord then has 1 month to apply to the TAL to fix the rent; if they don't, the lease renews at the existing rent." },
+                    { label: "Do not renew and move out", detail: "Tell the landlord in writing, within the same 1 month, that you will not renew the lease. You then leave at the end of the lease term. An objection is different: refusing the increase does not by itself end your lease, except in limited cases such as some newer buildings where the lease restricts the right to have the rent fixed." },
                     { label: "No response at all", detail: "Silence is treated as acceptance. If you do not respond within 1 month, the lease renews at the rent proposed by the landlord." },
                   ].map((option) => (
                     <div key={option.label} className="flex items-start gap-3">
@@ -360,10 +359,10 @@ export default function QuebecTenantRightsPage() {
                     </thead>
                     <tbody>
                       {[
-                        ["Standard tenant application (damages, deposit recovery, etc.)", "$82"],
-                        ["Urgent applications (serious habitability issues)", "Free"],
-                        ["Rent increase hearing (landlord applies)", "$82 (paid by landlord)"],
-                        ["Eviction application", "$82 (paid by landlord)"],
+                        ["Standard application (damages, repairs, deposit recovery, etc.)", "$94 (eff. Nov 1, 2026)"],
+                        ["Rent modification / reduction (rent $350 or less / $350–$600)", "$60 / $72 ($94 if over $600)"],
+                        ["Eviction / unpaid rent application (landlord applies)", "$94 (paid by landlord)"],
+                        ["Last-resort financial assistance recipients", "Exempt (free)"],
                       ].map(([type, fee]) => (
                         <tr key={type} className="border-b border-slate-100">
                           <td className="p-3 text-slate-700 border border-slate-100">{type}</td>
@@ -399,7 +398,7 @@ export default function QuebecTenantRightsPage() {
                     },
                     {
                       ground: "Eviction to subdivide, substantially enlarge, or change use (art. 1959)",
-                      detail: "Same notice periods as repossession (art. 1960). The landlord must pay an indemnity of 1 month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (art. 1965), and you can ask the TAL for more. A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions.",
+                      detail: "Same notice periods as repossession (art. 1960). The landlord must pay an indemnity of 1 month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (art. 1965), and you can ask the TAL for more. A moratorium on these evictions has applied since June 6, 2024 and, under a law in force since December 11, 2026, runs until June 6, 2029, with limited exceptions.",
                     },
                     {
                       ground: "Major renovations are not a ground",
@@ -512,7 +511,7 @@ export default function QuebecTenantRightsPage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" province="QC" ctaId="tenant_rights_quebec_before_faq" />
+              <ContextCta variant="lawyer" province="QC" ctaId="tenant_rights_quebec_lawyer_before_faq" />
               {/* FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>
@@ -598,7 +597,7 @@ export default function QuebecTenantRightsPage() {
                   <div>
                     <strong className="text-slate-700">TAL filing fee (standard):</strong>
                     <br />
-                    $82 for most tenant applications
+                    $94 for most applications (eff. Nov 1, 2026); exempt for last-resort financial assistance
                   </div>
                   <div>
                     <strong className="text-slate-700">Minimum heating requirement:</strong>

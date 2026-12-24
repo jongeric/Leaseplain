@@ -11,7 +11,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "PEI Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
+  title: "PEI Tenant Rights & Residential Tenancy Act (2026–2027): 2.1% Rent Cap",
   description: "Understand your rights as a PEI renter. Learn about the Island Regulatory and Appeals Commission, rent caps, deposits, and lease protections in Prince Edward Island.",
   path: "/canada/prince-edward-island",
 });
@@ -21,7 +21,7 @@ const tenantProtections = [
   "Landlords must give 3 months written notice before any rent increase takes effect.",
   "Only one rent increase per 12-month period is permitted — above-cap increases require an application to IRAC.",
   "Security deposits are held by the landlord in trust in an interest-bearing account, opened within two banking days of receipt — IRAC adjudicates disputes but does not hold deposits.",
-  "Security deposits are capped at one month's rent (one week for week-to-week tenancies) and returned within 10 days after tenancy ends.",
+  "Security deposits are capped at one month's rent (one week for week-to-week tenancies) and the landlord has 15 days after the tenancy ends to return it or apply to keep part of it.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
   "The Island Regulatory and Appeals Commission (IRAC) adjudicates all evictions — self-help eviction is illegal.",
   "Retaliatory evictions — evictions in response to a tenant exercising their legal rights — are prohibited.",
@@ -79,7 +79,7 @@ export default function PrinceEdwardIslandPage() {
                   name: "Who holds the security deposit in PEI?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Under PEI's Residential Tenancy Act (proclaimed April 2023), the landlord holds the security deposit in trust in an interest-bearing account, opened within two banking days of receipt. IRAC adjudicates any deposit disputes — it does not hold the deposits itself. The deposit is returned within 10 days after the tenancy ends, once any inspection and claims process is complete.",
+                    text: "Under PEI's Residential Tenancy Act (proclaimed April 2023), the landlord holds the security deposit in trust in an interest-bearing account, opened within two banking days of receipt. IRAC adjudicates any deposit disputes — it does not hold the deposits itself. The landlord has 15 days after the tenancy ends to return the deposit, with interest, or apply to keep part of it.",
                   },
                 },
                 {
@@ -95,7 +95,7 @@ export default function PrinceEdwardIslandPage() {
                   name: "What is the rent increase cap in Prince Edward Island?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "The annual rent increase cap in PEI is set each year by the Director of Residential Tenancy under the Residential Tenancy Act. For 2026, the cap is 2%. Landlords cannot increase rent above this cap without applying to IRAC for approval. The landlord must give 3 months written notice of any increase, and only one increase per 12-month period is permitted.",
+                    text: "The annual rent increase cap in PEI is set each year by the Director of Residential Tenancy under the Residential Tenancy Act. The cap is 2.0% for 2026 and 2.1% for 2027 (effective January 1, 2027). Landlords cannot increase rent above the cap without applying to IRAC for approval, must give 3 months' written notice, and may only increase rent once per 12-month period.",
                   },
                 },
                 {
@@ -103,7 +103,7 @@ export default function PrinceEdwardIslandPage() {
                   name: "What is the maximum security deposit in PEI?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "The maximum security deposit in Prince Edward Island is one month's rent (one week's rent for week-to-week tenancies) under the Residential Tenancy Act. The deposit is held by the landlord in trust in an interest-bearing account — IRAC adjudicates disputes but does not hold deposits. It is returned within 10 days after the tenancy ends, once the inspection and claims process is complete.",
+                    text: "The maximum security deposit in Prince Edward Island is one month's rent (one week's rent for week-to-week tenancies) under the Residential Tenancy Act. The deposit is held by the landlord in trust in an interest-bearing account — IRAC adjudicates disputes but does not hold deposits. The landlord has 15 days after the tenancy ends to return it, with interest, or apply to keep part of it.",
                   },
                 },
               ],
@@ -128,10 +128,10 @@ export default function PrinceEdwardIslandPage() {
               PEI Tenant Rights: Lease Help & Rental Laws in Prince Edward Island
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Prince Edward Island's <em>Residential Tenancy Act</em> (proclaimed April 2023) provides
+              Prince Edward Island&apos;s <em>Residential Tenancy Act</em> (proclaimed April 2023) provides
               some of the strongest tenant protections in Atlantic Canada — including rent control,
               landlord-held deposits in trust, and a formal adjudication process for all evictions
-              through IRAC. Here's what every PEI renter needs to know before signing a lease.
+              through IRAC. Here&apos;s what every PEI renter needs to know before signing a lease.
             </p>
           </div>
         </section>
@@ -147,14 +147,14 @@ export default function PrinceEdwardIslandPage() {
                   The <em>Residential Tenancy Act</em> (proclaimed April 2023, replacing the former
                   Rental of Residential Property Act) governs residential tenancies in Prince Edward
                   Island. The <strong>Island Regulatory and Appeals Commission (IRAC)</strong> —
-                  specifically its Residential Tenancies Section — serves as the province's adjudicative
+                  specifically its Residential Tenancies Section — serves as the province&apos;s adjudicative
                   body for all landlord-tenant disputes. IRAC is based in Charlottetown and handles
                   hearings for the entire province.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   IRAC adjudicators have broad authority: they approve or deny evictions, resolve deposit
                   disputes, adjudicate rent increase applications above the annual cap, and issue repair
-                  orders. PEI's system is notably protective because it combines rent control with
+                  orders. PEI&apos;s system is notably protective because it combines rent control with
                   landlord-held deposits in trust and mandatory adjudication of evictions — all rare
                   features even among Canadian provinces with strong tenant protections.
                 </p>
@@ -170,7 +170,7 @@ export default function PrinceEdwardIslandPage() {
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   If your landlord fails to place the deposit in a proper trust account, this is a
-                  violation of the Act. Contact IRAC's Residential Tenancies Section in Charlottetown
+                  violation of the Act. Contact IRAC&apos;s Residential Tenancies Section in Charlottetown
                   if you have questions or concerns about how your deposit is being handled.
                 </p>
               </div>
@@ -193,7 +193,7 @@ export default function PrinceEdwardIslandPage() {
                   PEI reintroduced rent control under the <em>Residential Tenancy Act</em>. Annual
                   rent increases are now <strong>capped by the Director of Residential Tenancy</strong>.
                   The cap is announced each year and applies to all residential rental units in the
-                  province — the cap for 2026 is 2%.
+                  province — the cap is 2% for 2026 and 2.1% for 2027.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Landlords who wish to increase rent above the annual cap must apply to IRAC and
@@ -210,14 +210,14 @@ export default function PrinceEdwardIslandPage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Security Deposit Rules</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  Security deposits in PEI are capped at <strong>one month's rent</strong> (one week's
+                  Security deposits in PEI are capped at <strong>one month&apos;s rent</strong> (one week&apos;s
                   rent for week-to-week tenancies) under the <em>Residential Tenancy Act</em>. The
                   landlord holds the deposit in trust in an interest-bearing account opened within two
                   banking days. IRAC adjudicates any deposit disputes — it does not hold deposits itself.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
-                  After the tenancy ends, the landlord must return the deposit within <strong>10 days</strong>
-                  once the inspection and claims process is complete. If the landlord claims deductions
+                  After the tenancy ends, the landlord must return the deposit within <strong>15 days</strong>, with interest,
+                  or apply to keep part of it. If the landlord claims deductions
                   for damage, the matter is adjudicated by IRAC based on evidence from both parties.
                 </p>
               </div>
@@ -231,7 +231,7 @@ export default function PrinceEdwardIslandPage() {
                   leave; they must file an application with IRAC and obtain a formal order.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  For owner's own use, <strong>3 months notice</strong> is required. For non-payment
+                  For owner&apos;s own use, <strong>3 months notice</strong> is required. For non-payment
                   of rent or serious cause, <strong>20 days notice</strong> is required. Retaliatory
                   evictions — evictions taken because a tenant exercised a legal right — are explicitly
                   prohibited under PEI law.
@@ -274,7 +274,7 @@ export default function PrinceEdwardIslandPage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">PEI Cities</h2>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  <strong>Charlottetown</strong> is Prince Edward Island's largest rental market and
+                  <strong>Charlottetown</strong> is Prince Edward Island&apos;s largest rental market and
                   the location of the IRAC offices. A city-specific lease guide for Charlottetown is
                   coming soon. All rentals on the Island fall under the Residential Tenancy Act
                   (proclaimed April 2023) — the rent cap, landlord-held deposits in trust, and

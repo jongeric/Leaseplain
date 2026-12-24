@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import DisclaimerBanner from "@/components/DisclaimerBanner";
 import FAQAccordion from "@/components/FAQAccordion";
 import LeaseUploadForm from "@/components/LeaseUploadForm";
@@ -42,6 +43,7 @@ export default function UploadPage() {
 
       <main className="flex-1 py-8 sm:py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
+          <BreadcrumbNav className="mb-5" items={[{ label: "Home", href: "/" }, { label: "Analyze Your Lease" }]} />
           <div className="text-center mb-6">
             <h1 className="text-3xl font-bold text-slate-900 mb-2">
               Analyze Your Lease

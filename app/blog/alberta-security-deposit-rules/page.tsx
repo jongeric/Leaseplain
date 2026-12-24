@@ -17,8 +17,8 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-  description: "In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections.",
+  title: "Alberta Security Deposit Rules (2026): 10-Day Refund, Interest & Deductions | LeasePlain",
+  description: "Alberta security deposits max out at 1 month's rent. Within 10 days the landlord returns the deposit or balance with a statement; final statement within 30 days.",
   path: "/blog/alberta-security-deposit-rules",
   ogDescription: "Deposit caps, interest, inspection reports, and the 10-day refund rule in Alberta.",
   type: "article",
@@ -35,15 +35,15 @@ const faqItems = [
   },
   {
     q: "Does my deposit earn interest in Alberta?",
-    a: "Yes. Security deposits must be held in an interest-bearing trust account, and the landlord must pay interest at the province's prescribed rate, paid annually or at the end of the tenancy depending on your agreement.",
+    a: "Yes. Security deposits must be held in an interest-bearing trust account, and the landlord must pay interest at the province's prescribed rate (0% for 2026 and 2027), paid annually or at the end of the tenancy depending on your agreement.",
   },
   {
     q: "When do I get my deposit back in Alberta?",
-    a: "Generally within 10 days of moving out, the landlord must return the deposit or provide a statement of any deductions with the balance (or a good-faith estimate). A final statement and any money owing must reach you within 30 days of the tenancy ending. Deductions are only allowed for unpaid rent and damage beyond normal wear and tear.",
+    a: "Within 10 days of moving out, the landlord must return the deposit or provide a statement of any deductions with the balance (or a good-faith estimate). A final statement and any money owing must reach you within 30 days of the tenancy ending. Deductions can include unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not normal wear and tear.",
   },
   {
     q: "What can I do if my Alberta landlord keeps my deposit unfairly?",
-    a: "Request the itemized statement of deductions, then file a claim through the Residential Tenancy Dispute Resolution Service (RTDRS) or Provincial Court. Move-out photos and the inspection report are strong evidence.",
+    a: "Request the itemized statement of deductions, then file a claim through the Residential Tenancy Dispute Resolution Service (RTDRS) or the Alberta Court of Justice. Move-out photos and the move-in/move-out inspection reports are strong evidence — without completed inspection reports, a landlord cannot legally deduct for damages or cleaning.",
   },
 ];
 
@@ -52,10 +52,10 @@ export default function AlbertaSecurityDepositRulesPage() {
     <>
       <ArticleSchema
         headline={"Alberta Security Deposit Rules: Damage Deposits, Interest & Refunds"}
-        description={"In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections."}
+        description={"Alberta caps security deposits at one month's rent. Within 10 days of move-out the landlord returns the deposit or its balance with a statement or estimate; final statement within 30 days."}
         url="https://leaseplain.com/blog/alberta-security-deposit-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-24"
         keywords={["alberta security deposit rules", "damage deposit alberta", "getting damage deposit back alberta"]}
       />
       <BreadcrumbSchema items={[
@@ -118,11 +118,11 @@ export default function AlbertaSecurityDepositRulesPage() {
                   "Alberta caps the security deposit at <strong>one month's rent</strong> — no separate pet deposit stacked on top.",
                   "Deposits must sit in an <strong>interest-bearing trust account</strong> at the province's prescribed rate.",
                   "After move-out the landlord has <strong>10 days</strong> to return it or give a statement of deductions, and a final statement within <strong>30 days</strong>.",
-                  "Deductions are only for <strong>unpaid rent and damage beyond normal wear and tear</strong>.",
-                  "Dispute an unfair hold through the <strong>RTDRS</strong> or Provincial Court — move-out photos and the inspection report are key.",
+                  "Deductions can cover <strong>unpaid rent, cleaning, repairs and other costs such as utilities or late fees</strong>, but not normal wear and tear.",
+                  "Dispute an unfair hold through the <strong>RTDRS</strong> or the Alberta Court of Justice — landlords cannot deduct for damages or cleaning if inspection report rules were not met.",
                 ]} />
                 <ContextCta variant="deposit" province="AB" ctaId="blog_alberta_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -132,22 +132,22 @@ export default function AlbertaSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">It Must Earn Interest</h2>
-                  <p className="text-slate-700 leading-relaxed">Your deposit has to be held in an <strong>interest-bearing trust account</strong>, and the landlord must pay you interest at the province&apos;s prescribed rate. Depending on your agreement, interest is paid annually or at the end of the tenancy. It&apos;s small, but it&apos;s yours.</p>
+                  <p className="text-slate-700 leading-relaxed">Your deposit has to be held in an <strong>interest-bearing trust account</strong>, and the landlord must pay you interest at the province&apos;s prescribed rate, which Alberta has set at 0% for both 2026 and 2027. Depending on your agreement, interest is paid annually or at the end of the tenancy. It&apos;s small, but it&apos;s yours.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Inspection Reports Protect You</h2>
-                  <p className="text-slate-700 leading-relaxed">Alberta requires a <strong>move-in and move-out inspection report</strong>. The landlord must give you the chance to be present for both, and complete a written report. Without a proper inspection, it&apos;s much harder for a landlord to justify keeping your deposit for damage. Always get a copy and note existing damage at move-in.</p>
+                  <p className="text-slate-700 leading-relaxed">Alberta requires a <strong>move-in and move-out inspection report</strong>. The landlord must give you the chance to be present for both, and complete a written report. If the inspection report requirements aren&apos;t met, the landlord can&apos;t deduct for damages or cleaning costs, though they can still take legal action to recover those costs. Always get a copy and note existing damage at move-in.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The 10-Day Refund Rule</h2>
-                  <p className="text-slate-700 leading-relaxed">After you move out, the landlord generally has <strong>10 days</strong> to return your deposit, or — if there are deductions — to provide a <strong>statement of account</strong> with any balance owing (or a good-faith estimate). A <strong>final statement and any remaining money</strong> must reach you within <strong>30 days</strong> of the tenancy ending. They can deduct for unpaid rent and damage beyond normal wear and tear, but must account for every dollar.</p>
+                  <p className="text-slate-700 leading-relaxed">After you move out, the landlord has <strong>10 days</strong> to return your deposit, or — if there are deductions — to provide a <strong>statement of account</strong> with any balance owing (or a good-faith estimate). A <strong>final statement and any remaining money</strong> must reach you within <strong>30 days</strong> of the tenancy ending. They can deduct for unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not for normal wear and tear, and must account for every dollar.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Disputing Deductions</h2>
-                  <p className="text-slate-700 leading-relaxed">If you think a deduction is unfair, ask for the itemized statement and compare it against what&apos;s actually allowed. You can bring a claim through the <strong>Residential Tenancy Dispute Resolution Service (RTDRS)</strong> or Provincial Court to recover money wrongly withheld. Photos from move-out are powerful evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">If you think a deduction is unfair, ask for the itemized statement and compare it against what&apos;s actually allowed. You can bring a claim through the <strong>Residential Tenancy Dispute Resolution Service (RTDRS)</strong> or the Alberta Court of Justice to recover money wrongly withheld. Under Alberta.ca rules, a landlord cannot deduct for damages or cleaning costs if move-in and move-out inspection report requirements were not met. Photos from move-out are powerful evidence.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_security_deposit_rules_before_faq" />

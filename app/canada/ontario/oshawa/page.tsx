@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
 
 const cityRights = [
   "Ontario RTA applies fully in Oshawa and the Durham Region.",
-  "Rent increases are capped at the annual Ontario guideline — Oshawa landlords cannot charge above-guideline increases without an LTB application.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are capped at the annual Ontario guideline, and Oshawa landlords cannot charge above-guideline increases on those units without an LTB application. Units first occupied after that date are exempt from the guideline.",
   "Ontario Tech University students are protected by the full Ontario RTA in all off-campus housing.",
   "Basement apartment tenants in Oshawa have full RTA protections — including maintenance, quiet enjoyment, and entry notice requirements.",
   "Landlords must use the Ontario Standard Lease form for most Oshawa rentals.",
@@ -132,6 +132,14 @@ export default function OshawaPage() {
               </div>
 
               <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Oshawa&apos;s Residential Rental Housing Licensing</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Under Oshawa&apos;s Licensing By-law, residential rental properties located around Durham College and Ontario Tech University must have a residential rental housing licence. Licensed rental properties must comply with standards including the Fire Code, Electrical Code, Building Code and the City&apos;s zoning and property standards by-laws. The City publishes a map of the Residential Rental Licensing Area, including the Simcoe Street corridor, so you can check whether a property falls inside it. Licensing doesn&apos;t change your rights under the Residential Tenancies Act, and tenancy disputes are still decided by the Landlord and Tenant Board.{" "}
+                  <a href="https://www.oshawa.ca/business-development/housing-permits-and-licences/residential-rental-housing/" className="text-blue-600 hover:underline" rel="noopener">City of Oshawa: Residential Rental Housing</a>
+                </p>
+              </div>
+
+              <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Common Lease Issues in Oshawa</h2>
                 <ul className="flex flex-col gap-3">
                   {cityLeaseIssues.map((i) => (
@@ -159,7 +167,7 @@ export default function OshawaPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>Tribunals Ontario (LTB)</strong> — file tenant applications online at no cost; videoconference hearings available for Durham Region</span>
+                    <span><strong>Tribunals Ontario (LTB)</strong> — file tenant applications online (most tenant applications cost $53, or $48 online); videoconference hearings available for Durham Region</span>
                   </li>
                 </ul>
               </div>
@@ -192,7 +200,7 @@ export default function OshawaPage() {
                         name: "Can my landlord raise my rent in Oshawa?",
                         acceptedAnswer: {
                           "@type": "Answer",
-                          text: "Rent increases in Oshawa are subject to the annual Ontario guideline for units first rented before November 15, 2018. Units first occupied after that date are exempt from the guideline. In either case, your landlord must give you 90 days written notice of a rent increase using the proper form.",
+                          text: "Rent increases in Oshawa are subject to the annual Ontario guideline for units first occupied on or before November 15, 2018. Units first occupied after that date are exempt from the guideline. In either case, your landlord must give you 90 days written notice of a rent increase using the proper form.",
                         },
                       },
                       {
@@ -200,7 +208,7 @@ export default function OshawaPage() {
                         name: "How do I file an LTB complaint from Oshawa?",
                         acceptedAnswer: {
                           "@type": "Answer",
-                          text: "File your application online at tribunalsontario.ca. Select the appropriate tenant application form (T1 through T6 depending on the issue). Most tenant applications have no filing fee. Durham Region hearings are typically held by videoconference. Tenant Duty Counsel is available for free assistance at hearings.",
+                          text: "File your application online at tribunalsontario.ca. Select the appropriate tenant application form (T1 through T6 depending on the issue). Most tenant applications cost $53 to file, or $48 through the Tribunals Ontario Portal. Durham Region hearings are typically held by videoconference. Tenant Duty Counsel is available for free assistance at hearings.",
                         },
                       },
                     ],

@@ -75,7 +75,7 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "How much can my landlord raise rent in New York?",
     category: "Rent",
     shortAnswer:
-      "It depends on whether your unit is rent-stabilized. Rent-stabilized units (about one million in NYC, plus ETPA municipalities) can only rise by the percentage the Rent Guidelines Board sets each year. Market-rate units have no cap, but a landlord must give 30–90 days' notice for an increase of 5% or more.",
+      "It depends on whether your unit is rent-stabilized. Rent-stabilized units (about one million in NYC, plus ETPA municipalities) can only rise by the percentage the Rent Guidelines Board sets each year — 0% for one- and two-year leases starting October 1, 2026 through September 30, 2027 (Order #58). Market-rate units have no cap, but a landlord must give 30–90 days' notice for an increase of 5% or more.",
     blocks: [
       { type: "p", text: "Under the 2019 HSTPA, for a market-rate tenant a landlord must give 30 days' notice (tenancy under a year), 60 days (1–2 years), or 90 days (2+ years) before raising rent 5% or more or not renewing." },
     ],
@@ -177,6 +177,21 @@ export const US_ANSWERS: AnswerDef[] = [
     ],
     keywords: ["can my landlord enter without notice texas", "texas landlord entry", "landlord notice to enter texas"],
   },
+  {
+    slug: "how-much-notice-to-evict-in-texas",
+    question: "How much notice does a landlord have to give to evict in Texas?",
+    category: "Eviction",
+    shortAnswer:
+      "At least three days' written notice to vacate before filing an eviction (forcible detainer) suit, unless a written lease sets a shorter or longer period (Tex. Prop. Code § 24.005). Only a court can order an eviction — self-help lockouts are illegal.",
+    blocks: [
+      { type: "p", text: "The three-day notice applies to a tenant who defaults, for example by not paying rent, or who holds over after the rental term ends. Check your lease, because it can change the notice period. A landlord who sues because a tenant is holding over must also follow the tenancy termination notice rules in Property Code § 91.001." },
+    ],
+    related: [
+      { label: "Eviction notice periods by state", href: "/united-states/eviction-notice-periods-by-state" },
+      { label: "Texas tenant rights", href: "/united-states/texas" },
+    ],
+    keywords: ["how much notice to evict texas", "3 day notice to vacate texas", "texas eviction notice"],
+  },
 
   // ─── Florida ─────────────────────────────────────────────────────────────
   {
@@ -214,15 +229,30 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "Can my landlord enter without notice in Florida?",
     category: "Privacy",
     shortAnswer:
-      "No. Under Fla. Stat. § 83.53, a landlord must give at least 12 hours' notice to enter for repairs, and may enter only between 7:30 a.m. and 8:00 p.m. Entry must be for a reasonable purpose, and emergencies are the exception.",
+      "No. Under Fla. Stat. § 83.53, a landlord must give at least 24 hours' notice to enter for repairs, and may enter only between 7:30 a.m. and 8:00 p.m. Entry must be for a reasonable purpose, and emergencies are the exception.",
     blocks: [
-      { type: "p", text: "Florida's 12-hour rule is shorter than many states', but it's firm — a landlord can't drop by at will or outside the permitted hours." },
+      { type: "p", text: "Florida's 24-hour notice rule for repairs and 7:30 a.m.–8:00 p.m. entry window are firm — a landlord can't drop by at will or outside permitted hours." },
     ],
     related: [
       { label: "Landlord entry rules by state", href: "/united-states/landlord-entry-rules-by-state" },
       { label: "Florida tenant rights", href: "/united-states/florida" },
     ],
-    keywords: ["can my landlord enter without notice florida", "florida 12 hour notice", "landlord entry florida"],
+    keywords: ["can my landlord enter without notice florida", "florida 24 hour notice", "landlord entry florida"],
+  },
+  {
+    slug: "how-much-notice-to-evict-in-florida",
+    question: "How much notice does a landlord have to give to evict in Florida?",
+    category: "Eviction",
+    shortAnswer:
+      "For non-payment of rent, a 3-day written notice to pay or vacate, excluding Saturdays, Sundays and court-observed legal holidays. For a lease violation the tenant can fix, a 7-day notice to cure; for some serious violations, a 7-day unconditional termination notice (Fla. Stat. § 83.56). Only a court can order an eviction.",
+    blocks: [
+      { type: "p", text: "To end a tenancy without a specific term, Florida requires written notice of at least 30 days for a month-to-month tenancy and 60 days for a year-to-year tenancy, before the end of the rental period (Fla. Stat. § 83.57)." },
+    ],
+    related: [
+      { label: "Eviction notice periods by state", href: "/united-states/eviction-notice-periods-by-state" },
+      { label: "Florida tenant rights", href: "/united-states/florida" },
+    ],
+    keywords: ["how much notice to evict florida", "3 day notice florida", "florida eviction notice"],
   },
 
   // ─── Illinois ────────────────────────────────────────────────────────────
@@ -261,7 +291,7 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "How much notice does a landlord have to give to evict in Illinois?",
     category: "Eviction",
     shortAnswer:
-      "A 5-day written notice for non-payment of rent and a 10-day notice for a lease violation, after which the landlord must file a court case under the Forcible Entry and Detainer Act. To end a month-to-month tenancy, 30 days' notice. Only a court can order an eviction — lockouts are illegal.",
+      "A 5-day written notice for non-payment of rent and a 10-day notice for a lease violation, after which the landlord must file a court case under the Illinois Eviction Act (735 ILCS 5/Art. IX). To end a month-to-month tenancy, 30 days' notice. Only a court can order an eviction — lockouts are illegal.",
     blocks: [
       { type: "p", text: "Chicago's RLTO adds cure rights and other protections, so a Chicago tenant may have more room to fix a non-payment or defend an eviction than one elsewhere in the state." },
     ],
@@ -271,6 +301,21 @@ export const US_ANSWERS: AnswerDef[] = [
     ],
     keywords: ["how much notice to evict illinois", "5 day notice illinois", "chicago eviction notice"],
   },
+  {
+    slug: "can-my-landlord-enter-without-notice-in-illinois",
+    question: "Can my landlord enter without notice in Illinois?",
+    category: "Privacy",
+    shortAnswer:
+      "It depends on where you live. Illinois has no statewide law setting a landlord entry-notice period, so outside Chicago the lease usually controls. In Chicago, the Residential Landlord and Tenant Ordinance requires at least two days' notice before entry, except in an emergency, and entry at reasonable times.",
+    blocks: [
+      { type: "p", text: "If your lease is silent and you live outside Chicago, ask for reasonable advance notice in writing and keep a record of entries. A landlord still can't use entry to harass a tenant." },
+    ],
+    related: [
+      { label: "Landlord entry rules by state", href: "/united-states/landlord-entry-rules-by-state" },
+      { label: "Illinois tenant rights", href: "/united-states/illinois" },
+    ],
+    keywords: ["can my landlord enter without notice illinois", "chicago landlord entry 2 days", "illinois landlord entry notice"],
+  },
 
   // ─── Washington ──────────────────────────────────────────────────────────
   {
@@ -278,7 +323,7 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "How much can my landlord raise rent in Washington?",
     category: "Rent",
     shortAnswer:
-      "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 — and no increase is allowed in the first 12 months of a tenancy. Manufactured-home lots are capped at 5%.",
+      "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 and 10% for 2027 (published by Washington Dept. of Commerce) — and no increase is allowed in the first 12 months of a tenancy. Manufactured-home lots are capped at 5%.",
     blocks: [
       { type: "p", text: "The cap is new: Washington had no statewide rent limit before HB 1217. A landlord must also give at least 90 days' written notice of an increase (180 days in Seattle)." },
     ],
@@ -380,6 +425,21 @@ export const US_ANSWERS: AnswerDef[] = [
     ],
     keywords: ["can my landlord enter without notice georgia", "georgia landlord entry", "landlord notice to enter georgia"],
   },
+  {
+    slug: "how-much-notice-to-evict-in-georgia",
+    question: "How much notice does a landlord have to give to evict in Georgia?",
+    category: "Eviction",
+    shortAnswer:
+      "For unpaid rent, late fees, utilities or other charges, the landlord must first give a written notice to vacate or pay within three business days before filing a dispossessory eviction (O.C.G.A. § 44-7-50(c), added by the 2024 Safe at Home Act). The landlord must demand possession, and only a court can order an eviction.",
+    blocks: [
+      { type: "p", text: "To end a tenancy at will, such as a month-to-month tenancy, Georgia requires 60 days' notice from the landlord or 30 days' notice from the tenant (O.C.G.A. § 44-7-7). The notice or demand for possession must be posted in a sealed envelope on the door, plus any other delivery method the lease agrees to." },
+    ],
+    related: [
+      { label: "Eviction notice periods by state", href: "/united-states/eviction-notice-periods-by-state" },
+      { label: "Georgia tenant rights", href: "/united-states/georgia" },
+    ],
+    keywords: ["how much notice to evict georgia", "3 business day notice georgia", "georgia eviction notice"],
+  },
 
   // ─── Pennsylvania ────────────────────────────────────────────────────────
   {
@@ -389,7 +449,7 @@ export const US_ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Pennsylvania caps deposits at two months' rent during the first year of a lease, dropping to one month's rent from the second year onward. The landlord must return the deposit within 30 days of move-out with an itemized list of deductions.",
     blocks: [
-      { type: "p", text: "If the landlord misses the 30-day deadline (or fails to itemize), the tenant can sue for up to double the amount wrongfully withheld. Deposits held more than five years generally earn interest for the tenant." },
+      { type: "p", text: "If the landlord misses the 30-day deadline (or fails to itemize), the tenant can sue for up to double the amount wrongfully withheld. Starting in the third year of tenancy (after two years), deposits over $100 must be held in an interest-bearing escrow account and interest paid annually, less up to a 1% landlord administrative fee (68 P.S. § 250.511b)." },
     ],
     related: [
       { label: "Pennsylvania tenant rights", href: "/united-states/pennsylvania" },

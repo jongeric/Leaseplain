@@ -1,4 +1,5 @@
 import { ArrowRight, FileSearch, CalendarClock, TrendingUp, PiggyBank, Scale } from "lucide-react";
+import Link from "next/link";
 import TrackedCtaLink from "@/components/TrackedCtaLink";
 import { CTA_PRIVACY } from "@/lib/cta";
 
@@ -50,7 +51,7 @@ function config(
       return {
         hook: prov
           ? `Got a notice from your landlord? Check whether it gives you enough notice under ${prov} rules.`
-          : "Got a notice from your landlord? Check whether it gives you enough notice for your province.",
+          : "Got a notice from your landlord? Check whether it gives you enough notice where you live.",
         button: "Check my notice",
         href: "/tools/eviction-notice-checker",
         privacy: CTA_PRIVACY.tool,
@@ -69,7 +70,7 @@ function config(
       return {
         hook: prov
           ? `Got a rent increase notice? Check it against the ${prov} rules.`
-          : "Got a rent increase notice? See if it's within your province's legal limit.",
+          : "Got a rent increase notice? See if it's within the legal limit where you live.",
         button: "Check my increase",
         href: "/tools/rent-increase-calculator",
         privacy: CTA_PRIVACY.tool,
@@ -149,7 +150,17 @@ export default function ContextCta({
         <Icon className="w-5 h-5 text-brand shrink-0 mt-0.5" aria-hidden="true" />
         <div className="min-w-0">
           <p className="text-sm font-medium text-ink leading-snug">{c.hook}</p>
-          <p className="text-xs text-muted mt-1">{c.privacy}</p>
+          <p className="text-xs text-muted mt-1">
+            {c.privacy}
+            {variant === "lawyer" && (
+              <>
+                {" · "}
+                <Link href="/for-lawyers" className="underline hover:text-ink">
+                  Tenant lawyer or paralegal? Get listed free
+                </Link>
+              </>
+            )}
+          </p>
         </div>
       </div>
       <TrackedCtaLink

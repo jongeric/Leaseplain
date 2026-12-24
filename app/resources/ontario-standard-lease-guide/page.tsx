@@ -7,112 +7,170 @@ import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, XCircle, AlertTriangle } from "lucide-react";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Standard Lease Guide: What Every Tenant Needs to Know | LeasePlain",
-  description: "Ontario's mandatory standard lease form (Form 2229E) explained section by section — what each part means and what landlords cannot add or change.",
+  title: "Ontario Standard Form of Lease: Standard Lease Sections Explained | LeasePlain",
+  description: "Ontario's standard lease is required for most tenancies signed since April 30, 2018. All 17 sections explained from ontario.ca's official guide, and which additional terms are void.",
   path: "/resources/ontario-standard-lease-guide",
 });
 
 const sections = [
   {
     number: "Section 1",
-    title: "Parties — Landlord and Tenant Information",
+    title: "Parties to the agreement",
     content:
-      "Identifies the full legal names of the landlord and each tenant who is a party to the lease. Every adult who will live in the unit and be legally responsible for rent should be listed as a tenant. The landlord's full name and contact information (or the property manager's details) are required here.",
-    tip: "Verify the landlord's identity before signing. Ask for government-issued ID and proof they own or manage the property.",
+      "Lists the names of the landlord(s) and tenant(s) agreeing to the tenancy. Everyone listed here must sign section 17.",
+    tip: "Make sure every adult who is meant to be a tenant is named; each tenant is responsible for all tenant obligations, including the full rent.",
   },
   {
     number: "Section 2",
-    title: "Rental Unit Address and Description",
+    title: "Rental unit",
     content:
-      "Specifies the exact rental unit — including the unit number, floor, and address. If parking, lockers, or storage are included, they should be described here or referenced in the additional terms. If it isn't written down, it isn't guaranteed.",
-    tip: "Make sure the parking space and locker numbers are written in — verbal promises about included amenities are difficult to enforce.",
+      "Describes the unit and its address, and the number and location of any parking spaces. If the unit is in a condominium, it should say so, and the tenant agrees to follow the condo declaration, bylaws and rules the landlord provides.",
+    tip: "Get parking spaces written in, and ask for a copy of the condo rules before you sign.",
   },
   {
     number: "Section 3",
-    title: "Term — Start Date and Type of Tenancy",
+    title: "Contact information",
     content:
-      "Sets out whether the tenancy is a fixed-term (e.g. one year ending on a specific date) or month-to-month. In Ontario, a fixed-term lease does not end when the term expires — if neither party takes action, the tenancy automatically continues as a month-to-month tenancy on the same terms.",
-    tip: "You do not have to move out when a fixed-term lease expires. Your tenancy continues automatically unless you or your landlord provides proper notice.",
+      "Gives the landlord's address for formal notices, and lets the landlord and tenant agree to receive formal notices by email. Formal notices can only be given by email where the Landlord and Tenant Board's rules allow it.",
+    tip: "Note the notice address: if you need to give the landlord a formal notice, deliver it there.",
   },
   {
     number: "Section 4",
-    title: "Rent — Amount, Due Date, and Acceptable Payment",
+    title: "Term of tenancy agreement",
     content:
-      "States the lawful monthly rent, the due date (typically the 1st of each month), and what payment methods are acceptable. Under the Ontario RTA, a landlord must accept at least one payment method that does not require the tenant to have a bank account (e.g. money order).",
-    tip: "Keep records of every rent payment — e-transfer confirmations, receipts, or bank statements. Rent receipts must be provided on request.",
+      "Sets the move-in date and the length (term) of the tenancy. When the agreement ends, the tenant doesn't have to move out or sign a renewal to stay: the rules still apply and the tenant can stay as a monthly tenant (after a fixed term or monthly tenancy), a weekly tenant, or a daily tenant.",
+    tip: "Don't feel pressured to sign a new lease when your term ends; the tenancy continues.",
   },
   {
     number: "Section 5",
-    title: "Services and Utilities Included",
+    title: "Rent",
     content:
-      "Lists what is included in the rent: heat, hydro (electricity), water, parking, internet, laundry, and air conditioning. If heat is included and the landlord fails to provide it, that's a maintenance violation under the RTA. Services not listed here are the tenant's responsibility.",
-    tip: "If utilities are not included, ask the landlord for historical utility bills so you can estimate your monthly costs before committing.",
+      "Sets out the total rent (the lawful rent): base rent plus any separate charges for parking or other services such as a storage locker or air conditioning. Future rent increases are based on this total. It also covers when and to whom rent is paid, payment methods, and any charge for returned cheques.",
+    tip: "Check that every separate charge is listed in 5(b), because the total is what future increases are based on.",
   },
   {
     number: "Section 6",
-    title: "Rent Deposit (Last Month's Rent)",
+    title: "Services and utilities",
     content:
-      "Ontario permits only one type of deposit: a last month's rent deposit, capped at one month's rent. A landlord cannot charge a damage deposit, pet deposit, or key deposit (beyond a refundable key deposit for the cost of the key). Interest must be paid on this deposit annually at the rent increase guideline rate.",
-    tip: "Any deposit beyond the last month's rent is illegal in Ontario. If you're asked for a damage deposit, you can refuse — it's not enforceable.",
+      "Lists the services included or not included in the rent, and who is responsible for electricity, heat and water. A landlord and tenant can later agree to add services in exchange for a rent increase.",
+    tip: "If utilities aren't included, find out what they typically cost before you commit.",
   },
   {
     number: "Section 7",
-    title: "Smoking Policy",
+    title: "Rent discounts",
     content:
-      "Specifies whether smoking is permitted in the unit, on the balcony, or in common areas. A landlord can prohibit smoking in the unit without violating any tenant rights — this is an enforceable restriction. The Smoke-Free Ontario Act sets additional rules for multi-unit residential buildings.",
-    tip: "If smoking is important to you, confirm the exact smoking rules — including whether vaping is included in any restrictions — before signing.",
+      "Lets the landlord offer a rent discount. When the discount ends, the tenant pays the total rent in section 5 plus any lawful increases.",
+    tip: "Read the discount terms so you know the full rent you'll owe afterward.",
   },
   {
     number: "Section 8",
-    title: "Tenant's Agreement to Comply with Additional Rules",
+    title: "Rent deposit",
     content:
-      "Acknowledges that the tenant has received and reviewed any additional rules or condo corporation rules. This section makes additional rules binding but does not allow them to override the RTA. Condo rules, in particular, may restrict things the RTA would otherwise permit.",
-    tip: "Ask for a copy of all rules before signing. Condo rules you haven't seen cannot be enforced against you.",
+      "Records whether a rent deposit is required and the amount. The law limits the amount and how it's treated, and a rent deposit can't be used as a damage deposit.",
+    tip: "A request for a damage deposit isn't a rent deposit; see our last month's rent guide.",
   },
   {
-    number: "Schedule A — Additional Terms",
-    title: "What Landlords Can (and Cannot) Add",
+    number: "Section 9",
+    title: "Key deposit",
     content:
-      "Schedule A is where landlords add extra terms beyond the standard form. The critical rule: any term in Schedule A that contradicts or takes away a right guaranteed by the Residential Tenancies Act is void. Illegal clauses don't make the entire lease void — they simply have no effect. Common illegal additions include clauses that prohibit pets (void under s. 14 RTA), require the tenant to pay for all repairs, or waive the right to 24-hour notice for entry.",
-    tip: "Read Schedule A carefully and flag any clause that sounds unusual. If it seems like it removes a right you'd normally have, it's likely void under the RTA.",
+      "Records whether a key deposit is required and the amount. The law limits the amount and how it's treated.",
+    tip: "Ask what the key deposit covers and how it's refunded.",
+  },
+  {
+    number: "Section 10",
+    title: "Smoking",
+    content:
+      "Smoking isn't allowed in indoor common areas outside the unit under provincial law. Here the landlord and tenant can agree to rules about smoking in the unit.",
+    tip: "Confirm the smoking rules for the unit, balcony and grounds before you sign.",
+  },
+  {
+    number: "Section 11",
+    title: "Tenant's insurance",
+    content:
+      "The landlord and tenant can agree that the tenant must have liability insurance; if the landlord asks for proof, the tenant must provide it. Contents insurance is up to the tenant.",
+    tip: "Price liability insurance before you sign if the lease requires it.",
+  },
+  {
+    number: "Section 12",
+    title: "Changes to the rental unit",
+    content:
+      "The tenant can install decorative items such as pictures or window coverings, but needs the landlord's permission for other changes. This section can't be changed; extra details go in section 15.",
+    tip: "Get permission in writing before painting or making other changes.",
+  },
+  {
+    number: "Section 13",
+    title: "Maintenance and repairs",
+    content:
+      "The landlord must maintain the unit and property; the tenant must repair or pay for undue damage caused by the tenant or their guests, and keep the unit clean unless the landlord agreed to do it. This section can't be changed.",
+    tip: "A clause in section 15 that shifts the landlord's repairs onto you is void.",
+  },
+  {
+    number: "Section 14",
+    title: "Assignment and subletting",
+    content:
+      "The tenant needs the landlord's permission to assign or sublet, and the landlord can't arbitrarily or unreasonably withhold consent. This section can't be changed.",
+    tip: "See our Ontario subletting and assignment guide for how to ask.",
+  },
+  {
+    number: "Section 15",
+    title: "Additional terms",
+    content:
+      "The landlord and tenant can agree to extra terms specific to the tenancy, attached to the lease, in plain language (typed in at least 10-point font). Any extra term that tries to take away a right or responsibility under the Residential Tenancies Act is void and can't be enforced.",
+    tip: "Read every additional term; the examples below are void under the official guide.",
     isImportant: true,
+  },
+  {
+    number: "Section 16",
+    title: "Changes to this agreement",
+    content:
+      "Any changes to the agreement must be agreed to in writing.",
+    tip: "Don't rely on verbal changes; get them in writing.",
+  },
+  {
+    number: "Section 17",
+    title: "Signatures",
+    content:
+      "Everyone listed in section 1 must sign; signing can be electronic if both agree. With more than one tenant, each is responsible for all tenant obligations, including the full rent. The landlord must give the tenant a copy within 21 days after the tenant signs.",
+    tip: "Keep your signed copy; if you don't get one within 21 days, ask for it in writing.",
   },
 ];
 
 const illegalClauses = [
-  "No pets allowed — Ontario's RTA s. 14 makes blanket pet prohibition clauses void",
-  "Tenant responsible for all repairs — landlord maintenance obligations cannot be waived",
-  "Landlord may enter without notice — 24-hour written notice is required except in emergencies",
-  "Lease ends automatically at fixed term — tenancy continues unless proper notice is given",
-  "Late fees will be charged — late fee provisions are unenforceable in Ontario",
-  "Tenant waives right to rent deposit interest — interest must be paid by law",
-  "Damage deposit required — only a last month's rent deposit is permitted",
+  "Clauses that don't allow pets (a landlord can still require you to follow condominium rules, which may prohibit certain pets)",
+  "Clauses that don't allow guests, roommates or any additional occupants",
+  "Clauses requiring deposits, fees or penalties the Act doesn't permit, such as damage or pet deposits or interest on rent arrears",
+  "Clauses making the tenant pay for all or part of repairs that are the landlord's responsibility",
 ];
 
 const faqs = [
   {
-    q: "Is Ontario's standard lease form mandatory?",
-    a: "Yes. Since April 30, 2018, landlords must use the standard lease form (Form 2229E) for most private residential tenancies in Ontario. If a landlord fails to provide the standard lease, the tenant can request it in writing. If the landlord doesn't provide it within 21 days, the tenant may withhold one month's rent.",
+    q: "Is Ontario's standard lease mandatory?",
+    a: "It's required for most residential tenancy agreements signed on or after April 30, 2018. It doesn't apply to care homes, sites in mobile home parks and land lease communities, most social and supportive housing, certain other special tenancies, and co-operative housing.",
   },
   {
-    q: "What happens if a landlord adds an illegal clause to Schedule A?",
-    a: "An illegal clause in Schedule A is void and unenforceable — it has no legal effect. The rest of the lease remains valid. For example, if your lease contains a no-pets clause (illegal under s. 14 of the RTA), that clause is void and your landlord cannot enforce it, even though you signed the lease.",
+    q: "What happens to an additional term that breaks the Residential Tenancies Act?",
+    a: "Any extra term that attempts to take away a right or responsibility under the Act is void, meaning it isn't legally binding and can't be enforced. A lease can't take away a right or responsibility under the Act.",
   },
   {
-    q: "Can a landlord use a custom lease instead of the standard form?",
-    a: "For most private residential tenancies in Ontario, no — the standard form is mandatory. Some exceptions apply: care homes, student housing operated by educational institutions, and certain co-operative housing arrangements. If you're unsure whether your tenancy requires the standard form, contact the Landlord and Tenant Board.",
+    q: "Do I have to move out or sign a new lease when my Ontario lease ends?",
+    a: "No. According to the official guide, the end of an agreement doesn't mean you have to move out or sign a renewal. The rules still apply and you can stay as a monthly tenant after a fixed-term or monthly tenancy.",
   },
   {
-    q: "Does my Ontario lease automatically renew?",
-    a: "Not exactly — it continues, but on a month-to-month basis. When a fixed-term lease expires in Ontario, if neither party gives proper notice, the tenancy continues as a month-to-month tenancy on the same terms (including the same rent). You do not need to sign a new lease to keep living there.",
+    q: "How long does a landlord have to give me a copy of the lease?",
+    a: "The landlord must give the tenant a copy of the agreement within 21 days after the tenant signs it.",
   },
   {
-    q: "Can a landlord refuse to rent to me because I have a pet?",
-    a: "A landlord can ask about pets during the application process and may factor that into their decision before signing a lease. However, once you have a lease, a clause prohibiting pets is void under s. 14 of the RTA. The exception is condominiums where the condo corporation's declaration prohibits pets — in that case, the prohibition may be enforceable.",
+    q: "Can a lease ban pets in Ontario?",
+    a: "A no-pets term is one of the official guide's examples of a void, unenforceable term. The landlord can still require you to follow condominium rules, which may prohibit certain pets.",
+  },
+  {
+    q: "Who can I ask about the standard lease?",
+    a: "The Landlord and Tenant Board provides information about rights and responsibilities under the Act, Monday to Friday, 8:30 a.m. to 5 p.m., at 1-888-332-3234 (toll-free) or 416-645-8080.",
   },
 ];
 
@@ -121,11 +179,11 @@ export default function OntarioStandardLeaseGuidePage() {
     <>
       <ArticleSchema
         headline="Ontario Standard Lease Guide: What Every Tenant Needs to Know"
-        description="Ontario's mandatory standard lease form (Form 2229E) explained section by section — what each part means and what landlords cannot add or change."
+        description="Ontario's standard lease is required for most tenancies signed since April 30, 2018. All 17 sections explained from ontario.ca's official guide, and which additional terms are void."
         url="https://leaseplain.com/resources/ontario-standard-lease-guide"
         datePublished="2026-05-19"
-        dateModified="2026-10-16"
-        keywords={["Ontario standard lease", "Form 2229E", "Ontario RTA lease", "standard lease form Ontario", "Schedule A lease Ontario"]}
+        dateModified="2026-12-14"
+        keywords={["Ontario standard lease", "standard form of lease Ontario", "Ontario RTA lease", "standard lease additional terms", "Ontario lease section 15"]}
       />
       <script
         type="application/ld+json"
@@ -156,10 +214,9 @@ export default function OntarioStandardLeaseGuidePage() {
                 ]}
                 className="text-indigo-300 mb-6 [&_a]:text-indigo-300 [&_a:hover]:text-white [&_span.text-slate-900]:text-white"
               />
-              <h1 className="text-4xl font-bold mb-4">Ontario Standard Lease Guide</h1>
+              <h1 className="text-4xl font-bold mb-4">Ontario Standard Lease Guide: All 17 Sections Explained</h1>
               <p className="text-xl text-slate-300 max-w-2xl speakable-summary">
-                Ontario&apos;s mandatory residential lease form (Form 2229E) — explained section by
-                section. What each part means and what landlords cannot legally add or change.
+                Ontario&apos;s standard lease (the Standard Form of Lease) is required for most residential tenancy agreements signed on or after April 30, 2018. It has 17 sections; sections 12 to 14 can&apos;t be changed, and any additional term in section 15 that takes away a right under the Residential Tenancies Act is void.
               </p>
             </div>
           </div>
@@ -170,30 +227,28 @@ export default function OntarioStandardLeaseGuidePage() {
             <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-5 flex items-start gap-3">
               <CheckCircle className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" />
               <p className="text-sm text-indigo-900 leading-relaxed">
-                <strong>Mandatory since April 30, 2018:</strong> Ontario landlords must use the standard
-                lease form (Form 2229E) for most private residential tenancies. If you&apos;re renting a
-                private apartment, house, or condo, your landlord is required to provide this form.
+                <strong>Required since April 30, 2018:</strong> most residential tenancy agreements signed on or after that date must use the standard lease. It doesn&apos;t apply to care homes, mobile home park and land lease community sites, most social and supportive housing, certain other special tenancies, and co-operative housing. Source: <a href="https://www.ontario.ca/page/guide-ontarios-standard-lease" className="underline" target="_blank" rel="noopener noreferrer">ontario.ca, Guide to Ontario&apos;s standard lease</a>.
               </p>
             </div>
 
             {/* Intro */}
             <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
-              <h2 className="text-xl font-bold text-slate-900 mb-4">What Is the Ontario Standard Lease?</h2>
+              <h2 className="text-xl font-bold text-slate-900 mb-4">What is the Ontario standard lease?</h2>
               <p className="text-slate-600 leading-relaxed mb-4">
-                Ontario&apos;s standard lease form (officially called the &ldquo;Residential Tenancy Agreement (Standard
-                Form of Lease)&rdquo; or Form 2229E) is the government-mandated lease form for most private
-                residential tenancies in Ontario. It was introduced in 2018 to standardize residential
-                leases and make tenant rights clearer.
+                The standard lease (Standard Form of Lease) is the Ontario government&apos;s form for residential
+                tenancy agreements. When complete, it creates a contract between the landlord and tenant, also
+                called a residential tenancy agreement. The government publishes the form and a guide, in many
+                languages, explaining each section.
               </p>
               <p className="text-slate-600 leading-relaxed mb-4">
-                The form covers the basics — who the landlord and tenant are, what unit is being rented,
-                when the lease starts, how much rent is, and what services are included. It also has a
-                Schedule A for additional terms. Critically, the Residential Tenancies Act limits what
-                landlords can put in Schedule A — any clause that removes a tenant&apos;s legal rights is void.
+                A lease can&apos;t take away a right or responsibility under the <em>Residential Tenancies Act</em>, and
+                under the Ontario <em>Human Rights Code</em> everyone has the right to equal treatment in housing
+                without discrimination or harassment.
               </p>
               <p className="text-slate-600 leading-relaxed">
-                This guide walks through each section of the standard lease so you know what to look for,
-                what to ask, and which clauses in Schedule A should raise a red flag.
+                This page walks through the 17 sections using the official guide. For a general method to read any
+                lease, see <Link href="/resources/how-to-read-a-lease" className="text-indigo-600 hover:underline">how to read a lease</Link>;
+                for what common lease clauses mean across Canada, see <Link href="/resources/lease-agreement-explained" className="text-indigo-600 hover:underline">lease agreement explained</Link>.
               </p>
             </section>
 
@@ -233,10 +288,9 @@ export default function OntarioStandardLeaseGuidePage() {
 
             {/* Illegal clauses */}
             <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
-              <h2 className="text-xl font-bold text-slate-900 mb-4">Common Illegal Schedule A Clauses</h2>
+              <h2 className="text-xl font-bold text-slate-900 mb-4">Which additional terms are void in Ontario?</h2>
               <p className="text-slate-600 text-sm leading-relaxed mb-5">
-                These clauses appear in Ontario leases but are void under the RTA — signing a lease
-                that contains them does not make them enforceable.
+                The official guide gives these examples of additional terms that are void and can&apos;t be enforced, even if you signed the lease:
               </p>
               <ul className="space-y-3">
                 {illegalClauses.map((clause, i) => (
@@ -247,8 +301,7 @@ export default function OntarioStandardLeaseGuidePage() {
                 ))}
               </ul>
               <p className="text-sm text-slate-500 mt-5 leading-relaxed">
-                If you find one of these clauses in your Schedule A, it has no legal effect. You do not
-                need to comply with it, and your landlord cannot enforce it against you at the LTB.
+                If a term in section 15 tries to take away a right or responsibility under the Act, it isn&apos;t legally binding. Consider getting legal advice before agreeing to additional terms.
               </p>
             </section>
 
@@ -291,6 +344,7 @@ export default function OntarioStandardLeaseGuidePage() {
               </div>
             </div>
           </div>
+          <ReviewedBy path="/resources/ontario-standard-lease-guide" />
         </main>
 
         <Footer />

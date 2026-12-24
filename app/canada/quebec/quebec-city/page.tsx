@@ -17,7 +17,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const quebecCityRights = [
-  "All residential rentals in Quebec City are governed by the Civil Code of Quebec and the Act Respecting the Rental of Immovables — not the Ontario RTA.",
+  "All residential rentals in Quebec City are governed by the Civil Code of Quebec and the Act respecting the Administrative Housing Tribunal — not the Ontario RTA.",
   "Quebec leases (bail) are in French by default under the Charter of the French Language. Tenants may request an English version, but the French text governs.",
   "You have the right to maintain your tenancy at renewal — a landlord in Quebec City cannot refuse renewal except for specific reasons (repossession for personal or family use, or eviction to subdivide, enlarge or change the use).",
   "Rent increases must be disclosed in the mandatory renewal notice using the TAL's prescribed calculation method; tenants can refuse a proposed increase.",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How does lease renewal work in Quebec City?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In Quebec City, leases renew automatically at the end of the term unless the landlord or tenant takes action. For a fixed-term lease (e.g., one year), the landlord must send a renewal notice 3 to 6 months before the end of the lease if they want to change terms (including rent). You have 1 month to accept, refuse, or propose different terms. If you do nothing, the lease renews on the same terms.",
+        text: "In Quebec City, leases renew automatically at the end of the term unless the landlord or tenant takes action. For a fixed-term lease (e.g., one year), the landlord must send a renewal notice 3 to 6 months before the end of the lease if they want to change terms (including rent). You have 1 month to reply: accept, refuse the change and renew, or say you will not renew. If the landlord sent a notice and you do not reply within that month, the lease renews on the terms the landlord proposed.",
       },
     },
     {

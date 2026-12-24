@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -31,7 +32,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "When is a rent increase illegal in Ontario?",
-    a: "An increase is invalid if it lacks proper written notice (Form N1) at least 90 days ahead, happens more than once in 12 months, or exceeds the annual guideline for a rent-controlled unit without LTB approval. Any of these makes the increase ineffective.",
+    a: "An increase is invalid if it lacks proper written notice (Form N1, or Form N2 for a unit partly exempt from the guideline) at least 90 days ahead, happens more than once in 12 months, or exceeds the annual guideline for a rent-controlled unit without LTB approval. Any of these makes the increase ineffective.",
   },
   {
     q: "How do I dispute a rent increase in Ontario?",
@@ -115,14 +116,14 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "An increase is <strong>invalid</strong> without Form N1 and 90 days' notice, if it happens more than once in 12 months, or if it exceeds the guideline without LTB approval.",
+                  "An increase is <strong>invalid</strong> without a proper notice form (Form N1, or Form N2 if the unit is partly exempt from the guideline) and 90 days' notice, if it happens more than once in 12 months, or if it exceeds the guideline without LTB approval.",
                   "Put your <strong>objection in writing</strong> and keep paying your lawful rent.",
                   "Don't pay the <strong>above-guideline portion</strong> until the LTB orders it.",
                   "Participate in the <strong>LTB hearing</strong> for any above-guideline (AGI) application.",
                   "If you already overpaid an invalid increase, file a <strong>T1</strong> to recover it.",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_how_to_dispute_a_rent_increase_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -137,7 +138,7 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Above-Guideline Increases (AGIs)</h2>
-                  <p className="text-slate-700 leading-relaxed">If the increase is above the guideline, the landlord <strong>must apply to the LTB</strong> for an above-guideline increase order (usually for major capital work or big cost increases). You&apos;ll get notice and the right to participate in the hearing. <strong>Don&apos;t pay the excess</strong> unless and until the LTB approves it.</p>
+                  <p className="text-slate-700 leading-relaxed">If the increase is above the guideline, the landlord <strong>must apply to the LTB</strong> for an above-guideline increase order (for eligible capital expenditures, security services, or extraordinary increases in municipal taxes and charges). You&apos;ll get notice and the right to participate in the hearing. <strong>Don&apos;t pay the excess</strong> unless and until the LTB approves it.</p>
                 </div>
 
                 <div>
@@ -157,6 +158,10 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_how_to_dispute_a_rent_increase_ontario_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -195,6 +200,7 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/how-to-dispute-a-rent-increase-ontario" />
         </main>
 
         <Footer />

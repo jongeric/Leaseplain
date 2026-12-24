@@ -8,12 +8,13 @@ import ReviewedByline from "@/components/ReviewedByline";
 import { DoorClosed } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ClusterRelated from "@/components/ClusterRelated";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Breaking a Lease in Canada: Rules by Province | LeasePlain",
-  description: "How to break a fixed-term lease early in every Canadian province — the legal route (assign, sublet, mutual agreement), what you actually owe, and the landlord's duty to re-rent. Ontario, BC, Alberta, Quebec, and more in one table.",
+  title: "Penalty for Breaking a Lease in Canada: Quebec, Alberta, BC & Ontario | LeasePlain",
+  description: "Compare how to break a lease early in all 10 Canadian provinces — assignment, mutual agreement, early-exit exceptions, and the landlord's legal duty to re-rent.",
   path: "/breaking-a-lease-canada",
   ogDescription: "The legal route to end a fixed-term lease early and what you owe, for every Canadian province in one table.",
   type: "article",
@@ -40,11 +41,11 @@ const ROWS: Array<{
   { prov: "Ontario", href: "/tenant-rights/breaking-a-lease", route: "Assign or sublet; or agree to end (N11)", owe: "Rent until re-rented; no flat penalty", note: "A landlord can't unreasonably refuse an assignment. 'Lease-break fees' beyond actual loss are not enforceable; the landlord must try to re-rent." },
   { prov: "British Columbia", href: "/blog/bc-breaking-a-lease", route: "Assign/sublet (consent not unreasonably withheld); mutual agreement", owe: "Landlord's actual re-rent loss; liquidated-damages clause only if a genuine estimate", note: "A flat 'one month penalty' is only enforceable if it's a genuine pre-estimate of costs, not a punishment." },
   { prov: "Alberta", href: "/blog/alberta-breaking-a-lease", route: "Assign/sublet; mutual agreement", owe: "Rent until re-rented + actual costs", note: "Fixed term is binding, but the landlord must make reasonable efforts to re-rent and reduce your loss." },
-  { prov: "Quebec", href: "/blog/quebec-ending-your-lease", route: "Assign the lease (strongest option) or sublet", owe: "Usually nothing if you assign; landlord's reasonable expenses only", note: "On an assignment the landlord can only refuse for a serious reason and must reimburse your reasonable expenses. Special early-termination rights exist (senior care, safety, domestic violence)." },
+  { prov: "Quebec", href: "/blog/quebec-ending-your-lease", route: "Assign the lease (strongest option) or sublet", owe: "Usually nothing if you assign; landlord's reasonable expenses only", note: "Under Bill 31 (eff. Feb 21, 2024, art. 1978.2 C.C.Q.), if a landlord refuses a lease assignment for a non-serious reason, the lease automatically ends on the proposed assignment date (you only reimburse the landlord's reasonable expenses if approved). Special early-termination rights also exist (subsidized housing, senior care, safety/violence)." },
   { prov: "Manitoba", route: "Assign/sublet (consent not unreasonably withheld); mutual agreement", owe: "Rent until re-rented", note: "Landlord must take reasonable steps to re-rent; you're liable only for the actual shortfall." },
   { prov: "Saskatchewan", route: "Assign/sublet; mutual agreement", owe: "Rent until re-rented", note: "Duty to mitigate applies. Early-termination allowed for domestic violence with a certificate." },
   { prov: "Nova Scotia", route: "Assign/sublet (consent not unreasonably withheld); mutual agreement", owe: "Rent until re-rented", note: "Early termination allowed in set situations (safety, domestic violence, care facility)." },
-  { prov: "New Brunswick", route: "Mutual agreement; Residential Tenancies Tribunal", owe: "Varies — tribunal can set terms", note: "The Tribunal can end a lease early and decide what, if anything, is owed." },
+  { prov: "New Brunswick", route: "Mutual agreement; written notice under the Residential Tenancies Act", owe: "Check with the Tenant and Landlord Relations Office", note: "Fixed-term leases end automatically at the end of the term. Contact the Tenant and Landlord Relations Office (1-888-762-8600) about ending a lease early." },
   { prov: "Prince Edward Island", route: "Assign/sublet; mutual agreement", owe: "Rent until re-rented", note: "Landlord must mitigate; early termination for domestic violence is available." },
   { prov: "Newfoundland & Labrador", route: "Mutual agreement; assign/sublet", owe: "Rent until re-rented", note: "Liability is limited by the landlord's duty to re-rent the unit." },
 ];
@@ -59,6 +60,14 @@ const faqItems = [
     id: "lease-break-penalty",
     q: "What's the penalty for breaking a lease in Canada?",
     a: "No Canadian province imposes an automatic flat penalty. You're generally liable only for the landlord's actual loss — rent until the unit is re-rented plus reasonable re-renting costs (such as advertising) — and the landlord has a legal duty to try to re-rent and reduce what you owe. A fixed 'lease-break fee' is only enforceable if it's a genuine estimate of those costs, not a punishment. The strongest move is usually to assign or sublet rather than simply move out, and many provinces also allow early termination for domestic or family violence, usually with shortened notice and supporting documentation.",
+  },
+  {
+    q: "What is the penalty for breaking a lease in Quebec?",
+    a: "Quebec has no set penalty for leaving early. The strongest option is to assign the lease. Under Bill 31 (in effect since February 21, 2024), if the landlord refuses an assignment for a reason that is not serious, the lease ends on the proposed assignment date, and you only reimburse the landlord's reasonable expenses. If you sublet or simply move out, you can remain responsible for rent for the rest of the term. Quebec leases also renew automatically, so if you want to leave at the end of the term you must give notice in time.",
+  },
+  {
+    q: "What is the penalty for breaking a lease in Alberta?",
+    a: "Alberta has no set penalty. A fixed-term lease is binding until it ends, but the landlord must make reasonable efforts to re-rent the unit and reduce your loss. If you leave early, you can owe rent until the unit is re-rented, plus the landlord's actual costs. Assigning or subletting the unit, or agreeing with the landlord to end the lease, limits what you owe.",
   },
   {
     q: "Does my landlord have to try to re-rent?",
@@ -105,7 +114,7 @@ export default function BreakingALeaseCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="October 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="October 2026" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white text-sm">
@@ -157,6 +166,7 @@ export default function BreakingALeaseCanadaPage() {
                 </p>
               </div>
 
+              <ContextCta variant="lawyer" ctaId="breaking_a_lease_canada_lawyer_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

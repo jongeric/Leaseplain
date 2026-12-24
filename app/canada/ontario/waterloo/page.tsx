@@ -22,7 +22,7 @@ const cityRights = [
   "University of Waterloo and Wilfrid Laurier students can access free legal help through student legal services organizations.",
   "Co-op sublets are common in Waterloo — the RTA permits subletting with landlord consent; a landlord cannot unreasonably withhold consent.",
   "A landlord cannot refuse to allow a sublet simply because it is for a 4-month co-op term.",
-  "Rent increases are limited to the annual Ontario guideline, even in student housing.",
+  "Rent increases for rent-controlled units (first occupied on or before November 15, 2018) are limited to the annual Ontario guideline, including in student housing. Units first occupied after that date are exempt from the guideline.",
 ];
 
 const cityLeaseIssues = [
@@ -123,13 +123,25 @@ export default function WaterlooPage() {
                 <h3 className="font-semibold text-blue-900 mb-3">Co-op Sublets in Waterloo — Your Legal Rights</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Under s. 97 of the Ontario RTA, a tenant may sublet their unit to another person with
-                  the consent of the landlord. Critically, s. 97(4) specifies that a landlord cannot
+                  the consent of the landlord. Critically, s. 97(2) specifies that a landlord cannot
                   arbitrarily or unreasonably withhold consent to a sublet. A "no sublet" clause in
                   your lease is void under the RTA and cannot be enforced. The practical process: give
                   your landlord written notice of the proposed sublet, provide reasonable information
                   about the subtenant, and if the landlord refuses without reasonable grounds, you can
                   file an application with the LTB. UWaterloo Student Legal Services can help you
                   navigate this process at no cost.
+                </p>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Waterloo&apos;s Rental Licensing and Renovation Rules</h2>
+                <p className="text-slate-700 text-sm leading-relaxed mb-3">
+                  New rental licensing requirements started in Waterloo on July 1, 2026. A long-term rental licence is needed for a unit rented out for more than 30 days at a time, except units in apartment buildings. The City defines an apartment building as a residential building with 3 or more storeys and 5 or more units, where each unit has access to a shared interior hallway and units enter and exit through a shared ground-floor entrance. Houses, duplexes, townhouses, and secondary and basement units are among the rentals that need a licence.{" "}
+                  <a href="https://www.waterloo.ca/building-and-renovating/residential-rental-licences/get-a-long-term-rental-licence/" className="text-blue-600 hover:underline" rel="noopener">City of Waterloo: long-term rental licence</a>
+                </p>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Waterloo also has a Rental Renovation Licensing Bylaw for renovictions. A landlord who issues an N13 notice must apply for a Rental Renovation Licence within 7 days, and the notice must give at least 120 days&apos; written notice before the termination date. An N13 notice is not an eviction order; only the Landlord and Tenant Board can issue one, and a tenant can challenge the eviction at the LTB. After the renovations, the tenant has the right of first refusal to return, paying the same rent plus any increases allowed under provincial rules.{" "}
+                  <a href="https://www.waterloo.ca/building-and-renovating/residential-rental-licences/renovictions-and-tenant-rights/" className="text-blue-600 hover:underline" rel="noopener">City of Waterloo: renovictions and tenant rights</a>
                 </p>
               </div>
 
@@ -166,7 +178,7 @@ export default function WaterlooPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>Landlord and Tenant Board (LTB)</strong> — online applications at Tribunals Ontario; no filing fee for most tenant applications</span>
+                    <span><strong>Landlord and Tenant Board (LTB)</strong> — online applications at Tribunals Ontario; most tenant applications cost $53 to file ($48 online)</span>
                   </li>
                 </ul>
               </div>

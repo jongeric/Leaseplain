@@ -48,9 +48,9 @@ Canada, by province:
 - [Landlord Entry Rules by Province](https://leaseplain.com/landlord-entry-rules-canada)
 - [Breaking a Lease by Province](https://leaseplain.com/breaking-a-lease-canada)
 - [Pet Rules by Province](https://leaseplain.com/pet-rules-by-province-canada)
-- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): Rentals.ca October 2026 data, refreshed monthly
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): Rentals.ca November 2026 data, refreshed monthly
 - [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Updated December 2026
-- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): Updated September 2026
+- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): Updated December 2026
 - [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Fees checked December 2026
 
 United States, by state:
@@ -116,7 +116,6 @@ United States, by state:
 - [Can't Pay Rent This Winter? Your Options Before Eviction](https://leaseplain.com/blog/cant-pay-rent-this-winter-canada)
 - [Holiday Guests: How Long Can Visitors Stay?](https://leaseplain.com/blog/holiday-guests-how-long-can-visitors-stay-canada)
 - [How Much Does a Tenant Lawyer Cost in Canada?](https://leaseplain.com/blog/tenant-lawyer-cost-canada)
-- [Subletting Without the Landlord's Permission: Your Rights](https://leaseplain.com/blog/subletting-without-permission-canada)
 - [Can My Landlord Evict Me to Move In a Family Member? (By Province)](https://leaseplain.com/blog/n12-own-use-eviction-family-member-canada)
 - [Is My Landlord Required to Provide Heat? Minimum Temperatures in Canada](https://leaseplain.com/blog/landlord-must-provide-heat-canada)
 - [Quiet Enjoyment & Noise Complaints: Tenant Rights in Canada](https://leaseplain.com/blog/quiet-enjoyment-noise-complaints-canada)
@@ -251,7 +250,17 @@ United States, by state:
 - [Lease Glossary](https://leaseplain.com/glossary)
 - [Answers](https://leaseplain.com/answers): Short, direct answers to common questions
 - [Editorial Policy](https://leaseplain.com/editorial-policy)
-- [For Lawyers](https://leaseplain.com/for-lawyers): Directory listing for tenant-side lawyers & paralegals
-- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer)
+- [For Lawyers](https://leaseplain.com/for-lawyers): Free verified directory listings for tenant-rights lawyers across all 10 Canadian provinces and licensed Ontario paralegals
+- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer): 30-city Canadian directory of free clinics, duty counsel, paralegals, and tenant lawyers
+- [Tenant Legal Help in Ontario](https://leaseplain.com/tenant-legal-help/ontario)
+- [Tenant Legal Help in British Columbia](https://leaseplain.com/tenant-legal-help/british-columbia)
+- [Tenant Legal Help in Alberta](https://leaseplain.com/tenant-legal-help/alberta)
+- [Tenant Legal Help in Quebec](https://leaseplain.com/tenant-legal-help/quebec)
+- [Tenant Legal Help in Manitoba](https://leaseplain.com/tenant-legal-help/manitoba)
+- [Tenant Legal Help in Nova Scotia](https://leaseplain.com/tenant-legal-help/nova-scotia)
+- [Tenant Legal Help in Saskatchewan](https://leaseplain.com/tenant-legal-help/saskatchewan)
+- [Tenant Legal Help in New Brunswick](https://leaseplain.com/tenant-legal-help/new-brunswick)
+- [Tenant Legal Help in Prince Edward Island](https://leaseplain.com/tenant-legal-help/prince-edward-island)
+- [Tenant Legal Help in Newfoundland and Labrador](https://leaseplain.com/tenant-legal-help/newfoundland-and-labrador)
 - [About LeasePlain](https://leaseplain.com/about)
 - [Contact](https://leaseplain.com/contact)

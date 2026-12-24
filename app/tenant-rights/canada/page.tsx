@@ -43,7 +43,7 @@ const provinces = [
     name: "British Columbia",
     legislation: "Residential Tenancy Act",
     body: "Residential Tenancy Branch (RTB)",
-    rentControl: "Annual allowable increase set by government (2.3% for 2026, down from 3.0% in 2025); applies to all units",
+    rentControl: "Annual allowable increase set from BC inflation (2.3% for 2026, 2.2% for 2027); no new-building exemption",
     deposit: "Max 0.5 months rent (security deposit) + 0.5 months rent (pet deposit if allowed)",
     notice: "1 month from tenant; 1–4 months from landlord depending on reason",
     href: "/tenant-rights/british-columbia",
@@ -54,16 +54,16 @@ const provinces = [
     name: "Alberta",
     legislation: "Residential Tenancies Act",
     body: "Residential Tenancy Dispute Resolution Service (RTDRS)",
-    rentControl: "No province-wide rent control; any increase permitted with 3 months written notice; once per 12 months",
-    deposit: "Maximum 1 month's rent; must be held in trust; interest required annually; returned within 10 days",
-    notice: "1 month from tenant; 3 months from landlord for personal use",
+    rentControl: "No province-wide rent control; no increase until 365 days have passed since the last increase or the start of the tenancy, and none during a fixed term; periodic tenancy notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy",
+    deposit: "Maximum 1 month's rent; must be held in trust; interest required annually; within 10 days of the tenant giving up possession, the landlord returns the deposit plus interest, or the balance with a statement of account or an estimate of deductions; any final statement and money owing are due within 30 days",
+    notice: "Month-to-month: 1 full tenancy month from tenant; 3 full tenancy months from landlord, only for a reason the Act allows (e.g. landlord or relative moving in); 1 year for major renovations or condo conversion",
     href: "/tenant-rights/alberta",
     color: "bg-amber-50 border-amber-200",
     badgeColor: "bg-amber-100 text-amber-800",
   },
   {
     name: "Quebec",
-    legislation: "Civil Code of Quebec / Act Respecting Lessor and Lessee",
+    legislation: "Civil Code of Québec / Act respecting the Administrative Housing Tribunal",
     body: "Tribunal administratif du logement (TAL)",
     rentControl: "TAL formula-based revision; tenant can refuse any increase and force TAL arbitration",
     deposit: "Security deposits are ILLEGAL in Quebec; no advance payment exceeding 1 month's rent",
@@ -76,8 +76,8 @@ const provinces = [
     name: "Manitoba",
     legislation: "The Residential Tenancies Act",
     body: "Residential Tenancies Branch",
-    rentControl: "Annual guideline (1.8% for 2026, down from 3% in 2025); above-guideline applications permitted",
-    deposit: "Maximum 0.5 months rent; interest required",
+    rentControl: "Annual guideline (1.8% for 2026, 3.0% for 2027); above-guideline applications permitted",
+    deposit: "Maximum 0.5 months rent; separate pet damage deposit up to 1 month's rent if pets allowed (not for service animals); interest required",
     notice: "1 month from tenant; varies by reason for landlord",
     href: "/canada/manitoba",
     color: "bg-red-50 border-red-200",
@@ -87,8 +87,8 @@ const provinces = [
     name: "Saskatchewan",
     legislation: "The Residential Tenancies Act, 2006",
     body: "Office of Residential Tenancies (ORT)",
-    rentControl: "No rent control; any amount with proper notice; once per 12 months",
-    deposit: "Maximum 1 month's rent; plus 0.5 months for pets",
+    rentControl: "No rent control; any amount with long written notice (12 months, or 6 months for landlords in approved associations)",
+    deposit: "Maximum 1 month's rent, including any pet deposit",
     notice: "1 month (monthly tenancy) from tenant; 3 months (annual) from landlord",
     href: "/canada/saskatchewan",
     color: "bg-orange-50 border-orange-200",
@@ -103,7 +103,7 @@ const tribunalTable = [
   { province: "Quebec", tribunal: "Tribunal administratif du logement (TAL)", fee: "Varies", website: "tal.gouv.qc.ca" },
   { province: "Manitoba", tribunal: "Residential Tenancies Branch", fee: "$50 (compensation claim)", website: "manitoba.ca/rtb" },
   { province: "Saskatchewan", tribunal: "Office of Residential Tenancies (ORT)", fee: "$50", website: "saskatchewan.ca/ort" },
-  { province: "New Brunswick", tribunal: "Residential Tenancy Tribunal (RTT)", fee: "Confirm with the RTT", website: "snb.ca/rtt" },
+  { province: "New Brunswick", tribunal: "Tenant and Landlord Relations Office", fee: "No fee for a rent-increase review", website: "gnb.ca/renting" },
   { province: "Nova Scotia", tribunal: "Residential Tenancies Program", fee: "$31.15", website: "novascotia.ca/tenancies" },
   { province: "PEI", tribunal: "Director of Residential Tenancy (IRAC)", fee: "Confirm with IRAC", website: "irac.pe.ca" },
 ];
@@ -113,17 +113,17 @@ const depositTable = [
   { province: "British Columbia", securityDeposit: "0.5 months rent", lastMonthRent: "Not separate", petDeposit: "0.5 months rent (if pets allowed)", keyDeposit: "No", interest: "Yes (set by RTB)" },
   { province: "Alberta", securityDeposit: "1 month rent (max)", lastMonthRent: "No", petDeposit: "No separate limit", keyDeposit: "No", interest: "Yes, annually" },
   { province: "Quebec", securityDeposit: "ILLEGAL", lastMonthRent: "ILLEGAL", petDeposit: "ILLEGAL", keyDeposit: "No", interest: "N/A" },
-  { province: "Manitoba", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes" },
-  { province: "Saskatchewan", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "0.5 months rent", keyDeposit: "No", interest: "No" },
+  { province: "Manitoba", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "Up to 1 month (not service animals)", keyDeposit: "No", interest: "Yes" },
+  { province: "Saskatchewan", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "Allowed; combined with security deposit max 1 month", keyDeposit: "No", interest: "Only if tenancy lasts 5+ years" },
   { province: "New Brunswick", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "No" },
   { province: "Nova Scotia", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes" },
-  { province: "PEI", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "No (held in trust)" },
+  { province: "PEI", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes, at the set rate" },
 ];
 
 const universalRights = [
   {
-    right: "Right to a Written Lease",
-    detail: "Most provinces require landlords to provide a written tenancy agreement. Ontario requires the use of the standard lease form for most residential tenancies. A written lease protects both parties and documents the agreed-upon terms.",
+    right: "Written and Verbal Leases",
+    detail: "A written lease protects both sides, but a verbal tenancy agreement can still be legally binding. Ontario requires landlords to use the standard lease form for most residential tenancies.",
   },
   {
     right: "Right to Habitability",
@@ -139,11 +139,11 @@ const universalRights = [
   },
   {
     right: "Right to Interest on Deposits",
-    detail: "In provinces where deposits are permitted, landlords are typically required to pay interest on the deposit annually. Ontario requires annual interest on last month's rent equal to the rent increase guideline. BC and Alberta also require interest. Quebec prohibits deposits entirely.",
+    detail: "In provinces where deposits are permitted, interest rules vary: Ontario requires annual interest on the last month's rent deposit at the rent increase guideline, while Saskatchewan requires interest only for tenancies of five years or more, New Brunswick pays none to the tenant, and Quebec prohibits deposits entirely.",
   },
   {
     right: "Right to Dispute at a Tribunal",
-    detail: "Every province has a tribunal or dispute resolution body where tenants can file complaints against landlords for illegal rent increases, failure to return deposits, unlawful entry, failure to make repairs, and more. Filing fees for tenants are low or free in most provinces.",
+    detail: "Every province has a tribunal or dispute resolution body where tenants can file complaints against landlords for illegal rent increases, failure to return deposits, unlawful entry, failure to make repairs, and more. Filing fees for tenants vary by province, from $20 in Newfoundland and Labrador to $100 in British Columbia, and many provinces offer fee waivers.",
   },
   {
     right: "Protection Against Retaliatory Eviction",
@@ -162,7 +162,7 @@ const faqItems = [
   },
   {
     q: "How do I file a complaint against my landlord in Canada?",
-    a: "Each province has its own tribunal. In Ontario, file an application at the Landlord and Tenant Board (tribunalsontario.ca/ltb). In BC, apply for dispute resolution at the Residential Tenancy Branch (gov.bc.ca/tenants). In Alberta, file at the RTDRS (rtdrs.alberta.ca). In Quebec, file at the TAL (tal.gouv.qc.ca). Most applications can be filed online. Filing fees range from free (New Brunswick, Nova Scotia, PEI, Manitoba) to roughly $75–$200+ (Ontario, BC, Alberta). Gather all relevant documents — your lease, written notices, photographs, and any correspondence — before filing.",
+    a: "Each province has its own tribunal. In Ontario, file an application at the Landlord and Tenant Board (tribunalsontario.ca/ltb). In BC, apply for dispute resolution at the Residential Tenancy Branch (gov.bc.ca/tenants). In Alberta, file at the RTDRS (rtdrs.alberta.ca). In Quebec, file at the TAL (tal.gouv.qc.ca). Most applications can be filed online. Filing fees vary: for example, Ontario tenant applications cost $53 ($48 online), BC dispute resolution costs $100, Alberta's RTDRS charges $75 or $150, Manitoba charges $50 for a tenant compensation claim, Nova Scotia charges $31.15 for a Form J application, and Newfoundland and Labrador charges $20. Fee waivers are available in several provinces. Gather all relevant documents — your lease, written notices, photographs, and any correspondence — before filing.",
   },
   {
     q: "Can a landlord evict me without going to a tribunal in Canada?",
@@ -306,7 +306,7 @@ export default function CanadaTenantRightsPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-3">Provincial Tribunal Comparison</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6 max-w-3xl">
               Every province has a dedicated body for resolving landlord-tenant disputes. Filing fees
-              for tenants are low or free in most jurisdictions — never let cost be a barrier to
+              for tenants vary by province, from $20 in Newfoundland and Labrador to $100 in British Columbia, and many provinces offer fee waivers — never let cost be a barrier to
               asserting your rights.
             </p>
             <div className="overflow-x-auto rounded-xl border border-slate-100 shadow-sm">
@@ -395,8 +395,8 @@ export default function CanadaTenantRightsPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-3">Rent Increase Rules Across Canada</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6 max-w-3xl">
               Whether and how much a landlord can raise your rent depends entirely on your province.
-              Some have strict caps; others have no cap at all. All provinces require proper written
-              notice and limit increases to once every 12 months.
+              Some have strict caps; others have no cap at all. Provinces require written
+              notice of an increase, and most limit increases to once every 12 months; in Quebec, rent is revised when the lease is renewed.
             </p>
             <div className="grid md:grid-cols-3 gap-4 mb-8">
               <div className="bg-green-50 border border-green-100 rounded-xl p-5">
@@ -457,7 +457,7 @@ export default function CanadaTenantRightsPage() {
                 },
                 {
                   theme: "Notice Periods Range from 30 to 90+ Days",
-                  detail: "Most provinces require 30–60 days written notice from tenants to end a tenancy. Landlord-initiated notice periods are longer and vary by reason — personal use, sale, renovation, or non-payment — typically 60–120 days.",
+                  detail: "Tenant notice to end a month-to-month tenancy is one month in most provinces, but Ontario requires 60 days and Quebec's rules depend on the lease. Landlord notice periods vary by province and reason — personal use, sale, renovation, or non-payment.",
                 },
                 {
                   theme: "Dispute Mechanisms are Province-Specific",

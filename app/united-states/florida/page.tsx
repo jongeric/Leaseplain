@@ -14,8 +14,8 @@ import { UsStateQuickLinks } from "@/components/UsQuickLinks";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Florida Tenant Rights 2026: Deposits, Eviction & Notice | LeasePlain",
-  description: "Florida tenant rights under Chapter 83: security-deposit return deadlines, the 3-day eviction notice, 12-hour landlord entry rule, and why Florida has no rent control. A plain-English guide.",
+  title: "Florida Tenant Rights 2026: Rent Increases, Deposits & Eviction | LeasePlain",
+  description: "Florida tenant rights under Chapter 83: security-deposit return deadlines, the 3-day eviction notice, 24-hour landlord entry rule, and why Florida has no rent control. A plain-English guide.",
   path: "/united-states/florida",
   ogDescription: "Florida tenant rights: deposits, eviction notice, landlord entry, and rent-control preemption.",
 });
@@ -27,7 +27,7 @@ const protections = [
   "Ending a month-to-month tenancy takes 30 days' written notice (raised from 15 by a 2023 law); a year-to-year tenancy takes 60 days.",
   "Non-payment of rent requires a 3-day notice (excluding weekends and legal holidays) before the landlord can file an eviction (Fla. Stat. § 83.56).",
   "For repairs, the tenant gives 7 days' written notice; if the landlord doesn't comply, the tenant may withhold rent or terminate.",
-  "A landlord must give at least 12 hours' notice to enter for repairs and may enter only between 7:30 a.m. and 8:00 p.m. (Fla. Stat. § 83.53).",
+  "A landlord must give at least 24 hours' notice to enter for repairs and may enter only between 7:30 a.m. and 8:00 p.m. (Fla. Stat. § 83.53).",
 ];
 
 const cities = [
@@ -37,10 +37,11 @@ const cities = [
 ];
 
 const faqItems = [
-  { q: "Does Florida have rent control?", a: "No. Florida has no rent control, and a 2023 state law bars cities and counties from enacting it. A landlord can raise rent by any amount with proper notice — at least 30 days for a month-to-month tenancy and 60 days for a year-to-year tenancy — and the rent is fixed during a lease term." },
+  { q: "Can a landlord raise rent without notice in Florida?", a: "Florida has no rent control and Chapter 83 does not set a specific notice period for raising rent. Rent can't be raised during a fixed lease term unless the lease allows it. On a month-to-month tenancy, either side can end the tenancy with at least 30 days' written notice, so check your lease for any notice terms about increases.", },
+  { q: "Does Florida have rent control?", a: "No. Florida has no rent control, and a 2023 state law bars cities and counties from enacting it. A landlord can raise rent by any amount, but not during a fixed lease term unless the lease allows it. Chapter 83 sets no specific notice period for a rent increase; it does require written notice to end a tenancy without a specific term (at least 30 days for month-to-month, 60 days for year-to-year)." },
   { q: "What is the security deposit limit in Florida?", a: "Florida sets no cap on the deposit amount. The landlord must hold it in a separate account (or post a surety bond). If they make no claim, they must return it within 15 days; if they intend to keep any of it, they must send written notice within 30 days or forfeit the claim (Fla. Stat. § 83.49)." },
   { q: "How much notice does a Florida landlord give before eviction?", a: "For non-payment of rent, a 3-day notice to pay or vacate (excluding weekends and legal holidays). To end a month-to-month tenancy, 30 days' notice; a year-to-year tenancy, 60 days. Only a court can order an eviction — a landlord can't lock you out." },
-  { q: "Can a Florida landlord enter without notice?", a: "No. Under Fla. Stat. § 83.53, a landlord must give at least 12 hours' notice to enter for repairs and may enter only between 7:30 a.m. and 8:00 p.m. Entry must be for a reasonable purpose, and a genuine emergency is the exception." },
+  { q: "Can a Florida landlord enter without notice?", a: "No. Under Fla. Stat. § 83.53, a landlord must give at least 24 hours' notice to enter for repairs and may enter only between 7:30 a.m. and 8:00 p.m. Entry must be for a reasonable purpose, and a genuine emergency is the exception." },
   { q: "What are Florida tenants' rights regarding repairs?", a: "A Florida landlord must keep the unit compliant with building codes and fit for habitation. A tenant gives 7 days' written notice of a needed repair; if the landlord doesn't comply, the tenant may withhold rent or terminate the lease (Fla. Stat. § 83.56)." },
 ];
 
@@ -95,8 +96,8 @@ export default function FloridaPage() {
                 <KeyTakeaways items={[
                   "Florida has <strong>no rent control</strong> (a 2023 state law bars cities and counties from enacting it).",
                   "There's <strong>no cap</strong> on the deposit; return it within <strong>15 days</strong> (no claim) or send written notice within <strong>30 days</strong> to keep any.",
-                  "Rent-increase/termination notice: <strong>30 days (month-to-month), 60 days (year-to-year)</strong>.",
-                  "Entry needs at least <strong>12 hours' notice</strong>, between 7:30 a.m. and 8:00 p.m. (§ 83.53).",
+                  "Notice to end a tenancy: <strong>30 days (month-to-month), 60 days (year-to-year)</strong>.",
+                  "Entry needs at least <strong>24 hours' notice</strong>, between 7:30 a.m. and 8:00 p.m. (§ 83.53).",
                   "For repairs, give <strong>7 days' written notice</strong>; then you may withhold rent or terminate (§ 83.56).",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_after_takeaways" />
@@ -177,6 +178,10 @@ export default function FloridaPage() {
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "Eviction Notice Periods by State", href: "/united-states/eviction-notice-periods-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Florida?", href: "/answers/how-much-can-my-landlord-raise-rent-in-florida" },
+                      { label: "What is the security deposit limit in Florida?", href: "/answers/what-is-the-security-deposit-limit-in-florida" },
+                      { label: "Can my landlord enter without notice in Florida?", href: "/answers/can-my-landlord-enter-without-notice-in-florida" },
+                      { label: "How much notice to evict in Florida?", href: "/answers/how-much-notice-to-evict-in-florida" },
                       { label: "Texas Tenant Rights", href: "/united-states/texas" },
                     ].map((l) => (
                       <li key={l.href}>

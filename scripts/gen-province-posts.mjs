@@ -1,7 +1,7 @@
 // Generates province blog post page.tsx files from content specs so the
 // scaffolding (schema, hero, TOC, FAQ, aside) stays identical to the existing
 // hand-written posts while the prose lives in data. Run: node scripts/gen-province-posts.mjs
-import { writeFileSync, mkdirSync } from "node:fs";
+import { writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { POSTS } from "./province-posts-data.mjs";
 
 const esc = (s) => s.replace(/\\/g, "\\\\").replace(/`/g, "\\`").replace(/\$\{/g, "\\${");
@@ -199,6 +199,24 @@ ${related}
   );
 }
 `;
+}
+
+// GUARD (December 2026): every page this generator can produce has since been
+// hand-corrected against official sources (NB Office vs Tribunal, no NB deposit
+// interest, rent caps, SK/PEI/MB/QC/BC fixes, Key Takeaways, Sources, etc.), and
+// province-posts-data.mjs was NOT kept in sync. Running it over an existing page
+// would silently reintroduce claims we removed. So it never overwrites: it only
+// writes pages that do not exist yet, and it stops with an error if any target
+// exists. To regenerate a page on purpose, delete that page.tsx first and then
+// re-verify every claim in the data entry against the official source.
+const existing = POSTS.filter((p) => existsSync(`app/blog/${p.slug}/page.tsx`));
+if (existing.length) {
+  console.error(
+    `gen-province-posts: refusing to overwrite ${existing.length} existing page(s):\n  ` +
+      existing.map((p) => `app/blog/${p.slug}/page.tsx`).join("\n  ") +
+      "\nThe data in scripts/province-posts-data.mjs is stale (see the header there). Nothing was written.",
+  );
+  process.exit(1);
 }
 
 for (const p of POSTS) {

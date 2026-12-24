@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -18,12 +19,12 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back | LeasePlain",
-  description: "In Ontario your landlord can only collect a last month's rent (LMR) deposit — not a damage or cleaning deposit. Learn what it can be used for, the interest you are owed each year, and how to get it back.",
+  description: "Ontario landlords can only collect a last month's rent deposit, up to one month's rent. Interest is owed every year at the guideline rate: 2.1% in 2026, 1.9% in 2027.",
   path: "/blog/last-months-rent-deposit-ontario",
-  ogDescription: "Your Ontario landlord can only hold a last month's rent deposit — not a damage deposit. Here is what it covers, the interest you are owed, and how to get it back.",
+  ogDescription: "Ontario allows only a last month's rent deposit. What it covers, the yearly interest (1.9% for 2027), and how to claim it back with a T1.",
   type: "article",
   publishedTime: "2026-08-03T00:00:00Z",
-  modifiedTime: "2026-08-03T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/last-months-rent-deposit-ontario/opengraph-image.png",
   keywords: [
     "last month's rent deposit ontario",
@@ -37,23 +38,23 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Can my landlord charge a damage deposit in Ontario?",
-    a: "No. Ontario's Residential Tenancies Act only permits a rent deposit (last month's rent). Damage deposits, cleaning deposits, key deposits above actual cost, and pet deposits are not allowed. A landlord who collects one is holding money illegally, and you can apply to the Landlord and Tenant Board to recover it.",
+    a: "No. Ontario's standard-lease guide says a rent deposit cannot be used as a damage deposit and lists damage and pet deposits as examples of deposits, fees or penalties the Residential Tenancies Act doesn't permit. If you paid one, ask for it back in writing and, if needed, file a T1 application with the Landlord and Tenant Board (for illegal charges paid in the last 12 months).",
   },
   {
-    q: "How much interest is owed on a last month's rent deposit?",
-    a: "Your landlord must pay interest on your rent deposit every 12 months at the annual rent increase guideline rate. For 2026 the guideline — and therefore the deposit interest rate — is 2.1%. The interest can be paid to you directly or applied to top up the deposit when your rent increases.",
+    q: "How much interest is owed on a last month's rent deposit in Ontario?",
+    a: "The landlord must pay interest every year at the rent increase guideline rate in effect when the payment becomes due. The guideline was 2.1% for 2026 and is 1.9% for 2027 — about $42 and $38 on a $2,000 deposit.",
   },
   {
     q: "Can my landlord use my last month's rent deposit for damage or cleaning?",
-    a: "No. The deposit can only be applied to the rent for the final rental period of your tenancy. It cannot be used for damage, cleaning, unpaid utilities, or arrears that come up during the tenancy. If your landlord believes you caused damage, they must apply to the LTB separately.",
+    a: "No. The Landlord and Tenant Board's guide says the rent deposit can only be used as the rent payment for the last month or week before you move out, and nothing else, such as repairing damage. A landlord who thinks you owe money for damage has to apply to the LTB.",
   },
   {
-    q: "Do I get my last month's rent deposit back when I move out?",
-    a: "Usually you do not receive it back as cash, because it is applied to your actual last month of rent. If you paid more into the deposit than your final month's rent (for example, unpaid interest, or the deposit exceeds one month), the landlord owes you the difference, and you can file a T1 application to recover it.",
+    q: "Do I get my last month's rent deposit back when I move out of an Ontario rental?",
+    a: "Usually it isn't returned as cash because it covers your final rental period. If the landlord didn't use it for that period and didn't return it, or owes you interest, you can file a T1 application with the LTB. For a deposit the landlord kept, you must apply within 12 months of the date the money was retained.",
   },
   {
     q: "Can my landlord ask me to top up my deposit when rent goes up?",
-    a: "Yes. Because the deposit can equal up to one month's rent, a landlord may ask you to increase it after a lawful rent increase. In practice the annual interest owed on the deposit is often applied toward that top-up, so no additional payment is needed.",
+    a: "Yes. When the landlord gives a rent increase notice, the landlord can also ask you to increase the rent deposit by the same amount. The deposit still can't be more than one month's rent.",
   },
 ];
 
@@ -61,11 +62,11 @@ export default function LastMonthsRentDepositOntarioPage() {
   return (
     <>
       <ArticleSchema
-        headline="Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back"
-        description="In Ontario your landlord can only collect a last month's rent (LMR) deposit — not a damage or cleaning deposit. Learn what it can be used for, the interest you are owed each year, and how to get it back."
+        headline={"Last Month's Rent Deposit in Ontario: Rules, Interest, and Getting It Back"}
+        description={"Ontario landlords can only collect a last month's rent deposit of up to one month's rent, usable only for the last rental period. Interest is owed every year at the rent increase guideline rate (2.1% for 2026, 1.9% for 2027). Unpaid money can be claimed with a T1 application."}
         url="https://leaseplain.com/blog/last-months-rent-deposit-ontario"
         datePublished="2026-08-03"
-        dateModified="2026-08-03"
+        dateModified="2026-12-14"
         keywords={[
           "last month's rent deposit ontario",
           "LMR deposit ontario",
@@ -122,10 +123,7 @@ export default function LastMonthsRentDepositOntarioPage() {
                 Last Month&apos;s Rent Deposit in Ontario: Rules, Interest, and Getting It Back
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                In Ontario, the only deposit your landlord can legally collect is a last month&apos;s
-                rent (LMR) deposit — never a damage or cleaning deposit. Here is exactly what it can
-                be used for, the interest you are owed every year, and how to recover money you are
-                owed when you leave.
+                In Ontario the only deposit a landlord can collect is a last month&apos;s rent deposit, capped at one month&apos;s rent and usable only for your final rental period — never for damage or cleaning. The landlord must pay you interest every year at the rent increase guideline rate: 2.1% in 2026 and 1.9% in 2027.
               </p>
             </div>
           </section>
@@ -134,109 +132,46 @@ export default function LastMonthsRentDepositOntarioPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Ontario allows only a <strong>last month's rent (LMR) deposit</strong> — damage, cleaning, and pet deposits are illegal.",
-                  "The LMR can only be applied to your <strong>final month's rent</strong> — never to damage, cleaning, or arrears.",
-                  "Your landlord must pay <strong>interest every 12 months</strong> at the rent-increase guideline rate (2.1% for 2026).",
-                  "You usually don't get it back as cash — it covers your last month; overpayments are recoverable with a <strong>T1</strong>.",
-                  "A landlord can ask you to <strong>top up</strong> the deposit after a lawful rent increase (often covered by the interest owed).",
+                  "Ontario allows only a <strong>rent deposit</strong> (last month's rent), up to one month's rent — damage and pet deposits aren't permitted.",
+                  "It can only be used as rent for your <strong>last rental period</strong>, not for damage, cleaning or arrears.",
+                  "Interest is owed <strong>every year</strong> at the rent increase guideline rate: <strong>2.1% (2026), 1.9% (2027)</strong>.",
+                  "When rent goes up, a landlord can ask you to <strong>raise the deposit by the same amount</strong>.",
+                  "Unpaid interest or a deposit not applied or returned: file a <strong>T1</strong> with the LTB — mind the <strong>12-month</strong> limits.",
                 ]} />
                 <ContextCta variant="deposit" province="ON" interest ctaId="blog_last_months_rent_deposit_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What Deposit Can a Landlord Actually Charge?</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Ontario&apos;s <em>Residential Tenancies Act</em> (RTA) is unusually protective on
-                    this point. The only deposit a landlord may collect is a <strong>rent deposit</strong>,
-                    commonly called last month&apos;s rent (LMR). It cannot be more than one month&apos;s
-                    rent (or one rental period&apos;s rent, if you pay weekly), and it must be collected
-                    at or before the start of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    That means the following are <strong>not</strong> allowed in Ontario:
-                  </p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li>Damage deposits or &quot;security&quot; deposits</li>
-                    <li>Cleaning deposits</li>
-                    <li>Pet deposits</li>
-                    <li>Key or fob deposits above the landlord&apos;s actual replacement cost (a refundable key deposit at true cost is permitted)</li>
-                    <li>Any deposit larger than one month&apos;s rent</li>
-                  </ul>
-                  <p className="text-slate-700 leading-relaxed mt-3">
-                    If a landlord asks for &quot;first, last, and a damage deposit,&quot; the damage
-                    deposit portion is illegal. You are entitled to get it back, and you can apply to
-                    the Landlord and Tenant Board (LTB) to recover it.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What deposit can an Ontario landlord charge?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">The only deposit an Ontario landlord can collect is a <strong>rent deposit</strong>, usually called last month&apos;s rent (LMR). The Landlord and Tenant Board (LTB) says it can be collected on or before the start of a new tenancy and can&apos;t be more than <strong>one month&apos;s rent</strong> (or one week&apos;s rent if you pay weekly). The province&apos;s standard-lease guide is just as direct: a rent deposit cannot be used as a damage deposit, and a lease can&apos;t require deposits, fees or penalties the Act doesn&apos;t permit — it names <strong>damage and pet deposits</strong> as examples.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">A key deposit is the one other deposit the standard lease provides for, and the guide says the law limits both its amount and how it is treated. Charges such as key money, premiums, fees, bonuses, commissions or penalties are illegal charges you can ask the LTB to order back (T1 instructions). A landlord can charge a tenant the reasonable cost of replacement keys for lost keys, but not if the landlord decided to change the locks.</p>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What can a last month&apos;s rent deposit be used for?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Only one thing: the rent for the <strong>last rental period</strong> of your tenancy. The LTB&apos;s guide says it cannot be used for anything else, such as repairing damage. That means your landlord can&apos;t apply it to damage, cleaning, utilities or mid-tenancy arrears. If a landlord thinks you owe money for damage, the route is an application to the LTB, not quietly keeping the deposit.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">A landlord must give you a receipt for a rent deposit if you ask for one (and a former tenant, if they ask within 12 months after the tenancy ends), and can&apos;t charge for the receipt. Keep it — it&apos;s your proof of how much you paid and when.</p>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How much interest does a landlord owe on a last month&apos;s rent deposit?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">A landlord must pay you interest on the rent deposit <strong>every year</strong>, at a rate equal to the rent increase guideline in effect when the interest payment becomes due (T1 instructions). The guideline was <strong>2.1% for 2026</strong> and the province has set it at <strong>1.9% for 2027</strong>, so an interest payment that falls due in 2027 is calculated at 1.9%.</p>
+                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3"><li><strong>$2,000 deposit, 2.1% (2026):</strong> $42 for the year.</li><li><strong>$2,000 deposit, 1.9% (2027):</strong> $38 for the year.</li></ul>
+                  <p className="text-slate-700 leading-relaxed mb-3">The LTB&apos;s own example: a $1,000 deposit paid August 1, 2013, with $8.00 (0.8%, the 2014 guideline) due July 31, 2014, and the next payment due July 31, 2015 at the 2015 guideline of 1.6%. If your landlord hasn&apos;t paid, ask in writing and note the amount you calculate; the T1 application lets you claim unpaid interest on the deposit (Reason 5).</p>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Can a landlord ask me to top up my deposit when rent goes up?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Yes. The LTB&apos;s guide says that when a landlord gives a notice of rent increase, the landlord can also ask the tenant to increase the rent deposit by the same amount — which keeps the deposit equal to one period&apos;s rent. The deposit still can&apos;t exceed one month&apos;s rent.</p>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How do I get my money back when I move out?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Because the deposit is applied to your final rental period, most tenants don&apos;t get a cheque: it simply covers that last month. You are owed money back if the landlord didn&apos;t use the deposit for the last rental period and didn&apos;t return it, owes you interest on it, or collected an illegal charge such as a damage deposit.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">Ask the landlord in writing first. If that fails, file a <strong>T1 application</strong> (Tenant Application for a Rebate of Money the Landlord Owes) with the LTB. The T1 instructions set time limits: you can only apply for illegal charges you paid in the last 12 months, and for a last month&apos;s rent deposit the landlord kept, you must apply within 12 months of the date the landlord retained the money illegally — so don&apos;t wait. The LTB can be reached at 1-888-332-3234 (toll-free) or 416-645-8080 (Toronto).</p>
                 </div>
 
+                <ContextCta variant="lawyer" ctaId="blog_last_months_rent_deposit_ontario_lawyer_before_faq" />
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What the Deposit Can — and Can&apos;t — Be Used For</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    The rent deposit can only ever be applied to the rent for the <strong>last rental
-                    period</strong> of your tenancy. It is not a fund your landlord can dip into during
-                    the tenancy. Specifically, your landlord cannot use it to cover:
-                  </p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>Damage to the unit (real or alleged)</li>
-                    <li>Cleaning after you move out</li>
-                    <li>Unpaid utility bills</li>
-                    <li>Rent arrears that come up partway through the tenancy</li>
-                  </ul>
-                  <p className="text-slate-700 leading-relaxed">
-                    If your landlord believes you owe money for damage, the correct process is to apply
-                    to the LTB and prove it — not to quietly keep your deposit. For where the line
-                    between chargeable damage and ordinary use falls, see our guide on{" "}
-                    <Link href="/blog/normal-wear-and-tear-vs-damage-canada" className="text-blue-600 hover:underline">
-                      normal wear and tear vs. damage
-                    </Link>.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed">Asked to bring a co-signer or guarantor too? Read <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">co-signer and guarantor rights in Canada</Link>.</p>
                 </div>
 
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The Interest You Are Owed Every Year</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    This is the part most tenants never claim. Your landlord must pay you{" "}
-                    <strong>interest on your rent deposit every 12 months</strong>, at the same rate as
-                    that year&apos;s rent increase guideline. For <strong>2026, that rate is 2.1%</strong>.
-                    So on a $2,000 deposit, roughly $42 in interest is owed for the year.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    The landlord can either pay the interest to you directly, or — because the deposit is
-                    allowed to equal one month&apos;s rent — apply it toward topping up your deposit after
-                    a lawful rent increase. What they cannot do is simply keep it. If years have gone by
-                    with no interest paid, you can claim it, including for past years.
-                  </p>
-                </div>
-
-                <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How to Get Your Money Back When You Leave</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">
-                    Because the deposit is applied to your final month, most tenants don&apos;t receive a
-                    cheque at move-out — the deposit simply covers that last month&apos;s rent. You are
-                    owed money back in these situations:
-                  </p>
-                  <ol className="list-decimal list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li><strong>Unpaid interest:</strong> any deposit interest the landlord never paid.</li>
-                    <li><strong>An over-collected deposit:</strong> if the deposit exceeds one month&apos;s current rent.</li>
-                    <li><strong>An illegal deposit:</strong> any damage, cleaning, or pet deposit you were charged.</li>
-                  </ol>
-                  <p className="text-slate-700 leading-relaxed">
-                    To recover it, ask your landlord in writing first. If they refuse, file a{" "}
-                    <strong>T1 application</strong> (Tenant Application for a Rebate) with the LTB. There
-                    are time limits — generally one year from when the money was collected or should have
-                    been returned — so don&apos;t wait. The LTB information line is 1-888-332-3234.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed mt-3">
-                    For a cross-country comparison of deposit rules, see our{" "}
-                    <Link href="/blog/security-deposit-rules-canada" className="text-blue-600 hover:underline">
-                      security deposit rules by province
-                    </Link>{" "}
-                    guide.
-                  </p>
-                </div>
-
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_last_months_rent_deposit_ontario_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -281,6 +216,7 @@ export default function LastMonthsRentDepositOntarioPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/last-months-rent-deposit-ontario" />
         </main>
 
         <Footer />

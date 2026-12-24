@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -131,7 +132,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                   "If the landlord insists, apply to the <strong>Residential Tenancies Program</strong>.",
                 ]} />
                 <ContextCta variant="rent-increase" province="NS" ctaId="blog_nova_scotia_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -157,6 +158,10 @@ export default function NovaScotiaRentIncreaseRulesPage() {
                 <RentIncreaseDeepDive id="NS" />
 
                 <ContextCta variant="lease-check" province="NS" ctaId="blog_nova_scotia_rent_increase_rules_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -195,6 +200,7 @@ export default function NovaScotiaRentIncreaseRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/nova-scotia-rent-increase-rules" />
         </main>
 
         <Footer />

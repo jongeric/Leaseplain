@@ -33,8 +33,8 @@ const rights = [
   "Rent can only be increased once every 12 months, regardless of what the lease says.",
   "The increase must comply with the provincial Rent Increase Guideline unless a rent exemption applies.",
   "New builds occupied for the first time after November 15, 2018 are currently exempt from the guideline.",
-  "You may agree in writing to a rent increase above the guideline — but this must be voluntary and informed.",
-  "A rent increase notice served on the wrong form (not Form N1) is invalid.",
+  "You and your landlord can agree to an increase above the guideline only in exchange for a specified capital expenditure or a new or additional service (RTA s. 121). The agreement must be on the form approved by the LTB, the increase can be no more than the guideline plus 3%, and you can cancel it in writing within five days after signing.",
+  "A rent increase notice must be on a form approved by the LTB (Form N1, or Form N2 for units partly exempt from the guideline), or the increase is void (RTA s. 116).",
 ];
 
 const redFlags = [
@@ -53,8 +53,8 @@ const questions = [
 ];
 
 const faqs = [
-  { q: "How much notice is required for a rent increase in Canada?", a: "Most provinces require 3 months' written notice. Ontario requires 90 days. BC requires 3 months. Alberta requires 3 months. Notice must typically be in writing on a prescribed form and given only once every 12 months." },
-  { q: "Can my landlord raise rent above the provincial guideline?", a: "In provinces with rent control (Ontario for pre-2018 buildings, BC, Manitoba, PEI), raises above the guideline require tribunal approval. In provinces without rent control (Alberta, Saskatchewan, New Brunswick), landlords can raise by any amount with proper notice." },
+  { q: "How much notice is required for a rent increase in Canada?", a: "Notice periods vary by province. Ontario requires 90 days, BC requires 3 months, Alberta requires 3 full tenancy months for a month-to-month tenancy (12 full tenancy weeks week-to-week, 90 days for other periodic tenancies, and no increase during a fixed term), and Saskatchewan requires 12 months' notice (6 months for landlords in approved associations). Notice must typically be in writing on a prescribed form and given only once every 12 months." },
+  { q: "Can my landlord raise rent above the provincial guideline?", a: "In provinces with rent control (Ontario for pre-2018 buildings, BC, Manitoba, PEI, New Brunswick), raises above the guideline require tribunal approval. In provinces without rent control (Alberta, Saskatchewan, Newfoundland and Labrador), landlords can raise by any amount with proper notice." },
   { q: "What is a rent-increase guideline?", a: "Provincial governments publish an annual guideline — the maximum percentage landlords can raise rent without approval. Ontario's is based on inflation; BC's is tied to the CPI. Exceeding the guideline without approval is illegal in rent-controlled provinces." },
   { q: "Can a landlord raise rent when I renew my lease?", a: "Generally yes, but only once per 12-month period and with the required notice. In Ontario, a lease renewal itself does not trigger a new rental period — existing rent-control protections continue regardless of whether you sign a new lease or go month-to-month." },
   { q: "Is a verbal rent increase enforceable?", a: "No. Virtually all Canadian provinces require rent increases to be in writing. A verbal promise or text message is not sufficient. Landlords must use the prescribed written notice form (e.g., Ontario Form N1) and give adequate advance notice." },
@@ -98,11 +98,11 @@ export default function RentIncreasePage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
               <Link href="/lease-clauses" className="hover:underline">Lease Clauses</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Rent Increase</span>
-            </div>
+            </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <TrendingUp className="w-3.5 h-3.5" aria-hidden="true" />
               Lease Clause Explained
@@ -132,14 +132,14 @@ export default function RentIncreasePage() {
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Each year, the Ontario government sets a <strong>Rent Increase Guideline</strong> — the
                   maximum percentage a landlord can increase rent for most tenants. For 2026, the
-                  guideline is <strong>2.1%</strong>. For 2025, it was 2.5%. These numbers are tied to the Ontario
-                  Consumer Price Index (CPI) and are announced each August for the following year.
+                  guideline is <strong>2.1%</strong>, and for 2027 it is <strong>1.9%</strong>. These numbers are tied to the Ontario
+                  Consumer Price Index (CPI) and are announced ahead of the year they apply to.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   If a landlord wants to increase rent above the guideline, they must apply to the
                   Landlord and Tenant Board (LTB) for an "above-guideline increase" (AGI). AGIs are
-                  only granted for specific reasons — extraordinary increases in operating costs,
-                  capital expenditures, or security services.
+                  only granted for specific reasons — eligible capital expenditures,
+                  security services, or extraordinary increases in municipal taxes and charges.
                 </p>
               </div>
 
@@ -226,6 +226,7 @@ export default function RentIncreasePage() {
                     { label: "Late Fees", href: "/lease-clause/late-fees" },
                     { label: "Early Termination", href: "/lease-clause/early-termination" },
                     { label: "Subletting", href: "/lease-clause/subletting" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

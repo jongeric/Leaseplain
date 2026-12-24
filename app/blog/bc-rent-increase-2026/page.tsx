@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ReviewedBy from "@/components/ReviewedBy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
@@ -49,7 +50,7 @@ const faqItems = [
   },
   {
     q: "How long does a BC rent increase dispute take?",
-    a: "RTB dispute resolution timelines vary, but most hearings are scheduled within 6–8 weeks of filing. The arbitration itself is typically resolved in one session.",
+    a: "RTB dispute resolution timelines vary with the type of dispute and the Branch's caseload, so check the current timelines with the RTB when you apply.",
   },
   {
     q: "Can my BC landlord raise rent above the limit for capital improvements?",
@@ -128,9 +129,11 @@ export default function BCRentIncrease2026Page() {
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 British Columbia caps rent increases at BC CPI each year — no additional buffer.
-                The 2026 allowable increase is <strong>2.3%</strong>. Here is what that means,
-                what notice your landlord must give, and what to do if the increase exceeds the
-                allowed amount.
+                The 2026 allowable increase is <strong>2.3%</strong>. For increases taking effect from
+                January 1, 2027, the limit is <strong>2.2%</strong>; see our{" "}
+                <Link href="/blog/bc-rent-increase-rules" className="text-blue-600 hover:underline">BC rent increase rules for 2027</Link>.
+                Here is what the 2026 limit means, what notice your landlord must give, and what to do
+                if the increase exceeds the allowed amount.
               </p>
             </div>
           </section>
@@ -146,7 +149,7 @@ export default function BCRentIncrease2026Page() {
                   "Above-cap increases are allowed only if the <strong>RTB approves</strong> them.",
                 ]} />
                 <ContextCta variant="rent-increase" province="BC" ctaId="blog_bc_rent_increase_2026_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -266,6 +269,10 @@ export default function BCRentIncrease2026Page() {
 
                 <ContextCta variant="lease-check" province="BC" ctaId="blog_bc_rent_increase_2026_before_faq" />
                 <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
+                <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>
@@ -308,6 +315,7 @@ export default function BCRentIncrease2026Page() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/bc-rent-increase-2026" />
         </main>
 
         <Footer />

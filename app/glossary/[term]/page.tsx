@@ -50,7 +50,7 @@ export async function generateMetadata({
   const entry = GLOSSARY_DATA[term];
   if (!entry) return { title: "Term Not Found | LeasePlain" };
   return buildMetadata({
-    title: `${entry.term} | Lease Glossary | LeasePlain`,
+    title: entry.seoTitle ?? `${entry.term} | Lease Glossary | LeasePlain`,
     description: entry.definition.length <= 100
       ? `${entry.definition} Plain-English explanation and what it means for you as a tenant.`
       : metaDescription(entry.definition),

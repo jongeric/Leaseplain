@@ -17,7 +17,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quiet Enjoyment & Noise Complaints: Tenant Rights in Canada | LeasePlain",
+  title: "What Does Quiet Enjoyment Mean in a Lease? Noise Complaints & Tenant Rights | LeasePlain",
   description: "Your right to 'quiet enjoyment' means more than silence. What it covers, what to do about noisy neighbours or a disruptive landlord, how to document it, and when a breach can reduce your rent or end your lease.",
   path: "/blog/quiet-enjoyment-noise-complaints-canada",
   ogDescription: "What 'quiet enjoyment' really means, how to handle noisy neighbours, and when a breach can reduce your rent.",
@@ -158,7 +158,7 @@ export default function QuietEnjoymentPage() {
                   <p className="text-slate-700 leading-relaxed">If a serious disturbance continues — whether the landlord causes it (endless construction, illegal entries, harassment) or fails to address another tenant&apos;s conduct — tenancy boards can order a <strong>rent abatement</strong> (a partial refund for the period your enjoyment was reduced), orders to stop the conduct, and other remedies. In serious cases, the disruptive tenant can face eviction. A persistent breach can also support <Link href="/breaking-a-lease-canada" className="text-blue-600 hover:underline">ending your own tenancy</Link> early.</p>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="blog_quiet_enjoyment_noise_complaints_canada_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_quiet_enjoyment_noise_complaints_canada_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

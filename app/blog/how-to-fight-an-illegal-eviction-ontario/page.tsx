@@ -48,7 +48,7 @@ const faqItems = [
   },
   {
     q: "How long does the LTB eviction process take in Ontario?",
-    a: "LTB timelines vary considerably. For non-payment of rent (N4 pathway), hearings can be scheduled within 1–3 months. More complex matters like N12 bad-faith disputes can take 6–12 months or more given current LTB backlogs.",
+    a: "LTB timelines vary considerably by application type and the Board's backlog. Check Tribunals Ontario for current scheduling information.",
   },
   {
     q: "Do I have to move out after receiving an N12?",
@@ -147,7 +147,7 @@ export default function FightIllegalEvictionOntarioPage() {
                   "Free help: <strong>community legal clinics</strong> and Tenant Duty Counsel at the LTB (1-888-332-3234).",
                 ]} />
                 <ContextCta variant="notice-check" province="ON" ctaId="blog_how_to_fight_an_illegal_eviction_ontario_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -189,8 +189,7 @@ export default function FightIllegalEvictionOntarioPage() {
                       <p className="text-sm text-slate-700 leading-relaxed">
                         Issued when the landlord, their spouse, parent, or child wants to move into the
                         unit. Requires at least 60 days notice and must terminate on the last day of a
-                        rental period. The landlord must also pay one month&apos;s rent in compensation (RTA s.48.1), unless the notice was given on or after September 21, 2026 with at least 120 days&apos; notice
-                        and actually move in — or face bad-faith eviction penalties.
+                        rental period. The landlord must also pay one month&apos;s rent in compensation (RTA s.48.1), unless the notice is for the landlord&apos;s own use, was given on or after September 21, 2026, and gives at least 120 days&apos; notice. If you move out and the person named doesn&apos;t actually move in, you may be able to claim compensation for a bad-faith eviction.
                       </p>
                     </div>
                     <div className="bg-white border border-slate-100 rounded-xl p-4 shadow-sm">
@@ -237,7 +236,7 @@ export default function FightIllegalEvictionOntarioPage() {
                     eviction, a landlord can face:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>An order to pay the former tenant up to 12 months of rent as a fine</li>
+                    <li>An order to pay the former tenant compensation of up to 12 months of rent</li>
                     <li>An order to allow the tenant to reoccupy the unit at the original rent</li>
                     <li>An administrative penalty payable to the province</li>
                   </ul>

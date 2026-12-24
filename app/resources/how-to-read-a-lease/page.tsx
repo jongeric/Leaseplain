@@ -7,19 +7,20 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedBy from "@/components/ReviewedBy";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "How to Read a Lease Agreement – Step-by-Step Guide | LeasePlain",
-  description: "Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing.",
+  description: "How to read a residential lease in Canada in 8 steps: parties, term, rent, deposit, rules, repairs, ending the lease and added clauses, with what to check against your province's law.",
   path: "/resources/how-to-read-a-lease",
   keywords: ["how to read a lease", "lease agreement guide", "understanding lease clauses", "lease review steps", "residential lease explained"],
 });
 
 const steps = [
   {
-    title: "Start with the parties and property",
+    title: "Step 1: Are the parties and the rental unit described correctly?",
     content: "The first section identifies who the landlord and tenant are, and describes the rental unit. Verify every detail is correct: your full name, the full address (including unit number), and the landlord's name and contact information. Errors here can cause problems later.",
     checkpoints: [
       "Is your full legal name spelled correctly?",
@@ -28,35 +29,35 @@ const steps = [
     ],
   },
   {
-    title: "Read the term and dates carefully",
-    content: "This section sets when your lease starts and when it ends. For a fixed-term lease, the end date matters — it determines when you need to give notice if you want to leave. Understand whether the lease converts to month-to-month automatically at the end of the term.",
+    title: "Step 2: When does the lease start and end, and what happens after?",
+    content: "This section sets when your lease starts and how long it runs. What happens at the end depends on your province: in Ontario, the official standard lease guide says you don't have to move out or sign a renewal when the term ends, and you can stay as a monthly tenant. In New Brunswick, the provincial government says a fixed-term lease ends automatically at the end of the agreed period. Check your province's rules before you rely on either.",
     checkpoints: [
       "Is the start date correct?",
       "Is the end date what you agreed on?",
-      "What happens at the end of the term — does it auto-renew?",
+      "What does your province say happens when the term ends?",
     ],
   },
   {
-    title: "Understand the rent section",
+    title: "Step 3: What exactly will you pay, and when?",
     content: "Beyond the monthly amount, check: the due date, accepted payment methods, what happens if payment fails (NSF fees), and whether any utilities are included. Any fees buried in this section — parking, locker, appliance rental — should be itemized.",
     checkpoints: [
       "Is the rent amount exactly what was agreed?",
       "When is rent due, and is there a grace period?",
       "Are any utilities or services included in the rent?",
-      "What is the NSF fee (should not exceed $20 in Ontario)?",
+      "Is there a charge for a returned (NSF) payment, and how much?",
     ],
   },
   {
-    title: "Review the security deposit terms",
-    content: "In Ontario, the only lawful deposit is a last month's rent deposit. Verify the amount (maximum one month's rent), confirm it earns annual interest at the provincial guideline rate, and note how it will be applied when you move out.",
+    title: "Step 4: Is the deposit within your province's limit?",
+    content: "Deposit rules differ a lot by province, so compare the amount and type with your province's limit before you sign. In Ontario, for example, the standard lease guide says the law limits the rent deposit and key deposit and that a rent deposit can't be used as a damage deposit; in New Brunswick the maximum for most leases is one month's rent and the landlord must send it to the Tenant and Landlord Relations Office within 15 days. Our security deposit limits table covers every province.",
     checkpoints: [
-      "Is the deposit equal to exactly one month's rent or less?",
-      "Is interest on the deposit mentioned?",
-      "Is the deposit labeled as 'last month's rent'?",
+      "What type of deposit is it (rent, damage, pet, key)?",
+      "Is the amount within your province's limit?",
+      "Does the lease say how and when it's returned?",
     ],
   },
   {
-    title: "Read the rules and restrictions",
+    title: "Step 5: What rules will you have to live by?",
     content: "This section covers guests, pets, smoking, alterations, and conduct. These are some of the most commonly disputed clauses. Know exactly what you are and are not permitted to do. Watch for vague language like 'excessive noise' without definition.",
     checkpoints: [
       "Are there pet restrictions — and do they apply to you?",
@@ -65,8 +66,8 @@ const steps = [
     ],
   },
   {
-    title: "Check maintenance and repair responsibilities",
-    content: "Identify who is responsible for what. Landlords in Ontario must maintain the unit — but many leases attempt to shift some of that duty to tenants. Any clause making you responsible for appliances the landlord owns or structural repairs is suspect.",
+    title: "Step 6: Who is responsible for repairs?",
+    content: "Identify who is responsible for what. Provincial tenancy laws put the duty to maintain the unit on the landlord, while tenants are responsible for damage they or their guests cause. In Ontario, for example, the standard lease's maintenance section can't be changed, and an additional term making the tenant pay for the landlord's repairs is void. Treat any clause shifting the landlord's repairs to you as a red flag.",
     checkpoints: [
       "Does the clause shift landlord maintenance duties to you?",
       "Who handles appliance maintenance?",
@@ -74,8 +75,8 @@ const steps = [
     ],
   },
   {
-    title: "Read the termination clauses",
-    content: "Understand how either party can end the tenancy. Pay attention to notice periods, the form of notice required, and any early termination penalties. Large flat-fee penalties are often unenforceable in Ontario.",
+    title: "Step 7: How can either side end the tenancy?",
+    content: "Understand how either party can end the tenancy. Pay attention to notice periods, the form of notice required, and any early termination penalties. Notice periods are set by provincial law, so compare what the lease says with your province's rules.",
     checkpoints: [
       "What notice do you need to give to end the tenancy?",
       "Are there early termination penalties — and do they seem excessive?",
@@ -83,8 +84,8 @@ const steps = [
     ],
   },
   {
-    title: "Look for any unusual or added clauses",
-    content: "Most leases end with additional terms added by the landlord. These are the riskiest section of any lease. Read each one carefully. Any clause that contradicts your rights under the Ontario RTA is void — but you need to know it's there.",
+    title: "Step 8: What has the landlord added at the end?",
+    content: "Most leases end with additional terms added by the landlord. These are the riskiest section of any lease. Read each one carefully. In Ontario, any additional term that tries to take away a right or responsibility under the Residential Tenancies Act is void, and similar protections exist in other provinces — but you need to know a clause is there to push back on it.",
     checkpoints: [
       "Are there any prohibitions you weren't told about verbally?",
       "Do any clauses seem to remove your statutory rights?",
@@ -126,7 +127,7 @@ export default function HowToReadALeasePage() {
         description="Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing."
         url="https://leaseplain.com/resources/how-to-read-a-lease"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-14"
         keywords={["how to read a lease", "lease agreement guide", "understanding lease clauses", "lease review steps", "residential lease explained"]}
       />
       <BreadcrumbSchema items={[
@@ -142,11 +143,11 @@ export default function HowToReadALeasePage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>How to Read a Lease</span>
-            </div>
+            </nav>
             <div className="flex items-center gap-3 mb-5">
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-blue-100">
                 <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
@@ -161,9 +162,7 @@ export default function HowToReadALeasePage() {
               How to Read a Lease Agreement: A Step-by-Step Guide
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Most residential leases are 15–40 pages of dense legal language. Here's how to read
-              yours systematically — section by section — so nothing catches you off guard after
-              you sign.
+              Read a lease in order: confirm who and what it covers, the term, the rent and deposit, the rules, repairs and how it ends, then read every added clause, checking each against your province&apos;s tenancy law. A clause that takes away a right under that law generally can&apos;t be enforced, even if you signed it.
             </p>
           </div>
         </section>
@@ -174,6 +173,15 @@ export default function HowToReadALeasePage() {
               <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl">
                 <p className="text-xs font-bold text-blue-700 uppercase tracking-wide mb-2">Quick Answer</p>
                 <p className="text-sm text-blue-900 leading-relaxed">To read a lease: check parties and property details → verify rent and term → review deposit amounts against provincial limits → look for illegal clauses → read all schedules. Any clause that violates your province&apos;s Residential Tenancies Act is unenforceable even if you signed it.</p>
+              </div>
+              <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">
+                <p className="font-semibold text-slate-900 mb-1">Which guide do you need?</p>
+                This page is the step-by-step method for reading any lease. For what each common clause means, see{" "}
+                <Link href="/resources/lease-agreement-explained" className="text-blue-600 hover:underline">lease agreement explained</Link>. Renting in Ontario? Your lease
+                should be on the government form: see the{" "}
+                <Link href="/resources/ontario-standard-lease-guide" className="text-blue-600 hover:underline">Ontario standard lease guide</Link>. New to leases? Start with{" "}
+                <Link href="/resources/what-is-a-lease-agreement" className="text-blue-600 hover:underline">what a lease agreement is</Link>, and check deposits in the{" "}
+                <Link href="/security-deposit-limits-canada" className="text-blue-600 hover:underline">security deposit limits by province</Link> table.
               </div>
               <p className="text-slate-700 leading-relaxed">
                 Before you start reading, set aside at least 30–60 minutes. Read the entire lease
@@ -206,9 +214,9 @@ export default function HowToReadALeasePage() {
               ))}
 
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                <h3 className="font-semibold text-blue-900 mb-2">After You've Read It</h3>
+                <h3 className="font-semibold text-blue-900 mb-2">After You&apos;ve Read It</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  Once you've read the full lease, make a list of anything unclear, anything that
+                  Once you&apos;ve read the full lease, make a list of anything unclear, anything that
                   concerns you, or anything that differs from what you were told verbally. Put those
                   questions in writing to your landlord before signing. If the landlord cannot explain
                   a clause satisfactorily, consider getting legal advice before you proceed.
@@ -265,6 +273,7 @@ export default function HowToReadALeasePage() {
             </aside>
           </div>
         </section>
+        <ReviewedBy path="/resources/how-to-read-a-lease" />
       </main>
 
       <Footer />

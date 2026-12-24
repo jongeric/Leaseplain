@@ -20,7 +20,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "The Newfoundland Eviction Process: Notices & Your Rights | LeasePlain",
-  description: "An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes.",
+  description: "An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Government Services) decides disputes.",
   path: "/blog/newfoundland-eviction-process",
   ogDescription: "Newfoundland eviction notice types, pay windows, and the Residential Tenancies process.",
   type: "article",
@@ -33,19 +33,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Can my landlord evict me without Residential Tenancies in Newfoundland?",
-    a: "No. A landlord can serve a notice, but removing you over your objection goes through Residential Tenancies (Service NL). Locking you out is illegal.",
+    a: "No. A landlord can serve a notice, but removing you over your objection goes through Residential Tenancies (Government Services). Locking you out is illegal.",
   },
   {
     q: "How long is an eviction notice for unpaid rent in Newfoundland?",
-    a: "Once rent is about 5 days late, the landlord can serve a 10-day notice to vacate. Paying what you owe usually stops the eviction.",
+    a: "Once rent is 5 days or more overdue, the landlord can serve a notice requiring you to vacate at least 10 days after it is served (3 days overdue and a 3-day notice for week-to-week). If you pay all the overdue rent, including any late fee, before the vacate date, the notice is void, but only for the first two such notices in a 12-month period (s. 19).",
   },
   {
     q: "How do I fight an eviction in Newfoundland?",
-    a: "Respond before the deadline and make your case to Residential Tenancies, with your lease, payment records, and evidence. For unpaid rent, paying the arrears usually stops it.",
+    a: "Respond before the deadline and make your case to Residential Tenancies, with your lease, payment records, and evidence. For unpaid rent, paying all the overdue rent, including any late fee, before the vacate date voids the notice, but only for the first two such notices in a 12-month period (s. 19).",
   },
   {
     q: "Who runs residential tenancies in Newfoundland?",
-    a: "Residential Tenancies, administered through Service NL (Digital Government and Service NL).",
+    a: "Residential Tenancies, administered through the Department of Government Services.",
   },
 ];
 
@@ -54,7 +54,7 @@ export default function NewfoundlandEvictionProcessPage() {
     <>
       <ArticleSchema
         headline={"The Newfoundland & Labrador Eviction Process: Notices & Your Rights"}
-        description={"An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Service NL) decides disputes."}
+        description={"An eviction notice in Newfoundland and Labrador isn't an automatic removal. The notice types, the pay-and-stay window for unpaid rent, and how Residential Tenancies (Government Services) decides disputes."}
         url="https://leaseplain.com/blog/newfoundland-eviction-process"
         datePublished="2026-09-11"
         dateModified="2026-09-11"
@@ -105,7 +105,7 @@ export default function NewfoundlandEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The Newfoundland Eviction Process: Notices &amp;amp; Your Rights
+                The Newfoundland Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 An eviction notice in Newfoundland and Labrador is the start of a process, not the end of your tenancy. Knowing the notice types and your right to pay or dispute can change the outcome.
@@ -117,26 +117,26 @@ export default function NewfoundlandEvictionProcessPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Removing you over your objection goes through <strong>Residential Tenancies (Service NL)</strong>; lockouts are illegal.",
-                  "Unpaid rent: once rent is about <strong>5 days late</strong>, the landlord can serve a <strong>10-day notice to vacate</strong>.",
-                  "Paying what you owe <strong>usually stops</strong> the eviction.",
+                  "Removing you over your objection goes through <strong>Residential Tenancies (Government Services)</strong>; lockouts are illegal.",
+                  "Unpaid rent: once rent is <strong>5 days or more</strong> overdue, the landlord can serve a notice to vacate at least <strong>10 days</strong> after it is served (s. 19).",
+                  "Paying all overdue rent before the vacate date <strong>voids the notice</strong>, but only for the first two such notices in 12 months (s. 19).",
                   "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
-                  "Residential tenancies are administered through <strong>Service NL</strong>.",
+                  "Residential tenancies are administered through <strong>Government Services</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="NL" ctaId="blog_newfoundland_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">A Notice Is Not an Eviction</h2>
-                  <p className="text-slate-700 leading-relaxed">In Newfoundland and Labrador, a landlord can serve a notice, but they <strong>can&apos;t remove you themselves</strong>. <strong>Residential Tenancies</strong> (Service NL) decides disputes and issues orders. Only that process — not the landlord — can end your tenancy over your objection.</p>
+                  <p className="text-slate-700 leading-relaxed">In Newfoundland and Labrador, a landlord can serve a notice, but they <strong>can&apos;t remove you themselves</strong>. <strong>Residential Tenancies</strong> (Government Services) decides disputes and issues orders. Only that process — not the landlord — can end your tenancy over your objection.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> once rent is about <strong>5 days</strong> late, the landlord can serve a <strong>10-day</strong> notice to vacate; paying what you owe usually stops it.</li>
+                    <li><strong>Unpaid rent:</strong> once rent is <strong>5 days or more</strong> overdue, the landlord can serve a notice to vacate at least <strong>10 days</strong> after service; paying all overdue rent before the vacate date voids it, for the first two such notices in 12 months.</li>
                     <li><strong>Other cause</strong> (breach, damage): set notice periods apply.</li>
                     <li><strong>No-fault end of a periodic tenancy:</strong> the landlord may give <strong>3 months&apos;</strong> notice.</li>
                   </ul>
@@ -144,7 +144,7 @@ export default function NewfoundlandEvictionProcessPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">How to Respond</h2>
-                  <p className="text-slate-700 leading-relaxed">Don&apos;t just move out. For unpaid rent, paying within the window usually stops the eviction. Otherwise you can dispute it through <strong>Residential Tenancies</strong>, which reviews the evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">Don&apos;t just move out. For unpaid rent, paying all the overdue rent, including any late fee, before the vacate date voids the notice, but only for the first two such notices in a 12-month period. Otherwise you can dispute it through <strong>Residential Tenancies</strong>, which reviews the evidence.</p>
                 </div>
 
                 <div>

@@ -35,7 +35,7 @@ const whatWeCheck = [
 const faqItems = [
   { q: "How does a Toronto lease review work?", a: "Upload your lease as a PDF or paste the text. LeasePlain reads every clause, compares it against Ontario's Residential Tenancies Act, 2006, and returns a plain-English report with a risk score, flagged clauses, and suggested questions for your landlord or property manager." },
   { q: "Can a lease review catch hidden condo fees in my Toronto lease?", a: "Yes. LeasePlain looks for parking, locker, key fob, and amenity charges bundled into your lease and flags whether they're itemized clearly and consistent with what's enforceable under the RTA." },
-  { q: "Is rent control different for Toronto condos?", a: "It can be. Condo units first occupied on or after November 15, 2018 are exempt from Ontario's rent-increase guideline. LeasePlain checks your lease's occupancy date language to flag whether your unit is rent-controlled or not." },
+  { q: "Is rent control different for Toronto condos?", a: "It can be. Condo units first occupied after November 15, 2018 are exempt from Ontario's rent-increase guideline. LeasePlain checks your lease's occupancy date language to flag whether your unit is rent-controlled or not." },
   { q: "Why are LTB hearing backlogs relevant to my lease review?", a: "Toronto's Landlord and Tenant Board has faced significant hearing delays in recent years. Knowing your lease is RTA-compliant before you sign reduces the chance you'll ever need to rely on a slow-moving LTB process to fix a problem." },
   { q: "How much does a Toronto lease review cost?", a: "A basic lease summary and risk indicators are free. The full risk assessment, illegal clause detection, and negotiation suggestions are all free too — LeasePlain is completely free, with no paywall." },
 ];
@@ -70,11 +70,11 @@ export default function TorontoLeaseReviewPage() {
         <main>
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
                 <Link href="/lease-review" className="hover:underline">Lease Review</Link>
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>Toronto</span>
-              </div>
+              </nav>
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                 Toronto Lease Review

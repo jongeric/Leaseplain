@@ -21,7 +21,7 @@ const kitchenerRights = [
   "The Ontario RTA applies in full to all private residential rentals in Kitchener.",
   "The LTB now conducts most hearings by videoconference through Tribunals Ontario — Waterloo Region tenants file online at tribunalsontario.ca. Most tenant applications (T1, T2, T6) cost $53 to file, with fee waivers for low-income applicants.",
   "Above-guideline increase (AGI) applications are increasing with older building stock — tenants have the right to participate and respond at LTB hearings.",
-  "Landlords must use the standard Ontario lease form for all most residential tenancies in Kitchener.",
+  "Landlords must use the standard Ontario lease form for most residential tenancies in Kitchener.",
   "Tenants have the right to sublet their unit under the RTA — a landlord cannot unreasonably withhold consent.",
   "Landlords must give 24 hours written notice before entering a unit for most permitted reasons.",
 ];
@@ -39,7 +39,8 @@ const faqItems = [
                   { q: "Is Kitchener a good rental market for tenants?", a: "Kitchener-Waterloo has grown significantly due to tech-sector expansion. Rents have risen but remain lower than Toronto. The area has a mix of older apartment buildings (subject to rent control) and newer units (exempt)." },
                   { q: "Can a Kitchener landlord terminate a lease early?", a: "Landlords can only terminate a tenancy for specific reasons listed in the RTA — such as non-payment, the landlord's own use, or major renovations. Simply wanting the unit back is not a valid reason." },
                   { q: "What is LIV Student in Kitchener?", a: "LIV Student and similar purpose-built student housing providers are private landlords covered by the RTA. Students in these buildings have the same rights as any Ontario tenant, including LTB access." },
-                  { q: "How do I dispute a rent increase in Kitchener?", a: "If your landlord has already charged you an illegal amount, file a T1 application with the LTB to claim a rebate of money paid illegally. To challenge an unlawful rent increase before paying it, file a T2 (tenant rights application) or respond to the N1 notice at your hearing. If you believe your building was built after November 15, 2018, verify first — it may be exempt from rent control." }
+                  { q: "How do I dispute a rent increase in Kitchener?", a: "If your landlord has already charged you an illegal amount, file a T1 application with the LTB to claim a rebate of money paid illegally. To challenge an unlawful rent increase before paying it, file a T2 (tenant rights application) or respond to the N1 notice at your hearing. If you believe your unit was first occupied for residential purposes after November 15, 2018, verify first — it may be exempt from rent control." },
+                  { q: "Does Kitchener have a renoviction bylaw?", a: "Yes, starting January 1, 2027. Kitchener's Rental Renovation Licensing Bylaw requires a rental renovation licence when a landlord issues an N13 notice for major repairs or renovations that require the tenant to move out. The landlord must apply within seven days of serving the N13 and post a Notice of Application on the unit door within five days of applying. The N13 is not an eviction order; only the Landlord and Tenant Board can order an eviction." }
 ];
 
 const speakableSchema = {
@@ -109,9 +110,9 @@ export default function KitchenerPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   Ontario's <em>Residential Tenancies Act</em> applies in full throughout Kitchener.
-                  New condo buildings first rented after November 15, 2018 are exempt from rent control,
-                  while purpose-built rentals built before that date remain subject to the annual
-                  guideline increase.
+                  Units first occupied for residential purposes after November 15, 2018 (including many
+                  newer condo units) are exempt from rent control, while units first occupied on or before
+                  that date remain subject to the annual guideline increase.
                 </p>
               </div>
 
@@ -130,12 +131,20 @@ export default function KitchenerPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">Waterloo Region Tech Rental Market</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  New condo buildings in Kitchener first rented after November 15, 2018 are exempt from
+                  Units in Kitchener first occupied for residential purposes after November 15, 2018 are exempt from
                   Ontario's rent control guideline — landlords can raise rent to market rate between
-                  tenancies. Purpose-built rental buildings constructed before that date remain subject
+                  tenancies. Units first occupied on or before that date remain subject
                   to the annual guideline increase. If you are unsure whether your unit is subject to
-                  rent control, check your lease commencement date and whether the building was purpose-built
+                  rent control, find out when the unit was first occupied for residential purposes, not just when your own lease began, and whether the building was purpose-built
                   for rental or converted from condo stock.
+                </p>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Kitchener&apos;s Rental Renovation Licensing Bylaw</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Starting January 1, 2027, Kitchener&apos;s Rental Renovation Licensing Bylaw requires a rental renovation licence when a landlord issues an N13 notice for major repairs or renovations (not demolition or conversion) that require the tenant to move out while the work is done. The by-law applies to N13 notices served on or after that date. The landlord must apply for the licence within seven days of serving the N13, and within five days of applying must post a Notice of Application on the door of the rental unit. Once the licence is issued, the landlord must give the tenant copies of the licence and the building permit and post them on the unit door until the renovations are complete. An N13 notice is not an eviction order: if the tenant doesn&apos;t move out, the landlord must apply to the Landlord and Tenant Board, and only the LTB can order an eviction. Tenants may also have rights to compensation and a right of first refusal to move back after the work.{" "}
+                  <a href="https://www.kitchener.ca/building-and-renovating/rental-renovation-licensing-bylaw/tenant-info/" className="text-blue-600 hover:underline" rel="noopener">City of Kitchener: Rental Renovation Licensing Bylaw tenant info</a>
                 </p>
               </div>
 

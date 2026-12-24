@@ -181,6 +181,10 @@ export default function RentalScamsPage() {
 
                 <ContextCta variant="lease-check" ctaId="blog_how_to_avoid_rental_scams_canada_before_faq" />
                 <div>
+                  <p className="text-slate-700 leading-relaxed">Related: <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">co-signer and guarantor rights in Canada</Link>.</p>
+                </div>
+
+                <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>

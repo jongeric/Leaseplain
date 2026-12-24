@@ -50,8 +50,8 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
       {
         label: "N12 – Personal use by landlord or buyer",
         requiredDays: 60,
-        note: "60 days' notice required. The landlord or purchaser must also pay one month's rent or offer another acceptable unit, unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice. The landlord/buyer must genuinely intend to occupy the unit for at least one year.",
-        secondaryNote: "Note: one month's compensation is required unless a landlord's own-use notice gives at least 120 days' notice (purchaser notices always require it).",
+        note: "60 days' notice required. The landlord or purchaser must also pay one month's rent or offer another acceptable unit, unless the notice is for the landlord's own use (not a purchaser's) and gives at least 120 days' notice (for notices given on or after September 21, 2026). The landlord/buyer must genuinely intend to occupy the unit for at least one year.",
+        secondaryNote: "Note: one month's compensation is required unless a landlord's own-use notice gives at least 120 days' notice (for notices given on or after September 21, 2026; purchaser notices always require it).",
       },
       {
         label: "N13 – Demolition, conversion, or major renovation",
@@ -65,7 +65,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     name: "British Columbia",
     notices: [
       {
-        label: "One Month Notice – Non-payment of rent",
+        label: "10 Day Notice – Non-payment of rent or utilities",
         requiredDays: 10,
         note: "In BC, a non-payment notice requires only 10 days. The tenant can avoid eviction by paying all rent within 5 days of receiving the notice.",
       },
@@ -92,17 +92,22 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
       {
         label: "14-Day Notice – Non-payment of rent",
         requiredDays: 14,
-        note: "14 days' notice required for non-payment of rent. The tenant can remedy by paying all overdue rent before the 14 days expire.",
+        note: "At least 14 days' notice for non-payment of rent. The notice is void if the tenant pays the rent due and any overdue rent by the termination date in the notice.",
       },
       {
         label: "14-Day Notice – Substantial breach",
         requiredDays: 14,
-        note: "14 days' notice for substantial breach of the lease (e.g. damage, disturbance, illegal activity).",
+        note: "At least 14 days' notice for a substantial breach of the lease (e.g. damage, disturbance, illegal activity). The notice must be given at least 14 clear days before the tenancy ends.",
       },
       {
-        label: "3-Month Notice – End of fixed-term tenancy",
+                label: "3-Month Notice – Landlord ends a monthly periodic tenancy",
         requiredDays: 90,
-        note: "3 months' notice required to end a periodic tenancy or to not renew a fixed-term lease.",
+        note: "At least 3 tenancy months' written notice to end a monthly periodic tenancy, and only for a reason the Act allows (e.g. landlord or relative moving in, a completed sale where the buyer asks in writing, demolition). A fixed-term lease ends on its end date without notice.",
+      },
+      {
+        label: "1-Year Notice – Major renovation or condo conversion",
+        requiredDays: 365,
+        note: "One year's notice to end a periodic tenancy for major renovations that require the unit to be vacant, or for conversion to a condominium. Painting, new flooring and routine maintenance don't count.",
       },
     ],
   },
@@ -145,7 +150,7 @@ const faqs = [
   },
   {
     q: "What is 'without cause' eviction?",
-    a: "Some provinces (like BC) allow landlords to end a tenancy without cause by giving extended notice (typically 4 months for renovations or 2 months for personal use). Ontario requires a specific reason for every eviction notice — there is no 'no-fault' eviction in Ontario outside of specific forms.",
+    a: "Some provinces (like BC) allow landlords to end a tenancy for specific non-fault reasons — such as 3 months' notice for landlord's or a buyer's own use (RTB-32L / RTB-32P), 4 months for demolition or conversion, or an RTB order effective at least 4 months out for renovations (RTA s. 49.2). Ontario requires a specific reason for every eviction notice — there is no 'no-fault' eviction in Ontario outside of specific forms.",
   },
   {
     q: "Can I dispute an eviction notice?",

@@ -54,7 +54,7 @@ const miamiRights = [
   "Landlords must return your security deposit within 15 days if they make no claim, or within 30 days with an itemized written statement of deductions.",
   "Florida has no statewide rent control law. Miami-Dade's Tenant's Bill of Rights (2022) was preempted by Florida HB 1417 (effective July 1, 2023) and is no longer enforceable — Florida law prohibits local tenant protection ordinances beyond state law.",
   "For non-payment of rent, your landlord must give you a written 3-day notice (excluding weekends and legal holidays) before filing for eviction.",
-  "Landlords must give at least 12 hours advance notice before entering your unit for non-emergency repairs or inspections, and may only enter at reasonable times.",
+  "Under Fla. Stat. § 83.53, landlords must give at least 24 hours' advance notice before entering for repairs, and may enter only at reasonable times (between 7:30 a.m. and 8:00 p.m.).",
   "For a lease violation other than non-payment, landlords must give 7 days written notice to cure the violation before proceeding with eviction.",
   "Landlords have a duty to maintain the rental unit in a habitable condition, including working plumbing, structural integrity, pest control, and compliance with building codes — this obligation cannot be waived in the lease.",
 ];
@@ -64,8 +64,8 @@ const miamiRedFlags = [
   "Hurricane and flood insurance clauses — some Miami leases attempt to shift the cost of hurricane shutter installation, flood preparedness, or storm damage remediation onto tenants. Under Florida law, structural maintenance is the landlord's responsibility.",
   "Vacation rental and subletting restrictions — Miami and Miami Beach have strict short-term rental ordinances; leases may prohibit any subletting or platforms like Airbnb, and violations can result in eviction.",
   "Rent-to-income screening ratios — Miami landlords often require 3x or 4x monthly rent in verifiable income. Review these requirements carefully, as some screening criteria may conflict with Fair Housing Act protections.",
-  "Month-to-month conversion fees — some Miami leases include a premium (sometimes 10–25% above base rent) that automatically kicks in if a fixed-term lease converts to month-to-month. This may be buried in the lease.",
-  "Late fee structures — Florida law caps late fees only if the lease specifies them; review the grace period and late fee amount to ensure they are clearly stated and reasonable.",
+  "Month-to-month conversion fees — some leases include a higher rent that automatically kicks in if a fixed-term lease converts to month-to-month. This may be buried in the lease.",
+  "Late fee structures — Florida sets no statutory cap on residential late fees, so what the lease says controls, and a court can refuse to enforce an unconscionable term (§ 83.45); review the grace period and late fee amount to ensure they are clearly stated and reasonable.",
 ];
 
 const miamiResources = [

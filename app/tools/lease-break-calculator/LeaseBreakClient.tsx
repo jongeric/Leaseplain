@@ -25,13 +25,13 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     name: "Ontario",
     mitigation: "Legally required. The landlord must actively try to re-rent the unit.",
     mitigationRequired: true,
-    realisticExposure: "Up to 60 days rent while the landlord finds a new tenant",
-    realisticMonths: 2,
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't mitigate",
+    realisticMonths: null,
     actionSteps: [
-      "Complete Form N9 (Tenant's Notice to Terminate the Tenancy) — available from the LTB website.",
-      "Serve Form N9 on your landlord at least 60 days before the end of a rental period.",
-      "Continue paying rent until the termination date on the form.",
-      "If the landlord re-rents before your termination date, confirm in writing that your obligation ends.",
+      "Ask your landlord in writing to agree to end the tenancy early (Form N11, Agreement to End the Tenancy).",
+      "Consider assigning your lease: the landlord can't arbitrarily or unreasonably refuse, and if they refuse a proposed assignee you can end the tenancy with 30 days' notice (RTA s. 95–96).",
+      "An N9 generally can't end a fixed-term lease before its end date; it ends a monthly tenancy with at least 60 days' notice, on the last day of a rental period.",
+      "If you leave early, the landlord must make reasonable efforts to re-rent; once the unit is re-rented, your liability ends. Keep records in writing.",
       "Document all communication with your landlord in writing.",
     ],
   },
@@ -39,11 +39,11 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     name: "British Columbia",
     mitigation: "Legally required. Landlord must make reasonable efforts to re-rent.",
     mitigationRequired: true,
-    realisticExposure: "1–2 months rent typically",
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't make reasonable efforts",
     realisticMonths: 2,
     actionSteps: [
       "Give your landlord at least 1 full rental month's written notice.",
-      "Use the RTB's standard notice form (or a clear written letter referencing the TRAC guidelines).",
+      "Give notice in writing, signed and dated, and keep a copy.",
       "Continue paying rent until the notice period expires.",
       "Request confirmation that the landlord is actively advertising the unit.",
       "Keep copies of all written notices.",
@@ -65,12 +65,12 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
   },
   QC: {
     name: "Quebec",
-    mitigation: "Partial — direct break penalty is possible but the TAL can limit it.",
+    mitigation: "No set penalty — assignment is the main route; if the landlord refuses an assignment for a reason that isn't serious, the lease ends on the proposed assignment date (Bill 31).",
     mitigationRequired: false,
     realisticExposure: "Negotiable — lease assignment is the preferred route",
     realisticMonths: null,
     actionSteps: [
-      "Consider lease assignment (cession de bail) as the primary option — the landlord cannot unreasonably refuse.",
+      "Consider lease assignment (cession de bail) as the primary option — since Bill 31, if the landlord refuses the assignment for a reason that isn't serious, the lease ends on the proposed assignment date.",
       "Contact the Tribunal administratif du logement (TAL) for guidance on your specific situation.",
       "Negotiate directly with your landlord for a mutual release.",
       "If a penalty is agreed, ensure it reflects actual losses — excessive penalties are often void.",
@@ -92,7 +92,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
   },
   SK: {
     name: "Saskatchewan",
-    mitigation: "Landlord must mitigate — governed by lease terms.",
+    mitigation: "Landlord must mitigate — make reasonable efforts to re-rent.",
     mitigationRequired: true,
     realisticExposure: "Up to remaining months rent — depends on lease terms",
     realisticMonths: null,
@@ -107,7 +107,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     name: "Nova Scotia",
     mitigation: "Legally required.",
     mitigationRequired: true,
-    realisticExposure: "1–3 months rent typically",
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't mitigate",
     realisticMonths: 3,
     actionSteps: [
       "Give your landlord at least 1 month written notice.",
@@ -125,26 +125,26 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     actionSteps: [
       "Notify your landlord in writing as soon as possible.",
       "You may owe damages — confirm the landlord is actively trying to re-rent.",
-      "Contact the Residential Tenancies Tribunal of New Brunswick for guidance.",
+      "Contact New Brunswick's Tenant and Landlord Relations Office for guidance.",
       "Keep records of all written communication.",
     ],
   },
   PE: {
     name: "Prince Edward Island",
-    mitigation: "Partial — IRAC approval is required to end a fixed-term lease.",
-    mitigationRequired: false,
-    realisticExposure: "Varies — subject to IRAC ruling",
+    mitigation: "Required if you abandon the unit — the landlord must mitigate damages (RTA s. 46).",
+    mitigationRequired: true,
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't mitigate",
     realisticMonths: null,
     actionSteps: [
-      "Apply to the Island Regulatory and Appeals Commission (IRAC) to end the lease early.",
-      "Do not simply vacate — you remain liable until IRAC approves the termination.",
-      "Contact IRAC directly for the correct application form and process.",
-      "Consider negotiating a mutual release with your landlord.",
+      "Ask your landlord in writing to agree to end the lease early.",
+      "Consider assigning the lease: you need the landlord's written consent, which can't be arbitrarily or unreasonably withheld (RTA s. 30).",
+      "If you leave early, ask the landlord to advertise and re-rent the unit promptly.",
+      "Contact the PEI Rental Office if there's a dispute, and keep records of all written communication.",
     ],
   },
   NL: {
     name: "Newfoundland & Labrador",
-    mitigation: "Landlord must mitigate — governed by lease terms.",
+    mitigation: "Landlord must mitigate — make reasonable efforts to re-rent.",
     mitigationRequired: true,
     realisticExposure: "Up to remaining months rent — depends on lease terms",
     realisticMonths: null,
@@ -168,7 +168,7 @@ const faqs = [
   },
   {
     q: "What is the proper way to break a lease in Ontario?",
-    a: "In Ontario, submit Form N9 (Tenant's Notice to Terminate the Tenancy) to your landlord at least 60 days before the end of a rental period. Continue paying rent until the termination date. The landlord must try to re-rent — if they do, your obligation ends when the new tenant takes over.",
+    a: "In Ontario, an N9 (Tenant's Notice to Terminate the Tenancy) generally can't end a fixed-term lease before its end date. To leave early, you can ask the landlord to agree in writing (Form N11, Agreement to End the Tenancy), ask to assign the tenancy to someone else, or, in cases of abuse or sexual violence, give an N15 with 28 days' notice. If you move out without a legal exit, keep paying rent until the tenancy ends properly. The landlord must try to re-rent — if they do, your obligation ends when the new tenant takes over.",
   },
   {
     q: "Can I sublet instead of breaking the lease?",
@@ -357,6 +357,7 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
           </div>
 
           <ContextCta variant="lease-check" ctaId="tools_lease_break_calculator_before_faq" className="mb-8" />
+          <ContextCta variant="lawyer" ctaId="tools_lease_break_calculator_lawyer_before_faq" className="mb-8" />
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={faqs} />

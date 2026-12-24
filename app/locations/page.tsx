@@ -58,7 +58,7 @@ const canadaProvinces = [
     name: "Manitoba",
     href: "/canada/manitoba",
     law: "Residential Tenancies Act",
-    highlight: "RTB approval for rent increases",
+    highlight: "RTB, annual rent guideline",
   },
   {
     name: "Nova Scotia",
@@ -70,7 +70,7 @@ const canadaProvinces = [
     name: "New Brunswick",
     href: "/canada/new-brunswick",
     law: "Residential Tenancies Act",
-    highlight: "3% annual rent cap, Residential Tenancies Tribunal disputes",
+    highlight: "3% annual rent cap, disputes handled by the Tenant and Landlord Relations Office",
   },
   {
     name: "Saskatchewan",
@@ -81,7 +81,7 @@ const canadaProvinces = [
   {
     name: "Prince Edward Island",
     href: "/canada/prince-edward-island",
-    law: "Rental of Residential Property Act",
+    law: "Residential Tenancy Act",
     highlight: "IRAC rent review process",
   },
   {

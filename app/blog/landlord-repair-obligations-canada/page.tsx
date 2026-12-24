@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     q: "How do I document a repair problem before filing a T6?",
-    a: "Take dated photographs and videos of the issue. Send a written repair request to your landlord (email is ideal — it creates a timestamped record). If the landlord doesn't respond within a reasonable time (typically 7–10 days for non-emergency issues), contact your local bylaw enforcement or property standards officer. Keep copies of all communications.",
+    a: "Take dated photographs and videos of the issue. Send a written repair request to your landlord (email is ideal — it creates a timestamped record). If the landlord doesn't respond within a reasonable time, contact your local bylaw enforcement or property standards officer. Keep copies of all communications.",
   },
   {
     q: "Who is responsible for pest control in a rental?",
@@ -107,7 +107,7 @@ export default function LandlordRepairObligationsCanadaPage() {
         <main>
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
                 <Link href="/" className="hover:underline">
                   Home
                 </Link>
@@ -117,7 +117,7 @@ export default function LandlordRepairObligationsCanadaPage() {
                 </Link>
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>How to Get Your Landlord to Fix Something</span>
-              </div>
+              </nav>
               <div className="flex items-center gap-3 mb-5">
                 <span className="inline-flex items-center gap-1.5 bg-slate-50 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-slate-200">
                   <Tag className="w-3 h-3" aria-hidden="true" />
@@ -151,12 +151,12 @@ export default function LandlordRepairObligationsCanadaPage() {
                 <KeyTakeaways items={[
                   "<strong>Don't withhold rent</strong> in Ontario — it isn't a recognized remedy and can trigger an N4; file a T6 instead.",
                   "A <strong>T6</strong> can order repairs and a rent abatement — keep paying rent while it's processed.",
-                  "A <strong>rent abatement</strong> is a retroactive refund — often 5–25% for moderate issues, up to 100% for severe habitability problems.",
+                  "A <strong>rent abatement</strong> is a retroactive refund for the period the unit was in disrepair; the LTB sets the amount case by case, and it can be up to 100% for uninhabitable conditions.",
                   "Document with <strong>dated photos and video</strong> and a written (emailed) repair request.",
-                  "No response in about 7–10 days? Contact <strong>bylaw enforcement or property standards</strong>.",
+                  "No response within a reasonable time? Contact <strong>bylaw enforcement or property standards</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="blog_landlord_repair_obligations_canada_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -184,11 +184,11 @@ export default function LandlordRepairObligationsCanadaPage() {
                     natural gas — whether as retaliation or otherwise.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    Ontario also sets minimum heat standards. Under the Ontario Building Code, heat
+                    Ontario also sets minimum heat standards. Under O. Reg. 516/06 (s. 4), where the landlord supplies heat, heat
                     must be maintained at a minimum of{" "}
                     <strong>20°C from September 1 to June 15</strong>. The City of Toronto sets a
                     higher municipal standard of{" "}
-                    <strong>21°C from September 15 to June 1</strong>.
+                    <strong>21°C from October 1 to May 15</strong>.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     In <strong>British Columbia</strong>, section 32 of the{" "}
@@ -266,7 +266,7 @@ Dear [Landlord Name],
 
 I am writing to formally request repairs to my rental unit at [full address]. The issue is [describe problem clearly, e.g., "a persistent leak from the bathroom ceiling that began on [date] and has worsened over the past two weeks"]. I have attached photographs taken on [date] for your reference.
 
-Under [Ontario RTA s.20 / BC RTA s.32 / Alberta RTAA s.16], you are required to maintain the unit in a good state of repair. Please confirm receipt of this request and advise when repairs will be completed, within 7 days of this message.
+Under [Ontario RTA s.20 / BC RTA s.32 / Alberta RTA s. 16], you are required to maintain the unit in a good state of repair. Please confirm receipt of this request and advise when repairs will be completed, within 7 days of this message.
 
 If I do not hear from you by [date], I will contact the local property standards office and, if necessary, file an application with [LTB / RTB / RTDRS / TAL].
 
@@ -297,8 +297,8 @@ Sincerely,
                         primary remedy under the RTA. You file Form T6 with the LTB. At a hearing, the
                         LTB can order your landlord to carry out the repairs and can award a{" "}
                         <strong>rent abatement</strong> — a retroactive reduction in the rent you were
-                        charged during the period the unit was substandard. Abatements typically range
-                        from 5% to 25% for moderate ongoing issues, and can reach 100% of rent for
+                        charged during the period the unit was substandard. The amount depends on how serious the problem was and how long it lasted,
+                        and can reach 100% of rent for
                         severe habitability failures such as a unit rendered completely unusable.
                       </p>
                       <p className="text-slate-700 leading-relaxed">
@@ -320,15 +320,14 @@ Sincerely,
                         RTB can order repairs and/or order a rent reduction.
                       </p>
                       <p className="text-slate-700 leading-relaxed">
-                        Average timelines for a hearing in BC are <strong>6 to 8 weeks</strong> from
-                        the date of filing. As in Ontario, you should continue paying rent while your
+                        Hearing timing depends on the RTB's caseload. As in Ontario, you should continue paying rent while your
                         application is pending.
                       </p>
                     </div>
 
                     <div>
                       <h3 className="text-lg font-bold text-slate-900 mb-2">
-                        Alberta — RTDRS or Provincial Court
+                        Alberta — RTDRS or Alberta Court of Justice
                       </h3>
                       <p className="text-slate-700 leading-relaxed mb-3">
                         Alberta tenants can apply to the{" "}
@@ -337,7 +336,7 @@ Sincerely,
                         </strong>{" "}
                         — a faster, less formal alternative to court with a claim cap of $100,000.
                         The RTDRS can order repairs and compensation. Alternatively, you can apply to
-                        the Alberta Provincial Court (Small Claims if the amount is within its
+                        the Alberta Court of Justice (Civil if the amount is within its
                         jurisdiction).
                       </p>
                       <p className="text-slate-700 leading-relaxed">

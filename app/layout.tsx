@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Fraunces } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import OrganizationSchema from "@/components/OrganizationSchema";
+import DeferredGtm from "@/components/DeferredGtm";
 import { DEFAULT_OG_IMAGE, TWITTER_SITE } from "@/lib/seo";
 
 const inter = Inter({
@@ -23,6 +23,10 @@ const fraunces = Fraunces({
 
 // Set the theme class before first paint to avoid a flash of the wrong theme.
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches);if(d)document.documentElement.classList.add('dark');}catch(e){}})();`;
+
+// Create the dataLayer and queue the standard GTM start event immediately, so
+// early dataLayer pushes are never lost. gtm.js itself loads from DeferredGtm.
+const gtmInit = `window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`;
 
 export const viewport: Viewport = {
   themeColor: "#3e4f63",
@@ -62,13 +66,8 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        <Script id="gtm-script" strategy="afterInteractive">{`
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-WMMH9S7S');
-        `}</Script>
+        {/* GTM: dataLayer + start event are set up here; gtm.js itself is loaded later by <DeferredGtm /> */}
+        <script dangerouslySetInnerHTML={{ __html: gtmInit }} />
       </head>
       <body className="min-h-full flex flex-col">
         <noscript>
@@ -80,6 +79,7 @@ export default function RootLayout({
           />
         </noscript>
         <OrganizationSchema />
+        <DeferredGtm />
         {children}
       </body>
     </html>

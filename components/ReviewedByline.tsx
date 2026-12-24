@@ -5,7 +5,7 @@ import { ShieldCheck } from "lucide-react";
 // than a named individual — honest transparency, not a fabricated credential.
 export default function ReviewedByline({
   updated,
-  jurisdiction = "Ontario's Residential Tenancies Act",
+  jurisdiction = "provincial and territorial residential tenancy law",
 }: {
   updated: string;
   jurisdiction?: string;

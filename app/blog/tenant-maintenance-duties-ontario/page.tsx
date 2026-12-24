@@ -19,7 +19,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Tenant Maintenance Duties in Ontario: What You Are Legally Required to Upkeep | LeasePlain",
+  title: "Tenant Cleaning Responsibilities in Ontario: Maintenance Duties Under the RTA | LeasePlain",
   description: "Ontario's RTA s.33 and s.34 impose specific maintenance duties on tenants — ordinary cleanliness, no undue damage, and responsibility for guests. Here is exactly what Ontario law requires and what happens if you do not comply.",
   path: "/blog/tenant-maintenance-duties-ontario",
   ogTitle: "Tenant Maintenance Duties in Ontario: What You Must Upkeep | LeasePlain",
@@ -66,7 +66,7 @@ const faqItems = [
   },
   {
     q: "Are tenants responsible for changing smoke detector batteries in Ontario?",
-    a: "Ontario's Fire Protection and Prevention Act requires landlords to install and maintain working smoke alarms. The duty to test and maintain the alarm is technically split — the landlord has an ongoing obligation to ensure alarms are functional, but tenants should not tamper with or disable them. In practice, many leases include a clause making tenants responsible for battery replacement in battery-operated units — this is a permissible addition under RTA s.15 (additional terms in a standard lease) as long as it does not conflict with the RTA itself.",
+    a: "Ontario's Fire Protection and Prevention Act requires landlords to install and maintain working smoke alarms. The duty to test and maintain the alarm is technically split — the landlord has an ongoing obligation to ensure alarms are functional, but tenants should not tamper with or disable them. In practice, many leases include a clause making tenants responsible for battery replacement in battery-operated units — this is a permissible addition under RTA s. 4, as long as it does not conflict with the RTA itself.",
   },
 ];
 
@@ -247,7 +247,7 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                   "Routine wear and deterioration remain the <strong>landlord's responsibility</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_maintenance_duties_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -391,10 +391,11 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                       schedule a hearing and both parties can present evidence.
                     </li>
                     <li>
-                      <strong>Direct L2 application for compensation only.</strong> A landlord can
-                      also file an L2 solely for monetary compensation without seeking eviction.
-                      This is more common when the tenant has already moved out and the landlord
-                      wants to be compensated for damage discovered at move-out.
+                      <strong>Application for compensation only.</strong> If the tenant is still living
+                      in the unit, a landlord can apply to the LTB for compensation for damage without
+                      seeking eviction. Once the tenant has moved out, the landlord instead files
+                      Form L10 (Application to Collect Money a Former Tenant Owes), which must be
+                      filed within one year of the move-out (RTA s. 89).
                     </li>
                   </ol>
                   <p className="text-slate-700 leading-relaxed">
@@ -431,7 +432,7 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                   </div>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_maintenance_duties_ontario_before_faq" />
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_tenant_maintenance_duties_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

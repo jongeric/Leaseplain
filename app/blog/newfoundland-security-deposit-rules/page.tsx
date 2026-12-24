@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Newfoundland Security Deposit Rules: Limits & Refunds | LeasePlain",
+  title: "Newfoundland Damage Deposit Rules: Limits, Interest & Refunds | LeasePlain",
   description: "In Newfoundland and Labrador a security deposit is capped (three-quarters of a month's rent for monthly tenancies) and must be returned within 10 days of move-out. The rules on limits and refunds.",
   path: "/blog/newfoundland-security-deposit-rules",
   ogDescription: "Deposit limits and the 10-day return rule in Newfoundland & Labrador.",
@@ -43,7 +43,7 @@ const faqItems = [
   },
   {
     q: "Where do I dispute a deposit in Newfoundland?",
-    a: "Through Residential Tenancies (Service NL), which resolves disputes and issues decisions.",
+    a: "Through Residential Tenancies (Government Services), which resolves disputes and issues decisions.",
   },
 ];
 
@@ -103,7 +103,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Newfoundland Security Deposit Rules: Limits &amp;amp; Refunds
+                Newfoundland Security Deposit Rules: Limits &amp; Refunds
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Newfoundland and Labrador caps what a landlord can hold as a deposit and sets a quick deadline to return it. Here&apos;s what a landlord can charge and how to get it back.
@@ -118,11 +118,11 @@ export default function NewfoundlandSecurityDepositRulesPage() {
                   "Newfoundland caps the deposit at <strong>three-quarters of one month's rent</strong> (about two weeks for week-to-week).",
                   "It must be <strong>returned within about 10 days</strong> of moving out, with interest, unless there's a valid claim.",
                   "Deductions are only for <strong>unpaid rent and damage beyond normal wear</strong> — not routine cleaning.",
-                  "Disputes are decided through <strong>Residential Tenancies (Service NL)</strong>.",
+                  "Disputes are decided through <strong>Residential Tenancies (Government Services)</strong>.",
                   "Dated move-in/move-out photos are your <strong>best protection</strong>.",
                 ]} />
                 <ContextCta variant="deposit" province="NL" ctaId="blog_newfoundland_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -147,7 +147,7 @@ export default function NewfoundlandSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If There&apos;s a Dispute</h2>
-                  <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to <strong>Residential Tenancies</strong> (Service NL). A move-in and move-out record and photos are your strongest evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to <strong>Residential Tenancies</strong> (Government Services). A move-in and move-out record and photos are your strongest evidence.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="NL" ctaId="blog_newfoundland_security_deposit_rules_before_faq" />

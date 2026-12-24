@@ -14,7 +14,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Tenant Rights for Repairs and Maintenance in Ontario | LeasePlain",
+  title: "Ontario Tenant Repair Rights: Landlord Duties, Form T6 & Abatement | LeasePlain",
   description: "Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues.",
   path: "/tenant-rights/repairs-maintenance",
   keywords: ["tenant repair rights Ontario", "landlord repair obligations", "rent abatement Ontario", "T6 application LTB", "maintenance rights renter Canada"],
@@ -38,7 +38,7 @@ const requestSteps = [
   {
     step: "Step 2: Wait a reasonable time based on urgency",
     detail:
-      "Emergencies (no heat in winter, sewage backup, gas leak) require a response within hours. Urgent issues (no hot water, broken exterior lock) should be addressed within 24–48 hours. Non-urgent repairs (dripping faucet, cracked tile) allow the landlord a few weeks. If the landlord does not respond within the appropriate window, you can escalate.",
+      "Emergencies (no heat in winter, sewage backup, gas leak) need action right away. Urgent issues (no hot water, broken exterior lock) should be dealt with promptly. Non-urgent repairs (dripping faucet, cracked tile) should be done within a reasonable time. If the landlord does not respond within the appropriate window, you can escalate.",
   },
   {
     step: "Step 3: Follow up in writing if ignored",
@@ -58,15 +58,15 @@ const requestSteps = [
 ];
 
 const emergencyExamples = [
-  { type: "Emergency (respond within hours)", color: "red", examples: ["No heat when outdoor temperature is below 0°C or when indoor temperature falls below 20°C during heating season (September 1 to June 15)", "Sewage backup or sewage odour inside the unit", "Gas leak or suspected gas leak", "Complete loss of electricity", "Structural failure (ceiling collapse, floor giving way)"] },
-  { type: "Urgent (respond within 24–48 hours)", color: "amber", examples: ["No hot water", "Broken exterior door lock or window lock on a ground-floor unit", "Refrigerator failure (food spoilage risk)", "Flooding or significant water leak", "Loss of elevator service in a building with elderly or disabled tenants"] },
-  { type: "Non-urgent (respond within a few weeks)", color: "slate", examples: ["Dripping faucets", "Minor cosmetic damage (peeling paint, cracked tile)", "Interior door lock malfunction", "Non-structural cracks in walls", "Appliance malfunction (where unit is otherwise habitable)"] },
+  { type: "Emergency (act right away)", color: "red", examples: ["No heat when outdoor temperature is below 0°C or when indoor temperature falls below 20°C during heating season (September 1 to June 15)", "Sewage backup or sewage odour inside the unit", "Gas leak or suspected gas leak", "Complete loss of electricity", "Structural failure (ceiling collapse, floor giving way)"] },
+  { type: "Urgent (deal with promptly)", color: "amber", examples: ["No hot water", "Broken exterior door lock or window lock on a ground-floor unit", "Refrigerator failure (food spoilage risk)", "Flooding or significant water leak", "Loss of elevator service in a building with elderly or disabled tenants"] },
+  { type: "Non-urgent (within a reasonable time)", color: "slate", examples: ["Dripping faucets", "Minor cosmetic damage (peeling paint, cracked tile)", "Interior door lock malfunction", "Non-structural cracks in walls", "Appliance malfunction (where unit is otherwise habitable)"] },
 ];
 
 const rentAbatementInfo = [
   "The LTB can award a rent abatement — a formal reduction in rent — to compensate for periods when the unit was not properly maintained",
-  "Minor issues (e.g., dripping faucet, malfunctioning appliance): typically 5–15% of monthly rent",
-  "Serious issues (no heat in winter, severe mold, significant pest infestation): typically 25–50% of monthly rent",
+  "The size of an abatement depends on how serious the problem was, how long it lasted, and its effect on your use of the unit",
+  "The LTB decides the amount case by case; there is no fixed percentage scale",
   "Uninhabitable conditions (sewage backup, major flooding, structural collapse): up to 100% of monthly rent for the affected period",
   "Abatements cover past periods, not just future periods — you can recover for months you already paid full rent while the unit was in disrepair",
   "The LTB can also order compensation for documented out-of-pocket costs: temporary accommodation, ruined belongings, space heaters purchased because of a broken furnace",
@@ -83,12 +83,12 @@ const otherProvincesRepairs = [
     province: "British Columbia",
     law: "Residential Tenancy Act (BC), s. 32",
     body: "Residential Tenancy Branch (RTB)",
-    detail: "Landlords must maintain premises in a state of repair suitable for occupation. Tenants can apply to the RTB for Dispute Resolution within 2 years of the event. RTB can order repairs and compensation.",
+    detail: "Landlords must maintain premises in a state of repair suitable for occupation. Unless the Act sets a different deadline, tenants can apply to the RTB for dispute resolution up to 2 years after the tenancy ends or is assigned (RTA s. 60). RTB can order repairs and compensation.",
   },
   {
     province: "Alberta",
     law: "Residential Tenancies Act (AB), s. 16",
-    body: "Residential Tenancy Dispute Resolution Service (RTDRS) or Court of King's Bench",
+    body: "Residential Tenancy Dispute Resolution Service (RTDRS) or the Alberta Court of Justice",
     detail: "Landlords must keep the premises in reasonably good repair and comply with health and safety standards. Tenants can apply to RTDRS; remedies include rent reduction and compensation.",
   },
   {
@@ -102,7 +102,7 @@ const otherProvincesRepairs = [
 const faqItems = [
   {
     q: "How long does my landlord have to make repairs in Ontario?",
-    a: "It depends on urgency. Emergencies — like no heat when the temperature is below 0°C or a sewage backup — require a response within hours. Urgent repairs (no hot water, broken exterior lock) should be resolved within 24 to 48 hours. Non-urgent repairs (dripping faucet, minor cosmetic damage) allow the landlord a few weeks. There is no single fixed statutory deadline, but unreasonable delay can be used as evidence at a T6 hearing.",
+    a: "It depends on urgency. Emergencies — like no heat when the temperature is below 0°C or a sewage backup — need action right away. Urgent repairs (no hot water, broken exterior lock) should be dealt with promptly. Non-urgent repairs (dripping faucet, minor cosmetic damage) should be done within a reasonable time. There is no single fixed statutory deadline, but unreasonable delay can be used as evidence at a T6 hearing.",
   },
   {
     q: "Can I withhold rent if my landlord won't fix something?",
@@ -346,10 +346,9 @@ export default function RepairsMaintenancePage() {
                 <div className="bg-slate-50 border border-slate-100 rounded-xl p-4">
                   <p className="text-sm text-slate-600 leading-relaxed">
                     <strong>Example:</strong> If your furnace was broken for 2 months in winter and
-                    the landlord failed to repair it despite written requests, the LTB might award a
-                    25–40% rent abatement for those 2 months, plus any documented additional heating
-                    costs you incurred (e.g., space heaters). At $2,000/month rent, that could be
-                    $1,000–$1,600 back in your pocket.
+                    the landlord failed to repair it despite written requests, you could ask the LTB for a
+                    rent abatement for those 2 months, plus any documented additional heating
+                    costs you incurred (e.g., space heaters). The LTB decides the amount based on the evidence.
                   </p>
                 </div>
               </div>
@@ -482,7 +481,7 @@ export default function RepairsMaintenancePage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" ctaId="tenant_rights_repairs_maintenance_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_repairs_maintenance_lawyer_before_faq" />
               {/* Section 10: FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

@@ -124,7 +124,7 @@ export default function BcEvictionNoticesRtbPage() {
                   "Free help: <strong>TRAC</strong> (Tenant Resource &amp; Advisory Centre), legal aid, and RTB application fee waivers.",
                 ]} />
                 <ContextCta variant="notice-check" province="BC" ctaId="blog_bc_eviction_notices_rtb_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="British Columbia's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -146,7 +146,7 @@ export default function BcEvictionNoticesRtbPage() {
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Disputing a Notice at the RTB</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">To fight a notice you apply for <strong>dispute resolution</strong> through the RTB, usually online, before your deadline. The RTB holds a hearing (often by phone) where both sides present evidence. If you miss the dispute deadline, you may be treated as having accepted the notice — so act fast.</p>
-                  <p className="text-slate-700 leading-relaxed">There&apos;s a filing fee, and <strong>fee waivers</strong> are available if you can&apos;t afford it.</p>
+                  <p className="text-slate-700 leading-relaxed">The RTB filing fee is $100, and <strong>fee waivers</strong> are available for low-income tenants.</p>
                 </div>
 
                 <div>

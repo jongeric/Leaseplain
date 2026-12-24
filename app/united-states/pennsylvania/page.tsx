@@ -23,7 +23,7 @@ export const metadata: Metadata = buildMetadata({
 const protections = [
   "Security deposits are capped at two months' rent in the first year and drop to one month's rent from the second year onward.",
   "The landlord must return the deposit within 30 days of move-out with a written, itemized list of deductions — miss the deadline and the tenant can sue for double the amount wrongfully withheld.",
-  "After five years of tenancy, interest on the deposit generally must be paid to the tenant (for deposits held in escrow).",
+  "Starting in the third year of tenancy (after two years), security deposits over $100 must be held in an interest-bearing escrow account and interest paid annually (less up to a 1% landlord administrative fee, 68 P.S. § 250.511b).",
   "No statewide rent control, and in practice no Pennsylvania city has rent control — the lease and notice rules govern increases.",
   "Non-payment of rent generally requires a 10-day written notice before filing for eviction, though many standard leases waive this notice and courts enforce the waiver.",
   "Eviction is a court process; a landlord cannot lock a tenant out or seize belongings without a court order.",
@@ -167,6 +167,10 @@ export default function PennsylvaniaPage() {
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "Eviction Notice Periods by State", href: "/united-states/eviction-notice-periods-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Pennsylvania?", href: "/answers/how-much-can-my-landlord-raise-rent-in-pennsylvania" },
+                      { label: "What is the security deposit limit in Pennsylvania?", href: "/answers/what-is-the-security-deposit-limit-in-pennsylvania" },
+                      { label: "Can my landlord enter without notice in Pennsylvania?", href: "/answers/can-my-landlord-enter-without-notice-in-pennsylvania" },
+                      { label: "How much notice to evict in Pennsylvania?", href: "/answers/how-much-notice-to-evict-in-pennsylvania" },
                       { label: "New York Tenant Rights", href: "/united-states/new-york" },
                     ].map((l) => (
                       <li key={l.href}>

@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Subletting and Assigning Your Lease in Ontario: A Tenant's Guide | LeasePlain",
-  description: "Can you sublet your apartment in Ontario? Learn the difference between a sublet and an assignment, when a landlord can and can't refuse consent, and why they cannot charge you a fee to say yes.",
+  title: "Subletting Without Landlord Permission in Ontario: Rules & Risks | LeasePlain",
+  description: "Can you sublet without your landlord's permission in Ontario? No. Subletting or assigning needs consent, and an unauthorized transfer lets the landlord apply to evict (RTA s. 100).",
   path: "/blog/subletting-assignment-ontario",
   ogDescription: "Sublet vs. assignment in Ontario, when a landlord can refuse consent, and why they can't charge a fee to approve it.",
   type: "article",
@@ -48,7 +48,11 @@ const faqItems = [
   },
   {
     q: "What happens if my landlord unreasonably refuses?",
-    a: "If the landlord refuses consent unreasonably, or does not respond within seven days of your request, you have options: you can apply to the LTB for an order allowing the sublet or assignment, or give notice to end your own tenancy on 30 days' notice.",
+    a: "For an assignment request, if the landlord refuses consent generally or unreasonably, or does not respond within 7 days, you can give 30 days' notice to end your tenancy on Form N9 (within 30 days of your request, RTA s. 95(4)) or apply to the LTB on Form A2. For an unreasonable sublet refusal or non-response, your remedy is applying to the LTB on Form A2 (RTA s. 97(5)) — the 30-day N9 termination right applies only to assignments, not sublets.",
+  },
+  {
+    q: "Can a tenant sublet without the landlord's permission in Ontario?",
+    a: "No. A sublet or assignment needs the landlord's consent, although the landlord can't withhold it unreasonably. If a tenant transfers occupancy without an authorized sublet or assignment, the landlord can apply to the LTB to terminate the tenancy and evict the tenant and the new occupant (RTA s. 100(1)). The application must be made within 60 days of the landlord discovering the unauthorized occupancy (s. 100(2)).",
   },
   {
     q: "Can I charge my subtenant more than my own rent?",
@@ -61,7 +65,7 @@ export default function SublettingAssignmentOntarioPage() {
     <>
       <ArticleSchema
         headline="Subletting and Assigning Your Lease in Ontario: A Tenant's Guide"
-        description="Can you sublet your apartment in Ontario? Learn the difference between a sublet and an assignment, when a landlord can and can't refuse consent, and why they cannot charge you a fee to say yes."
+        description="Can you sublet without your landlord's permission in Ontario? No. Subletting or assigning needs consent, and an unauthorized transfer lets the landlord apply to evict (RTA s. 100)."
         url="https://leaseplain.com/blog/subletting-assignment-ontario"
         datePublished="2026-08-03"
         dateModified="2026-08-03"
@@ -139,7 +143,7 @@ export default function SublettingAssignmentOntarioPage() {
                   "You <strong>can't charge a subtenant more</strong> than the lawful rent you pay.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_subletting_assignment_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -227,6 +231,21 @@ export default function SublettingAssignmentOntarioPage() {
                     In Ontario that&apos;s illegal. You cannot charge a subtenant more than the lawful rent
                     for the unit, and an overcharged subtenant can apply to the LTB to get the excess
                     back — plus you remain on the hook to your landlord the whole time. Keep it at cost.
+                  </p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What Happens If You Sublet Without Permission?</h2>
+                  <p className="text-slate-700 leading-relaxed">
+                    In Ontario, you can&apos;t sublet or assign without your landlord&apos;s consent. If a
+                    tenant transfers occupancy of the unit other than by an authorized assignment or
+                    sublet, the landlord can apply to the Landlord and Tenant Board for an order
+                    terminating the tenancy and evicting both the tenant and the person who moved in
+                    (Residential Tenancies Act, s. 100(1)). The landlord must file that application no
+                    later than 60 days after discovering the unauthorized occupancy (s. 100(2)). If your
+                    landlord hasn&apos;t answered your written request, ask again in writing and keep a
+                    record. Silence isn&apos;t consent, but an unreasonable refusal or a failure to respond
+                    gives you the LTB remedies described above.
                   </p>
                 </div>
 

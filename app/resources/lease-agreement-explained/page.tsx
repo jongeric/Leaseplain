@@ -52,7 +52,7 @@ const sections = [
     section: "Rules and Restrictions",
     legalTerm: "Covenants / Restrictions",
     plainEnglish: "The rules governing how you can use the unit: pets, guests, smoking, noise, alterations, parking, garbage disposal, and more. This section defines your day-to-day obligations as a tenant.",
-    watch: "Read every rule carefully. Vague rules ('no excessive noise') give landlords wide discretion. Pet restrictions may be enforceable even if your landlord said verbally that pets were fine.",
+    watch: "Read every rule carefully. Vague rules ('no excessive noise') give landlords wide discretion. Pet restrictions may be enforceable even if your landlord said verbally that pets were fine — except in Ontario, where no-pet clauses in a tenancy agreement are void.",
   },
   {
     section: "Maintenance and Repairs",
@@ -124,11 +124,11 @@ export default function LeaseAgreementExplainedPage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
               <Link href="/resources" className="hover:underline">Resources</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Lease Agreement Explained</span>
-            </div>
+            </nav>
             <div className="flex items-center gap-3 mb-5">
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full border border-blue-100">
                 <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
@@ -143,7 +143,7 @@ export default function LeaseAgreementExplainedPage() {
               Lease Agreement Explained: Every Section Decoded
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              What does your lease actually say — and what does it mean? Here's every standard
+              What does your lease actually say — and what does it mean? Here&apos;s every standard
               section of a residential lease, translated from legalese into plain English.
             </p>
           </div>
@@ -172,6 +172,9 @@ export default function LeaseAgreementExplainedPage() {
               ))}
             </div>
 
+              <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">
+                <p className="font-semibold text-slate-900 mb-1">Which guide do you need?</p>This page explains what each common lease clause means. For a step-by-step method to check a lease before signing, see <Link href="/resources/how-to-read-a-lease" className="text-blue-600 hover:underline">how to read a lease</Link>. In Ontario, most leases must use the government form: see the <Link href="/resources/ontario-standard-lease-guide" className="text-blue-600 hover:underline">Ontario standard lease guide</Link>.
+              </div>
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

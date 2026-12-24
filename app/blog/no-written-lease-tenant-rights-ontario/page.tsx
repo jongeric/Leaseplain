@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "No Written Lease in Ontario? You Still Have Full Rights | LeasePlain",
+  title: "No Lease Agreement? Your Rights Without a Written Lease in Ontario | LeasePlain",
   description: "A handshake or verbal rental deal in Ontario is a real tenancy with full protection under the Residential Tenancies Act. Your rights without a written lease, the Standard Lease rule, and the one-month-rent remedy.",
   path: "/blog/no-written-lease-tenant-rights-ontario",
   ogDescription: "Verbal tenancies are fully covered by the RTA. Your rights without a written lease in Ontario.",
@@ -122,7 +122,7 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
                   "A <strong>verbal agreement to a bigger increase isn't enforceable</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_no_written_lease_tenant_rights_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -155,7 +155,7 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">A verbal periodic tenancy is treated as month-to-month. To leave, give <strong>60 days&apos; written notice on Form N9</strong>. The landlord can only end it for a valid reason through the LTB — never by simply telling you to go.</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_no_written_lease_tenant_rights_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_no_written_lease_tenant_rights_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

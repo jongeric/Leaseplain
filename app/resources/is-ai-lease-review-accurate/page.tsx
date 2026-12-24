@@ -12,7 +12,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Is AI Lease Review Accurate? What AI Can and Can't Catch | LeasePlain",
+  title: "AI Lease Review: Is It Accurate? What AI Can and Can't Catch | LeasePlain",
   description: "How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment.",
   keywords: [
     "is ai lease review accurate",
@@ -316,7 +316,7 @@ export default function IsAILeaseReviewAccuratePage() {
               <p className="font-semibold mb-1">AI is not legal advice</p>
               <p>
                 Regardless of accuracy, AI lease review — including LeasePlain — does not constitute
-                legal advice and does not create an attorney-client relationship. For legal disputes,
+                legal advice and does not create a lawyer-client relationship. For legal disputes,
                 enforcement questions, or situations where the stakes are high, consult a licensed
                 lawyer or paralegal in your jurisdiction. See our{" "}
                 <Link href="/legal-disclaimer" className="underline">
@@ -353,6 +353,10 @@ export default function IsAILeaseReviewAccuratePage() {
               <span className="text-slate-300">·</span>
               <Link href="/methodology" className="text-indigo-600 hover:underline">
                 LeasePlain Methodology
+              </Link>
+              <span className="text-slate-300">·</span>
+              <Link href="/tenant-lawyer" className="text-indigo-600 hover:underline">
+                Find a Tenant Lawyer or Paralegal
               </Link>
             </div>
           </div>

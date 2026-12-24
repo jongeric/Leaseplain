@@ -17,7 +17,7 @@ import Link from "next/link";
 const PROVINCES: Record<string, { name: string; months: number; endOfPeriod: boolean; note: string }> = {
   ON: { name: "Ontario", months: 2, endOfPeriod: true, note: "60 days' written notice on Form N9, ending on the last day of a rental period." },
   BC: { name: "British Columbia", months: 1, endOfPeriod: true, note: "One full month's written notice, received before the day rent is due." },
-  AB: { name: "Alberta", months: 1, endOfPeriod: true, note: "One full tenancy month's notice, received before the first day of that month." },
+  AB: { name: "Alberta", months: 1, endOfPeriod: true, note: "One full tenancy month's notice, served on or before the first day of that tenancy month." },
   QC: { name: "Quebec", months: 0, endOfPeriod: false, note: "Quebec leases are usually fixed-term and auto-renew — non-renewal notice is 3–6 months before the lease ends, not a monthly notice. Use this only for a month-to-month tenancy (1–2 months)." },
   MB: { name: "Manitoba", months: 1, endOfPeriod: true, note: "One full month's written notice, ending on the last day of a rental period." },
   SK: { name: "Saskatchewan", months: 1, endOfPeriod: true, note: "One full month's written notice for a monthly tenancy." },

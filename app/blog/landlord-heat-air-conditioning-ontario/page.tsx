@@ -36,7 +36,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is my landlord required to provide heat in Ontario?",
-    a: "Yes. Heat is a vital service under the Residential Tenancies Act. Where the landlord supplies heat, they must maintain it, and municipal bylaws set a minimum temperature during the heating season (in Toronto, for example, at least 21°C from mid-September to the start of June). A landlord can never shut off heat or another vital service, even if you owe rent.",
+    a: "Yes. Heat is a vital service under the Residential Tenancies Act. Where the landlord supplies heat, they must maintain it, and municipal bylaws set a minimum temperature during the heating season (in Toronto, for example, at least 21°C from October 1 to May 15). A landlord can never shut off heat or another vital service, even if you owe rent.",
   },
   {
     q: "Is my landlord required to provide air conditioning?",
@@ -48,7 +48,7 @@ const faqItems = [
   },
   {
     q: "What's the minimum temperature a rental must be kept at?",
-    a: "There's no single province-wide number — minimum heating temperatures are set by municipal property-standards bylaws. Many Ontario cities require around 21°C during the heating season. Contact your municipality's property standards or bylaw office for the exact figure and heating dates where you live.",
+    a: "Ontario's provincial maintenance standards regulation sets a minimum of 20°C and treats heat as a vital service from September 1 to June 15, and municipal property-standards bylaws can set a higher minimum. For example, Toronto requires at least 21°C from October 1 to May 15. Contact your municipality's property standards or bylaw office for the exact figure and heating dates where you live.",
   },
   {
     q: "What do I do if my heat goes out in winter?",
@@ -134,13 +134,13 @@ export default function LandlordHeatACOntarioPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Heat is a <strong>vital service</strong> under the RTA — the landlord must maintain it and can't cut it off, even if you owe rent.",
-                  "Municipal bylaws set a minimum (Toronto: <strong>at least 21&deg;C from mid-September to early June</strong>).",
+                  "Municipal bylaws set a minimum (Toronto: <strong>at least 21&deg;C from October 1 to May 15</strong>).",
                   "<strong>Air conditioning is generally not required</strong> in Ontario — but if the landlord provides it, they can't simply take it away.",
                   "Tenants can usually <strong>install a window or portable AC</strong>, done safely and within building rules.",
                   "Check your <strong>city's bylaws</strong> for exact figures and any emerging maximum-temperature/cooling rules.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_landlord_heat_air_conditioning_ontario_after_takeaways" />
-                <ReviewedByline updated="August 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="August 2026" />
                 <TableOfContents />
 
                 <div>
@@ -155,9 +155,10 @@ export default function LandlordHeatACOntarioPage() {
                   </p>
                   <p className="text-slate-700 leading-relaxed">
                     During the heating season, <strong>municipal property-standards bylaws</strong> set a
-                    minimum indoor temperature. There&apos;s no single provincial number, but many Ontario
-                    cities require around <strong>21°C</strong>. In Toronto, for example, landlords must
-                    maintain at least 21°C from roughly mid-September to the start of June. Check your own
+                    minimum indoor temperature, and Ontario&apos;s provincial maintenance standards regulation sets a
+                    floor of <strong>20°C</strong> and treats heat as a vital service from September 1 to June 15,
+                    with some cities setting a higher minimum. In Toronto, for example, landlords must
+                    maintain at least 21°C from October 1 to May 15. Check your own
                     municipality for the exact temperature and dates.
                   </p>
                 </div>

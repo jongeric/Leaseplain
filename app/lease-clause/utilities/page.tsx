@@ -22,8 +22,8 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Utilities Clause in a Lease: Who Pays for What? | LeasePlain",
-  description: "Understand what a utilities clause covers in an Ontario rental lease — hydro, gas, water, heat, and internet — and your rights when utilities are included in rent.",
+  title: "Can a Landlord Add Utilities After Signing a Lease? Utilities Clause | LeasePlain",
+  description: "Can a landlord add utilities after you sign? What a utilities clause covers — hydro, gas, water, heat and internet — and your rights in Ontario when utilities are included in rent.",
   path: "/lease-clause/utilities",
   keywords: ["utilities clause lease Ontario", "who pays utilities rental Canada", "hydro included rent Ontario", "vital services landlord RTA", "utilities rental agreement"],
 });
@@ -216,7 +216,8 @@ export default function UtilitiesClausePage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
                   { q: "What utilities should be included in a Canadian rental?", a: "There is no standard requirement — it depends on what is negotiated in the lease. Common arrangements include all-inclusive (heat, water, electricity), or heat and water included with tenant paying electricity. Always clarify in writing before signing." },
-                  { q: "Can a landlord pass on utility cost increases to tenants mid-lease?", a: "Only if the lease specifically provides for it. If utilities are included in a fixed rent, the landlord cannot suddenly charge extra for rising costs without a proper rent increase following provincial notice rules." },
+                  { q: "Can a landlord pass on utility cost increases to tenants mid-lease?", a: "No. If utilities are included in a fixed rent, the landlord cannot suddenly charge extra for rising costs without a proper rent increase following provincial notice rules." },
+                  { q: "Can a landlord add utilities after signing the lease?", a: "No. If utilities were included in your rent when you signed, the landlord cannot start charging you separately for them during the tenancy. Moving a cost that was part of the rent onto the tenant would effectively raise your rent outside the rent increase rules. The landlord can only change who pays utilities if you agree, or as set out in the lease from the start." },
                   { q: "What happens if utilities are cut off in my rental?", a: "Cutting off utilities is illegal in most Canadian provinces. File an emergency application with your province's tenancy tribunal. In Ontario, tenants can apply for a T2 order for interference with vital services, which can result in fines and rent abatements." },
                   { q: "Am I responsible for utility setup if not included in rent?", a: "If the lease states utilities are the tenant's responsibility, you need to set up accounts directly with utility providers. Ensure this is clear in the lease before signing — ask who sets up the accounts and whether any deposits are required." },
                   { q: "What are submetered utilities?", a: "Some newer buildings use submetering, where each unit has its own meter and tenants pay only for their actual consumption. Submetered arrangements must be disclosed before signing the lease and are subject to specific provincial regulations." }
@@ -250,6 +251,7 @@ export default function UtilitiesClausePage() {
                     { label: "Landlord Responsibilities", href: "/tenant-rights/landlord-responsibilities" },
                     { label: "Repairs & Maintenance Rights", href: "/tenant-rights/repairs-maintenance" },
                     { label: "All Lease Clauses", href: "/lease-clauses" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

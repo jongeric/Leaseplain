@@ -12,25 +12,25 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Nova Scotia Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
-  description: "Understand your rights as a Nova Scotia renter under the Residential Tenancies Act. Learn about the rent increase cap, government-held security deposits, Director of Residential Tenancies hearings, and lease protections in Halifax and across Nova Scotia.",
+  title: "Nova Scotia Tenant Rights (2026–2027): 5% Rent Cap, Deposits & Eviction | LeasePlain",
+  description: "Understand your Nova Scotia tenant rights under the Residential Tenancies Act: the 5% annual rent cap through Dec 31, 2027, half-month security deposit trust rules, Form D 10-day notices, and Residential Tenancies Program hearings.",
   path: "/canada/nova-scotia",
 });
 
 const tenantProtections = [
   "Annual rent increases are capped — Nova Scotia has a fixed 5% annual rent increase cap, legislated under the Interim Residential Rental Increase Cap Act and extended through the end of 2027.",
   "Landlords must give at least 4 months written notice before any rent increase takes effect — one of the longest notice requirements in Canada.",
-  "Security deposits are capped at half a month's rent and must be paid directly to the Director of Residential Tenancies, not held by the landlord.",
-  "The Director of Residential Tenancies holds deposits in a government trust account for the duration of the tenancy, providing strong protection against landlord misuse.",
+  "Security deposits are capped at half a month's rent (no extra pet, key, or cleaning deposits on top) and must be held in trust by the landlord.",
+  "Landlords must return your security deposit with prescribed interest within 10 days of the tenancy ending — or apply to the Residential Tenancies Program to keep any portion.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
   "Landlords cannot evict a tenant without a formal order from a Residential Tenancies Officer — self-help eviction is illegal.",
-  "Tenants have access to free hearings through the Residential Tenancies Program to resolve disputes with landlords.",
+  "Tenants can apply to the Director of Residential Tenancies (Form J) to resolve disputes — the application fee is $31.15 (waivable if you receive Income Assistance, Social Assistance, or GIS, and you can ask for the fee to be awarded in the decision).",
   "Landlords cannot disconnect utilities or remove doors and windows as a means of forcing a tenant out of the unit.",
 ];
 
 const watchInLeases = [
   "Clauses purporting to allow rent increases above the provincial 5% cap — these are unenforceable under the Residential Tenancies Act.",
-  "Any provision stating the landlord holds the security deposit directly — in Nova Scotia, the deposit must be paid to the Director, not the landlord.",
+  "Any clause charging a security deposit above half a month's rent, or stacking extra pet, key, or cleaning deposits on top.",
   "Shortened notice periods for rent increases — Nova Scotia requires a full 4 months written notice before any increase takes effect.",
   "Clauses waiving the tenant's right to apply to the Residential Tenancies Officer or the Director for dispute resolution.",
   "Provisions purporting to allow landlord entry without 24 hours notice for non-emergency inspections or repairs.",
@@ -42,9 +42,9 @@ const cities = [
 
 const faqItems = [
                   { q: "Does Nova Scotia have rent control?", a: "Yes. Nova Scotia has a fixed 5% annual rent increase cap, legislated under the Interim Residential Rental Increase Cap Act and extended through the end of 2027. This cap applies to most residential tenancies and is enforced through the Residential Tenancies Program." },
-                  { q: "How are security deposits handled in Nova Scotia?", a: "Nova Scotia requires landlords to deposit the security deposit (up to half a month's rent) with the Director of Residential Tenancies, not hold it themselves. This protects tenants from landlords who spend the deposit." },
+                  { q: "How are security deposits handled in Nova Scotia?", a: "In Nova Scotia, security deposits are capped at half a month's rent and must be held in trust by the landlord, earning interest at the prescribed rate. After your tenancy ends, the landlord has 10 days to return the deposit or apply to the Residential Tenancies Program to make a claim against it." },
                   { q: "What body handles landlord-tenant disputes in Nova Scotia?", a: "The Residential Tenancies Program administers disputes. The Director of Residential Tenancies hears applications for rent increases, evictions, deposit returns, and maintenance complaints." },
-                  { q: "How much notice must a Nova Scotia landlord give to end a tenancy?", a: "For non-payment of rent, landlords must give 15 days' notice. For other breaches, the notice period is generally longer. For a fixed-term lease, landlords must give 3 months' notice if they do not intend to renew." },
+                  { q: "How much notice must a Nova Scotia landlord give to end a tenancy?", a: "For non-payment of rent, a landlord can serve a 10-day Notice to Quit (Form D) once rent is 3 days overdue; paying the full overdue rent within those 10 days voids the notice. Notice periods for other causes or renovations vary by statutory ground." },
                   { q: "Are pet clauses enforceable in Nova Scotia leases?", a: "Generally yes, but human rights legislation protects service animals. A no-pets clause in a Nova Scotia lease is usually valid for regular pets, though the Human Rights Act requires accommodation for animals assisting persons with disabilities." }
 ];
 
@@ -90,9 +90,9 @@ export default function NovaScotiaPage() {
               Nova Scotia Tenant Rights: Lease Help &amp; Renter Protections
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Nova Scotia's <em>Residential Tenancies Act</em> provides meaningful protections for renters
-              — including a provincial rent increase cap, government-held security deposits managed by the
-              Director of Residential Tenancies, and free access to hearing officers for dispute resolution.
+              Nova Scotia&apos;s <em>Residential Tenancies Act</em> provides meaningful protections for renters
+              — including a 5% annual rent cap through December 31, 2027, a half-month security deposit cap with
+              a 10-day return rule, and accessible hearings through the Residential Tenancies Program.
               Whether you rent in Halifax or elsewhere in the province, understanding these protections
               is essential before signing any lease.
             </p>
@@ -115,12 +115,11 @@ export default function NovaScotiaPage() {
                   can be appealed to the Small Claims Court.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
-                  Nova Scotia's program is designed to be accessible — tenants do not need a lawyer to
-                  file an application. Hearings can be held in person or by telephone at various Service
-                  Nova Scotia offices across the province. The Director of Residential Tenancies plays a
-                  unique role in Nova Scotia: unlike most other Canadian provinces, the Director holds
-                  all security deposits in a government trust account rather than allowing landlords to
-                  hold them directly, providing an extra layer of financial protection for tenants.
+                  Nova Scotia&apos;s Residential Tenancies Program is designed to be accessible — tenants do not
+                  need a lawyer to file an application (the Form J application fee is $31.15, with fee waivers
+                  available based on income). Hearings can be held by telephone or in person, and Residential
+                  Tenancies Officers decide disputes over security deposits, rent increases, repairs, and
+                  notices to quit.
                 </p>
               </div>
 
@@ -208,7 +207,7 @@ export default function NovaScotiaPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="NS" ctaId="canada_nova_scotia_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_nova_scotia_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
@@ -237,6 +236,9 @@ export default function NovaScotiaPage() {
                   {[
                     { label: "Canadian Tenant Rights Guide", href: "/tenant-rights/canada" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "How much can my landlord raise my rent in Nova Scotia?", href: "/answers/how-much-can-my-landlord-raise-my-rent-in-nova-scotia" },
+                    { label: "How much deposit can a landlord charge in Nova Scotia?", href: "/answers/how-much-deposit-can-a-landlord-charge-in-nova-scotia" },
+                    { label: "How much notice do I give to move out in Nova Scotia?", href: "/answers/how-much-notice-to-move-out-nova-scotia" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

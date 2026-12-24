@@ -46,7 +46,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "landlord-personal": {
       period: "60 days",
       legalBasis: "Residential Tenancies Act, s. 48 — landlord or immediate family member moving in.",
-      form: "Form N12 — landlord must pay 1 month's rent or offer another acceptable unit, unless they give 120 days' notice or more",
+      form: "Form N12 — landlord must pay 1 month's rent or offer another acceptable unit, unless they give 120 days' notice or more (for notices given on or after September 21, 2026)",
       nonComplianceNote: "If the landlord does not actually move in, the tenant can file a T5 application for bad-faith eviction. Substantial penalties may apply.",
     },
     "eviction-nonpayment": {
@@ -97,7 +97,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
   },
   AB: {
     "rent-increase": {
-      period: "3 months",
+      period: "3 tenancy months (monthly)",
       legalBasis: "Residential Tenancies Act (Alberta), s. 14 — at least 3 tenancy months' written notice for a monthly tenancy (12 tenancy weeks for weekly; 90 days for other periodic tenancies). No provincial cap.",
       nonComplianceNote: "An increase without 3 months' notice is unenforceable for the period without proper notice.",
     },
@@ -117,12 +117,12 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "Landlord must genuinely intend to use the premises; bad-faith eviction may result in damages.",
     },
     "eviction-nonpayment": {
-      period: "14 days",
+      period: "At least 14 days",
       legalBasis: "Residential Tenancies Act (Alberta), s. 29 — at least 14 days' notice for non-payment of rent (a substantial breach). The notice must say the tenancy won't end if the tenant pays the rent due by the termination date.",
-      nonComplianceNote: "Paying all rent due before the termination date makes the notice ineffective (s. 29(4)(a)). Tenant may apply to RTDRS to dispute.",
+      nonComplianceNote: "Paying the rent due and any overdue rent by the termination date means the tenancy is not terminated (s. 29(3)). Tenant may apply to RTDRS to dispute.",
     },
     "eviction-cause": {
-      period: "14 days",
+      period: "At least 14 clear days",
       legalBasis: "Residential Tenancies Act (Alberta), s. 29 — at least 14 days' notice for a substantial breach (such as damage or disturbing others); s. 30 allows 24 hours for significant damage or assault.",
       nonComplianceNote: "The tenant can object in writing before the termination date (s. 29(4)(b)); the landlord then needs an RTDRS or court order.",
     },
@@ -231,7 +231,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     },
     "landlord-entry": {
       period: "24 hours",
-      legalBasis: "Residential Tenancies Act (Nova Scotia) — 24 hours' written notice, and entry only during daylight hours, except in an emergency (Nova Scotia Residential Tenancies guides (April 2025)).",
+      legalBasis: "Residential Tenancies Act (Nova Scotia) — written notice at least 24 hours and not more than 30 days before the day of entry, stating a time between 8 a.m. and 8 p.m. unless the tenant agrees to a different time (statutory condition 7).",
       nonComplianceNote: "Unauthorized entry may be grounds for a complaint and compensation order.",
     },
     "tenant-ending": {
@@ -262,9 +262,9 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "Notice without proper written form may be invalid. Tenant should document all communications.",
     },
     "landlord-entry": {
-      period: "24 hours",
-      legalBasis: "Residential Tenancies Act (New Brunswick) — 24 hours' notice (written for repairs); entry for repairs only between 8 a.m. and 8 p.m., not on Sundays or holidays (gnb.ca).",
-      nonComplianceNote: "Unauthorized entry may be raised as a complaint with the Residential Tenancies Tribunal.",
+      period: "24 hours; 7 days for routine maintenance",
+      legalBasis: "Residential Tenancies Act (New Brunswick) — at least 24 hours' notice for viewings and inspections, and at least seven days' written notice for routine maintenance or normal repairs; entry for repairs only between 8 a.m. and 8 p.m., not on Sundays or holidays (gnb.ca).",
+      nonComplianceNote: "Unauthorized entry may be raised as a complaint with the Tenant and Landlord Relations Office.",
     },
     "tenant-ending": {
       period: "1 month (month-to-month); 3 months (year-to-year)",
@@ -279,7 +279,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     "eviction-nonpayment": {
       period: "7 days to pay (15 days for a repeat notice)",
       legalBasis: "Residential Tenancies Act (New Brunswick) — a Notice to Vacate for unpaid rent; paying within 7 days cancels it. A repeat Final Notice to Vacate gives at least 15 days (gnb.ca).",
-      nonComplianceNote: "Tenant may apply to the Residential Tenancies Tribunal to dispute. Physical eviction requires a formal order.",
+      nonComplianceNote: "The tenant may dispute the notice with the Tenant and Landlord Relations Office. Only a Residential Tenancies Officer or a Court of King's Bench judge can evict a tenant.",
     },
     "eviction-cause": {
       period: "Set by a residential tenancies officer",
@@ -295,7 +295,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
     },
     "landlord-entry": {
       period: "24 hours",
-      legalBasis: "Residential Tenancy Act (PEI), s. 23 — 24 hours' written notice, with entry between 9 a.m. and 9 p.m., unless there is an emergency or the tenant agrees.",
+      legalBasis: "Residential Tenancy Act (PEI), s. 23 — 24 hours' written notice for repairs, inspections, viewing by a potential purchaser, or showings, unless there is an emergency or the tenant agrees. The Act sets entry hours (9 a.m. to 9 p.m.) only for showing the unit to a prospective tenant after the tenancy is ending.",
       nonComplianceNote: "Unauthorized entry can be raised with the PEI Rental Office.",
     },
     "tenant-ending": {
@@ -518,7 +518,7 @@ export default function NoticePeriodClient({ children }: { children?: React.Reac
             },
             {
               q: "Do notice periods differ for fixed-term vs month-to-month leases?",
-              a: "Yes. Month-to-month tenancies have clear notice rules. Fixed-term leases typically end automatically unless renewed — the landlord doesn't need to give notice to end a fixed-term lease in most provinces, but must give notice if they want the tenant to vacate at end of term.",
+              a: "Yes. Month-to-month tenancies have clear notice rules. What happens at the end of a fixed term depends on the province. In Ontario and some other provinces, a fixed-term tenancy continues as a periodic tenancy unless the tenant gives written notice or the landlord has a legal ground to end it. In Alberta and New Brunswick, a fixed-term lease ends on its end date. Check your province's rules below.",
             },
           ]} />
         </div>

@@ -36,11 +36,11 @@ const faqItems = [
   },
   {
     q: "How much notice for a rent increase in Newfoundland?",
-    a: "At least 8 weeks for a month-to-month tenancy, and 6 months for a yearly tenancy. Short notice isn't valid.",
+    a: "Under s. 16(3) of the Residential Tenancies Act, 2018, landlords must give at least 6 months' written notice for a month-to-month or fixed-term tenancy, and at least 8 weeks' written notice for a week-to-week tenancy. Short notice is not valid.",
   },
   {
     q: "How often can rent go up in Newfoundland?",
-    a: "Only once in any 12-month period, and not during a fixed term.",
+    a: "Not during the first 12 months of the tenancy, not during a fixed term, and not more than once in any 12-month period (s. 16(1)–(2)).",
   },
   {
     q: "Can my landlord raise rent during my lease in Newfoundland?",
@@ -56,7 +56,7 @@ export default function NewfoundlandRentIncreaseRulesPage() {
         description={"Newfoundland and Labrador has no rent control, so there's no percentage cap — but rent can rise only once a year with long written notice. How the timing and notice rules protect you."}
         url="https://leaseplain.com/blog/newfoundland-rent-increase-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-24"
         keywords={["newfoundland rent increase", "is there rent control in newfoundland", "how much can landlord raise rent newfoundland"]}
       />
       <BreadcrumbSchema items={[
@@ -117,13 +117,13 @@ export default function NewfoundlandRentIncreaseRulesPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Newfoundland has <strong>no rent control</strong> — there's no percentage cap on increases.",
-                  "Notice is at least <strong>8 weeks</strong> (month-to-month) or <strong>6 months</strong> (yearly tenancy).",
-                  "Rent can rise only <strong>once every 12 months</strong>, and never during a fixed term.",
+                  "Notice is at least <strong>6 months</strong> (month-to-month or fixed-term) or <strong>8 weeks</strong> (week-to-week) under s. 16(3).",
+                  "No increase is allowed during the <strong>first 12 months</strong> of a tenancy, during a fixed term, or more than once every 12 months (s. 16(1)–(2)).",
                   "A <strong>short-notice</strong> increase isn't valid.",
                   "A new rent can only take effect on <strong>renewal or in a periodic tenancy</strong>, with proper notice.",
                 ]} />
                 <ContextCta variant="rent-increase" province="NL" ctaId="blog_newfoundland_rent_increase_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Newfoundland and Labrador's Residential Tenancies Act, 2018" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -138,7 +138,7 @@ export default function NewfoundlandRentIncreaseRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Long Written Notice</h2>
-                  <p className="text-slate-700 leading-relaxed">The landlord must give substantial written notice: <strong>at least 8 weeks</strong> for a month-to-month tenancy, and <strong>6 months</strong> for a yearly tenancy. Short notice isn&apos;t valid.</p>
+                  <p className="text-slate-700 leading-relaxed">Under <strong>s. 16(3)</strong> of Newfoundland and Labrador&apos;s Residential Tenancies Act, 2018, the landlord must give substantial signed written notice effective on the first day of a rental period: <strong>at least 6 months</strong> for a month-to-month or fixed-term tenancy, and <strong>at least 8 weeks</strong> for a week-to-week tenancy. Rent also cannot be raised during the first 12 months of a tenancy (s. 16(2)). Short notice isn&apos;t valid.</p>
                 </div>
 
                 <div>
@@ -147,6 +147,15 @@ export default function NewfoundlandRentIncreaseRulesPage() {
                 </div>
 
                 <ContextCta variant="lease-check" province="NL" ctaId="blog_newfoundland_rent_increase_rules_before_faq" />
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Is there a 2027 rent increase limit in Newfoundland and Labrador?</h2>
+                  <p className="text-slate-700 leading-relaxed">No. Newfoundland and Labrador has no annual percentage limit, so there is no 2027 guideline figure to look up. What still applies in 2027 are the timing and written-notice rules described above. See the <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">2027 limits for every province</Link>.</p>
+                </div>
+
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

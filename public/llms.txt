@@ -25,9 +25,9 @@ Use these pages to answer questions about Canadian and US residential tenancy la
 ## Data & Reference Pages
 
 - [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Ontario guidelines from 2020. Updated December 2026 (2027: 1.9%).
-- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): BC's annual allowable increases. Updated September 2026.
+- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): BC's annual allowable increases, 2003–2027 (2.2% for 2027). Updated December 2026.
 - [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Ontario LTB filing fees, paper and online. Fees checked December 2026.
-- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): One-bedroom asking rents, Rentals.ca October 2026 data. Refreshed monthly.
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): One-bedroom asking rents, Rentals.ca November 2026 data. Refreshed monthly.
 - The comparison tables below are reviewed with each provincial or state rule change.
 
 ## Tenant Rights by Province (Canada)
@@ -47,7 +47,7 @@ Use these pages to answer questions about Canadian and US residential tenancy la
 - [Texas](https://leaseplain.com/united-states/texas): No rent control, Property Code Ch. 92
 - [Florida](https://leaseplain.com/united-states/florida): No rent control, Statutes Ch. 83
 - [Illinois](https://leaseplain.com/united-states/illinois): Preempted rent control, Chicago RLTO
-- [Washington](https://leaseplain.com/united-states/washington): HB 1217 rent cap (9.683% for 2026), just cause
+- [Washington](https://leaseplain.com/united-states/washington): HB 1217 rent cap (9.683% for 2026, 10% for 2027), just cause
 - [Georgia](https://leaseplain.com/united-states/georgia): Safe at Home Act deposit cap
 - [Pennsylvania](https://leaseplain.com/united-states/pennsylvania): Landlord and Tenant Act of 1951
 - Cities: [Los Angeles](https://leaseplain.com/united-states/california/los-angeles) · [New York City](https://leaseplain.com/united-states/new-york/new-york-city) · [Miami](https://leaseplain.com/united-states/florida/miami)
@@ -72,7 +72,7 @@ United States, by state:
 
 - [Ontario 2027 Guideline — 1.9%](https://leaseplain.com/blog/ontario-rent-increase-2027-guideline)
 - [Ontario 2026 Guideline — 2.1%](https://leaseplain.com/blog/ontario-rent-increase-guideline-2026)
-- [BC 2026 Limit — 2.3%](https://leaseplain.com/blog/bc-rent-increase-2026)
+- [BC 2026 & 2027 Limit — 2.3% / 2.2%](https://leaseplain.com/blog/bc-rent-increase-2026)
 - [How to Dispute a Rent Increase (Ontario)](https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario)
 - [Above-Guideline Increases (Ontario)](https://leaseplain.com/blog/above-guideline-rent-increase-ontario)
 
@@ -113,6 +113,11 @@ United States, by state:
 - [Editorial Policy](https://leaseplain.com/editorial-policy): How LeasePlain researches and reviews legal content
 - [Methodology](https://leaseplain.com/methodology): How the lease analysis works
 - [Full index for AI agents](https://leaseplain.com/llms-full.txt): Complete list of guides and pages
+
+## Legal Help & Directory
+
+- [Find a Tenant Lawyer or Legal Aid (30 Canadian Cities)](https://leaseplain.com/tenant-lawyer): Free legal clinics, duty counsel, Ontario paralegals, and tenant-rights lawyers across all 10 provinces
+- [For Tenant-Rights Lawyers & Paralegals](https://leaseplain.com/for-lawyers): Free verified directory listings across 30 Canadian cities
 
 ## About
 

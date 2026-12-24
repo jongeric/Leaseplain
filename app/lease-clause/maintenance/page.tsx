@@ -39,7 +39,7 @@ const landlordDuties = [
 ];
 
 const tenantDuties = [
-  "Keep the unit clean, to the standard it was in when first occupied.",
+  "Keep the unit in a state of ordinary cleanliness, unless the tenancy agreement requires the landlord to clean it (RTA s. 33).",
   "Repair any damage you, your guests, or your pets cause.",
   "Not interfere with the reasonable enjoyment of other tenants.",
   "Notify the landlord promptly when repairs are needed.",
@@ -64,7 +64,7 @@ const questions = [
 
 const faqs = [
   { q: "What counts as a landlord's maintenance obligation in Canada?", a: "Landlords must maintain rental units in good repair and comply with all housing, health, and safety standards. This includes structural integrity, heating systems, plumbing, pest control, and common areas." },
-  { q: "How long does a landlord have to respond to a maintenance request?", a: "There is no universal statutory deadline, but 'reasonable time' is the standard. Emergency situations (no heat, flooding) require immediate action. Routine repairs (broken fixture, minor leak) should typically be addressed within days to a few weeks." },
+  { q: "How long does a landlord have to respond to a maintenance request?", a: "There is no universal statutory deadline, but 'reasonable time' is the standard. Emergency situations (no heat, flooding) require immediate action. Routine repairs (broken fixture, minor leak) should be addressed within a reasonable time." },
   { q: "What documentation should I keep for maintenance issues?", a: "Keep copies of all written repair requests, take dated photos or videos of the problem, and document any verbal conversations in follow-up emails. This evidence is essential if you need to file a complaint with a tenancy tribunal." },
   { q: "Can I be evicted for complaining about maintenance?", a: "Retaliatory eviction for filing a maintenance complaint is illegal in most Canadian provinces. If you suspect retaliation, document the timeline carefully and file a counter-complaint with the tenancy tribunal." },
   { q: "What is an N13 notice in Ontario and when does it relate to maintenance?", a: "An N13 is an Ontario landlord's notice to terminate tenancy for major renovations or demolition. Landlords must have necessary permits and cannot use renovation as a pretext for eviction. Tenants have the right of first refusal to return at the same rent after renovations. Note: the tenant must notify the landlord in writing of their intention to return before vacating the unit — otherwise the right is lost." }
@@ -108,11 +108,11 @@ export default function MaintenancePage() {
       <main>
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+            <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
               <Link href="/lease-clauses" className="hover:underline">Lease Clauses</Link>
               <ChevronRight className="w-3 h-3" aria-hidden="true" />
               <span>Maintenance Responsibilities</span>
-            </div>
+            </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <Wrench className="w-3.5 h-3.5" aria-hidden="true" />
               Lease Clause Explained
@@ -235,6 +235,7 @@ export default function MaintenancePage() {
                     { label: "Landlord Responsibilities", href: "/tenant-rights/landlord-responsibilities" },
                     { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
                     { label: "Subletting Clause", href: "/lease-clause/subletting" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

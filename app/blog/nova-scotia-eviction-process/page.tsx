@@ -18,10 +18,10 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "The Nova Scotia Eviction Process: Notices & Your Rights | LeasePlain",
-  description: "An eviction notice in Nova Scotia isn't an automatic removal. The notice types, the 15-day pay-and-stay window for unpaid rent, and how to dispute through the Residential Tenancies Program.",
+  title: "Nova Scotia Eviction Process (2026): Form D 10-Day Notice & Tenant Rights | LeasePlain",
+  description: "An eviction notice in Nova Scotia isn't an automatic removal. How Form D's 10-day unpaid-rent notice works, how to pay and stay, and how to dispute through the Residential Tenancies Program.",
   path: "/blog/nova-scotia-eviction-process",
-  ogDescription: "Nova Scotia eviction notice types, the Form D 15-day window, and the Residential Tenancies Program process.",
+  ogDescription: "Nova Scotia eviction notice types, the Form D 10-day unpaid-rent window, and the Residential Tenancies Program process.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
   modifiedTime: "2026-09-11T00:00:00Z",
@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How long is an eviction notice for unpaid rent in Nova Scotia?",
-    a: "Fifteen days (Form D). You can usually stop the eviction by paying the full overdue amount within that window.",
+    a: "Ten days (Form D), which a landlord can serve once rent is 3 days overdue. Paying the full overdue amount within those 10 days voids the notice.",
   },
   {
     q: "How do I fight an eviction in Nova Scotia?",
@@ -53,10 +53,10 @@ export default function NovaScotiaEvictionProcessPage() {
     <>
       <ArticleSchema
         headline={"The Nova Scotia Eviction Process: Notices, the Program & Your Rights"}
-        description={"An eviction notice in Nova Scotia isn't an automatic removal. The notice types, the 15-day pay-and-stay window for unpaid rent, and how to dispute through the Residential Tenancies Program."}
+        description={"An eviction notice in Nova Scotia isn't an automatic removal. How Form D's 10-day unpaid-rent window works and how to dispute through the Residential Tenancies Program."}
         url="https://leaseplain.com/blog/nova-scotia-eviction-process"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-24"
         keywords={["nova scotia eviction process", "form d nova scotia", "how to fight eviction nova scotia"]}
       />
       <BreadcrumbSchema items={[
@@ -104,7 +104,7 @@ export default function NovaScotiaEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The Nova Scotia Eviction Process: Notices &amp;amp; Your Rights
+                The Nova Scotia Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 A notice to quit in Nova Scotia is the start of a process, not the end of your tenancy. Knowing the notice types and your right to dispute — or simply pay and stay — can change the outcome.
@@ -117,13 +117,13 @@ export default function NovaScotiaEvictionProcessPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Ending a tenancy over your objection goes through the <strong>Residential Tenancies Program</strong> (appeals to Small Claims Court); lockouts are illegal.",
-                  "An unpaid-rent notice is <strong>15 days (Form D)</strong> — paying the full amount within it usually stops the eviction.",
+                  "An unpaid-rent notice is <strong>10 days (Form D)</strong>, served once rent is 3 days overdue — paying in full within 10 days voids the notice.",
                   "<strong>Apply before the deadline</strong> and bring your lease and payment records.",
                   "For unpaid rent, <strong>paying what's owed</strong> usually cancels the notice.",
                   "Free help: <strong>Dalhousie Legal Aid Service</strong> and Nova Scotia Legal Aid for eligible tenants.",
                 ]} />
                 <ContextCta variant="notice-check" province="NS" ctaId="blog_nova_scotia_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -135,7 +135,7 @@ export default function NovaScotiaEvictionProcessPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent — Form D:</strong> a <strong>15-day notice</strong>; you can usually stop it by paying the overdue amount within the window.</li>
+                    <li><strong>Unpaid rent — Form D:</strong> a <strong>10-day notice</strong> served once rent is 3 days overdue; paying the full overdue amount within those 10 days voids the notice.</li>
                     <li><strong>Other cause</strong> (damage, breach): specific notice periods apply.</li>
                     <li><strong>Renovation, owner use, or sale:</strong> longer notice periods, using the correct forms.</li>
                   </ul>

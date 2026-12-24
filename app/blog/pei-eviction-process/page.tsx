@@ -105,7 +105,7 @@ export default function PeiEvictionProcessPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                The PEI Eviction Process: Notices &amp;amp; Your Rights
+                The PEI Eviction Process: Notices &amp; Your Rights
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 A notice of eviction in PEI is the start of a process, not the end of your tenancy. Knowing the notice types and your right to pay or dispute can change the outcome.
@@ -124,7 +124,7 @@ export default function PeiEvictionProcessPage() {
                   "Residential tenancies are run by the <strong>Residential Tenancy Office (IRAC)</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="PE" ctaId="blog_pei_eviction_process_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Prince Edward Island's Residential Tenancy Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>

@@ -14,7 +14,7 @@ import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Eviction Notice Periods by State (US) | LeasePlain",
+  title: "Eviction Laws by State: Notice Periods for US Evictions | LeasePlain",
   description: "How much notice a landlord must give before eviction — for non-payment and for ending a month-to-month tenancy — in 8 states including California, New York, Texas and Florida, plus whether 'just cause' is required.",
   path: "/united-states/eviction-notice-periods-by-state",
   ogDescription: "Non-payment notice, month-to-month termination notice, and just-cause rules for key US states.",
@@ -29,9 +29,9 @@ const ROWS: Array<{ state: string; href?: string; nonpay: string; termination: s
   { state: "New York", href: "/united-states/new-york", nonpay: "14 days", termination: "30 / 60 / 90 days by tenancy length", justCause: "Statewide: no (some local good-cause)", note: "HSTPA set termination notice at 30 days (<1 yr), 60 days (1–2 yr), and 90 days (2+ yr). Non-payment requires a 14-day demand (RPAPL § 711)." },
   { state: "Texas", href: "/united-states/texas", nonpay: "3 days to vacate", termination: "30 days (month-to-month)", justCause: "No", note: "A written notice to vacate (often 3 days unless the lease says otherwise) precedes a forcible-detainer suit. No just-cause requirement (Tex. Prop. Code § 24.005)." },
   { state: "Florida", href: "/united-states/florida", nonpay: "3 days (excl. weekends/holidays)", termination: "30 days (month-to-month)", justCause: "No", note: "A 2023 law raised month-to-month termination notice from 15 to 30 days. Non-payment is a 3-day notice (Fla. Stat. § 83.56)." },
-  { state: "Illinois", href: "/united-states/illinois", nonpay: "5 days", termination: "30 days (month-to-month)", justCause: "Statewide: no (Chicago adds protections)", note: "5-day notice for non-payment, 10-day for a lease violation, then a court case under the Forcible Entry and Detainer Act. Chicago's RLTO adds cure rights." },
+  { state: "Illinois", href: "/united-states/illinois", nonpay: "5 days", termination: "30 days (month-to-month)", justCause: "Statewide: no (Chicago adds protections)", note: "5-day notice for non-payment, 10-day for a lease violation, then a court case under the Illinois Eviction Act (735 ILCS 5/Art. IX). Chicago's RLTO adds cure rights." },
   { state: "Washington", href: "/united-states/washington", nonpay: "14 days (pay or vacate)", termination: "Just cause — no simple non-renewal", justCause: "Yes (RCW 59.18.650)", note: "Non-payment uses a 14-day pay-or-vacate notice, and just cause is required to end most tenancies — a landlord can't end a periodic tenancy just because a term lapsed." },
-  { state: "Georgia", href: "/united-states/georgia", nonpay: "Demand for possession (no fixed days)", termination: "60 days (landlord) / 30 (tenant)", justCause: "No", note: "Eviction is a court 'dispossessory' action; Georgia sets no fixed statutory waiting period for non-payment before filing." },
+  { state: "Georgia", href: "/united-states/georgia", nonpay: "3 business days (written notice to pay or vacate)", termination: "60 days (landlord) / 30 (tenant)", justCause: "No", note: "Under Georgia's 2024 Safe at Home Act (HB 404, O.C.G.A. § 44-7-50(c)), landlords must give a 3-business-day written notice to pay or vacate before filing a dispossessory eviction for non-payment." },
   { state: "Pennsylvania", href: "/united-states/pennsylvania", nonpay: "10 days (often waived by lease)", termination: "15 days (≤1 yr) / 30 days (>1 yr)", justCause: "No", note: "A 10-day non-payment notice is standard, but many leases waive it and courts enforce the waiver. Only a court can order the eviction." },
 ];
 

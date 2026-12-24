@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ChevronRight, Tag, Calendar, Clock } from "lucide-react";
 import ReviewedByline from "@/components/ReviewedByline";
+import ReviewedBy from "@/components/ReviewedBy";
 import TableOfContents from "@/components/TableOfContents";
 import ReadingProgress from "@/components/ReadingProgress";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -18,32 +19,36 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Saskatchewan Damage Deposit: 1-Month Cap & 7 Business Days | LeasePlain",
-  description: "A Saskatchewan damage deposit can't exceed one month's rent. Within 7 business days of move-out, the landlord must return it or claim it through the ORT.",
+  description: "A Saskatchewan security deposit is capped at one month's rent. The landlord has 7 business days after move-out to repay or claim it; you have 60 days to apply to the ORT.",
   path: "/blog/saskatchewan-security-deposit-rules",
-  ogDescription: "Deposit cap, instalments, and the 7-business-day return rule in Saskatchewan.",
+  ogDescription: "Deposit cap, the 50% rule, the 7-business-day return deadline and the 60-day ORT application window in Saskatchewan.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/saskatchewan-security-deposit-rules/opengraph-image.png",
   keywords: ["saskatchewan security deposit", "damage deposit saskatchewan", "getting deposit back saskatchewan", "how much deposit saskatchewan", "security deposit rules sk"],
 });
 
 const faqItems = [
   {
-    q: "How much can a landlord charge for a deposit in Saskatchewan?",
-    a: "No more than one month's rent. It can often be paid in instalments rather than all upfront, and can't be topped up with extra cleaning or key deposits.",
+    q: "How much can a landlord charge for a security deposit in Saskatchewan?",
+    a: "No more than one month's rent, and only one deposit. A landlord can require at most 50% when the tenancy agreement is signed, with the balance due within two months after you take possession (Residential Tenancies Act, 2006, s. 26).",
   },
   {
-    q: "When do I get my deposit back in Saskatchewan?",
-    a: "Generally within 7 business days of moving out, the landlord must return the deposit or provide a statement of deductions. Deductions are only for unpaid rent/utilities and damage beyond normal wear.",
+    q: "How long does a Saskatchewan landlord have to return a security deposit?",
+    a: "Seven business days after the landlord knows, or should reasonably know, that you have moved out. In that time they must pay back the deposit with any accrued interest, or pay back the part they aren't claiming and serve a notice of claim for the rest. The notice only has to be served if you gave a forwarding address (s. 32).",
   },
   {
-    q: "Can I pay my Saskatchewan damage deposit in instalments?",
-    a: "Often yes — landlords commonly collect part at move-in and the balance over the following months. Confirm the schedule in writing.",
+    q: "Do you earn interest on a security deposit in Saskatchewan?",
+    a: "Only if the tenancy lasts five years or more. Under the Regulations, no interest is payable on a tenancy shorter than five years.",
   },
   {
-    q: "What if my landlord won't return my deposit in Saskatchewan?",
-    a: "Apply to the Office of Residential Tenancies (ORT). A move-in/move-out inspection report and photos are strong evidence.",
+    q: "Can I use my security deposit as my last month's rent in Saskatchewan?",
+    a: "Not unless the landlord agrees in writing (s. 27). The deposit is held in trust as security, not prepaid rent.",
+  },
+  {
+    q: "What if my Saskatchewan landlord won't return my deposit?",
+    a: "Apply to the Office of Residential Tenancies (ORT) within 60 days after the tenancy ends. The filing fee is $50, subject to The Fee Waiver Act. The landlord must file the disputed amount with the director, and if they don't pay by the date set the ORT may order the landlord to pay it to you.",
   },
 ];
 
@@ -51,11 +56,11 @@ export default function SaskatchewanSecurityDepositRulesPage() {
   return (
     <>
       <ArticleSchema
-        headline={"Saskatchewan Security Deposit Rules: How Much, Instalments & Refunds"}
-        description={"In Saskatchewan a security (damage) deposit can't exceed one month's rent, can be paid in instalments, and must be returned within 7 business days of move-out. Deductions and how to get it back."}
+        headline={"Saskatchewan Security Deposit Rules: How Much, and When You Get It Back"}
+        description={"A Saskatchewan security deposit can't exceed one month's rent, with at most half due at signing. The landlord has 7 business days after move-out to repay it or serve a claim, and tenants have 60 days to apply to the ORT."}
         url="https://leaseplain.com/blog/saskatchewan-security-deposit-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-14"
         keywords={["saskatchewan security deposit", "damage deposit saskatchewan", "getting deposit back saskatchewan"]}
       />
       <BreadcrumbSchema items={[
@@ -103,10 +108,10 @@ export default function SaskatchewanSecurityDepositRulesPage() {
                 </span>
               </div>
               <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-                Saskatchewan Security Deposit Rules: Damage Deposits &amp;amp; Refunds
+                Saskatchewan Security Deposit Rules: How Much, and When You Get It Back
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Saskatchewan lets landlords collect a damage deposit up to one month&apos;s rent, but caps it, lets you pay it in instalments, and sets a fast return deadline. Here&apos;s what a landlord can charge and keep.
+                A Saskatchewan landlord can ask for a security deposit of up to one month&apos;s rent, with no more than half due at signing. After you move out, the landlord has 7 business days to repay it or serve a claim. If they don&apos;t, you have 60 days to apply to the Office of Residential Tenancies.
               </p>
             </div>
           </section>
@@ -115,39 +120,40 @@ export default function SaskatchewanSecurityDepositRulesPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Saskatchewan caps the deposit at <strong>one month's rent</strong> — no extra cleaning or key deposits.",
-                  "It can often be <strong>paid in instalments</strong> rather than all upfront — confirm the schedule in writing.",
-                  "After move-out the landlord has <strong>7 business days</strong> to return it or give a statement of deductions.",
-                  "Deductions only for <strong>unpaid rent/utilities and damage beyond normal wear</strong>.",
-                  "Dispute an unfair hold through the <strong>Office of Residential Tenancies (ORT)</strong> — an inspection report and photos help.",
+                  "The deposit can't be more than <strong>one month's rent</strong>, and a landlord can require only <strong>one</strong> security deposit.",
+                  "At most <strong>50% is due when the agreement is signed</strong>; the balance is due within two months after you take possession.",
+                  "The landlord has <strong>7 business days</strong> after they know (or should know) you've moved out to repay it or serve a claim.",
+                  "<strong>No interest</strong> is owed unless the tenancy lasts five years or more.",
+                  "Apply to the ORT within <strong>60 days</strong> after the tenancy ends — the filing fee is $50, subject to the Fee Waiver Act.",
                 ]} />
                 <ContextCta variant="deposit" province="SK" ctaId="blog_saskatchewan_security_deposit_rules_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline updated="December 2026" jurisdiction="Saskatchewan's Residential Tenancies Act, 2006" />
                 <TableOfContents />
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How Much Can They Charge?</h2>
-                  <p className="text-slate-700 leading-relaxed">In Saskatchewan, a <strong>security (damage) deposit can&apos;t exceed one month&apos;s rent</strong>. You can often pay it in <strong>instalments</strong> — commonly half at move-in and the rest over the following months — rather than all at once.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How much can a Saskatchewan landlord charge for a security deposit?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">A landlord can ask for a security deposit of <strong>no more than one month&apos;s rent</strong>, and only <strong>one</strong> security deposit. The landlord can&apos;t make you pay it all at once: at most <strong>50% can be required when the tenancy agreement is signed</strong>, and the balance is due within <strong>two months after you take possession</strong> (<em>Residential Tenancies Act, 2006</em>, s. 26).</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">A landlord also can&apos;t give notice to vacate, or refuse to renew, for the sole purpose of increasing the deposit, and the agreement can&apos;t say the landlord automatically keeps all or part of it at the end of the tenancy.</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The 7-Business-Day Return Rule</h2>
-                  <p className="text-slate-700 leading-relaxed">After you move out, the landlord generally has <strong>7 business days</strong> to return your deposit (with any interest) if they have no claim, or to provide a statement of deductions. They can deduct for unpaid rent, unpaid utilities, or damage beyond normal wear and tear.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Where does the landlord keep the deposit, and do you earn interest?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">The deposit is held <strong>in trust for you</strong>. The landlord must invest it in securities authorized by <em>The Trustee Act, 2009</em> or keep it in a trust account at a bank, trust company or credit union, and creditors can&apos;t seize it (ss. 28, 29, 31).</p>
+                  <p className="text-slate-700 leading-relaxed mb-3"><strong>Interest is owed only if the tenancy lasts five years or more.</strong> Under the Regulations, no interest is payable on a tenancy shorter than five years. You also can&apos;t treat the deposit as your last month&apos;s rent unless the landlord agrees in writing (s. 27).</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What They Can (and Can&apos;t) Deduct</h2>
-                  <p className="text-slate-700 leading-relaxed mb-3">Deductions are limited to:</p>
-                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent or utilities</strong> you owe.</li>
-                    <li><strong>Damage</strong> beyond normal wear and tear.</li>
-                    <li><strong>Not</strong> normal wear and tear — faded paint, worn carpet, minor marks.</li>
-                  </ul>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">When does the landlord have to return the deposit?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Within <strong>seven business days</strong> after the landlord knows, or should reasonably know, that you&apos;ve moved out, the landlord must do one of two things (s. 32):</p>
+                  <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3"><li>pay you the full deposit plus any accrued interest; or</li><li>pay you the part they aren&apos;t claiming and serve you with the approved <strong>Notice of Landlord&apos;s Claim for Security Deposit</strong> for the rest, keeping the claimed part in trust for 30 days from the end of the tenancy.</li></ul>
+                  <p className="text-slate-700 leading-relaxed mb-3">The landlord only has to serve the claim on you if you gave a <strong>forwarding address</strong>, so give one in writing when you leave. A landlord also doesn&apos;t need to serve a claim if you both agree in writing that they can keep part of the deposit and they&apos;ve paid you the rest.</p>
                 </div>
-
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">If There&apos;s a Dispute</h2>
-                  <p className="text-slate-700 leading-relaxed">If the landlord won&apos;t return your deposit, apply to the <strong>Office of Residential Tenancies (ORT)</strong>. A move-in and move-out inspection and photos are your strongest evidence.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What can a landlord claim from a Saskatchewan security deposit?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">The deposit is held as security for any liability or obligation of the tenant respecting the property (s. 2(n)), such as unpaid rent or damage you caused. But you must leave the unit &ldquo;reasonably clean and undamaged, <strong>except for reasonable wear and tear</strong>&rdquo; (s. 51), so ordinary ageing — faded paint, carpet worn by normal use — isn&apos;t a valid deduction.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">A claim has to go through the approved notice described above. A landlord can&apos;t simply keep the money and say nothing.</p>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">What can you do if the landlord doesn&apos;t return your deposit?</h2>
+                  <p className="text-slate-700 leading-relaxed mb-3">Apply to the <strong>Office of Residential Tenancies (ORT)</strong> for the return of your deposit within <strong>60 days after the tenancy ends</strong> (s. 33). The filing fee is <strong>$50</strong>, subject to <em>The Fee Waiver Act</em>.</p>
+                  <p className="text-slate-700 leading-relaxed mb-3">The ORT sends the landlord a notice of the application and hearing. The landlord must then file the deposit (or the disputed part) with the director within 10 business days of receiving it, and if the landlord doesn&apos;t pay the amount requested by the date set, the ORT may issue an order directing the landlord to pay it to you. Move-in and move-out photos, texts and your forwarding-address message are the evidence that matters.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="SK" ctaId="blog_saskatchewan_security_deposit_rules_before_faq" />
@@ -189,6 +195,7 @@ export default function SaskatchewanSecurityDepositRulesPage() {
               </aside>
             </div>
           </section>
+          <ReviewedBy path="/blog/saskatchewan-security-deposit-rules" />
         </main>
 
         <Footer />

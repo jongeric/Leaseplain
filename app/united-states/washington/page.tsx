@@ -14,14 +14,14 @@ import { UsStateQuickLinks } from "@/components/UsQuickLinks";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Washington Tenant Rights 2026: Rent Cap, Deposits & Eviction | LeasePlain",
+  title: "Washington Tenant Rights (2026–2027): HB 1217 Rent Cap & Eviction | LeasePlain",
   description: "Washington's new statewide rent cap (HB 1217), just-cause eviction, security-deposit rules, and landlord entry notice. A plain-English guide to Washington tenant rights.",
   path: "/united-states/washington",
   ogDescription: "Washington's HB 1217 rent cap, just-cause eviction, deposits, and entry notice.",
 });
 
 const protections = [
-  "Statewide rent cap: under HB 1217 (effective May 7, 2025), most rent increases are limited to the lesser of 7% plus CPI or 10% per 12-month period — 9.683% for 2026. No increase is allowed in the first 12 months of a tenancy.",
+  "Statewide rent cap: under HB 1217 (effective May 7, 2025), most rent increases are limited to the lesser of 7% plus CPI or 10% per 12-month period — 9.683% for 2026 and 10% for 2027 (published by Washington Commerce). No increase is allowed in the first 12 months of a tenancy.",
   "Rent-increase notice went from 60 to 90 days statewide; manufactured-home lots have a lower 5% cap.",
   "Just cause required: since 2021 (RCW 59.18.650), a landlord must have a legally allowed reason to end most tenancies — a lease simply expiring is not enough.",
   "Non-payment eviction uses a 14-day pay-or-vacate notice (increased from 3 days in 2019).",
@@ -37,7 +37,7 @@ const cities = [
 ];
 
 const faqItems = [
-  { q: "How much can a landlord raise rent in Washington?", a: "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 — with no increase allowed in the first year of a tenancy. Manufactured-home lots are capped at 5%, and some cities (like Seattle) require longer notice." },
+  { q: "How much can a landlord raise rent in Washington?", a: "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 and 10% for 2027 — with no increase allowed in the first year of a tenancy. Manufactured-home lots are capped at 5%, and some cities (like Seattle) require longer notice." },
   { q: "What is the security deposit limit in Washington?", a: "There is no statewide dollar cap on the deposit amount, but the landlord must give a written move-in condition checklist and return the deposit within 30 days of move-out with an itemized statement. Seattle caps deposits at one month's rent." },
   { q: "Does Washington require just cause to evict?", a: "Yes. Since 2021 (RCW 59.18.650), a landlord must have a legally allowed reason to end most tenancies — they can't simply decline to renew because the lease term ended. Non-payment of rent uses a 14-day pay-or-vacate notice." },
   { q: "How much notice before a landlord enters in Washington?", a: "At least 2 days' notice for entry (and 1 day to show the unit to prospective tenants or buyers) under RCW 59.18.150, except in a genuine emergency. Entry must be at reasonable times." },
@@ -95,7 +95,7 @@ export default function WashingtonPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
                 <KeyTakeaways items={[
-                  "Rent increases are capped (HB 1217, 2025) at the lesser of 7% + CPI or 10% — <strong>9.683% for 2026</strong> — with none in the first year.",
+                  "Rent increases are capped (HB 1217, 2025) at the lesser of 7% + CPI or 10% — <strong>9.683% for 2026, 10% for 2027</strong> — with none in the first year.",
                   "<strong>No statewide deposit dollar cap</strong>, but a move-in checklist is required and the deposit returns within <strong>30 days</strong> (Seattle caps at one month).",
                   "Washington requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650); non-payment uses a 14-day pay-or-vacate notice.",
                   "Entry needs at least <strong>2 days' notice</strong> (1 day to show the unit), except in a genuine emergency.",
@@ -167,6 +167,10 @@ export default function WashingtonPage() {
                       { label: "Rent Control by State", href: "/united-states/rent-control-by-state" },
                       { label: "Security Deposit Limits by State", href: "/united-states/security-deposit-limits-by-state" },
                       { label: "United States Overview", href: "/united-states" },
+                      { label: "How much can my landlord raise rent in Washington?", href: "/answers/how-much-can-my-landlord-raise-rent-in-washington" },
+                      { label: "What is the security deposit limit in Washington?", href: "/answers/what-is-the-security-deposit-limit-in-washington" },
+                      { label: "Can my landlord enter without notice in Washington?", href: "/answers/can-my-landlord-enter-without-notice-in-washington" },
+                      { label: "How much notice to evict in Washington?", href: "/answers/how-much-notice-to-evict-in-washington" },
                       { label: "California Tenant Rights", href: "/united-states/california" },
                     ].map((l) => (
                       <li key={l.href}>

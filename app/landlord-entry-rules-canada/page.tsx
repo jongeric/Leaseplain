@@ -37,15 +37,15 @@ const ROWS: Array<{
   note: string;
 }> = [
   { prov: "Ontario", href: "/blog/landlord-entry-notice-canada", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "Notice (RTA s.27) must state the reason, date, and time. No notice needed for genuine emergencies or if you consent." },
-  { prov: "British Columbia", notice: "24 hours, written", hours: "8 a.m. – 9 p.m.", note: "Residential Tenancy Act s.29. Entry is limited to once a week for most routine purposes unless you agree otherwise." },
-  { prov: "Alberta", notice: "24 hours, written", hours: "Daytime (8 a.m. – 8 p.m.)", note: "RTA s.23. After-hours entry is not allowed without an emergency or your consent." },
-  { prov: "Quebec", notice: "24 hours", hours: "7 a.m. – 7 p.m.", note: "Civil Code art.1931; art.1932 prohibits harassment through excessive entry. You can refuse entry outside these hours." },
-  { prov: "Manitoba", notice: "24 hours, written", hours: "Reasonable hours", note: "Residential Tenancies Act s.33. A showing requires 24 hours' notice; the notice must give a time." },
-  { prov: "Saskatchewan", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "Residential Tenancies Act s.47. Entry must be at a reasonable time stated in the notice." },
-  { prov: "Nova Scotia", notice: "24 hours, written", hours: "9 a.m. – 9 p.m.", note: "Residential Tenancies Act. Entry only for a valid reason; emergencies are the exception." },
-  { prov: "New Brunswick", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "Entry must be at a reasonable hour unless you agree otherwise." },
-  { prov: "Prince Edward Island", notice: "24 hours, written", hours: "Reasonable hours", note: "Residential Tenancy Act. Notice required for repairs, work, or showings to prospective tenants/buyers." },
-  { prov: "Newfoundland & Labrador", notice: "24 hours, written", hours: "9 a.m. – 5 p.m. & 7 p.m. – 9 p.m.", note: "Residential Tenancies Act, 2018. Once notice to end the tenancy is given, only 4 hours' notice is needed for showings." },
+  { prov: "British Columbia", notice: "24 hours to 30 days, written", hours: "8 a.m. – 9 p.m.", note: "Residential Tenancy Act s. 29. Routine monthly inspections are limited to once per month unless you agree otherwise." },
+  { prov: "Alberta", notice: "24 hours, written", hours: "8 a.m. – 8 p.m.", note: "RTA s. 23. No entry on a holiday or the tenant's day of religious worship without consent or an emergency." },
+  { prov: "Quebec", notice: "24 hours", hours: "7 a.m. – 7 p.m. (work/checks); 9 a.m. – 9 p.m. (visits)", note: "Civil Code art. 1931–1932 set the notice and hours; art. 1902 prohibits harassment. You can refuse entry outside statutory hours." },
+  { prov: "Manitoba", notice: "24 hours, written (up to 2 weeks ahead)", hours: "Reasonable times", note: "Residential Tenancies Act s. 54. Notice must state the proposed time(s) of entry." },
+  { prov: "Saskatchewan", notice: "24 hours to 7 days, written (2 hours for showings after notice)", hours: "Max 4-hour window, 8 a.m. – 8 p.m.", note: "Residential Tenancies Act, 2006 s. 45. Prospective-tenant showings cannot occur on a Sunday or day of religious worship." },
+  { prov: "Nova Scotia", notice: "24 hours to 30 days, written", hours: "8 a.m. – 8 p.m.", note: "Residential Tenancies Act, statutory condition 7: written notice stating the purpose, date and a time between 8 a.m. and 8 p.m., given at least 24 hours and not more than 30 days before the day of entry. Emergencies and tenant consent are the exceptions." },
+  { prov: "New Brunswick", notice: "24 hours (viewings/inspections); 7 days (routine maintenance)", hours: "8 a.m. – 8 p.m. (excl. Sundays & holidays)", note: "GNB rules: 24 hours' notice for viewings/inspections, 7 days' written notice for routine maintenance, or without notice within 2 working days of a tenant's written repair request (24h after that)." },
+  { prov: "Prince Edward Island", notice: "24 hours, written", hours: "9 a.m. – 9 p.m. (prospective-tenant showings); not specified otherwise", note: "Residential Tenancy Act s. 23. Written notice required at least 24 hours before entry for repairs, inspections, viewing by a potential purchaser, or showings. The 9 a.m. to 9 p.m. limit applies to showing the unit to a prospective tenant after the tenancy is ending." },
+  { prov: "Newfoundland & Labrador", notice: "24 hours, written", hours: "Reasonable time", note: "Residential Tenancies Act, 2018. Once notice to end the tenancy is given, only 4 hours' notice is needed for showings." },
 ];
 
 const faqItems = [
@@ -55,7 +55,7 @@ const faqItems = [
   },
   {
     q: "How much notice does a landlord have to give to enter in Canada?",
-    a: "In every province the standard is 24 hours' written notice, stating the reason and the time of entry. Entry is also limited to specific daytime hours that vary by province (for example 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC).",
+    a: "In most provinces the standard is 24 hours' written notice (New Brunswick requires 7 days' written notice for routine maintenance), stating the reason and the time of entry. Entry is also limited to specific daytime hours that vary by province (for example 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC).",
   },
   {
     q: "Can I refuse to let my landlord in?",
@@ -102,7 +102,7 @@ export default function LandlordEntryRulesCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto space-y-10">
-              <ReviewedByline updated="October 2026" />
+              <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated="October 2026" />
 
               <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                 <table className="w-full text-left border-collapse bg-white text-sm">
@@ -141,9 +141,9 @@ export default function LandlordEntryRulesCanadaPage() {
               <div className="prose-none space-y-4">
                 <h2 className="text-2xl font-bold text-slate-900">The big picture</h2>
                 <p className="text-slate-700 leading-relaxed">
-                  The rule is remarkably consistent across Canada: <strong>24 hours&apos; written notice,
+                  In most provinces the rule is similar: <strong>24 hours&apos; written notice,
                   stating the reason and time, and entry only during daytime hours</strong>. The main
-                  differences are the exact hours window and whether showings get a shorter notice once
+                  differences are the exact hours window, New Brunswick&apos;s 7 days&apos; written notice for routine maintenance, and whether showings get a shorter notice once
                   you&apos;ve given notice to move out. The two universal exceptions are a genuine
                   emergency and your own consent at the time.
                 </p>
@@ -170,6 +170,8 @@ export default function LandlordEntryRulesCanadaPage() {
                     { label: "Landlord entry notice: the full guide", href: "/blog/landlord-entry-notice-canada" },
                     { label: "Can my landlord enter without notice? (Ontario)", href: "/answers/can-my-landlord-enter-without-notice-ontario" },
                     { label: "Can my landlord enter without notice? (BC)", href: "/answers/can-my-landlord-enter-without-notice-bc" },
+                    { label: "How much notice does a landlord have to give to enter in Canada?", href: "/answers/how-much-notice-does-a-landlord-need-to-enter-canada" },
+                    { label: "Can my landlord enter without notice in Alberta?", href: "/answers/can-my-landlord-enter-without-notice-alberta" },
                     { label: "Landlord harassment: your rights", href: "/blog/landlord-harassment-ontario" },
                     { label: "Rent increase rules by province", href: "/rent-increase-rules-canada" },
                     { label: "Eviction notice periods by province", href: "/eviction-notice-periods-canada" },

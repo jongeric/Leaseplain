@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rooming House & Shared Housing Tenant Rights in Ontario | LeasePlain",
+  title: "I Rent a Room in a House: Tenant Rights in Ontario Rooming Houses | LeasePlain",
   description: "Renting a room in a rooming or boarding house in Ontario? You usually have full Residential Tenancies Act rights — with one key exception for sharing a kitchen or bathroom with the owner. Your rights explained.",
   path: "/blog/rooming-house-tenant-rights-ontario",
   ogDescription: "When rooming-house and shared-housing renters are covered by the RTA in Ontario — and the owner-sharing exception.",
@@ -122,7 +122,7 @@ export default function RoomingHouseTenantRightsOntarioPage() {
                   "A landlord who <strong>locks you out</strong> or removes your belongings is acting illegally.",
                 ]} />
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_rooming_house_tenant_rights_ontario_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="September 2026" />
                 <TableOfContents />
 
                 <div>
@@ -156,7 +156,7 @@ export default function RoomingHouseTenantRightsOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">Some rooming houses aren&apos;t licensed or up to fire code. As with an <Link href="/blog/illegal-basement-apartment-ontario" className="text-blue-600 hover:underline">illegal basement apartment</Link>, that doesn&apos;t strip your tenant rights — but do check you have working smoke and carbon-monoxide alarms and a safe exit.</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_rooming_house_tenant_rights_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_rooming_house_tenant_rights_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

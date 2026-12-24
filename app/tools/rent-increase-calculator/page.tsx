@@ -7,10 +7,10 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rent Increase Calculator Canada 2026 | LeasePlain",
+  title: "Rent Increase Calculator: Ontario, BC & Canada Limits (2026–2027) | LeasePlain",
   description: "Check if your landlord's rent increase is within the legal limit for your province. Free rent increase calculator for Ontario, BC, Alberta, Quebec, and all Canadian provinces.",
   path: "/tools/rent-increase-calculator",
-  ogDescription: "Is your rent increase legal? Enter your province and rent amounts to check against 2026 provincial guidelines instantly.",
+  ogDescription: "Is your rent increase legal? Enter your province and rent amounts to check against the current provincial guidelines instantly.",
 });
 
 const howToSchema = {

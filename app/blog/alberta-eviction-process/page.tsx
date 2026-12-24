@@ -15,6 +15,7 @@ import ContextCta from "@/components/ContextCta";
 import ToolsHubCard from "@/components/ToolsHubCard";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -24,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
   ogDescription: "Alberta eviction notice types, the RTDRS and court process, and how eviction actually works.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
-  modifiedTime: "2026-09-11T00:00:00Z",
+  modifiedTime: "2026-12-14T00:00:00Z",
   image: "/blog/alberta-eviction-process/opengraph-image.png",
   keywords: ["alberta eviction process", "eviction notice alberta", "rtdrs alberta", "14 day eviction notice alberta", "how to fight eviction alberta"],
 });
@@ -40,7 +41,7 @@ const faqItems = [
   },
   {
     q: "Can I stop an eviction for unpaid rent in Alberta?",
-    a: "Often, yes. A 14-day notice for unpaid rent can usually be cancelled by paying the overdue amount before the termination date. Keep proof of payment. If you can't pay, you can still attend the hearing to explain your circumstances.",
+    a: "Yes. A 14-day notice for unpaid rent is void if you pay the rent due and any overdue rent by the termination date in the notice. Keep proof of payment. If you can't pay, you can still attend the hearing to explain your circumstances.",
   },
   {
     q: "How long does eviction take in Alberta?",
@@ -56,7 +57,7 @@ export default function AlbertaEvictionProcessPage() {
         description={"An eviction notice in Alberta isn't an automatic removal. The notice types, how to respond, the RTDRS and court process, and why only a bailiff — never the landlord — can actually remove you."}
         url="https://leaseplain.com/blog/alberta-eviction-process"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-14"
         keywords={["alberta eviction process", "eviction notice alberta", "rtdrs alberta"]}
       />
       <BreadcrumbSchema items={[
@@ -118,12 +119,12 @@ export default function AlbertaEvictionProcessPage() {
                 <KeyTakeaways items={[
                   "A landlord can't remove you without an <strong>order</strong> from the RTDRS or Court, carried out by a <strong>civil enforcement bailiff</strong>; lockouts are illegal.",
                   "The <strong>RTDRS</strong> is Alberta's faster, lower-cost alternative to court for most tenancy disputes.",
-                  "A <strong>14-day unpaid-rent notice</strong> can usually be cancelled by paying before the termination date — keep proof.",
+                  "A <strong>14-day unpaid-rent notice</strong> is void if you pay the rent due by the termination date in the notice — keep proof.",
                   "Even if you can't pay, <strong>attend the hearing</strong> to explain your circumstances.",
                   "Only after an order is granted can a bailiff schedule the <strong>actual removal</strong>.",
                 ]} />
                 <ContextCta variant="notice-check" province="AB" ctaId="blog_alberta_eviction_process_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -135,16 +136,16 @@ export default function AlbertaEvictionProcessPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>14-day notice for unpaid rent:</strong> you can usually stop it by paying the overdue rent before the termination date.</li>
+                    <li><strong>14-day notice for unpaid rent:</strong> it's void if you pay the rent due and any overdue rent by the termination date in the notice.</li>
                     <li><strong>14-day notice for a substantial breach:</strong> for serious or repeated problems; you can dispute it.</li>
                     <li><strong>24-hour notice:</strong> only for the most serious situations, like major damage or a threat to safety.</li>
-                    <li><strong>90-day notice:</strong> for landlord reasons such as moving in, major renovation, or a sale to an occupying buyer.</li>
+                    <li><strong>Three-month notice:</strong> to end a monthly tenancy for landlord reasons such as the landlord or a relative moving in, or a completed sale where the buyer asks in writing. Major renovations that need the unit empty, or a condo conversion, need <strong>one year&apos;s</strong> notice.</li>
                   </ul>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">How to Respond</h2>
-                  <p className="text-slate-700 leading-relaxed">If you disagree with a notice, don&apos;t just move out. For unpaid rent, paying what&apos;s owed can cancel the notice. Otherwise, you can make your case at the <strong>RTDRS</strong> (a faster, cheaper alternative to court) or in <strong>Provincial Court</strong>. There&apos;s a modest filing fee, and you can present evidence at a hearing.</p>
+                  <p className="text-slate-700 leading-relaxed">If you disagree with a notice, don&apos;t just move out. For unpaid rent, paying what&apos;s owed can cancel the notice. Otherwise, you can make your case at the <strong>RTDRS</strong> (a faster, cheaper alternative to court) or in the <strong>Alberta Court of Justice</strong>. The RTDRS charges a $75 filing fee for claims of $7,500 or less and $150 above that, with fee waivers available, and you can present evidence at a hearing.</p>
                 </div>
 
                 <div>
@@ -158,6 +159,10 @@ export default function AlbertaEvictionProcessPage() {
                 </div>
 
                 <ContextCta variant="lawyer" province="AB" ctaId="blog_alberta_eviction_process_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">If the landlord is selling the property, see <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">landlord selling the property: tenant rights in Ontario, BC and Alberta</Link>.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
@@ -197,6 +202,7 @@ export default function AlbertaEvictionProcessPage() {
             </div>
           </section>
           <TenantHelpCities province="AB" />
+          <ReviewedBy path="/blog/alberta-eviction-process" />
         </main>
 
         <Footer />

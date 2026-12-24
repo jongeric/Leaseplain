@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Quebec Tenant Rights 2026: Rent, Leases & Eviction | LeasePlain",
-  description: "Understand your rights as a Quebec renter under the Civil Code, the Act Respecting Lessor and Lessee, and the Tribunal administratif du logement (TAL). Learn about the standard bail and rent increase rules.",
+  description: "Understand your rights as a Quebec renter under the Civil Code of Québec and the Tribunal administratif du logement (TAL). Learn about the mandatory standard bail, Bill 31 lease assignment rules, and rent increases.",
   path: "/canada/quebec",
   image: "/canada/quebec/opengraph-image.png",
 });
@@ -25,7 +25,7 @@ const quebecProtections = [
   "Tenants have the right to refuse a rent increase — if refused, the landlord must apply to the TAL to have the increase authorized.",
   "Quebec has strong anti-eviction protections — a landlord cannot refuse to renew a lease without a valid reason recognized by law.",
   "Tenants (or their spouse) 65 or older who have lived in a unit for at least 10 years and have a modest income generally can't be repossessed or evicted (Civil Code art. 1959.1).",
-  "The TAL handles lease disputes, rent determinations, and eviction proceedings — filing fees are low.",
+  "The TAL handles lease disputes, rent determinations, and eviction proceedings — most tenant applications cost $94 (rent-related applications cost $60, $72 or $94).",
   "Leases in Quebec automatically renew on the same terms unless a change notice is given within the required window.",
 ];
 
@@ -34,7 +34,7 @@ const quebecLeaseIssues = [
   "Rent increase notices that do not comply with the prescribed format or are sent outside the required notice window — these may be invalid.",
   "Clauses purporting to waive the tenant's right to maintain occupancy or to contest a repossession.",
   "Informal \"handshake\" lease arrangements that omit key terms required by the Civil Code.",
-  "Clauses in English-only leases — Quebec law requires leases to be in French; an English version may be provided but the French governs.",
+  "Clauses in English-only leases — Quebec law requires leases to be drawn up in French; an English version can be used only if both parties expressly agree, and the French version governs if there is a conflict.",
 ];
 
 const cities = [
@@ -46,8 +46,8 @@ const cities = [
 const faqItems = [
                   { q: "What is the Quebec standard lease (bail)?", a: "Quebec requires most residential leases to use the standard lease form (bail) issued by the Tribunal administratif du logement (TAL). Using a non-standard form does not invalidate the tenancy but tenants can request the standard form within 10 days of signing." },
                   { q: "Does Quebec allow security deposits?", a: "No. Quebec law prohibits landlords from collecting a security deposit, damage deposit, or any advance rent beyond one month. Asking for a deposit is illegal." },
-                  { q: "How do rent increases work in Quebec?", a: "Landlords must send tenants a written notice of any proposed rent increase within the prescribed window: 3 to 6 months before lease renewal for leases of 12 months or more, or 1 to 2 months before lease renewal for leases under 12 months. Tenants can accept, negotiate, or refuse. If refused, the landlord can apply to the TAL to set a reasonable increase." },
-                  { q: "What is the Tribunal administratif du logement (TAL)?", a: "The TAL is Quebec's housing tribunal that handles disputes about rent increases, lease renewals, repairs, and evictions. Applications can be filed online at tal.gouv.qc.ca and are free for tenants." },
+                  { q: "How do rent increases work in Quebec?", a: "Landlords must send tenants a written notice of any proposed rent increase within the prescribed window: 3 to 6 months before lease renewal for leases of 12 months or more, or 1 to 2 months before lease renewal for leases under 12 months. Tenants have one month to reply: accept the increase, refuse it and renew the lease, or not renew and move out. If a tenant refuses and renews, the landlord has one month to apply to the TAL to fix the rent; otherwise the lease renews at the existing rent. If the tenant does not reply within the month, the lease renews on the landlord's proposed terms." },
+                  { q: "What is the Tribunal administratif du logement (TAL)?", a: "The TAL is Quebec's housing tribunal that handles disputes about rent increases, lease renewals, repairs, and evictions. Applications can be filed online at tal.gouv.qc.ca. Most tenant applications cost $94 (rent-related applications cost $60, $72 or $94 depending on the rent), and people receiving last-resort financial assistance are exempt." },
                   { q: "What is July 1 moving day in Quebec?", a: "Historically, most Quebec leases expire on June 30 and renew July 1. This creates a mass moving day tradition. While less universal today, many Quebec leases still use this cycle." }
 ];
 
@@ -93,8 +93,8 @@ export default function QuebecPage() {
               Quebec Tenant Rights: Lease Help Under the Civil Code &amp; Housing Tribunal
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Quebec's tenancy framework is unique in Canada. Governed by the Civil Code of Quebec
-              and the Act Respecting Lessor and Lessee, Quebec renters deal with a mandatory standard
+              Quebec's tenancy framework is unique in Canada. Governed by the Civil Code of Québec
+              and the Act respecting the Administrative Housing Tribunal, Quebec renters deal with a mandatory standard
               lease form, strong renewal rights, and a specialized housing tribunal — the Tribunal
               administratif du logement.
             </p>
@@ -110,8 +110,8 @@ export default function QuebecPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Quebec's Unique Tenancy Framework</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Unlike other provinces that have standalone residential tenancy statutes, Quebec's
-                  tenancy law is embedded in the <em>Civil Code of Quebec</em> and supplemented by
-                  the <em>Act Respecting Lessor and Lessee</em>. The <strong>Tribunal administratif
+                  tenancy law is embedded in the <em>Civil Code of Québec</em> (articles 1851–2000) and
+                  administered under the <em>Act respecting the Administrative Housing Tribunal</em>. The <strong>Tribunal administratif
                   du logement (TAL)</strong> — formerly the Régie du logement — is the specialized
                   administrative tribunal that hears all residential lease disputes.
                 </p>
@@ -225,7 +225,7 @@ export default function QuebecPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="QC" ctaId="canada_quebec_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_quebec_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
@@ -255,6 +255,9 @@ export default function QuebecPage() {
                     { label: "Montreal Lease Help", href: "/canada/quebec/montreal" },
                     { label: "Quebec Tenant Rights Guide", href: "/tenant-rights/quebec" },
                     { label: "Canada Overview", href: "/canada" },
+                    { label: "Can a landlord ask for a deposit in Quebec?", href: "/answers/can-a-landlord-ask-for-a-deposit-in-quebec" },
+                    { label: "Can I refuse a rent increase in Quebec?", href: "/answers/can-i-refuse-a-rent-increase-in-quebec" },
+                    { label: "Can my landlord take back my apartment in Quebec?", href: "/answers/can-my-landlord-take-back-my-apartment-in-quebec" },
                     { label: "Ontario Tenant Rights", href: "/canada/ontario" },
                   ].map((l) => (
                     <li key={l.href}>

@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     q: "Is my new apartment subject to rent control in Ontario?",
-    a: "If your unit was first occupied for residential purposes after November 15, 2018, it is exempt from Ontario's rent control guideline. If it was first occupied before that date, the guideline applies.",
+    a: "If your unit was first occupied for residential purposes after November 15, 2018, it is exempt from Ontario's rent control guideline. If it was first occupied on or before that date, the guideline applies.",
   },
   {
     q: "Can my landlord raise rent by more than 2.1% in 2026?",
@@ -147,10 +147,10 @@ export default function OntarioRentIncrease2026Page() {
                   "The <strong>2027 guideline is 1.9%</strong> — the lowest since 2022 (1.2%).",
                   "A landlord must give at least <strong>90 days' written notice on Form N1</strong>.",
                   "Rent can rise only <strong>once every 12 months</strong>.",
-                  "Units first occupied <strong>on or after Nov 15, 2018 are exempt</strong> from the guideline (notice and frequency rules still apply).",
+                  "Units first occupied <strong>after Nov 15, 2018 are exempt</strong> from the guideline (notice and frequency rules still apply).",
                 ]} />
                 <ContextCta variant="rent-increase" province="ON" ctaId="blog_ontario_rent_increase_guideline_2026_after_takeaways" />
-                <ReviewedByline updated="December 2026" />
+                <ReviewedByline jurisdiction="Ontario's Residential Tenancies Act" updated="December 2026" />
                 <TableOfContents />
 
                 <div>
@@ -275,7 +275,7 @@ export default function OntarioRentIncrease2026Page() {
                   </ul>
                   <p className="text-slate-700 leading-relaxed">
                     A landlord who wants to increase rent above the guideline — for example, due to
-                    extraordinary capital expenditures or significant operating cost increases — must
+                    eligible capital expenditures, security services, or extraordinary increases in municipal taxes and charges — must
                     apply to the LTB for an above-guideline increase (AGI) and receive approval before
                     charging the higher amount.
                   </p>
@@ -288,6 +288,10 @@ export default function OntarioRentIncrease2026Page() {
                 </div>
 
                 <ContextCta variant="lease-check" province="ON" ctaId="blog_ontario_rent_increase_guideline_2026_before_faq" />
+                <div>
+                  <p className="text-slate-700 leading-relaxed">Want the other provinces side by side? Our <Link href="/rent-increase-rules-canada" className="text-blue-600 hover:underline">rent increase rules by province</Link> table shows each province&apos;s 2026 and 2027 limits, notice periods and how to dispute an increase.</p>
+                </div>
+
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

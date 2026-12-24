@@ -27,8 +27,8 @@ export default function DepositCalculatorClient({ children }: { children?: React
 
   const RETURN_DEADLINES: Record<string, { days: number | null; note?: string }> = {
     ON: { days: null, note: "Ontario LMR deposit is applied to last month's rent — no separate return deadline" },
-    BC: { days: 15 }, AB: { days: 10 }, QC: { days: 3 }, MB: { days: 14 },
-    SK: { days: 7 }, NS: { days: 10 }, NB: { days: 7 }, PE: { days: 10 }, NL: { days: 14 },
+    BC: { days: 15, note: "The 15 days run from the later of the end of the tenancy and the date the landlord receives your forwarding address in writing (BC RTA s. 38(1))." }, AB: { days: 10, note: "In Alberta, within 10 days of the tenant giving up possession the landlord returns the full deposit plus interest if there are no deductions, or the balance with a statement of account or an estimate of deductions; any final statement and money owing are due within 30 days." }, QC: { days: null, note: "Quebec landlords can't require a security deposit (Civil Code art. 1904), so there is no deposit to return. If you paid one, ask for it back and contact the TAL if it isn't returned." }, MB: { days: 14 },
+    SK: { days: 7, note: "7 business days (Saskatchewan RTA, 2006)" }, NS: { days: 10 }, NB: { days: null, note: "New Brunswick deposits are held by the Tenant and Landlord Relations Office. Apply to Service New Brunswick for the return of your deposit; the landlord must file any claim within 7 days from the end of the tenancy." }, PE: { days: 15, note: "Within 15 days after the tenancy ends, the landlord must return the deposit with interest or apply to the Director to claim against it (PEI RTA s. 40(1))." }, NL: { days: 10, note: "Not later than 10 days after you vacate, unless the landlord has a claim; a landlord with a claim needs your written agreement or applies to the director (NL RTA, 2018 s. 14(9)-(10))." },
   };
 
   const calculate = () => {
@@ -169,7 +169,7 @@ export default function DepositCalculatorClient({ children }: { children?: React
                     {result.returnDeadlineDays !== null ? (
                       <>
                         <strong>Return deadline ({province}):</strong> Your landlord must return the deposit within{" "}
-                        <strong>{result.returnDeadlineDays} days</strong> of your move-out date, along with an itemized statement of any deductions.
+                        <strong>{result.returnDeadlineDays} days</strong> of your move-out date.{result.returnNote ? " " + result.returnNote : ""}
                       </>
                     ) : (
                       <>
@@ -204,8 +204,8 @@ export default function DepositCalculatorClient({ children }: { children?: React
           <FAQAccordion items={[
             { q: "What can a landlord legally deduct from my security deposit?", a: "Landlords can deduct for unpaid rent, damage beyond normal wear and tear, and cleaning if the unit was left significantly dirtier than when you moved in. They cannot deduct for normal wear and tear — things like minor scuffs, small nail holes, or carpet worn from regular use." },
             { q: "What is normal wear and tear?", a: "Normal wear and tear refers to the expected deterioration of a rental unit from ordinary use over time. Examples include faded paint, minor carpet wear, small scuffs on walls, and worn door handles. Landlords cannot deduct for these — only for damage caused by negligence or misuse." },
-            { q: "What if my landlord doesn't return my deposit on time?", a: "Most provinces require landlords to return the deposit within 10–21 days (varies by province). If they miss the deadline, you can file a complaint with your provincial tenancy authority. Some provinces require the landlord to pay you back double the deposit as a penalty." },
-            { q: "Can I use my security deposit as last month's rent?", a: "No — you cannot unilaterally apply the security deposit to your last month's rent unless your landlord agrees. Doing so may give the landlord grounds to seek additional compensation. In Ontario, last month's rent and security deposit are treated as separate amounts." },
+            { q: "What if my landlord doesn't return my deposit on time?", a: "Return deadlines vary by province: for example, 10 days in Alberta and Nova Scotia, 14 days in Manitoba, 15 days in BC and PEI, and 7 business days in Saskatchewan. If they miss the deadline, you can file a complaint with your provincial tenancy authority. Some provinces require the landlord to pay you back double the deposit as a penalty." },
+            { q: "Can I use my security deposit as last month's rent?", a: "No — you cannot unilaterally apply the security deposit to your last month's rent unless your landlord agrees. Doing so may give the landlord grounds to seek additional compensation. Ontario doesn't allow a security deposit: the only deposit is a last month's rent deposit, which is applied to your final month's rent." },
             { q: "How do I dispute unfair deposit deductions?", a: "First, request an itemized statement of deductions in writing. Then compare each item against what you can legally be charged for. If you disagree, file a T1 application (Ontario), RTB dispute (BC), or equivalent with your provincial tenancy authority. Take photos at move-out to document the condition." },
           ]} />
         </div>

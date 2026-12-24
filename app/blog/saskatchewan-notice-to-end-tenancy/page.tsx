@@ -31,7 +31,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much notice do I give to move out in Saskatchewan?",
-    a: "For a month-to-month tenancy, at least one full month's written notice, received before the last day of the preceding month. A fixed-term lease ends on its end date and otherwise continues month-to-month.",
+    a: "For a month-to-month tenancy, at least one full month's written notice, received before the last day of the preceding month. A fixed-term lease doesn't end your tenancy by itself: if you stay after the end date, it usually continues month-to-month.",
   },
   {
     q: "How much notice does my landlord give in Saskatchewan?",
@@ -122,7 +122,7 @@ export default function SaskatchewanNoticeToEndTenancyPage() {
                   "Eviction notices are handled through the <strong>Office of Residential Tenancies (ORT)</strong> — only that process can force you out.",
                 ]} />
                 <ContextCta variant="notice-check" province="SK" ctaId="blog_saskatchewan_notice_to_end_tenancy_after_takeaways" />
-                <ReviewedByline updated="September 2026" />
+                <ReviewedByline jurisdiction="Saskatchewan's Residential Tenancies Act, 2006" updated="September 2026" />
                 <TableOfContents />
 
                 <div>

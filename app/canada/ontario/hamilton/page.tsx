@@ -40,6 +40,7 @@ const faqItems = [
                   { q: "What should I look for in a Hamilton lease?", a: "Check whether utilities are included or separate, what the parking situation is, whether the unit is in a legal building, what the notice period is, and whether there are any extra fees for amenities. LeasePlain can flag problem clauses automatically." },
                   { q: "Does Hamilton have a tenant support organization?", a: "Yes. The Hamilton Community Legal Clinic offers free support to tenants facing eviction or maintenance issues, and ACORN Hamilton is an active tenant-organizing group. The Ontario LTB also accepts applications from Hamilton tenants." },
                   { q: "How do I report a maintenance problem to the City of Hamilton?", a: "Call the City of Hamilton (311) to reach Municipal Law Enforcement / Property Standards. An officer can inspect and order your landlord to fix property-standards violations like no heat, pests, or unsafe conditions. You can do this alongside an LTB T6 maintenance application — a city order is useful evidence at the Board." },
+                  { q: "Does Hamilton have a renoviction by-law?", a: "Yes. Hamilton's Renovation Licence and Relocation By-law 24-055, in effect since January 1, 2025, applies when a landlord serves an N13 notice and the tenant must move out for extensive repairs or renovations. The landlord must apply for a Renovation Licence within seven days of serving the N13, and the work can't begin until a licence is issued. N13 disputes are still decided by the Landlord and Tenant Board." },
                   { q: "Can a Hamilton landlord refuse to rent to someone on ODSP or Ontario Works?", a: "No. Under the Ontario Human Rights Code, source-of-income discrimination (including refusing ODSP or Ontario Works recipients) is prohibited. Landlords cannot reject a tenant solely because their income comes from social assistance." }
 ];
 
@@ -167,6 +168,14 @@ export default function HamiltonPage() {
                     <span><strong>Heat and pests</strong> are the landlord&apos;s responsibility. Pair a 311 complaint with an LTB <strong>T6 (maintenance)</strong> application for a rent abatement.</span>
                   </li>
                 </ul>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Hamilton&apos;s Renovation Licence and Relocation By-law</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Hamilton&apos;s Renovation Licence and Relocation By-law 24-055 came into effect on January 1, 2025. It applies when a landlord serves an N13 notice and the tenant must move out for extensive repairs or renovations. The landlord must apply for a Renovation Licence within seven days of serving the N13, and the work can&apos;t begin until the City&apos;s requirements are met and a licence is issued. The by-law works alongside the Residential Tenancies Act, and disputes about N13 notices are still handled by the Landlord and Tenant Board.{" "}
+                  <a href="https://www.hamilton.ca/build-invest-grow/starting-small-business/business-licences/renovation-licence-and-relocation-by" className="text-blue-600 hover:underline" rel="noopener">City of Hamilton: Renovation Licence and Relocation By-law</a>
+                </p>
               </div>
 
               <div>

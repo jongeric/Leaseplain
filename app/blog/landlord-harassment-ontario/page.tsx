@@ -17,7 +17,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Landlord Harassment in Ontario: What Counts and How to Stop It | LeasePlain",
+  title: "Landlord Harassment in Ontario: How to Prove It & File a T2 | LeasePlain",
   description: "Repeated unannounced visits, shut-off services, threats, or pressure to leave can all be landlord harassment. What the law counts as harassment in Ontario, how to document it, and how to file a T2 for compensation.",
   path: "/blog/landlord-harassment-ontario",
   ogDescription: "What counts as landlord harassment in Ontario, how to document it, and how to file a T2 application.",
@@ -163,7 +163,7 @@ export default function LandlordHarassmentOntarioPage() {
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Document Everything</h2>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How Do You Prove Landlord Harassment?</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     Your case is only as strong as your records. Starting now:
                   </p>

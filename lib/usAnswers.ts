@@ -177,6 +177,21 @@ export const US_ANSWERS: AnswerDef[] = [
     ],
     keywords: ["can my landlord enter without notice texas", "texas landlord entry", "landlord notice to enter texas"],
   },
+  {
+    slug: "how-much-notice-to-evict-in-texas",
+    question: "How much notice does a landlord have to give to evict in Texas?",
+    category: "Eviction",
+    shortAnswer:
+      "At least three days' written notice to vacate before filing an eviction (forcible detainer) suit, unless a written lease sets a shorter or longer period (Tex. Prop. Code § 24.005). Only a court can order an eviction — self-help lockouts are illegal.",
+    blocks: [
+      { type: "p", text: "The three-day notice applies to a tenant who defaults, for example by not paying rent, or who holds over after the rental term ends. Check your lease, because it can change the notice period. A landlord who sues because a tenant is holding over must also follow the tenancy termination notice rules in Property Code § 91.001." },
+    ],
+    related: [
+      { label: "Eviction notice periods by state", href: "/united-states/eviction-notice-periods-by-state" },
+      { label: "Texas tenant rights", href: "/united-states/texas" },
+    ],
+    keywords: ["how much notice to evict texas", "3 day notice to vacate texas", "texas eviction notice"],
+  },
 
   // ─── Florida ─────────────────────────────────────────────────────────────
   {
@@ -224,6 +239,21 @@ export const US_ANSWERS: AnswerDef[] = [
     ],
     keywords: ["can my landlord enter without notice florida", "florida 24 hour notice", "landlord entry florida"],
   },
+  {
+    slug: "how-much-notice-to-evict-in-florida",
+    question: "How much notice does a landlord have to give to evict in Florida?",
+    category: "Eviction",
+    shortAnswer:
+      "For non-payment of rent, a 3-day written notice to pay or vacate, excluding Saturdays, Sundays and court-observed legal holidays. For a lease violation the tenant can fix, a 7-day notice to cure; for some serious violations, a 7-day unconditional termination notice (Fla. Stat. § 83.56). Only a court can order an eviction.",
+    blocks: [
+      { type: "p", text: "To end a tenancy without a specific term, Florida requires written notice of at least 30 days for a month-to-month tenancy and 60 days for a year-to-year tenancy, before the end of the rental period (Fla. Stat. § 83.57)." },
+    ],
+    related: [
+      { label: "Eviction notice periods by state", href: "/united-states/eviction-notice-periods-by-state" },
+      { label: "Florida tenant rights", href: "/united-states/florida" },
+    ],
+    keywords: ["how much notice to evict florida", "3 day notice florida", "florida eviction notice"],
+  },
 
   // ─── Illinois ────────────────────────────────────────────────────────────
   {
@@ -270,6 +300,21 @@ export const US_ANSWERS: AnswerDef[] = [
       { label: "Illinois tenant rights", href: "/united-states/illinois" },
     ],
     keywords: ["how much notice to evict illinois", "5 day notice illinois", "chicago eviction notice"],
+  },
+  {
+    slug: "can-my-landlord-enter-without-notice-in-illinois",
+    question: "Can my landlord enter without notice in Illinois?",
+    category: "Privacy",
+    shortAnswer:
+      "It depends on where you live. Illinois has no statewide law setting a landlord entry-notice period, so outside Chicago the lease usually controls. In Chicago, the Residential Landlord and Tenant Ordinance requires at least two days' notice before entry, except in an emergency, and entry at reasonable times.",
+    blocks: [
+      { type: "p", text: "If your lease is silent and you live outside Chicago, ask for reasonable advance notice in writing and keep a record of entries. A landlord still can't use entry to harass a tenant." },
+    ],
+    related: [
+      { label: "Landlord entry rules by state", href: "/united-states/landlord-entry-rules-by-state" },
+      { label: "Illinois tenant rights", href: "/united-states/illinois" },
+    ],
+    keywords: ["can my landlord enter without notice illinois", "chicago landlord entry 2 days", "illinois landlord entry notice"],
   },
 
   // ─── Washington ──────────────────────────────────────────────────────────
@@ -379,6 +424,21 @@ export const US_ANSWERS: AnswerDef[] = [
       { label: "Georgia tenant rights", href: "/united-states/georgia" },
     ],
     keywords: ["can my landlord enter without notice georgia", "georgia landlord entry", "landlord notice to enter georgia"],
+  },
+  {
+    slug: "how-much-notice-to-evict-in-georgia",
+    question: "How much notice does a landlord have to give to evict in Georgia?",
+    category: "Eviction",
+    shortAnswer:
+      "For unpaid rent, late fees, utilities or other charges, the landlord must first give a written notice to vacate or pay within three business days before filing a dispossessory eviction (O.C.G.A. § 44-7-50(c), added by the 2024 Safe at Home Act). The landlord must demand possession, and only a court can order an eviction.",
+    blocks: [
+      { type: "p", text: "To end a tenancy at will, such as a month-to-month tenancy, Georgia requires 60 days' notice from the landlord or 30 days' notice from the tenant (O.C.G.A. § 44-7-7). The notice or demand for possession must be posted in a sealed envelope on the door, plus any other delivery method the lease agrees to." },
+    ],
+    related: [
+      { label: "Eviction notice periods by state", href: "/united-states/eviction-notice-periods-by-state" },
+      { label: "Georgia tenant rights", href: "/united-states/georgia" },
+    ],
+    keywords: ["how much notice to evict georgia", "3 business day notice georgia", "georgia eviction notice"],
   },
 
   // ─── Pennsylvania ────────────────────────────────────────────────────────

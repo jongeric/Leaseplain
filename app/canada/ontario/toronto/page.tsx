@@ -35,11 +35,12 @@ const torontoLeaseIssues = [
 ];
 
 const faqItems = [
-                  { q: "Is rent controlled in Toronto?", a: "Toronto follows Ontario's rent-control rules under the Residential Tenancies Act. Units first occupied on or before November 15, 2018 are subject to the annual rent-increase guideline. Units built after that date are exempt from rent control." },
+                  { q: "Is rent controlled in Toronto?", a: "Toronto follows Ontario's rent-control rules under the Residential Tenancies Act. Units first occupied on or before November 15, 2018 are subject to the annual rent-increase guideline. Units first occupied for residential purposes after that date are exempt from the guideline." },
                   { q: "What is the average rent in Toronto?", a: "Toronto is one of Canada's most expensive rental markets. The Rentals.ca National Rent Report put the average asking rent for a one-bedroom in Toronto at about $2,226 in November 2026, varying significantly by neighbourhood and building type. Always verify current market data before signing." },
                   { q: "How do I file a complaint about my Toronto landlord?", a: "For maintenance and property-standards problems, you can call 311 to reach Toronto's Municipal Licensing & Standards, and larger apartment buildings are covered by RentSafeTO. For rent, illegal entry, harassment, or eviction disputes, file an application with the Ontario Landlord and Tenant Board (LTB) — most tenant applications cost $53, with fee waivers for low-income applicants." },
                   { q: "What is RentSafeTO?", a: "RentSafeTO is Toronto's bylaw program that requires owners of apartment buildings with three or more storeys and 10 or more units to register and meet maintenance standards. If your building qualifies and your landlord isn't keeping up common areas or your unit, you can call 311 to have the city investigate — separately from any LTB application." },
                   { q: "Can a Toronto landlord charge a pet deposit?", a: "No. Under Ontario's Residential Tenancies Act, landlords cannot charge a pet deposit or any deposit other than the last month's rent. A no-pet clause in an Ontario lease is void, so a landlord can't evict you simply for having a pet. A landlord can apply to evict only if the pet causes a problem, such as damage, danger or substantial interference with others, or if a condominium declaration or rule prohibits pets." },
+                  { q: "What is Toronto's renoviction bylaw?", a: "Toronto's Rental Renovation Licence Bylaw requires a landlord to get a City licence before starting repairs or renovations that require tenants to move out where an N13 notice is issued. If the tenant plans to return, the landlord must arrange temporary accommodation acceptable to the tenant or pay monthly rent-gap payments, plus applicable moving expenses. If the tenant does not plan to return, the landlord must pay a lump sum equal to three months of rent-gap payments, plus applicable moving expenses. The bylaw does not replace the Landlord and Tenant Board process." },
                   { q: "What is the difference between a condo lease and an apartment lease in Toronto?", a: "The RTA applies to both, but condo leases may include condo corporation rules (which override parts of the lease). Condo rules about noise, amenity use, and move-in/move-out procedures are generally binding on tenants." }
 ];
 
@@ -164,6 +165,17 @@ export default function TorontoPage() {
                     <span><strong>Heat.</strong> Toronto&apos;s bylaw requires landlords to maintain a minimum indoor temperature during the cold-weather months — a shut-off or chronic under-heating is both a bylaw and an RTA violation.</span>
                   </li>
                 </ul>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Toronto&apos;s Rental Renovation Licence Bylaw (Renovictions)</h2>
+                <p className="text-slate-700 text-sm leading-relaxed mb-3">
+                  In Toronto, a landlord must get a Rental Renovation Licence from the City before starting repairs or renovations that require tenants to move out where an N13 notice is issued. The landlord must post a Tenant Information Notice and ask the tenant to confirm in writing whether they intend to return after the work.
+                </p>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  If the tenant intends to return, the landlord must arrange temporary accommodation acceptable to the tenant or pay monthly rent-gap payments during the work, plus applicable moving expenses. If the tenant does not intend to return, the landlord must pay a one-time lump sum equal to three months of rent-gap payments, plus applicable moving expenses. The bylaw does not override or delay the Landlord and Tenant Board process, and only the LTB can issue an eviction order.{" "}
+                  <a href="https://www.toronto.ca/services-payments/permits-licences-bylaws/renovictions-bylaw-development/information-for-tenants/" className="text-blue-600 hover:underline" rel="noopener">City of Toronto: Rental Renovation Licence Bylaw information for tenants</a>
+                </p>
               </div>
 
               <div>

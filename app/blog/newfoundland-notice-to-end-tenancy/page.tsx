@@ -18,7 +18,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Newfoundland Notice to Move Out: Tenant & Landlord Rules | LeasePlain",
+  title: "How Much Notice to End a Tenancy in Newfoundland? | LeasePlain",
   description: "Newfoundland and Labrador tenants give 1 month's notice on a monthly tenancy, 2 months before a fixed term ends. Landlords give 3 months without cause; unpaid rent, 10 days.",
   path: "/blog/newfoundland-notice-to-end-tenancy",
   ogDescription: "Tenant and landlord notice periods to end a tenancy in Newfoundland & Labrador: monthly, fixed-term, unpaid rent, and valid service.",

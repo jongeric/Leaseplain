@@ -11,7 +11,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Lease Help in Victoria, BC | Tenant Rights & Lease Review | LeasePlain",
+  title: "Victoria Tenant Rights & Rental Regulations (BC) | LeasePlain",
   description: "Victoria renters: understand your rights under BC's Residential Tenancy Act. Learn about UVic and Camosun housing, rental market conditions, and the RTB in Victoria.",
   path: "/canada/british-columbia/victoria",
 });

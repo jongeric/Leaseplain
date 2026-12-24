@@ -144,8 +144,8 @@ export default function RightToRentCanadaPage() {
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 In Canada, landlords can choose their tenants — but not on any basis they like.
                 Every province&apos;s human rights legislation prohibits refusing housing based on
-                race, citizenship, family status, disability, receipt of public assistance, and
-                other protected grounds. This guide explains exactly where the legal line sits in
+                protected grounds such as race, citizenship, family status and disability
+                (Ontario also protects receipt of public assistance), and each province has its own list. This guide explains exactly where the legal line sits in
                 tenant screening, and what to do if you believe you were refused illegally.
               </p>
             </div>
@@ -155,7 +155,7 @@ export default function RightToRentCanadaPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-10">
                 <KeyTakeaways items={[
-                  "A landlord <strong>can't refuse you for being on social assistance</strong> (OW, ODSP, EI, OAS) — it's a protected ground.",
+                  "In Ontario, a landlord <strong>can't refuse you for being on social assistance</strong> (such as OW or ODSP) — receipt of public assistance is a protected ground. Other provinces have their own lists.",
                   "<strong>Family status is protected</strong> — &ldquo;adult-only&rdquo; buildings and refusing families with children are illegal (narrow seniors'-housing exception).",
                   "Rejecting you <strong>just for thin or no credit history</strong> can amount to discrimination.",
                   "Landlords should assess <strong>other evidence</strong> — employment letters, bank statements, or a guarantor.",

@@ -601,7 +601,7 @@ export default function HomePage() {
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-ink mb-3">Common Lease Red Flags</h2>
               <p className="text-muted max-w-xl mx-auto">
-                These clauses appear in thousands of Canadian leases every year. Most renters sign without noticing them.
+                These clauses show up in many Canadian leases. Most renters sign without noticing them.
               </p>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">

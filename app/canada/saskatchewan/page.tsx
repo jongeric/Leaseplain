@@ -206,7 +206,7 @@ export default function SaskatchewanPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="SK" ctaId="canada_saskatchewan_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
                   { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must provide at least one full rental period's written notice (e.g., one month for monthly leases) before the increase takes effect." },

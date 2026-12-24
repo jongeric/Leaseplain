@@ -11,7 +11,7 @@ import TenantHelpCities from "@/components/TenantHelpCities";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "PEI Tenant Rights (2026–2027): 2.1% Rent Cap, Deposits & IRAC | LeasePlain",
+  title: "PEI Tenant Rights & Residential Tenancy Act (2026–2027): 2.1% Rent Cap",
   description: "Understand your rights as a PEI renter. Learn about the Island Regulatory and Appeals Commission, rent caps, deposits, and lease protections in Prince Edward Island.",
   path: "/canada/prince-edward-island",
 });

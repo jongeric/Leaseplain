@@ -408,7 +408,7 @@ export default function AlbertaTenantRightsPage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" province="AB" ctaId="tenant_rights_alberta_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_alberta_lawyer_before_faq" />
               {/* FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>

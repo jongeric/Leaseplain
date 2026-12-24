@@ -157,7 +157,7 @@ export default function AlbertaBreakingALeasePage() {
                   </ul>
                 </div>
 
-                <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_breaking_a_lease_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_alberta_breaking_a_lease_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

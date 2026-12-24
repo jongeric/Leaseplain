@@ -109,8 +109,8 @@ export default function TenantLawyerCostPage() {
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Facing an eviction or a dispute and wondering what help costs? Tenant representation runs
-                from <strong>free</strong> (legal clinics and duty counsel) to a few hundred dollars for a
-                paralegal to several thousand for a lawyer. Here&apos;s what each option really costs — and
+                from <strong>free</strong> (legal clinics and duty counsel) to paid help from a
+                paralegal or lawyer, whose fees vary. Here&apos;s what each option really costs — and
                 the free help most renters miss.
               </p>
             </div>

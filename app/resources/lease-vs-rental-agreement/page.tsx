@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const faqItems = [
-  { q: "What is the main difference between a lease and a rental agreement?", a: "A lease is a fixed-term contract (typically 12 months) that can only be ended by proper notice at renewal or for legal cause. A rental agreement is usually month-to-month, giving both parties more flexibility to terminate with the required notice." },
+  { q: "What is the main difference between a lease and a rental agreement?", a: "A lease is a fixed-term contract (typically 12 months), while a rental agreement is usually month-to-month. The difference mainly affects the tenant: a tenant on a monthly tenancy can leave with the required notice at the end of any rental period, while a fixed-term tenant is generally committed until the end of the term. In Ontario and most provinces, a landlord needs a legal reason to end either kind of tenancy." },
   { q: "Which is better for a tenant — a fixed-term lease or month-to-month?", a: "It depends on your situation. A fixed-term lease provides stability and locks in your rent for the term. Month-to-month offers flexibility if you may need to move. In most provinces, a fixed-term lease converts to month-to-month at the end — giving you both stability and eventual flexibility. In Alberta and New Brunswick, a fixed-term lease ends on its end date." },
   { q: "Can a landlord evict a tenant during a fixed-term lease?", a: "Only for legal cause (non-payment, damage, etc.) or if the landlord needs the unit for specific permitted reasons. A landlord generally cannot evict a tenant simply because they want them out during a fixed term." },
   { q: "Does a month-to-month rental agreement provide the same protections as a lease?", a: "Yes. Provincial tenancy law applies equally to both. Month-to-month tenants have the same rights regarding maintenance, deposits, rent increases, and eviction protection as those on a fixed-term lease." },
@@ -113,7 +113,7 @@ export default function LeaseVsRentalAgreementPage() {
                         ["Duration", "Set period (usually 1 year)", "Renews monthly indefinitely"],
                         ["Rent stability", "Locked in for the term", "Can increase with proper notice"],
                         ["Flexibility", "Lower — harder to leave early", "Higher — 60 days notice to leave"],
-                        ["Security", "High — landlord can't end it without cause", "Moderate — landlord can end with proper notice"],
+                        ["Security", "High — landlord can't end it without cause", "In Ontario and most provinces, the same: a landlord still needs a legal reason"],
                         ["Common use", "New tenancies", "After a fixed term expires"],
                       ].map(([feature, fixed, monthly]) => (
                         <tr key={feature} className="even:bg-slate-50">

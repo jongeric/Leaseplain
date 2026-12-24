@@ -25,13 +25,13 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
     name: "Ontario",
     mitigation: "Legally required. The landlord must actively try to re-rent the unit.",
     mitigationRequired: true,
-    realisticExposure: "Up to 60 days rent while the landlord finds a new tenant",
-    realisticMonths: 2,
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't mitigate",
+    realisticMonths: null,
     actionSteps: [
-      "Complete Form N9 (Tenant's Notice to Terminate the Tenancy) — available from the LTB website.",
-      "Serve Form N9 on your landlord at least 60 days before the end of a rental period.",
-      "Continue paying rent until the termination date on the form.",
-      "If the landlord re-rents before your termination date, confirm in writing that your obligation ends.",
+      "Ask your landlord in writing to agree to end the tenancy early (Form N11, Agreement to End the Tenancy).",
+      "Consider assigning your lease: the landlord can't arbitrarily or unreasonably refuse, and if they refuse a proposed assignee you can end the tenancy with 30 days' notice (RTA s. 95–96).",
+      "An N9 generally can't end a fixed-term lease before its end date; it ends a monthly tenancy with at least 60 days' notice, on the last day of a rental period.",
+      "If you leave early, the landlord must make reasonable efforts to re-rent; once the unit is re-rented, your liability ends. Keep records in writing.",
       "Document all communication with your landlord in writing.",
     ],
   },
@@ -65,7 +65,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
   },
   QC: {
     name: "Quebec",
-    mitigation: "Partial — direct break penalty is possible but the TAL can limit it.",
+    mitigation: "No set penalty — assignment is the main route; if the landlord refuses an assignment for a reason that isn't serious, the lease ends on the proposed assignment date (Bill 31).",
     mitigationRequired: false,
     realisticExposure: "Negotiable — lease assignment is the preferred route",
     realisticMonths: null,
@@ -92,7 +92,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
   },
   SK: {
     name: "Saskatchewan",
-    mitigation: "Landlord must mitigate — governed by lease terms.",
+    mitigation: "Landlord must mitigate — make reasonable efforts to re-rent.",
     mitigationRequired: true,
     realisticExposure: "Up to remaining months rent — depends on lease terms",
     realisticMonths: null,
@@ -144,7 +144,7 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
   },
   NL: {
     name: "Newfoundland & Labrador",
-    mitigation: "Landlord must mitigate — governed by lease terms.",
+    mitigation: "Landlord must mitigate — make reasonable efforts to re-rent.",
     mitigationRequired: true,
     realisticExposure: "Up to remaining months rent — depends on lease terms",
     realisticMonths: null,
@@ -357,6 +357,7 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
           </div>
 
           <ContextCta variant="lease-check" ctaId="tools_lease_break_calculator_before_faq" className="mb-8" />
+          <ContextCta variant="lawyer" ctaId="tools_lease_break_calculator_lawyer_before_faq" className="mb-8" />
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={faqs} />

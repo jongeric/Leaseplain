@@ -49,7 +49,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "high",
     flag: "Unlimited Rent Increase",
     explanation:
-      "This violates provincial rent increase guidelines. Landlords can only raise rent once per 12 months with proper notice and within provincial limits.",
+      "In most provinces a landlord can raise rent only once every 12 months, with the required written notice, and in provinces with rent control within the annual limit. A clause letting the landlord raise rent at any time cannot override those rules.",
   },
   {
     pattern: /tenant\s+(is\s+)?(responsible|liable)\s+for\s+all\s+repairs/i,

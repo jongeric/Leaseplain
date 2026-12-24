@@ -224,7 +224,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Alberta</td>
-                          <td className="px-4 py-3 text-slate-700">60 days (monthly tenancy)</td>
+                          <td className="px-4 py-3 text-slate-700">1 tenancy month (monthly tenancy)</td>
                           <td className="px-4 py-3 text-slate-600">Written notice</td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">

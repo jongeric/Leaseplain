@@ -82,8 +82,8 @@ export default function CondoLeaseGuidePage() {
           <div className="max-w-3xl mx-auto prose-slate">
             <h2 className="text-2xl font-bold text-slate-900 mb-6">How Condo Rentals Work</h2>
             <p className="text-slate-600 leading-relaxed mb-6">
-              When you rent a condo, you&apos;re renting from an individual investor-landlord, not a
-              property management company or building owner. That landlord also has to follow the rules
+              When you rent a condo, you&apos;re usually renting from an individual owner, who may use a
+              property management company, rather than from the owner of a whole rental building. That landlord also has to follow the rules
               of the condo corporation. This creates a dual-layer of obligations that affects your
               day-to-day experience as a tenant.
             </p>

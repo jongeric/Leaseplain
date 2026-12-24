@@ -93,6 +93,10 @@ export default function CaliforniaPage() {
               { label: "Oakland tenant rights", href: "/united-states/california/oakland" },
               { label: "San Jose tenant rights", href: "/united-states/california/san-jose" },
               { label: "Sacramento tenant rights", href: "/united-states/california/sacramento" },
+              { label: "Berkeley tenant rights", href: "/united-states/california/berkeley" },
+              { label: "Santa Monica tenant rights", href: "/united-states/california/santa-monica" },
+              { label: "Long Beach tenant rights", href: "/united-states/california/long-beach" },
+              { label: "Fresno tenant rights", href: "/united-states/california/fresno" },
             ]} />
           </div>
         </section>

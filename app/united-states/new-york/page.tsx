@@ -31,6 +31,8 @@ const nyProtections = [
 
 const cities = [
   { name: "New York City", href: "/united-states/new-york/new-york-city", desc: "Rent stabilization, DHCR, free right to counsel in evictions" },
+  { name: "Buffalo", href: "/united-states/new-york/buffalo", desc: "Statewide HSTPA protections; Good Cause not yet adopted locally" },
+  { name: "Rochester", href: "/united-states/new-york/rochester", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
 ];
 
 const faqItems = [
@@ -87,7 +89,11 @@ export default function NewYorkPage() {
               system. Here&apos;s what New York tenants need to know about deposits, rent increases, repairs,
               and eviction.
             </p>
-            <UsStateQuickLinks cities={[{ label: "New York City tenant rights", href: "/united-states/new-york/new-york-city" }]} />
+            <UsStateQuickLinks cities={[
+              { label: "New York City tenant rights", href: "/united-states/new-york/new-york-city" },
+              { label: "Buffalo tenant rights", href: "/united-states/new-york/buffalo" },
+              { label: "Rochester tenant rights", href: "/united-states/new-york/rochester" },
+            ]} />
           </div>
         </section>
 

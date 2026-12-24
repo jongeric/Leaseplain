@@ -92,6 +92,7 @@ export default function FloridaPage() {
                 { label: "Orlando tenant rights", href: "/united-states/florida/orlando" },
                 { label: "Tampa tenant rights", href: "/united-states/florida/tampa" },
                 { label: "Jacksonville tenant rights", href: "/united-states/florida/jacksonville" },
+                { label: "Fort Lauderdale tenant rights", href: "/united-states/florida/fort-lauderdale" },
               ]} />
             </div>
           </section>

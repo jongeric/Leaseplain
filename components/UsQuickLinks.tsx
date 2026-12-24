@@ -32,6 +32,16 @@ export const US_CITY_GUIDES = [
   { label: "Fort Worth", href: "/united-states/texas/fort-worth" },
   { label: "Tacoma", href: "/united-states/washington/tacoma" },
   { label: "Pittsburgh", href: "/united-states/pennsylvania/pittsburgh" },
+  { label: "Berkeley", href: "/united-states/california/berkeley" },
+  { label: "Santa Monica", href: "/united-states/california/santa-monica" },
+  { label: "Long Beach", href: "/united-states/california/long-beach" },
+  { label: "Fresno", href: "/united-states/california/fresno" },
+  { label: "Buffalo", href: "/united-states/new-york/buffalo" },
+  { label: "Rochester", href: "/united-states/new-york/rochester" },
+  { label: "Spokane", href: "/united-states/washington/spokane" },
+  { label: "El Paso", href: "/united-states/texas/el-paso" },
+  { label: "Arlington", href: "/united-states/texas/arlington" },
+  { label: "Fort Lauderdale", href: "/united-states/florida/fort-lauderdale" },
 ];
 
 interface LinkItem {

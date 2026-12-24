@@ -56,7 +56,7 @@ const weaknesses = [
   {
     title: "Cannot flag Ontario-specific illegal clauses",
     detail:
-      "Under Ontario's RTA, many seemingly normal clauses are actually illegal — key deposits, 'first and last plus security deposit' demands, no-pet clauses in standard apartments. ChatGPT frequently misses these because it lacks jurisdiction-specific training.",
+      "Under Ontario's RTA, many seemingly normal clauses are actually illegal — key deposits above the cost of replacing the keys, 'first and last plus security deposit' demands, no-pet clauses in standard apartments. ChatGPT frequently misses these because it lacks jurisdiction-specific training.",
   },
   {
     title: "Hallucination risk on specific legal rules",
@@ -140,7 +140,7 @@ const comparisonRows = [
 const faqs = [
   {
     q: "Can I just paste my Ontario lease into ChatGPT?",
-    a: "You can, and ChatGPT will give you a response. But it will likely miss key Ontario-specific issues: illegal key deposits, invalid no-pet clauses, above-guideline rent increase rules, and the requirement to use the mandatory standard lease form. Whatever tool you use, check its points against Ontario's Residential Tenancies Act or our free Ontario tenant-rights guide, which links to official sources.",
+    a: "You can, and ChatGPT will give you a response. But it will likely miss key Ontario-specific issues: key deposits above the replacement cost, invalid no-pet clauses, above-guideline rent increase rules, and the requirement to use the mandatory standard lease form. Whatever tool you use, check its points against Ontario's Residential Tenancies Act or our free Ontario tenant-rights guide, which links to official sources.",
   },
   {
     q: "Does ChatGPT know Canadian tenancy law?",
@@ -225,8 +225,8 @@ export default function CanChatGPTReviewALeasePage() {
                   </p>
                   <p className="text-slate-600 leading-relaxed">
                     For a standard Canadian residential lease, a purpose-built tool like LeasePlain
-                    will catch significantly more relevant issues — illegal fees, RTA violations,
-                    jurisdiction-specific red flags — than ChatGPT will on its own.
+                    is built to look for relevant issues — illegal fees, RTA violations,
+                    jurisdiction-specific red flags — rather than relying on ChatGPT on its own.
                   </p>
                 </section>
 
@@ -389,7 +389,7 @@ export default function CanChatGPTReviewALeasePage() {
                   <h3 className="font-semibold text-slate-900 mb-2 text-sm">What LeasePlain catches that ChatGPT misses</h3>
                   <ul className="space-y-2 text-sm text-slate-700">
                     {[
-                      "Illegal key deposits (Ontario)",
+                      "Key deposits above replacement cost (Ontario)",
                       "Void no-pet clauses in apartments",
                       "Above-guideline rent increase risks",
                       "Mandatory standard lease violations",

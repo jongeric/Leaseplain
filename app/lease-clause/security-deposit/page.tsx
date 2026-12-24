@@ -169,7 +169,7 @@ export default function SecurityDepositPage() {
                   Damage Deposits Are Illegal in Ontario
                 </h3>
                 <p className="text-sm text-amber-800 leading-relaxed">
-                  Some landlords include a clause requiring a separate "damage deposit" or "key deposit"
+                  Some landlords include a clause requiring a separate "damage deposit", or a "key deposit" larger than the cost of replacing the keys,
                   in addition to the last month's rent. This is not permitted under the RTA. If your
                   lease contains such a clause, you are not legally required to pay it — and you can
                   file an application with the Landlord and Tenant Board (LTB) to recover any

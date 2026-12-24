@@ -687,7 +687,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                       {
                         right: "Right to quiet enjoyment",
                         detail:
-                          "Your landlord must give 24 hours written notice before entering — and entry must be at a reasonable time. Unannounced visits are a violation of your rights.",
+                          "In most provinces your landlord must give 24 hours' written notice before entering, and entry must be at a reasonable time (New Brunswick requires 7 days' written notice for routine maintenance). Unannounced visits are a violation of your rights.",
                       },
                       {
                         right: "Right to not pay illegal fees",

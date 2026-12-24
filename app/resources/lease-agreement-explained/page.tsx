@@ -52,7 +52,7 @@ const sections = [
     section: "Rules and Restrictions",
     legalTerm: "Covenants / Restrictions",
     plainEnglish: "The rules governing how you can use the unit: pets, guests, smoking, noise, alterations, parking, garbage disposal, and more. This section defines your day-to-day obligations as a tenant.",
-    watch: "Read every rule carefully. Vague rules ('no excessive noise') give landlords wide discretion. Pet restrictions may be enforceable even if your landlord said verbally that pets were fine.",
+    watch: "Read every rule carefully. Vague rules ('no excessive noise') give landlords wide discretion. Pet restrictions may be enforceable even if your landlord said verbally that pets were fine — except in Ontario, where no-pet clauses in a tenancy agreement are void.",
   },
   {
     section: "Maintenance and Repairs",

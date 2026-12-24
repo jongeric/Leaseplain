@@ -192,7 +192,7 @@ export default function OshawaPage() {
                         name: "Can my landlord raise my rent in Oshawa?",
                         acceptedAnswer: {
                           "@type": "Answer",
-                          text: "Rent increases in Oshawa are subject to the annual Ontario guideline for units first rented before November 15, 2018. Units first occupied after that date are exempt from the guideline. In either case, your landlord must give you 90 days written notice of a rent increase using the proper form.",
+                          text: "Rent increases in Oshawa are subject to the annual Ontario guideline for units first rented on or before November 15, 2018. Units first occupied after that date are exempt from the guideline. In either case, your landlord must give you 90 days written notice of a rent increase using the proper form.",
                         },
                       },
                       {

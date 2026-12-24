@@ -12,8 +12,8 @@ import { CITIES, NATIONAL_1BR, NATIONAL_2BR, SNAPSHOT, TEMPORAL_COVERAGE, UPDATE
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: `Average Rent in Canada by City (${UPDATED}): 1BR & 2BR Data | LeasePlain`,
-  description: `Average asking rent in Canada was about $${NATIONAL_1BR.toLocaleString("en-CA")} for a one-bedroom and $${NATIONAL_2BR.toLocaleString("en-CA")} for a two-bedroom in ${SNAPSHOT}. Compare major cities.`,
+  title: `Average Rent in Canada (${UPDATED}): Prices by City, 1BR & 2BR | LeasePlain`,
+  description: `Average asking rent in Canada was about $${NATIONAL_1BR.toLocaleString("en-CA")} for a one-bedroom and $${NATIONAL_2BR.toLocaleString("en-CA")} for a two-bedroom in ${SNAPSHOT}. See how much rent costs in Canada by city.`,
   path: "/average-rent-by-city-canada",
   ogDescription: "Approximate average one-bedroom rent across major Canadian cities, and how each compares to the national average.",
   type: "article",

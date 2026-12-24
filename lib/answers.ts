@@ -10,6 +10,7 @@ export interface AnswerBlock {
 }
 
 export interface AnswerDef {
+  seoTitle?: string; // optional search-result title override (H1 stays the question)
   slug: string;
   question: string;
   category: "Rent" | "Eviction" | "Deposits" | "Repairs" | "Privacy" | "Moving" | "Pets";
@@ -366,6 +367,7 @@ export const ANSWERS: AnswerDef[] = [
   },
   {
     slug: "when-do-i-get-my-deposit-back-in-bc",
+    seoTitle: "How Long Does a Landlord Have to Return a Deposit in BC? | LeasePlain",
     question: "When does my landlord have to return my deposit in BC?",
     category: "Deposits",
     shortAnswer:
@@ -776,7 +778,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can a landlord charge a pet deposit in Canada?",
     category: "Pets",
     shortAnswer:
-      "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent. Most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
+      "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent. Manitoba allows a separate pet damage deposit of up to one month's rent when pets are permitted (not for service animals), while most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
     blocks: [
       { type: "p", text: "In BC the pet damage deposit is on top of the regular security deposit, but still capped at half a month's rent. In provinces with a single deposit cap (like Alberta), pet damage simply comes out of that one deposit." },
       { type: "p", text: "A landlord can never charge a deposit or fee for a certified service animal." },

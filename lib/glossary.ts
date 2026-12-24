@@ -14,6 +14,7 @@ export interface GlossaryEntry {
   provinceConsiderations: string;
   faqs: Array<{ q: string; a: string }>;
   relatedTerms: string[];
+  seoTitle?: string; // optional search-result title override
   relatedClauses: Array<{ label: string; href: string }>;
 }
 
@@ -168,7 +169,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Missing the deadline to dispute a rent increase (usually within a specific window after receiving notice)",
     ],
     provinceConsiderations:
-      "Ontario publishes an annual rent increase guideline; increases above the guideline require a Landlord and Tenant Board order except for units first occupied after November 15, 2018 (which have no rent control). BC similarly has an annual allowable increase. Alberta has no rent control. Quebec's process involves a rent adjustment committee. Many US cities (New York, San Francisco, Los Angeles) have rent stabilization laws; most US states do not.",
+      "Ontario publishes an annual rent increase guideline; increases above the guideline require a Landlord and Tenant Board order except for units first occupied after November 15, 2018 (which have no rent control). BC similarly has an annual allowable increase. Alberta has no rent control. In Quebec, a tenant can refuse a rent increase, and the landlord must then apply to the Tribunal administratif du logement (TAL) to have the rent fixed. Many US cities (New York, San Francisco, Los Angeles) have rent stabilization laws; most US states do not.",
     faqs: [
       {
         q: "How much notice does my landlord need to give before raising rent?",
@@ -347,6 +348,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
 
   "lease-renewal": {
     slug: "lease-renewal",
+    seoTitle: "Lease Renewal Meaning: What Renewing a Lease Means | LeasePlain",
     term: "Lease Renewal",
     definition:
       "The process by which an existing lease is extended for an additional term, either automatically or through the mutual agreement of landlord and tenant.",

@@ -156,7 +156,7 @@ export const LETTERS: LetterDef[] = [
   },
   {
     slug: "notice-to-end-tenancy-letter",
-    title: "Notice to End Tenancy Letter Template (60-Day Ontario Move-Out)",
+    title: "Notice to End Tenancy Letter: Free Ontario Move-Out Notice Template",
     h1: "Notice to End Your Tenancy Letter Generator",
     metaDescription:
       "Free 60-day move-out notice letter template for Ontario tenants. Fill in your dates, download a clean letter for your landlord, and see how to pair it with LTB Form N9.",

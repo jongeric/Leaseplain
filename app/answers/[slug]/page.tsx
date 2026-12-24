@@ -26,7 +26,7 @@ export async function generateMetadata({
   const a = getAnswer(slug);
   if (!a) return { title: "Question Not Found | LeasePlain" };
   return buildMetadata({
-    title: `${a.question} | LeasePlain`,
+    title: a.seoTitle ?? `${a.question} | LeasePlain`,
     description: a.shortAnswer,
     path: `/answers/${a.slug}`,
     type: "article",

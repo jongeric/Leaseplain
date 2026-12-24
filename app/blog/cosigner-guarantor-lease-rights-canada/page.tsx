@@ -17,7 +17,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Co-signers & Guarantors on a Lease: Your Rights in Canada | LeasePlain",
+  title: "Rental Guarantor vs Co-signer on a Lease: Difference & Rights | LeasePlain",
   description: "A guarantor covers what the guarantee says, for as long as it says. Only Manitoba's tenancy law sets guarantor rules; in Ontario a non-occupying guarantor isn't a tenant.",
   path: "/blog/cosigner-guarantor-lease-rights-canada",
   ogDescription: "What a lease guarantor or co-signer is responsible for, how long a guarantee lasts, and how Manitoba's guarantee rules differ.",

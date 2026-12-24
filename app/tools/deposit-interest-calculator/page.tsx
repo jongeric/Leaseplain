@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Deposit Interest Calculator (2026: 2.1% / 2027: 1.9%) | LeasePlain",
+  title: "Last Month's Rent Deposit Interest Calculator Ontario (2026–2027) | LeasePlain",
   description: "Calculate the annual interest your Ontario landlord owes on your last month's rent deposit — updated with the 2026 (2.1%) and 2027 (1.9%) guideline rates.",
   path: "/tools/deposit-interest-calculator",
   ogDescription: "See how much interest your landlord owes on your last month's rent deposit in Ontario — year by year.",

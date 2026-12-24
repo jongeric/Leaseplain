@@ -83,7 +83,7 @@ const otherProvincesRepairs = [
     province: "British Columbia",
     law: "Residential Tenancy Act (BC), s. 32",
     body: "Residential Tenancy Branch (RTB)",
-    detail: "Landlords must maintain premises in a state of repair suitable for occupation. Tenants can apply to the RTB for Dispute Resolution within 2 years of the event. RTB can order repairs and compensation.",
+    detail: "Landlords must maintain premises in a state of repair suitable for occupation. Unless the Act sets a different deadline, tenants can apply to the RTB for dispute resolution up to 2 years after the tenancy ends or is assigned (RTA s. 60). RTB can order repairs and compensation.",
   },
   {
     province: "Alberta",

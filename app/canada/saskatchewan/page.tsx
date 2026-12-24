@@ -147,8 +147,8 @@ export default function SaskatchewanPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Both deposits must be held in trust and returned (with any applicable interest) within
                   7 business days if there is no dispute, or within 30 days with an itemized statement
-                  of any claimed deductions. Interest at the prescribed rate applies to deposits held for
-                  12 or more months. Tenants can apply to the ORT to recover deposits that are not
+                  of any claimed deductions. Interest is payable to the tenant only if the tenancy lasts
+                  five years or more. Tenants can apply to the ORT to recover deposits that are not
                   returned properly.
                 </p>
               </div>
@@ -209,7 +209,7 @@ export default function SaskatchewanPage() {
                 <ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
-                  { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must provide at least one full rental period's written notice (e.g., one month for monthly leases) before the increase takes effect." },
+                  { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must give written notice well in advance: for periodic tenancies, 12 months (6 months if the landlord is a member of an approved landlord association), and a fixed-term increase must be set out in the lease or agreed in writing." },
                   { q: "What is the security deposit limit in Saskatchewan?", a: "Saskatchewan caps security deposits at one month's rent. Landlords must provide a receipt and return the deposit within 7 business days of the tenancy ending, or within 30 days with an itemized statement of any claimed deductions." },
                   { q: "How do I file a dispute in Saskatchewan?", a: "Contact the Office of Residential Tenancies (ORT), which operates offices in Saskatoon and Regina and handles applications province-wide. Hearings are conducted in person, by phone, or by written submission." },
                   { q: "Can a Saskatchewan landlord refuse to rent to a tenant with pets?", a: "Yes, Saskatchewan landlords may include pet-restriction clauses in leases. However, service animals and guide dogs cannot be refused under The Saskatchewan Human Rights Code." },

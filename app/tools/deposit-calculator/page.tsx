@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Security Deposit Return Calculator Canada: Check Deadlines & Refunds | LeasePlain",
+  title: "Security Deposit Return Calculator Canada & Alberta: Check Deadlines & Refunds | LeasePlain",
   description: "Calculate how much of your security deposit you should get back and your landlord's legal deadline to return it. Free tool for Ontario, BC, Alberta, Quebec, and all Canadian provinces.",
   path: "/tools/deposit-calculator",
   ogDescription: "Find out exactly how much deposit you're owed back and when your landlord must return it — by province.",

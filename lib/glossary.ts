@@ -368,11 +368,11 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not knowing your rights if you want to continue month-to-month rather than renew for a fixed term",
     ],
     provinceConsiderations:
-      "In Ontario, after a fixed term, the lease automatically continues month-to-month under the same terms — not as a new fixed term. Landlords cannot force tenants to sign a new fixed-term lease. In BC, similar rules apply. In Alberta, leases can convert to periodic tenancy. In the US, state law varies widely on automatic renewal enforceability.",
+      "In Ontario, after a fixed term, the lease automatically continues month-to-month under the same terms — not as a new fixed term. Landlords cannot force tenants to sign a new fixed-term lease. In BC, similar rules apply. In Alberta and New Brunswick, a fixed-term lease ends on its end date, and continuing needs the landlord's agreement. In the US, state law varies widely on automatic renewal enforceability.",
     faqs: [
       {
         q: "Do I have to sign a new lease when my current one ends?",
-        a: "In most Canadian provinces, no. After your fixed term ends, you have the right to continue on a month-to-month basis under the same terms. You cannot be forced to sign a new fixed-term lease to continue your tenancy.",
+        a: "In most Canadian provinces, no. After your fixed term ends, you have the right to continue on a month-to-month basis under the same terms. You cannot be forced to sign a new fixed-term lease to continue your tenancy. Alberta and New Brunswick are exceptions: there, a fixed-term lease ends on its end date.",
       },
       {
         q: "Can my landlord raise rent at renewal?",
@@ -440,7 +440,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not knowing that in most Canadian provinces, the law overrides harsh holdover clauses",
     ],
     provinceConsiderations:
-      "In most Canadian provinces, a holdover after a fixed-term lease results in a month-to-month tenancy by operation of law (rules differ by province, so check yours) — harsh holdover penalties in leases are generally unenforceable. In Ontario, the Residential Tenancies Act governs, and lease clauses cannot create punitive holdover provisions. In the US, holdover law varies significantly: some states allow automatic renewal for a full year; others default to month-to-month.",
+      "In most Canadian provinces, a holdover after a fixed-term lease results in a month-to-month tenancy by operation of law (rules differ by province, so check yours) — harsh holdover penalties in leases are generally unenforceable. In Ontario, the Residential Tenancies Act governs, and lease clauses cannot create punitive holdover provisions. In Alberta and New Brunswick, though, a fixed-term lease ends on its end date. In the US, holdover law varies significantly: some states allow automatic renewal for a full year; others default to month-to-month.",
     faqs: [
       {
         q: "What happens if I stay in my Ontario apartment after my lease ends?",

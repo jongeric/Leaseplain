@@ -12,7 +12,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rent Increase Rules by Province in Canada (2026 & 2027) | LeasePlain",
+  title: "Which Provinces Have Rent Control? Rent Increase Rules by Province (2027) | LeasePlain",
   description: "2027 rent increase limits by province: Ontario 1.9%, BC 2.2%, Manitoba 3.0%, PEI 2.1%, New Brunswick 3%, Nova Scotia 5%; Quebec not yet published; no cap in Alberta, Saskatchewan or Newfoundland.",
   path: "/rent-increase-rules-canada",
   ogDescription: "Rent control status, 2026 and 2027 maximum increase, and notice required for every Canadian province in one table.",

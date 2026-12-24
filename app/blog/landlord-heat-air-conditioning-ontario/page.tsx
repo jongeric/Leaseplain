@@ -48,7 +48,7 @@ const faqItems = [
   },
   {
     q: "What's the minimum temperature a rental must be kept at?",
-    a: "There's no single province-wide number — minimum heating temperatures are set by municipal property-standards bylaws. Many Ontario cities require around 21°C during the heating season. Contact your municipality's property standards or bylaw office for the exact figure and heating dates where you live.",
+    a: "Ontario's provincial maintenance standards regulation sets a minimum of 20°C and treats heat as a vital service from September 1 to June 15, and municipal property-standards bylaws can set a higher minimum. For example, Toronto requires at least 21°C from October 1 to May 15. Contact your municipality's property standards or bylaw office for the exact figure and heating dates where you live.",
   },
   {
     q: "What do I do if my heat goes out in winter?",
@@ -155,8 +155,9 @@ export default function LandlordHeatACOntarioPage() {
                   </p>
                   <p className="text-slate-700 leading-relaxed">
                     During the heating season, <strong>municipal property-standards bylaws</strong> set a
-                    minimum indoor temperature. There&apos;s no single provincial number, but many Ontario
-                    cities require around <strong>21°C</strong>. In Toronto, for example, landlords must
+                    minimum indoor temperature, and Ontario&apos;s provincial maintenance standards regulation sets a
+                    floor of <strong>20°C</strong> and treats heat as a vital service from September 1 to June 15,
+                    with some cities setting a higher minimum. In Toronto, for example, landlords must
                     maintain at least 21°C from October 1 to May 15. Check your own
                     municipality for the exact temperature and dates.
                   </p>

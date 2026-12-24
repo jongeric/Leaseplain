@@ -21,7 +21,7 @@ const tenantProtections = [
   "Landlords must give 3 months written notice before any rent increase takes effect.",
   "Only one rent increase per 12-month period is permitted — above-cap increases require an application to IRAC.",
   "Security deposits are held by the landlord in trust in an interest-bearing account, opened within two banking days of receipt — IRAC adjudicates disputes but does not hold deposits.",
-  "Security deposits are capped at one month's rent (one week for week-to-week tenancies) and returned within 10 days after tenancy ends.",
+  "Security deposits are capped at one month's rent (one week for week-to-week tenancies) and the landlord has 15 days after the tenancy ends to return it or apply to keep part of it.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
   "The Island Regulatory and Appeals Commission (IRAC) adjudicates all evictions — self-help eviction is illegal.",
   "Retaliatory evictions — evictions in response to a tenant exercising their legal rights — are prohibited.",
@@ -79,7 +79,7 @@ export default function PrinceEdwardIslandPage() {
                   name: "Who holds the security deposit in PEI?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Under PEI's Residential Tenancy Act (proclaimed April 2023), the landlord holds the security deposit in trust in an interest-bearing account, opened within two banking days of receipt. IRAC adjudicates any deposit disputes — it does not hold the deposits itself. The deposit is returned within 10 days after the tenancy ends, once any inspection and claims process is complete.",
+                    text: "Under PEI's Residential Tenancy Act (proclaimed April 2023), the landlord holds the security deposit in trust in an interest-bearing account, opened within two banking days of receipt. IRAC adjudicates any deposit disputes — it does not hold the deposits itself. The landlord has 15 days after the tenancy ends to return the deposit, with interest, or apply to keep part of it.",
                   },
                 },
                 {
@@ -103,7 +103,7 @@ export default function PrinceEdwardIslandPage() {
                   name: "What is the maximum security deposit in PEI?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "The maximum security deposit in Prince Edward Island is one month's rent (one week's rent for week-to-week tenancies) under the Residential Tenancy Act. The deposit is held by the landlord in trust in an interest-bearing account — IRAC adjudicates disputes but does not hold deposits. It is returned within 10 days after the tenancy ends, once the inspection and claims process is complete.",
+                    text: "The maximum security deposit in Prince Edward Island is one month's rent (one week's rent for week-to-week tenancies) under the Residential Tenancy Act. The deposit is held by the landlord in trust in an interest-bearing account — IRAC adjudicates disputes but does not hold deposits. The landlord has 15 days after the tenancy ends to return it, with interest, or apply to keep part of it.",
                   },
                 },
               ],
@@ -193,7 +193,7 @@ export default function PrinceEdwardIslandPage() {
                   PEI reintroduced rent control under the <em>Residential Tenancy Act</em>. Annual
                   rent increases are now <strong>capped by the Director of Residential Tenancy</strong>.
                   The cap is announced each year and applies to all residential rental units in the
-                  province — the cap for 2026 is 2%.
+                  province — the cap is 2% for 2026 and 2.1% for 2027.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Landlords who wish to increase rent above the annual cap must apply to IRAC and
@@ -216,8 +216,8 @@ export default function PrinceEdwardIslandPage() {
                   banking days. IRAC adjudicates any deposit disputes — it does not hold deposits itself.
                 </p>
                 <p className="text-slate-700 leading-relaxed">
-                  After the tenancy ends, the landlord must return the deposit within <strong>10 days</strong>
-                  once the inspection and claims process is complete. If the landlord claims deductions
+                  After the tenancy ends, the landlord must return the deposit within <strong>15 days</strong>, with interest,
+                  or apply to keep part of it. If the landlord claims deductions
                   for damage, the matter is adjudicated by IRAC based on evidence from both parties.
                 </p>
               </div>

@@ -122,8 +122,8 @@ const depositTable = [
 
 const universalRights = [
   {
-    right: "Right to a Written Lease",
-    detail: "Most provinces require landlords to provide a written tenancy agreement. Ontario requires the use of the standard lease form for most residential tenancies. A written lease protects both parties and documents the agreed-upon terms.",
+    right: "Written and Verbal Leases",
+    detail: "A written lease protects both sides, but a verbal tenancy agreement can still be legally binding. Ontario requires landlords to use the standard lease form for most residential tenancies.",
   },
   {
     right: "Right to Habitability",
@@ -139,7 +139,7 @@ const universalRights = [
   },
   {
     right: "Right to Interest on Deposits",
-    detail: "In provinces where deposits are permitted, landlords are typically required to pay interest on the deposit annually. Ontario requires annual interest on last month's rent equal to the rent increase guideline. BC and Alberta also require interest. Quebec prohibits deposits entirely.",
+    detail: "In provinces where deposits are permitted, interest rules vary: Ontario requires annual interest on the last month's rent deposit at the rent increase guideline, while Saskatchewan requires interest only for tenancies of five years or more, New Brunswick pays none to the tenant, and Quebec prohibits deposits entirely.",
   },
   {
     right: "Right to Dispute at a Tribunal",

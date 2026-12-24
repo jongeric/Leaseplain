@@ -37,11 +37,11 @@ const faqItems = [
   },
   {
     q: "How long is an eviction notice for unpaid rent in Newfoundland?",
-    a: "Once rent is about 5 days late, the landlord can serve a 10-day notice to vacate. Paying what you owe usually stops the eviction.",
+    a: "Once rent is 5 days or more overdue, the landlord can serve a notice requiring you to vacate at least 10 days after it is served (3 days overdue and a 3-day notice for week-to-week). If you pay all the overdue rent, including any late fee, before the vacate date, the notice is void, but only for the first two such notices in a 12-month period (s. 19).",
   },
   {
     q: "How do I fight an eviction in Newfoundland?",
-    a: "Respond before the deadline and make your case to Residential Tenancies, with your lease, payment records, and evidence. For unpaid rent, paying the arrears usually stops it.",
+    a: "Respond before the deadline and make your case to Residential Tenancies, with your lease, payment records, and evidence. For unpaid rent, paying all the overdue rent, including any late fee, before the vacate date voids the notice, but only for the first two such notices in a 12-month period (s. 19).",
   },
   {
     q: "Who runs residential tenancies in Newfoundland?",
@@ -119,7 +119,7 @@ export default function NewfoundlandEvictionProcessPage() {
                 <KeyTakeaways items={[
                   "Removing you over your objection goes through <strong>Residential Tenancies (Government Services)</strong>; lockouts are illegal.",
                   "Unpaid rent: once rent is about <strong>5 days late</strong>, the landlord can serve a <strong>10-day notice to vacate</strong>.",
-                  "Paying what you owe <strong>usually stops</strong> the eviction.",
+                  "Paying all overdue rent before the vacate date <strong>voids the notice</strong>, but only for the first two such notices in 12 months (s. 19).",
                   "<strong>Respond before the deadline</strong> with your lease, payment records, and evidence.",
                   "Residential tenancies are administered through <strong>Government Services</strong>.",
                 ]} />
@@ -136,7 +136,7 @@ export default function NewfoundlandEvictionProcessPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> once rent is about <strong>5 days</strong> late, the landlord can serve a <strong>10-day</strong> notice to vacate; paying what you owe usually stops it.</li>
+                    <li><strong>Unpaid rent:</strong> once rent is <strong>5 days or more</strong> overdue, the landlord can serve a notice to vacate at least <strong>10 days</strong> after service; paying all overdue rent before the vacate date voids it, for the first two such notices in 12 months.</li>
                     <li><strong>Other cause</strong> (breach, damage): set notice periods apply.</li>
                     <li><strong>No-fault end of a periodic tenancy:</strong> the landlord may give <strong>3 months&apos;</strong> notice.</li>
                   </ul>
@@ -144,7 +144,7 @@ export default function NewfoundlandEvictionProcessPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">How to Respond</h2>
-                  <p className="text-slate-700 leading-relaxed">Don&apos;t just move out. For unpaid rent, paying within the window usually stops the eviction. Otherwise you can dispute it through <strong>Residential Tenancies</strong>, which reviews the evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">Don&apos;t just move out. For unpaid rent, paying all the overdue rent, including any late fee, before the vacate date voids the notice, but only for the first two such notices in a 12-month period. Otherwise you can dispute it through <strong>Residential Tenancies</strong>, which reviews the evidence.</p>
                 </div>
 
                 <div>

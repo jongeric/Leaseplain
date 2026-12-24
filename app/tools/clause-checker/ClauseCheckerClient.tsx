@@ -92,7 +92,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "medium",
     flag: "No Pets Clause",
     explanation:
-      "Pet prohibition clauses are unenforceable in some provinces (e.g. Ontario). If you already have a pet, this clause may not be legally binding — but verify for your province.",
+      "In Ontario, a lease term prohibiting animals is void under Residential Tenancies Act s. 14. In most other provinces, a no-pets clause in the lease can be enforceable.",
   },
   {
     pattern: /no\s+subletting?/i,
@@ -120,7 +120,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "medium",
     flag: "Non-Refundable Deposit or Fee",
     explanation:
-      "Non-refundable deposits are illegal in most Canadian provinces. The only exception is a non-refundable pet deposit in some provinces (check yours).",
+      "Canadian provinces generally require deposits to be refundable, less lawful deductions. In Ontario, pet deposits are not allowed at all.",
   },
   {
     pattern: /inspect\s+(at\s+)?any\s+time/i,

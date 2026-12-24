@@ -272,9 +272,8 @@ export default function CanChatGPTReviewALeasePage() {
                   <div>
                     <p className="font-semibold mb-1">The hallucination problem is real</p>
                     <p className="leading-relaxed">
-                      We tested ChatGPT-4 with a standard Ontario lease. It correctly identified
-                      several unusual clauses. But it also told us a $400 key deposit was
-                      &ldquo;standard in Ontario&rdquo; — it is not; a key deposit exceeding the actual replacement cost of the key is prohibited under the Ontario RTA (s.105) — only a fully refundable deposit equal to actual key replacement cost is permitted, so an arbitrary $400 charge is not legal. Confident wrong answers about provincial law are the most
+                      For example, a general chatbot may describe a $400 key deposit as
+                      &ldquo;standard in Ontario&rdquo;, but it is not: under O. Reg. 516/06, s. 17, para. 3, a refundable key deposit can be no greater than the expected direct replacement cost of the key, so a flat $400 charge is not allowed unless that is the replacement cost. Confident wrong answers about provincial law are the most
                       dangerous failure mode.
                     </p>
                   </div>
@@ -362,6 +361,10 @@ export default function CanChatGPTReviewALeasePage() {
                     <span className="text-slate-300">·</span>
                     <Link href="/upload" className="text-indigo-600 hover:underline">
                       Upload your lease to LeasePlain
+                    </Link>
+                    <span className="text-slate-300">·</span>
+                    <Link href="/tenant-lawyer" className="text-indigo-600 hover:underline">
+                      Find a Tenant Lawyer or Paralegal
                     </Link>
                   </div>
                 </div>

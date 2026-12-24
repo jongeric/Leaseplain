@@ -354,6 +354,10 @@ export default function IsAILeaseReviewAccuratePage() {
               <Link href="/methodology" className="text-indigo-600 hover:underline">
                 LeasePlain Methodology
               </Link>
+              <span className="text-slate-300">·</span>
+              <Link href="/tenant-lawyer" className="text-indigo-600 hover:underline">
+                Find a Tenant Lawyer or Paralegal
+              </Link>
             </div>
           </div>
         </div>

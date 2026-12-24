@@ -37,7 +37,7 @@ export const LTB_FORMS: LTBForm[] = [
     purpose: "Your landlord's official notice that your rent is going up.",
     detail: [
       "Form N1 is how a landlord must tell you about a rent increase. It states your current rent, the new rent, the increase, and the date it takes effect.",
-      "For rent-controlled units the increase can't exceed the year's guideline (2.1% for 2026) without LTB approval. You must get at least 90 days' written notice, and rent can only rise once every 12 months.",
+      "For rent-controlled units the increase can't exceed the year's guideline (2.1% for 2026; 1.9% for 2027) without LTB approval. You must get at least 90 days' written notice, and rent can only rise once every 12 months.",
     ],
     keyPoints: ["At least 90 days' notice required", "Once every 12 months only", "Must not exceed the guideline for controlled units"],
     relatedGuides: [

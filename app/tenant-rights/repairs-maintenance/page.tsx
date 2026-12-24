@@ -14,7 +14,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Tenant Rights for Repairs and Maintenance in Ontario | LeasePlain",
+  title: "Ontario Tenant Repair Rights: Landlord Duties, Form T6 & Abatement | LeasePlain",
   description: "Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues.",
   path: "/tenant-rights/repairs-maintenance",
   keywords: ["tenant repair rights Ontario", "landlord repair obligations", "rent abatement Ontario", "T6 application LTB", "maintenance rights renter Canada"],

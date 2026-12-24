@@ -1,4 +1,5 @@
 import { ArrowRight, FileSearch, CalendarClock, TrendingUp, PiggyBank, Scale } from "lucide-react";
+import Link from "next/link";
 import TrackedCtaLink from "@/components/TrackedCtaLink";
 import { CTA_PRIVACY } from "@/lib/cta";
 
@@ -149,7 +150,17 @@ export default function ContextCta({
         <Icon className="w-5 h-5 text-brand shrink-0 mt-0.5" aria-hidden="true" />
         <div className="min-w-0">
           <p className="text-sm font-medium text-ink leading-snug">{c.hook}</p>
-          <p className="text-xs text-muted mt-1">{c.privacy}</p>
+          <p className="text-xs text-muted mt-1">
+            {c.privacy}
+            {variant === "lawyer" && (
+              <>
+                {" · "}
+                <Link href="/for-lawyers" className="underline hover:text-ink">
+                  Tenant lawyer or paralegal? Get listed free
+                </Link>
+              </>
+            )}
+          </p>
         </div>
       </div>
       <TrackedCtaLink

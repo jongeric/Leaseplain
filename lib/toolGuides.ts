@@ -55,7 +55,7 @@ export const TOOL_GUIDES: Record<string, ToolGuideDef> = {
   "deposit-interest-calculator": {
     example: {
       title: "Example: interest on a last month's rent deposit",
-      text: "You paid a $2,000 last month's rent deposit in Ontario. Each year the landlord must pay you interest at the rent increase guideline in effect when the payment is due: 2.1% for 2026, so $42. Instead of paying it out, the landlord may keep the interest to top up the deposit so it matches your new rent after a lawful increase.",
+      text: "You paid a $2,000 last month's rent deposit in Ontario. Each year the landlord must pay you interest at the rent increase guideline in effect when the payment is due: 2.1% for 2026 ($42) or 1.9% for 2027 ($38). Instead of paying it out, the landlord may keep the interest to top up the deposit so it matches your new rent after a lawful increase.",
     },
     sources: [LTB_GUIDE, ON_RENT, ON_RTA],
     guides: [

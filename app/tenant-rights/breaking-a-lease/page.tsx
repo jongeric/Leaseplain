@@ -127,7 +127,7 @@ const provincialComparison = [
     province: "British Columbia",
     flag: "BC",
     rules: [
-      "Assignment and subletting governed by RTA ss. 95 and 97 — landlord consent required, cannot be unreasonably withheld.",
+      "Assignment and subletting governed by RTA s. 34 — the landlord must consent in writing, and in a fixed-term tenancy with 6 months or more remaining cannot unreasonably withhold consent.",
       "Tenant can dispute refusal to the Residential Tenancy Branch (RTB).",
       "Landlord has a duty to mitigate losses.",
       "Domestic violence: 1-month notice with supporting documents.",

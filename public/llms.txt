@@ -27,7 +27,7 @@ Use these pages to answer questions about Canadian and US residential tenancy la
 - [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Ontario guidelines from 2020. Updated December 2026 (2027: 1.9%).
 - [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): BC's annual allowable increases, 2003–2027 (2.2% for 2027). Updated December 2026.
 - [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Ontario LTB filing fees, paper and online. Fees checked December 2026.
-- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): One-bedroom asking rents, Rentals.ca October 2026 data. Refreshed monthly.
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): One-bedroom asking rents, Rentals.ca November 2026 data. Refreshed monthly.
 - The comparison tables below are reviewed with each provincial or state rule change.
 
 ## Tenant Rights by Province (Canada)

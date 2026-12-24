@@ -114,10 +114,10 @@ const depositTable = [
   { province: "Alberta", securityDeposit: "1 month rent (max)", lastMonthRent: "No", petDeposit: "No separate limit", keyDeposit: "No", interest: "Yes, annually" },
   { province: "Quebec", securityDeposit: "ILLEGAL", lastMonthRent: "ILLEGAL", petDeposit: "ILLEGAL", keyDeposit: "No", interest: "N/A" },
   { province: "Manitoba", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "Up to 1 month (not service animals)", keyDeposit: "No", interest: "Yes" },
-  { province: "Saskatchewan", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "0.5 months rent", keyDeposit: "No", interest: "No" },
+  { province: "Saskatchewan", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "Allowed; combined with security deposit max 1 month", keyDeposit: "No", interest: "Only if tenancy lasts 5+ years" },
   { province: "New Brunswick", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "No" },
   { province: "Nova Scotia", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes" },
-  { province: "PEI", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "No (held in trust)" },
+  { province: "PEI", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes, at the set rate" },
 ];
 
 const universalRights = [

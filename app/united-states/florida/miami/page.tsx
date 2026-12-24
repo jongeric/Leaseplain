@@ -65,7 +65,7 @@ const miamiRedFlags = [
   "Vacation rental and subletting restrictions — Miami and Miami Beach have strict short-term rental ordinances; leases may prohibit any subletting or platforms like Airbnb, and violations can result in eviction.",
   "Rent-to-income screening ratios — Miami landlords often require 3x or 4x monthly rent in verifiable income. Review these requirements carefully, as some screening criteria may conflict with Fair Housing Act protections.",
   "Month-to-month conversion fees — some leases include a higher rent that automatically kicks in if a fixed-term lease converts to month-to-month. This may be buried in the lease.",
-  "Late fee structures — Florida law caps late fees only if the lease specifies them; review the grace period and late fee amount to ensure they are clearly stated and reasonable.",
+  "Late fee structures — Florida sets no statutory cap on residential late fees, so what the lease says controls, and a court can refuse to enforce an unconscionable term (§ 83.45); review the grace period and late fee amount to ensure they are clearly stated and reasonable.",
 ];
 
 const miamiResources = [

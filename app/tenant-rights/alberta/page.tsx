@@ -250,7 +250,7 @@ export default function AlbertaTenantRightsPage() {
                     "For annual or monthly (periodic) tenancies: at least 3 full calendar months before the increase takes effect",
                     "For weekly tenancies: at least 12 weeks before the increase takes effect",
                     "Only one rent increase per 365-day period per tenant (since May 2023 amendment)",
-                    "Fixed-term leases: rent cannot increase mid-term unless the lease explicitly allows it",
+                    "Fixed-term leases: rent cannot be increased during the term",
                     "If the landlord gives insufficient notice: the increase is not effective until proper notice has been given and the required time has elapsed — the original rent continues to apply in the interim",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">

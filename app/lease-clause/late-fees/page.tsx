@@ -67,7 +67,7 @@ const questions = [
 ];
 
 const faqs = [
-  { q: "Are late fees legal in Canadian leases?", a: "Late fees are explicitly prohibited in Ontario (the RTA bans illegal charges). In BC and other provinces, the rules are stricter — any penalty fee not permitted by the tenancy act is generally void. Check your province's law before paying a late fee." },
+  { q: "Are late fees legal in Canadian leases?", a: "Late fees are explicitly prohibited in Ontario (the RTA bans illegal charges). In BC and other provinces, any penalty fee not permitted by the tenancy act is generally void. Check your province's law before paying a late fee." },
   { q: "What can a landlord do if I pay rent late in Canada?", a: "The landlord can issue an eviction notice for non-payment of rent. In Ontario, this is an N4 notice, giving tenants at least 7 days to pay the arrears and void the notice. For repeated late payment, an Ontario landlord can also give an N8; since September 21, 2026, the LTB treats rent paid more than seven days after the due date at least three times within six months as persistently late (O. Reg. 516/06, s. 8.1). Most provinces have similar processes with a grace period." },
   { q: "How much late fee is too much?", a: "In provinces that do permit late fees (a minority), courts will not enforce punitive or exorbitant fees. A reasonable administrative charge proportional to actual administrative cost may be enforced; large percentage-based fees typically will not be." },
   { q: "Can a landlord charge NSF fees for a bounced cheque?", a: "In Ontario, landlords may charge an administration fee of up to $20 for a returned cheque under the RTA, plus recover any actual bank charge they incurred as a result of the bounced payment." },

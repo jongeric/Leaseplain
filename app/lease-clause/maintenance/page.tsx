@@ -39,7 +39,7 @@ const landlordDuties = [
 ];
 
 const tenantDuties = [
-  "Keep the unit clean, to the standard it was in when first occupied.",
+  "Keep the unit in a state of ordinary cleanliness, unless the tenancy agreement requires the landlord to clean it (RTA s. 33).",
   "Repair any damage you, your guests, or your pets cause.",
   "Not interfere with the reasonable enjoyment of other tenants.",
   "Notify the landlord promptly when repairs are needed.",

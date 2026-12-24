@@ -48,7 +48,7 @@ const redFlags = [
   {
     flag: "Guest clause that attempts to convert guests into unauthorized occupants immediately",
     detail:
-      "Some clauses state that any person staying more than a few consecutive nights is automatically an 'unauthorized occupant' subject to notice. While the occupant distinction has legal relevance, the timeframe must be reasonable.",
+      "Some clauses state that any person staying more than a few consecutive nights is automatically an 'unauthorized occupant' subject to notice. In Ontario, the standard lease guide lists a term that does not allow guests, roommates or any additional occupants among the extra terms that are void and unenforceable.",
   },
 ];
 

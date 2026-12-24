@@ -446,7 +446,7 @@ export default function TenantRightsLookupClient({ children }: { children?: Reac
               },
               {
                 q: "What's the difference between a fixed-term and month-to-month lease?",
-                a: "A fixed-term lease runs for a set period (usually 1 year) and the rent cannot be changed during that time. A month-to-month tenancy continues indefinitely until either party gives proper notice. In most provinces, a fixed-term lease automatically converts to month-to-month when it expires. In Alberta and New Brunswick, a fixed-term lease ends on its end date.",
+                a: "A fixed-term lease runs for a set period (usually 1 year) and in most provinces the rent cannot be changed during that time (in Saskatchewan, a fixed-term landlord can raise rent during the term by the amount set out in the written agreement). A month-to-month tenancy continues indefinitely: a tenant can end it with proper notice, and in Ontario and most provinces a landlord needs a legal reason as well as proper notice. In most provinces, a fixed-term lease automatically converts to month-to-month when it expires. In Alberta and New Brunswick, a fixed-term lease ends on its end date.",
               },
               {
                 q: "Can provincial tenant rights be changed by my lease?",

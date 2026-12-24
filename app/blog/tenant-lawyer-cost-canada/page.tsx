@@ -16,8 +16,8 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Does a Tenant Lawyer Cost in Canada? | LeasePlain",
-  description: "What a tenant lawyer or paralegal actually costs — hourly rates, flat fees for a hearing, and the free options (legal clinics, tenant duty counsel, legal aid) most renters don't know about.",
+  title: "How Much Does a Tenant Lawyer Cost in Canada? (2026 Rates & Free Help) | LeasePlain",
+  description: "Compare tenant lawyer rates ($200–$500+/hr), Ontario paralegal flat fees ($500–$2,500), and free legal aid or Tenant Duty Counsel options across Canada.",
   path: "/blog/tenant-lawyer-cost-canada",
   ogDescription: "Hourly rates, flat fees, and the free tenant-help options most renters miss — plus when you actually need a lawyer.",
   type: "article",
@@ -58,7 +58,7 @@ export default function TenantLawyerCostPage() {
         description={"What a tenant lawyer or paralegal actually costs — hourly rates, flat fees for a hearing, and the free options (legal clinics, tenant duty counsel, legal aid) most renters don't know about."}
         url="https://leaseplain.com/blog/tenant-lawyer-cost-canada"
         datePublished="2026-10-16"
-        dateModified="2026-10-16"
+        dateModified="2026-12-24"
         keywords={["how much does a tenant lawyer cost", "tenant lawyer cost canada", "paralegal cost LTB"]}
       />
       <BreadcrumbSchema items={[
@@ -127,7 +127,7 @@ export default function TenantLawyerCostPage() {
                   "Don't assume you'll <strong>recover your costs</strong> — tribunals award them sparingly.",
                 ]} />
                 <ContextCta variant="lawyer" ctaId="blog_tenant_lawyer_cost_canada_after_takeaways" />
-                <ReviewedByline updated="October 2026" jurisdiction="Canadian legal-aid & tribunal practice" />
+                <ReviewedByline updated="December 2026" jurisdiction="Canadian legal-aid & tribunal practice" />
                 <TableOfContents />
 
                 <div>
@@ -153,6 +153,44 @@ export default function TenantLawyerCostPage() {
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Paralegal vs. Lawyer</h2>
                   <p className="text-slate-700 leading-relaxed">In Ontario, <strong>licensed paralegals can represent tenants at the Landlord and Tenant Board</strong> and usually cost less than a lawyer — for most routine tenancy disputes, a paralegal is enough. A lawyer makes sense for complex cases, an appeal to Divisional Court, or issues beyond the tribunal&apos;s jurisdiction. Other provinces vary in who can represent you, so confirm locally.</p>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Typical Tenant Legal Help Costs at a Glance</h2>
+                  <div className="overflow-x-auto rounded-xl border border-slate-200">
+                    <table className="w-full text-sm text-left">
+                      <thead className="bg-slate-50 border-b border-slate-200 text-slate-700 font-semibold">
+                        <tr>
+                          <th className="px-4 py-3">Option</th>
+                          <th className="px-4 py-3">Typical Cost</th>
+                          <th className="px-4 py-3">Best For</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-100 text-slate-700">
+                        <tr>
+                          <td className="px-4 py-3 font-medium">Community Legal Clinic / Duty Counsel</td>
+                          <td className="px-4 py-3">Free (income-eligible)</td>
+                          <td className="px-4 py-3">Evictions, urgent hearing-day advice, low-income renters</td>
+                        </tr>
+                        <tr>
+                          <td className="px-4 py-3 font-medium">Licensed Paralegal (Ontario LTB)</td>
+                          <td className="px-4 py-3">~$75–$250/hr or ~$500–$2,500 flat</td>
+                          <td className="px-4 py-3">N4/N12/N13 hearings, T2/T6 applications, routine LTB disputes</td>
+                        </tr>
+                        <tr>
+                          <td className="px-4 py-3 font-medium">Tenant-Rights Lawyer</td>
+                          <td className="px-4 py-3">~$200–$500+/hr (or flat scope)</td>
+                          <td className="px-4 py-3">Complex evictions, large claims, appeals, provinces without independent paralegals</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="text-xs text-slate-500 mt-2">
+                    Browse free clinics, paralegals, and lawyers by city in our{" "}
+                    <Link href="/tenant-lawyer" className="text-blue-600 hover:underline">30-city Canadian tenant legal help directory</Link>.
+                    Are you a tenant-rights lawyer or paralegal?{" "}
+                    <Link href="/for-lawyers" className="text-blue-600 hover:underline">Get listed free</Link>.
+                  </p>
                 </div>
 
                 <div>

@@ -404,7 +404,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                       },
                       {
                         province: "Alberta",
-                        detail: "Security deposit capped at one month's rent (RTA s.43). Both parties must complete the move-in inspection for the landlord to claim against the deposit. If no inspection occurs, the landlord forfeits their right to deductions. Disputes go to the RTDRS or Provincial Court.",
+                        detail: "Security deposit capped at one month's rent (RTA s.43). Both parties must complete the move-in inspection for the landlord to claim against the deposit. If no inspection occurs, the landlord forfeits their right to deductions. Disputes go to the RTDRS or the Alberta Court of Justice.",
                       },
                       {
                         province: "Quebec",

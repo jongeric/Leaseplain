@@ -35,7 +35,7 @@ const faqItems = [
   },
   {
     q: "What do I do if my landlord won't make repairs in Alberta?",
-    a: "Request the repair in writing and keep records. If the landlord ignores you, contact Alberta Health Services (environmental public health) or your municipality about minimum-standards violations, and consider a claim through the RTDRS or Provincial Court.",
+    a: "Request the repair in writing and keep records. If the landlord ignores you, contact Alberta Health Services (environmental public health) or your municipality about minimum-standards violations, and consider a claim through the RTDRS or the Alberta Court of Justice.",
   },
   {
     q: "Can my landlord shut off my heat in Alberta?",
@@ -119,7 +119,7 @@ export default function AlbertaLandlordRepairsMaintenancePage() {
                   "<strong>Heat and essential services</strong> must be maintained; cutting them off to pressure you is a serious violation.",
                   "<strong>Don't just withhold rent</strong> — it risks breach and eviction.",
                   "Report minimum-standards violations to <strong>Alberta Health Services</strong> (environmental public health) or your municipality.",
-                  "Pursue unresolved repairs through the <strong>RTDRS</strong> or Provincial Court.",
+                  "Pursue unresolved repairs through the <strong>RTDRS</strong> or the Alberta Court of Justice.",
                 ]} />
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_landlord_repairs_maintenance_after_takeaways" />
                 <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="September 2026" />
@@ -147,7 +147,7 @@ export default function AlbertaLandlordRepairsMaintenancePage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">RTDRS and Compensation</h2>
-                  <p className="text-slate-700 leading-relaxed">You can also bring a claim through the <strong>RTDRS</strong> or Provincial Court for the landlord&apos;s failure to maintain the premises, seeking remedies such as compensation. Don&apos;t simply withhold rent on your own — pursue the proper channels so you stay protected.</p>
+                  <p className="text-slate-700 leading-relaxed">You can also bring a claim through the <strong>RTDRS</strong> or the Alberta Court of Justice for the landlord&apos;s failure to maintain the premises, seeking remedies such as compensation. Don&apos;t simply withhold rent on your own — pursue the proper channels so you stay protected.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_landlord_repairs_maintenance_before_faq" />

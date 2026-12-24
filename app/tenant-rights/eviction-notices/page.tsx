@@ -227,7 +227,7 @@ const provincialQuickRef = [
       { name: "14-Day Notice", description: "Substantial breach (damage, conduct)", period: "14 days; no voiding right" },
       { name: "24-Hour Notice", description: "Emergency: endangerment to safety", period: "24 hours — requires serious grounds" },
     ],
-    note: "Alberta's Residential Tenancy Dispute Resolution Service (RTDRS) or Provincial Court handles disputes.",
+    note: "Alberta's Residential Tenancy Dispute Resolution Service (RTDRS) or the Alberta Court of Justice handles disputes.",
   },
   {
     province: "Quebec",

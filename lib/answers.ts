@@ -511,7 +511,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Generally within 10 days of moving out, your landlord must either return the deposit (with interest) or give you a written statement of any deductions along with the remaining balance. Deductions are only allowed for unpaid rent or damage beyond normal wear and tear.",
     blocks: [
-      { type: "p", text: "If you disagree with a deduction, ask for the itemized statement and file a claim through the RTDRS or Provincial Court. Move-out photos and the inspection report are strong evidence." },
+      { type: "p", text: "If you disagree with a deduction, ask for the itemized statement and file a claim through the RTDRS or the Alberta Court of Justice. Move-out photos and the inspection report are strong evidence." },
     ],
     related: [
       { label: "Alberta security deposit rules", href: "/blog/alberta-security-deposit-rules" },

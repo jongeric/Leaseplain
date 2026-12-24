@@ -38,7 +38,7 @@ const faqItems = [
                   { q: "Is there rent control in Calgary?", a: "No. Alberta has no rent control, so Calgary landlords can raise rent by any amount. They must give at least 3 months' written notice before a rent increase takes effect." },
                   { q: "What is the security deposit limit in Calgary?", a: "Alberta caps security deposits at one month's rent. This applies in Calgary and throughout the province. Landlords must return the deposit within 10 days of tenancy end with an itemized statement of any deductions." },
                   { q: "Can a Calgary landlord evict me without cause?", a: "No immediate without-cause eviction is allowed. For a periodic (month-to-month) tenancy, landlords can terminate by giving 3 months' written notice. For cause (e.g., non-payment), shorter notice periods apply." },
-                  { q: "Where do Calgary tenants file a dispute?", a: "File with the Residential Tenancy Dispute Resolution Service (RTDRS) in Calgary — it is faster than Provincial Court and free for most applications. The RTDRS can order the return of deposits, end illegal rent increases, and more." },
+                  { q: "Where do Calgary tenants file a dispute?", a: "Apply online (RTDRS eFiling), by fax, or by mail to the Residential Tenancy Dispute Resolution Service (RTDRS), or file in the Alberta Court of Justice. The RTDRS filing fee is $75 for claims of $7,500 or less ($150 over $7,500), with fee waivers available based on income." },
                   { q: "Is a verbal lease valid in Calgary?", a: "Yes, Alberta law recognizes verbal tenancy agreements, but they are very difficult to enforce if a dispute arises. A written lease clearly documenting rent, deposits, and responsibilities is strongly recommended." }
 ];
 
@@ -86,7 +86,7 @@ export default function CalgaryPage() {
               Lease Help in Calgary, Alberta | Tenant Rights
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Calgary's rental market is tightly linked to the energy sector — when oil prices fall,
+              Calgary&apos;s rental market is tightly linked to the energy sector — when oil prices fall,
               vacancy rates rise; when they climb, rents follow. In either environment, knowing the
               Alberta RTA protects you from illegal deposits, improper rent hikes, and unfair lease terms.
             </p>
@@ -99,9 +99,9 @@ export default function CalgaryPage() {
               <ContextCta variant="lease-check" province="AB" ctaId="canada_alberta_calgary_after_intro" />
 
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">Calgary's Rental Market Overview</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Calgary&apos;s Rental Market Overview</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  Calgary's rental market has historically experienced wide swings driven by oil and
+                  Calgary&apos;s rental market has historically experienced wide swings driven by oil and
                   gas industry cycles. During boom periods, vacancy rates drop sharply and rents surge.
                   During downturns, vacancies spike and landlords compete for tenants with incentives
                   and below-market rates. The late 2010s saw prolonged softness; the early 2020s

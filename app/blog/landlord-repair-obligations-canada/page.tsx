@@ -328,7 +328,7 @@ Sincerely,
 
                     <div>
                       <h3 className="text-lg font-bold text-slate-900 mb-2">
-                        Alberta — RTDRS or Provincial Court
+                        Alberta — RTDRS or Alberta Court of Justice
                       </h3>
                       <p className="text-slate-700 leading-relaxed mb-3">
                         Alberta tenants can apply to the{" "}
@@ -337,7 +337,7 @@ Sincerely,
                         </strong>{" "}
                         — a faster, less formal alternative to court with a claim cap of $100,000.
                         The RTDRS can order repairs and compensation. Alternatively, you can apply to
-                        the Alberta Provincial Court (Small Claims if the amount is within its
+                        the Alberta Court of Justice (Civil if the amount is within its
                         jurisdiction).
                       </p>
                       <p className="text-slate-700 leading-relaxed">

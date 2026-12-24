@@ -17,8 +17,8 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Security Deposit Rules: Damage Deposits & Refunds | LeasePlain",
-  description: "In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections.",
+  title: "Alberta Security Deposit Rules (2026): 10-Day Refund, Interest & Deductions | LeasePlain",
+  description: "Alberta security deposits are capped at 1 month's rent, earn prescribed trust-account interest, and must be refunded (or itemized) within 10 days of move-out. No inspection report means no damage deductions.",
   path: "/blog/alberta-security-deposit-rules",
   ogDescription: "Deposit caps, interest, inspection reports, and the 10-day refund rule in Alberta.",
   type: "article",
@@ -43,7 +43,7 @@ const faqItems = [
   },
   {
     q: "What can I do if my Alberta landlord keeps my deposit unfairly?",
-    a: "Request the itemized statement of deductions, then file a claim through the Residential Tenancy Dispute Resolution Service (RTDRS) or Provincial Court. Move-out photos and the inspection report are strong evidence.",
+    a: "Request the itemized statement of deductions, then file a claim through the Residential Tenancy Dispute Resolution Service (RTDRS) or the Alberta Court of Justice. Move-out photos and the move-in/move-out inspection reports are strong evidence — without completed inspection reports, a landlord cannot legally deduct for damages or cleaning.",
   },
 ];
 
@@ -55,7 +55,7 @@ export default function AlbertaSecurityDepositRulesPage() {
         description={"In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections."}
         url="https://leaseplain.com/blog/alberta-security-deposit-rules"
         datePublished="2026-09-11"
-        dateModified="2026-09-11"
+        dateModified="2026-12-24"
         keywords={["alberta security deposit rules", "damage deposit alberta", "getting damage deposit back alberta"]}
       />
       <BreadcrumbSchema items={[
@@ -119,7 +119,7 @@ export default function AlbertaSecurityDepositRulesPage() {
                   "Deposits must sit in an <strong>interest-bearing trust account</strong> at the province's prescribed rate.",
                   "After move-out the landlord has <strong>10 days</strong> to return it or give a statement of deductions, and a final statement within <strong>30 days</strong>.",
                   "Deductions are only for <strong>unpaid rent and damage beyond normal wear and tear</strong>.",
-                  "Dispute an unfair hold through the <strong>RTDRS</strong> or Provincial Court — move-out photos and the inspection report are key.",
+                  "Dispute an unfair hold through the <strong>RTDRS</strong> or the Alberta Court of Justice — landlords cannot deduct for damages or cleaning if inspection report rules were not met.",
                 ]} />
                 <ContextCta variant="deposit" province="AB" ctaId="blog_alberta_security_deposit_rules_after_takeaways" />
                 <ReviewedByline jurisdiction="Alberta's Residential Tenancies Act" updated="September 2026" />
@@ -147,7 +147,7 @@ export default function AlbertaSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Disputing Deductions</h2>
-                  <p className="text-slate-700 leading-relaxed">If you think a deduction is unfair, ask for the itemized statement and compare it against what&apos;s actually allowed. You can bring a claim through the <strong>Residential Tenancy Dispute Resolution Service (RTDRS)</strong> or Provincial Court to recover money wrongly withheld. Photos from move-out are powerful evidence.</p>
+                  <p className="text-slate-700 leading-relaxed">If you think a deduction is unfair, ask for the itemized statement and compare it against what&apos;s actually allowed. You can bring a claim through the <strong>Residential Tenancy Dispute Resolution Service (RTDRS)</strong> or the Alberta Court of Justice to recover money wrongly withheld. Under Alberta.ca rules, a landlord cannot deduct for damages or cleaning costs if move-in and move-out inspection report requirements were not met. Photos from move-out are powerful evidence.</p>
                 </div>
 
                 <ContextCta variant="lease-check" province="AB" ctaId="blog_alberta_security_deposit_rules_before_faq" />

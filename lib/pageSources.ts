@@ -118,6 +118,7 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/illegal-basement-apartment-ontario": [S.ON_RTA, S.ON_RIGHTS, S.ON_LTB],
   "/blog/tenant-maintenance-duties-ontario": [S.ON_RTA, S.ON_MAINT, S.ON_LTB_FORMS],
   "/blog/alberta-breaking-a-lease": [S.AB_RTA, S.AB_ENDING, S.AB_RTDRS],
+  "/blog/alberta-security-deposit-rules": [S.AB_RTA, S.AB_ENDING, S.AB_RTDRS],
   "/blog/above-guideline-rent-increase-ontario": [S.ON_RTA, S.ON_RENT, S.ON_LTB_FORMS],
   "/tenant-rights/repairs-maintenance": [S.ON_RTA, S.ON_MAINT, S.ON_LTB_FORMS],
   "/tenant-rights/quebec": [S.QC_CCQ, S.QC_TAL, S.QC_TAL_EVICT, S.QC_TAL_REPO],

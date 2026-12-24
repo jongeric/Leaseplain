@@ -225,8 +225,7 @@ export default function EditorialPolicyPage() {
               <p>
                 <strong>Named legal reviewers.</strong> We&apos;re working to have our guides reviewed by
                 licensed professionals, such as lawyers and Ontario licensed paralegals. A page shows
-                &ldquo;Reviewed by&rdquo; only after a named, licensed reviewer has reviewed that page. Their
-                credentials and licence details will appear on a reviewers page once anyone is listed. Until then, pages are researched and checked by the LeasePlain
+                &ldquo;Reviewed by&rdquo; only after a named, licensed reviewer has reviewed that page. Until then, pages are researched and checked by the LeasePlain
                 editorial team, and we don&apos;t claim a legal review we haven&apos;t had.
               </p>
               <p>

@@ -18,7 +18,7 @@ export default function ReviewedBy({ path }: { path: string }) {
         {review && (
           <p className="text-sm text-slate-700 mb-3">
             Reviewed by{" "}
-            <Link href="/about/reviewers" className="font-semibold hover:underline">{review.reviewer.name}</Link>,{" "}
+            <span className="font-semibold">{review.reviewer.name}</span>,{" "}
             {review.reviewer.credential} · Last reviewed {review.lastReviewed}
           </p>
         )}

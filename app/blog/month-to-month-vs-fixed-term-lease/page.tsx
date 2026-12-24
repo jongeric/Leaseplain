@@ -323,7 +323,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                           </td>
                           <td className="px-4 py-3 text-slate-600">None for fixed-term; 1 tenancy month for monthly</td>
                           <td className="px-4 py-3 text-slate-600">
-                            Fixed term ends automatically with no notice; periodic tenancies need statutory grounds (3 months)
+                            Fixed term ends automatically with no notice; periodic tenancies need statutory grounds (3 tenancy months for monthly)
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">

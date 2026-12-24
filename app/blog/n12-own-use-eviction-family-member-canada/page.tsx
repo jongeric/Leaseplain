@@ -32,7 +32,7 @@ export const metadata: Metadata = buildMetadata({
 const ROWS: Array<{ prov: string; notice: string; comp: string }> = [
   { prov: "Ontario (N12)", notice: "60 days (to end of a rental period)", comp: "1 month's rent, or none if a landlord's own-use notice gives 120+ days (notices given on or after September 21, 2026)" },
   { prov: "British Columbia", notice: "3 months", comp: "1 month's rent" },
-  { prov: "Alberta", notice: "90 days (periodic tenancy)", comp: "Not required by statute" },
+  { prov: "Alberta", notice: "Periodic tenancy only: 3 full tenancy months (month-to-month), 1 full tenancy week (week-to-week), or on or before 90 days before the last day of a tenancy year (yearly)", comp: "Not required by statute" },
   { prov: "Quebec (repossession)", notice: "6 months before a 12-month lease ends", comp: "Moving/relocation expenses" },
   { prov: "Manitoba", notice: "Proper written notice (varies)", comp: "May apply in some cases" },
 ];

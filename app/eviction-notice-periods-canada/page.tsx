@@ -153,7 +153,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
                 <p className="text-slate-700 leading-relaxed">
                   For a landlord&apos;s own use, renovations, or sale, notice periods are longer — for example,
                   Ontario&apos;s N12 requires at least 60 days, plus one month&apos;s compensation unless a landlord&apos;s own-use notice gives 120 days or more (for notices given on or after September 21, 2026), BC&apos;s
-                  landlord-use notice is three months, Alberta&apos;s is 90 days, and Quebec repossession
+                  landlord-use notice is three months. In Alberta, a landlord can end a periodic tenancy only for a reason the law allows, with 3 full tenancy months&apos; notice for a month-to-month tenancy (1 full tenancy week week-to-week; for a yearly tenancy, on or before 90 days before the last day of a tenancy year), and major renovations that need the unit empty, or a condo conversion, need one year&apos;s notice. Quebec repossession
                   needs six months. See the province eviction guides for the details that apply to you.
                 </p>
                 <p className="text-sm text-slate-400">

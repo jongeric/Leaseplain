@@ -30,7 +30,7 @@ const depositRules = [
 const noticePeriods = [
   { who: "Tenant (monthly)", period: "1 full month", detail: "Effective at the end of a monthly tenancy period; notice must be given before the first day of the month" },
   { who: "Tenant (weekly)", period: "1 week", detail: "Effective at the end of a weekly tenancy period" },
-  { who: "Landlord — personal use (periodic)", period: "3 full months", detail: "Landlord or close family member requires the unit for personal use" },
+  { who: "Landlord — personal use (monthly periodic)", period: "3 full tenancy months", detail: "Landlord or close family member requires the unit for personal use" },
   { who: "Landlord — non-payment (14-day)", period: "14 days", detail: "If tenant pays all arrears within 14 days of receiving the notice, the notice is void" },
   { who: "Landlord — substantial breach", period: "14 days", detail: "Significant damage, disturbance, or repeated late payment; tenant can remedy within 14 days in some cases" },
   { who: "Fixed-term lease", period: "End date (no notice)", detail: "Ends on the agreed-upon end date — no notice required unless parties agree to renew or convert to periodic" },
@@ -191,7 +191,7 @@ export default function AlbertaTenantRightsPage() {
                     },
                     {
                       type: "Periodic Tenancy (Month-to-Month)",
-                      description: "A tenancy with no fixed end date that continues from period to period (usually monthly). Either party can end it with proper notice: tenant gives 1 full month's notice; landlord gives 3 full months' notice for personal use (or 14 days for non-payment/breach). Rent can be increased once per 365 days with 3 full tenancy months' written notice.",
+                      description: "A tenancy with no fixed end date that continues from period to period (usually monthly). Either party can end it with proper notice: tenant gives 1 full month's notice; landlord gives 3 full tenancy months' notice for personal use (or 14 days for non-payment/breach). Rent can be increased once per 365 days with 3 full tenancy months' written notice.",
                     },
                     {
                       type: "Annual (Yearly) Tenancy",
@@ -352,8 +352,8 @@ export default function AlbertaTenantRightsPage() {
                       detail: "If a tenant has been in breach (including repeated late rent payments) on more than one occasion, the landlord may give a 14-day notice even if rent is currently paid up. The history of breaches is relevant.",
                     },
                     {
-                      ground: "Landlord personal use (periodic tenancy) — 3 full months' notice",
-                      detail: "The landlord or a close family member intends to personally occupy the dwelling. The landlord must give 3 full months' written notice. If the landlord does not actually move in or misrepresents the reason, the tenant may have a claim for damages.",
+                      ground: "Landlord personal use (periodic tenancy) — 3 full tenancy months' notice for a monthly tenancy",
+                      detail: "The landlord or a close family member intends to personally occupy the dwelling. For a monthly tenancy, the landlord must give 3 full tenancy months' written notice (week-to-week: 1 full tenancy week; yearly: on or before 90 days before the last day of a tenancy year, effective on the last day of that year). If the landlord does not actually move in or misrepresents the reason, the tenant may have a claim for damages.",
                     },
                     {
                       ground: "Fixed-term lease expiry — no notice required",

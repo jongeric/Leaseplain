@@ -478,7 +478,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/alberta-eviction-process",
     title: "The Alberta Eviction Process: Notices, RTDRS & Your Rights",
     excerpt:
-      "The notice types (14-day, 24-hour, 90-day), how to respond, the RTDRS vs court, and why only a civil enforcement bailiff — never the landlord — can actually remove you.",
+      "The notice types (14-day, 24-hour, three-month), how to respond, the RTDRS vs court, and why only a civil enforcement bailiff — never the landlord — can actually remove you.",
     date: "September 11, 2026",
     category: "Alberta",
   },

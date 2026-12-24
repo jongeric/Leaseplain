@@ -513,4 +513,95 @@ export const CITY_RULES: Record<string, CityRule[]> = {
       source: "Halifax: Residential Rental Registry",
     },
   ],
+  // Batch 95: more city-specific municipal rules, paraphrased from each city's
+  // own website (checked December 24, 2026). Cities without a verified local
+  // rental rule are left out.
+  kitchener: [
+    {
+      title: "Lodging House Licensing (Municipal Code Chapter 553)",
+      text: "Kitchener licenses lodging houses: dwelling units where five or more people, not counting a resident owner, rent rooms and share the kitchen and other common areas, which can include student residences. Operators must have a licence and a dedicated responsible person, display a Lodging House Handbook, and still meet their obligations to renters under the Residential Tenancies Act.",
+      href: "https://www.kitchener.ca/business-in-kitchener/licences/lodging-houses/",
+      source: "City of Kitchener: Lodging houses",
+    },
+  ],
+  kingston: [
+    {
+      title: "Property Standards Complaints",
+      text: "If you rent in Kingston and have a problem with the condition of your rental, the City says to tell your landlord first, ideally in writing, and keep copies. If the landlord doesn't fix it within a reasonable time, you can email the City's by-law enforcement office, call 613-546-0000, or submit a property standards complaint online through a MyKingston account. The City says a Property Standards Inspector will contact you within two weeks to schedule an inspection.",
+      href: "https://www.cityofkingston.ca/bylaws-and-animal-services/commonly-requested-bylaws/property-standards/",
+      source: "City of Kingston: Property Standards",
+    },
+  ],
+  vancouver: [
+    {
+      title: "Long-Term Rental Business Licence",
+      text: "In Vancouver, anyone renting out a residential property they own, including an investment property, for 90 days or more at a time needs a long-term rental business licence, even if they hire a property manager.",
+      href: "https://vancouver.ca/doing-business/residential-rental-property.aspx",
+      source: "City of Vancouver: Residential rental property business licences",
+    },
+  ],
+  burnaby: [
+    {
+      title: "Tenant Protection Bylaw (redevelopment)",
+      text: "Burnaby's Tenant Protection Bylaw applies to new redevelopments with tenant assistance obligations from July 1, 2026. It covers redevelopment of privately owned rental buildings with five or more purpose-built rental units. Eligible tenants, meaning households living there on the day the four-month notice to end tenancy is issued, can get help finding a new place, moving support, rent top-up payments or a lump sum, and the right to a replacement unit in the new building with the same number of bedrooms at the same rent, plus any Residential Tenancy Act-approved increases. The Burnaby Renters Office can be reached at 604-294-7750.",
+      href: "https://www.burnaby.ca/our-city/programs-and-policies/housing/tenant-protection",
+      source: "City of Burnaby: Tenant Protection",
+    },
+  ],
+  surrey: [
+    {
+      title: "Tenant Protection Bylaw (No. 21788)",
+      text: "Adopted on October 20, 2025, Surrey's Tenant Protection Bylaw sets out how tenants displaced by redevelopment of multi-unit rental buildings with six or more units must be helped. The applicant must give tenants an initial notice within two weeks of submitting a complete application, including the Tenant Protection Bylaw, the Rental Replacement Policy, information on tenant rights under the Residential Tenancy Act, and contact details for the designated Tenant Relocation Coordinator. After that, tenants must get updates at least every six months.",
+      href: "https://www.surrey.ca/renovating-building-development/land-planning-development/land-development-application-process/submitting-a-development-application/rental-housing-redevelopment",
+      source: "City of Surrey: Rental Housing Redevelopment",
+    },
+  ],
+  victoria: [
+    {
+      title: "Tenant Protection During Redevelopment Bylaw",
+      text: "Victoria's Tenant Protection During Redevelopment Bylaw supports tenants whose rental home is being redeveloped. All tenants living at the property when the development permit application is made qualify. Compensation depends on how long you have lived there, from 2 months' rent for one year or less up to 24 months' rent for over 40 years, based on your current rent or the CMHC average market rent, whichever is higher. Support can also include moving costs, help finding another place, and a right of first refusal to return at below-market rates where applicable. The City notes that if you sign a Mutual Agreement to End Tenancy, it would not be able to apply the bylaw's protections.",
+      href: "https://www.victoria.ca/community-culture/housing/renters-hub/eviction-redevelopment-rights-and-resources",
+      source: "City of Victoria: Eviction from Redevelopment: Rights and Resources",
+    },
+  ],
+  edmonton: [
+    {
+      title: "City of Edmonton Tenant Support and Rental Standards",
+      text: "The City of Edmonton's Tenant Support service gives information and mediation for disputes between tenants and landlords; call 780-496-5959. If a rental doesn't appear to meet Alberta Health Services' Minimum Housing and Health Standards, Environmental Public Health takes reports at 780-735-1800 or 1-833-476-4733.",
+      href: "https://www.edmonton.ca/residential_neighbourhoods/problem-properties-of-edmonton",
+      source: "City of Edmonton: Problem Properties in Edmonton",
+    },
+  ],
+  montreal: [
+    {
+      title: "City Inspections of Rental Housing",
+      text: "The City of Montréal inspects thousands of buildings and dwellings each year and can ask owners to make corrections. If a tenant reports a dwelling in poor condition, the City may inspect it, whether it is in a triplex, a tower or a co-op, and the process can vary by borough. The City also runs preventive inspections of buildings with six or more dwellings, focused on the outside and common areas.",
+      href: "https://montreal.ca/articles/inspection-dun-logement-locatif-quoi-sattendre-98463",
+      source: "Ville de Montréal: Inspection d'un logement locatif : à quoi s'attendre",
+    },
+  ],
+  laval: [
+    {
+      title: "Laval Housing Code (Code du logement)",
+      text: "Since 2018, Laval's Housing Code has set rules for most rental homes, dwellings and rooms in the city, covering mould, pests, repairs and basic equipment such as hot water and heating. The City can require repairs when, for example, mould covers more than 10 sq. ft. on one wall, cockroaches, bedbugs or rodents are present, heating can't keep a minimum temperature, or there is no hot water. The Code also requires occupants to report bedbugs to the owner.",
+      href: "https://www.laval.ca/aides-subventions/habitation-logement/salubrite-entretien-logements/",
+      source: "Ville de Laval: Salubrité et entretien des logements",
+    },
+  ],
+  winnipeg: [
+    {
+      title: "Rental Unit Complaints to the City (311)",
+      text: "Under Winnipeg's Neighbourhood Liveability By-law, if you have a problem with your rental unit, the City says to contact your rental manager, owner or caretaker first. If the problem isn't resolved, you can contact the province's Residential Tenancies Branch or file a complaint with the City by calling 311. If an inspection is needed, the City says it will inspect within 10 days of the request.",
+      href: "https://www.winnipeg.ca/services-programs/bylaws-enforcement/property-neighbourhood-standards",
+      source: "City of Winnipeg: Property & neighbourhood standards",
+    },
+  ],
+  "saint-john": [
+    {
+      title: "Minimum Property Standards Program",
+      text: "Saint John's Minimum Property Standards Program inspects rented residential apartments in the city to make sure they meet minimum requirements for health, safety and comfort. The City's One-Stop Development Shop can be reached at 506-658-4455.",
+      href: "https://saintjohn.ca/en/city-hall/permits-licenses-and-service-requests/renovating-repairs-or-building-something-new/minimum-property-standards",
+      source: "City of Saint John: Minimum Property Standards",
+    },
+  ],
 };

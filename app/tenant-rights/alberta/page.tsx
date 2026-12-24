@@ -60,7 +60,7 @@ const faqItems = [
   },
   {
     question: "What is the RTDRS and how do I file a claim?",
-    answer: "The Residential Tenancy Dispute Resolution Service (RTDRS) is Alberta's specialized tribunal for landlord-tenant disputes, established under the Residential Tenancies Act. It handles claims up to $100,000 (raised from $50,000 effective August 1, 2023). Filing fees are tiered by claim amount — $75 for claims up to $7,500 and $100 for claims above that. The RTDRS operates in Calgary, Edmonton, Red Deer, Lethbridge, and Grande Prairie; tenants in other areas can apply by written submission. The RTDRS can order: return of a security deposit, rent reductions, damages for breach of the lease, and termination of tenancy. Hearings are informal and parties can represent themselves without a lawyer.",
+    answer: "The Residential Tenancy Dispute Resolution Service (RTDRS) is Alberta's specialized tribunal for landlord-tenant disputes, established under the Residential Tenancies Act. It handles claims up to $100,000 (raised from $50,000 effective August 1, 2023). Filing fees are tiered by claim amount — $75 for claims up to $7,500 and $150 for claims above that. The RTDRS operates in Calgary, Edmonton, Red Deer, Lethbridge, and Grande Prairie; tenants in other areas can apply by written submission. The RTDRS can order: return of a security deposit, rent reductions, damages for breach of the lease, and termination of tenancy. Hearings are informal and parties can represent themselves without a lawyer.",
   },
   {
     question: "How much can a landlord charge as a security deposit in Alberta?",
@@ -294,7 +294,7 @@ export default function AlbertaTenantRightsPage() {
                       {[
                         ["Maximum claim amount", "$100,000 (raised from $50,000 effective August 1, 2023)"],
                         ["Filing fee (claims up to $7,500)", "$75"],
-                        ["Filing fee (claims over $7,500)", "$100"],
+                        ["Filing fee (claims over $7,500)", "$150"],
                         ["Locations", "Calgary, Edmonton, Red Deer, Lethbridge, Grande Prairie"],
                         ["Other areas", "Written application process available"],
                         ["Representation", "Parties may self-represent; lawyers are permitted but not required"],
@@ -454,7 +454,7 @@ export default function AlbertaTenantRightsPage() {
                     { label: "Rent increase notice", value: "3 full months (periodic)" },
                     { label: "Non-payment notice", value: "14 days (voidable if paid)" },
                     { label: "RTDRS max claim", value: "$100,000" },
-                    { label: "RTDRS filing fee", value: "$75–$100 (by claim amount)" },
+                    { label: "RTDRS filing fee", value: "$75–$150 (by claim amount)" },
                   ].map((item) => (
                     <div key={item.label} className="flex flex-col">
                       <span className="font-semibold text-slate-800">{item.label}</span>

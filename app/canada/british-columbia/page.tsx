@@ -121,7 +121,7 @@ export default function BritishColumbiaPage() {
                   Any clause in a BC lease that attempts to take away rights granted by the RTA is
                   void and unenforceable. Both landlords and tenants can apply to the RTB; the filing
                   fee for tenants is low compared to civil court. Decisions made by the RTB can be
-                  reviewed by the BC Supreme Court on a question of law.
+                  challenged by judicial review in the Supreme Court of British Columbia for an error of fact or law, or procedural unfairness (disagreeing with a decision alone is not grounds).
                 </p>
               </div>
 
@@ -139,7 +139,7 @@ export default function BritishColumbiaPage() {
                 />
                 </picture>
                 <figcaption className="text-sm text-slate-500 mt-2">
-                  BC's key rental numbers under the Residential Tenancy Act (2026 figures; the 2027 rent increase limit is 2.2%).
+                  BC&apos;s key rental numbers under the Residential Tenancy Act (2026 figures; the 2027 rent increase limit is 2.2%).
                 </figcaption>
               </figure>
 

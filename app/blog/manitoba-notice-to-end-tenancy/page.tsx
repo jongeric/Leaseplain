@@ -40,7 +40,7 @@ const faqItems = [
   },
   {
     q: "How much notice does a Manitoba landlord have to give?",
-    a: "For own use, demolition, renovation that needs the unit vacant, or a change to non-residential use: 3 months where the vacancy rate is 3% or higher, 4 months at 2% to 2.9%, and 5 months below 2% (Residential Tenancies Regulation, s. 13). For a sale to a buyer who will move in: 1 or 3 months (Regulation, s. 12). For unpaid rent, a notice can be given once rent is three days overdue (Act, s. 95.1).",
+    a: "For own use, demolition, renovation that needs the unit vacant, or a change to non-residential use: 3 months where the vacancy rate is 3% or higher, 4 months at 2% to 2.9%, and 5 months below 2% (Residential Tenancies Regulation, s. 13). For a sale to a buyer who will move in: 1 or 3 months (Regulation, s. 12). For unpaid rent, a notice can be given once rent is three days overdue — on the fifth day of the rental payment period (for example, May 5 when rent was due May 1, per the RTB Guidebook and Act s. 95.1).",
   },
   {
     q: "Do I have to move out when my fixed-term lease ends in Manitoba?",
@@ -123,7 +123,7 @@ export default function ManitobaNoticeToEndTenancyPage() {
                   "Month-to-month tenants give notice <strong>on or before the last day of a rental period</strong>, effective the last day of the next one (s. 87(2)).",
                   "A written fixed term ends on its end date, but the landlord must offer a <strong>renewal at least 3 months before</strong> it; you must sign and return it at least 2 months before.",
                   "Own use, demolition, renovation or non-residential use: <strong>3, 4 or 5 months</strong> depending on the vacancy rate (Regulation, s. 13).",
-                  "Unpaid rent: a notice can be given once rent is <strong>three days overdue</strong>; paying the full amount before the move-out date stops it (s. 95.1).",
+                  "Unpaid rent: a notice can be given once rent is <strong>three days overdue</strong> (on the fifth day of the rental period, e.g., May 5 if due May 1); paying the full amount before the move-out date stops it (s. 95.1).",
                   "A notice isn't an eviction: a landlord can't take possession without an <strong>order of possession</strong> that is enforced through the court.",
                 ]} />
                 <ContextCta variant="notice-check" province="MB" ctaId="blog_manitoba_notice_to_end_tenancy_after_takeaways" />

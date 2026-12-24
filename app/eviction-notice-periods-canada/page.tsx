@@ -157,7 +157,7 @@ export default function EvictionNoticePeriodsCanadaPage() {
                   needs six months. See the province eviction guides for the details that apply to you.
                 </p>
                 <p className="text-sm text-slate-400">
-                  Last reviewed: September 2026. Notice periods and forms change — confirm the current rule
+                  Last reviewed: December 2026. Notice periods and forms change — confirm the current rule
                   with your provincial tenancy authority before relying on it.
                 </p>
               </div>

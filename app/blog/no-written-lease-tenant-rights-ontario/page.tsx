@@ -155,7 +155,7 @@ export default function NoWrittenLeaseTenantRightsOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">A verbal periodic tenancy is treated as month-to-month. To leave, give <strong>60 days&apos; written notice on Form N9</strong>. The landlord can only end it for a valid reason through the LTB — never by simply telling you to go.</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_no_written_lease_tenant_rights_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_no_written_lease_tenant_rights_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

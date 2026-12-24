@@ -192,7 +192,7 @@ export default function TenantInsuranceOntarioPage() {
                   </p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_insurance_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_tenant_insurance_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

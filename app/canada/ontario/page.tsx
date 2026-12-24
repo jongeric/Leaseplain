@@ -235,7 +235,7 @@ export default function OntarioPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="ON" ctaId="canada_ontario_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_ontario_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

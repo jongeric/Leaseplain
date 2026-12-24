@@ -46,7 +46,7 @@ const faqItems = [
                   { q: "Does Alberta have rent control?", a: "No. Alberta has no province-wide rent control. Landlords can increase rent by any amount, but must give tenants at least 3 months' written notice before any increase takes effect." },
                   { q: "What is the security deposit limit in Alberta?", a: "Alberta landlords can charge a maximum security deposit equal to one month's rent. They cannot charge a separate damage deposit, pet deposit beyond that cap, or additional security fees." },
                   { q: "How do I dispute a landlord-tenant issue in Alberta?", a: "You can apply to the Residential Tenancy Dispute Resolution Service (RTDRS) for a fast, affordable hearing, or file a claim in the Alberta Court of Justice. The RTDRS is available throughout Alberta and often faster than court." },
-                  { q: "What notice does an Alberta landlord need to end a tenancy?", a: "For a month-to-month tenancy, landlords must give 3 months' notice to terminate without cause. For fixed-term leases, either party must give notice of non-renewal within the timeframe specified in the lease or in the Act." },
+                  { q: "What notice does an Alberta landlord need to end a tenancy?", a: "For a month-to-month tenancy, landlords must give 3 months' notice to terminate without cause. A fixed-term lease ends on its end date without notice from either side, unless you both agree to continue." },
                   { q: "Are Alberta lease clauses restricting pets enforceable?", a: "Yes. Unlike some provinces, Alberta allows landlords to prohibit pets in a lease. However, no-pet clauses do not override human rights protections for service animals and emotional support animals." }
 ];
 
@@ -223,7 +223,7 @@ export default function AlbertaPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="AB" ctaId="canada_alberta_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_alberta_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

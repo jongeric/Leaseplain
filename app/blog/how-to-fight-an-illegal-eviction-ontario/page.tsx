@@ -48,7 +48,7 @@ const faqItems = [
   },
   {
     q: "How long does the LTB eviction process take in Ontario?",
-    a: "LTB timelines vary considerably. For non-payment of rent (N4 pathway), hearings can be scheduled within 1–3 months. More complex matters like N12 bad-faith disputes can take 6–12 months or more given current LTB backlogs.",
+    a: "LTB timelines vary considerably by application type and the Board's backlog. Check Tribunals Ontario for current scheduling information.",
   },
   {
     q: "Do I have to move out after receiving an N12?",

@@ -145,9 +145,10 @@ export default function SecurityDepositLimitsCanadaPage() {
                 <p className="text-slate-700 leading-relaxed">
                   Two provinces stand apart: <strong>Ontario and Quebec don&apos;t allow a security or damage
                   deposit at all</strong>. Ontario permits only a last month&apos;s rent deposit; Quebec bans
-                  deposits outright. Everywhere else, the cap is either <strong>half a month&apos;s rent</strong>{" "}
-                  (BC, Manitoba, Nova Scotia) or <strong>one month&apos;s rent</strong> (Alberta, Saskatchewan,
-                  PEI, most New Brunswick leases), with return deadlines from 7 days to 15 days.
+                  deposits outright. Everywhere else, the cap ranges from <strong>half a month&apos;s rent</strong>{" "}
+                  (BC, Manitoba, Nova Scotia) to <strong>three-quarters of a month&apos;s rent</strong> in
+                  Newfoundland and Labrador and <strong>one month&apos;s rent</strong> (Alberta, Saskatchewan,
+                  PEI, most New Brunswick leases).
                 </p>
                 <p className="text-sm text-slate-400">
                   Last reviewed: September 2026. Rules and rates change — confirm the current figure with your

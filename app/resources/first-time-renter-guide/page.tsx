@@ -207,7 +207,7 @@ export default function FirstTimeRenterGuidePage() {
                   {[
                     "Do a thorough move-in inspection. Walk through every room, checking for existing damage (scuffs, stains, broken fixtures).",
                     "Document the unit with photos and video — date-stamped if possible — on the day you move in.",
-                    "Complete and return the move-in inspection report. Ontario landlords are required to provide one and give you a copy.",
+                    "Do a written move-in inspection with your landlord if possible, and keep a signed copy. Ontario doesn't require an inspection report, but photos and a written record help if there's a damage dispute later.",
                     "Test all appliances and fixtures, including the stove, dishwasher, hot water, HVAC, smoke detectors, and door locks.",
                     "Report any pre-existing issues to your landlord in writing immediately so they're documented.",
                   ].map((item, i) => (

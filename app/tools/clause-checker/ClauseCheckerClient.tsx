@@ -70,7 +70,7 @@ const RED_FLAG_CHECKS: RedFlagCheck[] = [
     risk: "high",
     flag: "Automatic Renewal / Rollover",
     explanation:
-      "Watch for clauses that automatically convert your lease to a longer fixed term. In most provinces, a fixed-term lease converts to month-to-month by default — not a new fixed term.",
+      "Watch for clauses that automatically convert your lease to a longer fixed term. In most provinces, a fixed-term lease converts to month-to-month by default — not a new fixed term. In Alberta and New Brunswick, a fixed-term lease ends on its end date.",
   },
   {
     pattern: /evict\s+without\s+notice/i,

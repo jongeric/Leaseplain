@@ -35,7 +35,7 @@ const keyRules = [
   "Rent can only be increased once per 12 months in most provinces that have rent control, and advance written notice is always required.",
   "Most provinces require landlords to maintain the property in a good state of repair regardless of what the lease says.",
   "Eviction for non-payment of rent requires a formal process — a landlord cannot change locks, remove belongings, or shut off utilities without a tribunal order.",
-  "Fixed-term leases in most provinces convert to month-to-month automatically at the end of the term unless proper notice is given.",
+  "Fixed-term leases in most provinces convert to month-to-month automatically at the end of the term unless proper notice is given. In Alberta and New Brunswick, a fixed-term lease ends on its end date.",
 ];
 
 const illegalClauses = [

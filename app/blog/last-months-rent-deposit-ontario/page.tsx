@@ -167,7 +167,7 @@ export default function LastMonthsRentDepositOntarioPage() {
                   <p className="text-slate-700 leading-relaxed mb-3">Ask the landlord in writing first. If that fails, file a <strong>T1 application</strong> (Tenant Application for a Rebate of Money the Landlord Owes) with the LTB. The T1 instructions set time limits: you can only apply for illegal charges you paid in the last 12 months, and for a last month&apos;s rent deposit the landlord kept, you must apply within 12 months of the date the landlord retained the money illegally — so don&apos;t wait. The LTB can be reached at 1-888-332-3234 (toll-free) or 416-645-8080 (Toronto).</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_last_months_rent_deposit_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_last_months_rent_deposit_ontario_lawyer_before_faq" />
                 <div>
                   <p className="text-slate-700 leading-relaxed">Asked to bring a co-signer or guarantor too? Read <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">co-signer and guarantor rights in Canada</Link>.</p>
                 </div>

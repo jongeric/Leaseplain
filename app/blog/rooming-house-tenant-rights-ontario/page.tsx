@@ -156,7 +156,7 @@ export default function RoomingHouseTenantRightsOntarioPage() {
                   <p className="text-slate-700 leading-relaxed">Some rooming houses aren&apos;t licensed or up to fire code. As with an <Link href="/blog/illegal-basement-apartment-ontario" className="text-blue-600 hover:underline">illegal basement apartment</Link>, that doesn&apos;t strip your tenant rights — but do check you have working smoke and carbon-monoxide alarms and a safe exit.</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_rooming_house_tenant_rights_ontario_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_rooming_house_tenant_rights_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

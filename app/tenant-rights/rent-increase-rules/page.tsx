@@ -585,7 +585,7 @@ export default function RentIncreaseRulesPage() {
                 </p>
               </div>
 
-              <ContextCta variant="lease-check" ctaId="tenant_rights_rent_increase_rules_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_rent_increase_rules_lawyer_before_faq" />
               {/* ── FAQ ── */}
               <div id="faq">
                 <h2 className="text-2xl font-bold text-slate-900 mb-5">Frequently Asked Questions</h2>

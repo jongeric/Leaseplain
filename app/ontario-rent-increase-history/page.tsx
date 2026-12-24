@@ -164,7 +164,7 @@ export default function OntarioRentIncreaseHistoryPage() {
                     Rent Increase Calculator
                   </Link>.
                 </p>
-                <p className="text-sm text-slate-400">Last reviewed: August 2026.</p>
+                <p className="text-sm text-slate-400">Last reviewed: December 2026.</p>
               </div>
 
               <ContextCta variant="lease-check" province="ON" ctaId="ontario_rent_increase_history_before_faq" />

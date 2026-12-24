@@ -231,7 +231,7 @@ export default function BritishColumbiaPage() {
               </div>
 
               <div>
-                <ContextCta variant="lease-check" province="BC" ctaId="canada_british_columbia_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_british_columbia_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

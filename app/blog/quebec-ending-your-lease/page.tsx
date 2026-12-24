@@ -161,7 +161,7 @@ export default function QuebecEndingYourLeasePage() {
                   <p className="text-slate-700 leading-relaxed">If you need out for good, <strong>assigning</strong> the lease (cession de bail) transfers it entirely and releases you from future obligations — usually the cleanest exit. Subletting keeps you on the hook. For a sublet, the landlord can only refuse for a serious reason; for an assignment, under Bill 31 (effective February 21, 2024), a refusal for a non-serious reason automatically ends (resiliates) your lease on the proposed assignment date.</p>
                 </div>
 
-                <ContextCta variant="lease-check" province="QC" ctaId="blog_quebec_ending_your_lease_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_quebec_ending_your_lease_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

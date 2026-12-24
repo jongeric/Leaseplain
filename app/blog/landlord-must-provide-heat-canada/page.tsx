@@ -176,7 +176,7 @@ export default function LandlordHeatPage() {
                   </ol>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="blog_landlord_must_provide_heat_canada_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_landlord_must_provide_heat_canada_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

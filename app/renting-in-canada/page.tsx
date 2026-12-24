@@ -83,7 +83,7 @@ const faqSchema = {
       name: "What happens when my fixed-term lease ends in Canada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In most provinces, a fixed-term lease converts to a month-to-month tenancy automatically at the end of the term unless the landlord or tenant gives proper notice or renews the lease. You do not have to leave at the end of a fixed term simply because the term has ended — in most provinces, your landlord cannot force you out for this reason alone.",
+        text: "In most provinces, a fixed-term lease converts to a month-to-month tenancy automatically at the end of the term unless the landlord or tenant gives proper notice or renews the lease. In Alberta and New Brunswick, a fixed-term lease ends on its end date. You do not have to leave at the end of a fixed term simply because the term has ended — in most provinces, your landlord cannot force you out for this reason alone.",
       },
     },
     {

@@ -225,7 +225,7 @@ export default function QuebecPage() {
             </div>
 
               <div>
-                <ContextCta variant="lease-check" province="QC" ctaId="canada_quebec_before_faq" className="mb-8" />
+                <ContextCta variant="lawyer" ctaId="canada_quebec_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

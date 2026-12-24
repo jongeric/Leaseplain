@@ -178,7 +178,7 @@ export default function OntarioTenantRightsPage() {
                 </ul>
               </div>
 
-              <ContextCta variant="lease-check" province="ON" ctaId="tenant_rights_ontario_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_ontario_lawyer_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

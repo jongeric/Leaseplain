@@ -16,7 +16,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How Much Does a Tenant Lawyer Cost in Canada? (2026 Rates & Free Help) | LeasePlain",
+  title: "How Much Does a Tenant Lawyer Cost in Canada? Fees & Free Legal Help | LeasePlain",
   description: "What affects the cost of a tenant lawyer or Ontario paralegal, how hourly and flat fees differ, and the free legal aid, clinic and Tenant Duty Counsel options across Canada.",
   path: "/blog/tenant-lawyer-cost-canada",
   ogDescription: "Hourly rates, flat fees, and the free tenant-help options most renters miss — plus when you actually need a lawyer.",
@@ -110,7 +110,7 @@ export default function TenantLawyerCostPage() {
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
                 Facing an eviction or a dispute and wondering what help costs? Tenant representation runs
                 from <strong>free</strong> (legal clinics and duty counsel) to paid help from a
-                paralegal or lawyer, whose fees vary. Here&apos;s what each option really costs — and
+                paralegal or lawyer, whose fees vary. Here&apos;s what affects the cost of each option — and
                 the free help most renters miss.
               </p>
             </div>

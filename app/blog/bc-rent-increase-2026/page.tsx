@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     q: "How long does a BC rent increase dispute take?",
-    a: "RTB dispute resolution timelines vary, but most hearings are scheduled within 6–8 weeks of filing. The arbitration itself is typically resolved in one session.",
+    a: "RTB dispute resolution timelines vary with the type of dispute and the Branch's caseload, so check the current timelines with the RTB when you apply.",
   },
   {
     q: "Can my BC landlord raise rent above the limit for capital improvements?",

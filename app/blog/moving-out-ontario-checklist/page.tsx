@@ -334,7 +334,7 @@ export default function MovingOutOntarioChecklistPage() {
                   </p>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_moving_out_ontario_checklist_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_moving_out_ontario_checklist_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -161,7 +161,7 @@ export default function RentalApplicationRightsPage() {
                   <p className="text-slate-700 leading-relaxed mb-3">Yes, but only if the requirement is the same for every applicant. The OHRC says landlords can ask for a guarantor to sign the lease only if they have the same requirement for all tenants — not just for groups protected by the Code, such as recent immigrants or people receiving social assistance. For how guarantor and co-signer obligations work, see our <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">co-signer and guarantor guide</Link>.</p>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="blog_rental_application_what_landlords_can_ask_canada_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_rental_application_what_landlords_can_ask_canada_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

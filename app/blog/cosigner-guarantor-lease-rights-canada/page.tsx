@@ -152,7 +152,7 @@ export default function CosignerGuarantorPage() {
                   <p className="text-slate-700 leading-relaxed mb-3">If the amount at stake is large, consider getting legal advice before signing — a guarantee is a contract, and disputes over one can end up in court.</p>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="blog_cosigner_guarantor_lease_rights_canada_before_faq" />
+                <ContextCta variant="lawyer" ctaId="blog_cosigner_guarantor_lease_rights_canada_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

@@ -440,7 +440,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not knowing that in most Canadian provinces, the law overrides harsh holdover clauses",
     ],
     provinceConsiderations:
-      "In most Canadian provinces, a holdover after a fixed-term lease results in a month-to-month tenancy by operation of law — harsh holdover penalties in leases are generally unenforceable. In Ontario, the Residential Tenancies Act governs, and lease clauses cannot create punitive holdover provisions. In the US, holdover law varies significantly: some states allow automatic renewal for a full year; others default to month-to-month.",
+      "In most Canadian provinces, a holdover after a fixed-term lease results in a month-to-month tenancy by operation of law (rules differ by province, so check yours) — harsh holdover penalties in leases are generally unenforceable. In Ontario, the Residential Tenancies Act governs, and lease clauses cannot create punitive holdover provisions. In the US, holdover law varies significantly: some states allow automatic renewal for a full year; others default to month-to-month.",
     faqs: [
       {
         q: "What happens if I stay in my Ontario apartment after my lease ends?",

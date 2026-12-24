@@ -28,7 +28,7 @@ const edmontonRights = [
 
 const edmontonLeaseIssues = [
   "\"Damage deposits\" framed separately from security deposits to collect more than one month's rent total — not permitted under the Alberta RTA.",
-  "Student leases in Oliver, Garneau, or Whyte Avenue neighbourhoods with end-of-term vacate clauses — fixed-term leases convert to month-to-month unless proper notice is given.",
+  "Student leases in Oliver, Garneau, or Whyte Avenue neighbourhoods with end-of-term vacate clauses. In Alberta a fixed-term lease ends on its end date unless both sides agree to continue, so check what your lease says about staying on.",
   "Clauses that permit landlord entry without notice — Alberta requires written notice (24 hours for most purposes).",
   "Short-term furnished suites marketed as \"corporate housing\" attempting to avoid RTA protections — most private residential rentals are covered regardless of furnishing.",
   "Rental agreements drafted as \"license agreements\" or \"room rental agreements\" to evade the RTA — Alberta courts look at the substance of the arrangement, not the label.",

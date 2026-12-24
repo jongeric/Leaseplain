@@ -113,7 +113,7 @@ export default function ApartmentLeaseGuidePage() {
               {[
                 {
                   title: "Term and renewal",
-                  desc: "Fixed-term leases (e.g., 1 year) convert to month-to-month after the initial term in most Canadian provinces. Know what happens at the end of your lease.",
+                  desc: "Fixed-term leases (e.g., 1 year) convert to month-to-month after the initial term in most Canadian provinces. In Alberta and New Brunswick, a fixed-term lease ends on its end date. Know what happens at the end of your lease.",
                 },
                 {
                   title: "Rent and rent increases",

@@ -20,9 +20,9 @@ export const metadata: Metadata = buildMetadata({
 const edmontonRights = [
   "Alberta's Residential Tenancies Act (RTA) applies fully to all private residential rentals in Edmonton.",
   "Security deposits are capped at one month's rent — no exceptions regardless of market conditions.",
-  "Landlords can only raise rent once per year with at least 3 months written notice — no rent control cap applies.",
+  "Landlords can only raise rent once every 365 days, and not during a fixed term; there is no limit on the amount. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy.",
   "Edmonton tenants can apply to the RTDRS — there is a dedicated Edmonton office for in-person hearings.",
-  "Landlords must provide an itemized accounting of any deposit deductions within 10 days of tenancy end.",
+  "If there are deductions, within 10 days of the tenant giving up possession the landlord must return the balance with a statement of account or give an estimated statement; any final statement and money owing are due within 30 days after the tenancy ends.",
   "Tenant obligations must be specified in writing; landlords cannot impose new obligations mid-tenancy without mutual agreement.",
 ];
 
@@ -35,7 +35,7 @@ const edmontonLeaseIssues = [
 ];
 
 const faqItems = [
-                  { q: "Does Edmonton have rent control?", a: "No. Like all of Alberta, Edmonton has no rent control. Landlords can increase rent by any amount, but must provide at least 3 months' written notice before any increase takes effect." },
+                  { q: "Does Edmonton have rent control?", a: "No. Like all of Alberta, Edmonton has no rent control. Landlords can increase rent by any amount, but not until at least 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy." },
                   { q: "What security deposit rules apply in Edmonton?", a: "Edmonton landlords can collect a security deposit of up to one month's rent. They must provide a receipt and conduct a move-in inspection with the tenant before the tenancy starts." },
                   { q: "How do Edmonton students handle off-campus leases?", a: "Students at the University of Alberta and other institutions renting off-campus have the same rights as any Alberta tenant. Watch for clauses with unusual damage fees, automatic renewal, or penalties for early departure — LeasePlain can flag these." },
                   { q: "What is the RTDRS and how does it help Edmonton tenants?", a: "The Residential Tenancy Dispute Resolution Service (RTDRS) in Edmonton provides fast, inexpensive hearings for deposit disputes, illegal lockouts, lease breaches, and eviction challenges. Decisions are legally binding." },
@@ -132,8 +132,9 @@ export default function EdmontonPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Because Alberta has no rent control, Edmonton landlords can — and sometimes do —
                   use renewal time to dramatically increase rents. Your protection is procedural:
-                  the landlord must give you at least 3 months written notice before the increase
-                  takes effect. If they fail to provide adequate notice, the increase is invalid.
+                  for a periodic tenancy, the landlord must give you written notice
+                  (3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy) before the increase
+                  takes effect. Rent cannot be increased during a fixed term. If they fail to provide adequate notice, the increase is invalid.
                   Receiving a rent increase notice is also an opportunity to negotiate — in a
                   soft rental market, a well-timed counter-offer may result in a lower increase
                   or additional lease concessions.

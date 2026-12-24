@@ -465,8 +465,8 @@ export default function RenovictionCanadaTenantRightsPage() {
                     subdivide, substantially enlarge or change the use of a dwelling. It requires
                     6 months&apos; notice before a lease of more than 6 months ends, and an
                     indemnity of 1 month&apos;s rent per year you&apos;ve lived there (minimum 3,
-                    maximum 24) plus moving expenses (art. 1965). A 3-year moratorium on those
-                    evictions has applied since June 6, 2024, with limited exceptions.
+                    maximum 24) plus moving expenses (art. 1965). A moratorium on those
+                    evictions has applied since June 6, 2024 and, under a law in force since December 11, 2026, runs until June 6, 2029, with limited exceptions.
                   </p>
                   <p className="text-slate-700 leading-relaxed">
                     <strong>Alberta</strong> has no specific renoviction statute. Standard

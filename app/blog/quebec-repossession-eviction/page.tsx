@@ -36,7 +36,7 @@ const faqItems = [
   },
   {
     q: "How much notice and compensation for eviction in Quebec?",
-    a: "For eviction to subdivide, substantially enlarge, or change the use of a dwelling, the landlord must give notice (six months before the end of a lease over six months) and pay an indemnity of one month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965). A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions. Renovations alone aren't a ground for eviction in Quebec.",
+    a: "For eviction to subdivide, substantially enlarge, or change the use of a dwelling, the landlord must give notice (six months before the end of a lease over six months) and pay an indemnity of one month's rent for each year you've lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965). A moratorium on these evictions has applied since June 6, 2024 and, under a law in force since December 11, 2026, runs until June 6, 2029, with limited exceptions. Renovations alone aren't a ground for eviction in Quebec.",
   },
   {
     q: "Can I fight a repossession in Quebec?",
@@ -117,7 +117,7 @@ export default function QuebecRepossessionEvictionPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "An individual landlord can <strong>repossess (reprise)</strong> only to house themselves or a close family member — 6 months' notice for a lease over 6 months.",
-                  "Eviction to subdivide, substantially enlarge, or change use needs notice plus <strong>1 month's rent per year</strong> lived there (min. 3, max. 24) + moving expenses; a 3-year moratorium has applied since June 6, 2024.",
+                  "Eviction to subdivide, substantially enlarge, or change use needs notice plus <strong>1 month's rent per year</strong> lived there (min. 3, max. 24) + moving expenses; a moratorium has applied since June 6, 2024 and runs until June 6, 2029.",
                   "You can <strong>refuse</strong> — the landlord must then get the <strong>TAL's approval</strong>.",
                   "The TAL checks the claim is <strong>genuine and in good faith</strong>; bad-faith repossession can mean damages and penalties.",
                   "Certain tenants — e.g. long-term <strong>senior tenants with modest income</strong> — have added protection; get advice first.",
@@ -138,7 +138,7 @@ export default function QuebecRepossessionEvictionPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Notice and Compensation</h2>
-                  <p className="text-slate-700 leading-relaxed">For a lease with a fixed term of <strong>more than six months</strong>, the landlord must give <strong>six months&apos; notice</strong> before the end of the lease. For eviction (subdividing, enlarging or changing the use), the tenant is entitled to an indemnity of <strong>one month&apos;s rent for each year</strong> they&apos;ve lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965), and can ask the TAL for more. A three-year moratorium on these evictions has applied since June 6, 2024, with limited exceptions. Major renovations aren&apos;t a ground for eviction: if you must leave temporarily, your lease continues (arts. 1922 to 1925).</p>
+                  <p className="text-slate-700 leading-relaxed">For a lease with a fixed term of <strong>more than six months</strong>, the landlord must give <strong>six months&apos; notice</strong> before the end of the lease. For eviction (subdividing, enlarging or changing the use), the tenant is entitled to an indemnity of <strong>one month&apos;s rent for each year</strong> they&apos;ve lived there (minimum 3, maximum 24 months) plus reasonable moving expenses (Civil Code art. 1965), and can ask the TAL for more. A moratorium on these evictions has applied since June 6, 2024 and, under a law in force since December 11, 2026, runs until June 6, 2029, with limited exceptions. Major renovations aren&apos;t a ground for eviction: if you must leave temporarily, your lease continues (arts. 1922 to 1925).</p>
                 </div>
 
                 <div>

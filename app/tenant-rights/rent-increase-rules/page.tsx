@@ -509,8 +509,8 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed mb-3">
                       NYC's Rent Stabilization system covers approximately 1 million apartments, primarily in
                       buildings built before 1974 with 6+ units. The Rent Guidelines Board sets annual
-                      increases: for leases commencing October 1, 2025 through September 30, 2026, the increases
-                      are <strong>3% for 1-year leases</strong> and <strong>4.5% for 2-year leases</strong>. Landlords must renew
+                      increases: for leases commencing October 1, 2026 through September 30, 2027, Rent Guidelines Board Order #58 sets the increase at
+                      <strong>0% for both 1-year and 2-year leases</strong>. Landlords must renew
                       stabilized leases at the legal regulated rent. Rent-controlled units (a separate,
                       older category) have even stronger protections.
                     </p>
@@ -543,7 +543,7 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed">
                       The LA Rent Stabilization Ordinance (RSO) covers most residential units in buildings
                       constructed on or before October 1, 1978. The allowable annual increase for the
-                      July 1, 2025–June 30, 2026 period is 3%. The Housing and Community Investment Department (LAHD) administers the
+                      July 1, 2026–June 30, 2027 period is 3%. The Los Angeles Housing Department (LAHD) administers the
                       RSO. Landlords must register RSO units and cannot raise rent above the allowable amount
                       without LAHD approval. San Francisco, Oakland, and San Jose each have their own
                       separate local rent control ordinances with distinct rules.

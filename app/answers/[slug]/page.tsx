@@ -7,6 +7,7 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import ReviewedByline from "@/components/ReviewedByline";
 import { ChevronRight } from "lucide-react";
 import { ANSWERS, getAnswer } from "@/lib/answers";
+import { US_ANSWERS } from "@/lib/usAnswers";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta, { type ContextCtaVariant } from "@/components/ContextCta";
 import { glossaryState, linkGlossary } from "@/components/GlossaryText";
@@ -131,7 +132,7 @@ export default async function AnswerPage({
               <ContextCta variant={ctaFirst} province={ctaProvince} ctaId="answers_after_answer" className="mb-8" />
 
               <div className="mb-8">
-                <ReviewedByline jurisdiction="provincial and territorial residential tenancy law" updated={a.checked ?? "August 2026"} />
+                <ReviewedByline jurisdiction={US_ANSWERS.some((u) => u.slug === a.slug) ? "state and local landlord-tenant law" : "provincial and territorial residential tenancy law"} updated={a.checked ?? "August 2026"} />
               </div>
 
               <div className="space-y-4 mb-10">

@@ -31,7 +31,7 @@ const keyRules = [
   "No province allows a lease clause to remove rights guaranteed by provincial legislation — illegal clauses are void, not the entire lease.",
   "Verbal leases are legally valid in most provinces, though written leases are strongly recommended for clarity and evidence.",
   "A landlord's right to enter your unit is restricted in every province — unannounced entry is generally prohibited except in emergencies.",
-  "Security deposits must be returned (with interest in most provinces) within a prescribed period after you vacate, subject to legitimate deductions.",
+  "Security deposits must be returned within the period set by your province after you vacate, subject to legitimate deductions. Most provinces require interest, but Saskatchewan requires it only for tenancies of five years or more, New Brunswick pays none to the tenant, and Quebec doesn't allow security deposits.",
   "Rent can only be increased once per 12 months in most provinces that have rent control, and advance written notice is always required.",
   "Most provinces require landlords to maintain the property in a good state of repair regardless of what the lease says.",
   "Eviction for non-payment of rent requires a formal process — a landlord cannot change locks, remove belongings, or shut off utilities without a tribunal order.",

@@ -21,17 +21,17 @@ const depositRules = [
   "Maximum: one month's rent at the time the deposit is collected (RTA s.43) — this cap cannot be exceeded even if a landlord labels additional amounts as 'pet fees' or 'admin fees'",
   "Pet deposits are permitted but the combined total of security deposit plus any pet deposit cannot exceed one month's rent",
   "Landlord must hold the deposit in trust — it cannot be co-mingled with operating funds",
-  "Interest must be paid annually at the prescribed rate (set by regulation each year); interest accrues from the date the deposit is received",
+  "Interest must be paid annually at the prescribed rate (set by regulation each year), unless landlord and tenant agree in writing that it is compounded annually and paid at the end of the tenancy",
   "If no deductions: landlord must return the full deposit with interest within 10 days of tenancy end",
   "If deductions are claimed: within 10 days of the tenant giving up possession, the landlord must deliver the balance with a statement of account (or an estimated statement); if an estimate was given, a final statement and any remaining money must be delivered within 30 days",
   "If the landlord doesn't return the deposit or provide a statement within the deadline: the tenant can claim the deposit back through the RTDRS or the Alberta Court of Justice",
 ];
 
 const noticePeriods = [
-  { who: "Tenant (monthly)", period: "1 full month", detail: "Effective at the end of a monthly tenancy period; notice must be given before the first day of the month" },
+  { who: "Tenant (monthly)", period: "1 full month", detail: "Effective at the end of a monthly tenancy period; notice must be given on or before the first day of the tenancy month" },
   { who: "Tenant (weekly)", period: "1 week", detail: "Effective at the end of a weekly tenancy period" },
   { who: "Landlord — personal use (monthly periodic)", period: "3 full tenancy months", detail: "Landlord or close family member requires the unit for personal use" },
-  { who: "Landlord — non-payment (14-day)", period: "14 days", detail: "The notice is void if the tenant pays the rent due and any overdue rent by the termination date in the notice" },
+  { who: "Landlord — non-payment (14-day)", period: "At least 14 days", detail: "The notice is void if the tenant pays the rent due and any overdue rent by the termination date in the notice" },
   { who: "Landlord — substantial breach", period: "At least 14 clear days", detail: "For example, significant damage, disturbing others or not paying rent. A tenant who objects to the reasons must give the landlord a written objection before the 14 days are over; if the tenant objects or doesn't leave, the landlord can apply to the RTDRS or court, and the tenant may stay until an order is issued. An unpaid-rent notice is void if the tenant pays by the termination date" },
   { who: "Fixed-term lease", period: "End date (no notice)", detail: "Ends on the agreed-upon end date — no notice required unless parties agree to renew or convert to periodic" },
 ];
@@ -191,7 +191,7 @@ export default function AlbertaTenantRightsPage() {
                     },
                     {
                       type: "Periodic Tenancy (Month-to-Month)",
-                      description: "A tenancy with no fixed end date that continues from period to period (usually monthly). Either party can end it with proper notice: tenant gives 1 full month's notice; landlord gives 3 full tenancy months' notice for personal use (or 14 days for non-payment/breach). Rent can be increased once per 365 days with 3 full tenancy months' written notice.",
+                      description: "A tenancy with no fixed end date that continues from period to period (usually monthly). Either party can end it with proper notice: tenant gives 1 full month's notice; landlord gives 3 full tenancy months' notice for personal use (or at least 14 days for non-payment/breach). Rent can be increased once per 365 days. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy. Rent can't be increased during a fixed term.",
                     },
                     {
                       type: "Annual (Yearly) Tenancy",
@@ -247,8 +247,9 @@ export default function AlbertaTenantRightsPage() {
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
                     "Notice must be in writing — verbal notices are not valid",
-                    "For annual or monthly (periodic) tenancies: at least 3 full calendar months before the increase takes effect",
-                    "For weekly tenancies: at least 12 weeks before the increase takes effect",
+                    "For monthly (periodic) tenancies: at least 3 full tenancy months before the increase takes effect",
+                    "For weekly tenancies: at least 12 full tenancy weeks before the increase takes effect",
+                    "For other periodic tenancies, such as yearly: at least 90 days before the increase takes effect",
                     "Only one rent increase per 365-day period per tenant (since May 2023 amendment)",
                     "Fixed-term leases: rent cannot be increased during the term",
                     "If the landlord gives insufficient notice: the increase is not effective until proper notice has been given and the required time has elapsed — the original rent continues to apply in the interim",
@@ -453,7 +454,7 @@ export default function AlbertaTenantRightsPage() {
                     { label: "Deposit return (no deductions)", value: "10 days" },
                     { label: "Deposit statement (deductions)", value: "10 days (final statement within 30 days if estimated)" },
                     { label: "Rent increase notice", value: "3 tenancy months monthly; 12 weeks weekly; 90 days other periodic" },
-                    { label: "Non-payment notice", value: "14 days (voidable if paid)" },
+                    { label: "Non-payment notice", value: "At least 14 days (void if paid by the termination date)" },
                     { label: "RTDRS max claim", value: "$100,000" },
                     { label: "RTDRS filing fee", value: "$75–$150 (by claim amount)" },
                   ].map((item) => (

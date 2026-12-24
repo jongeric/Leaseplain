@@ -32,7 +32,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much notice do I give to move out in Alberta?",
-    a: "For a month-to-month tenancy, at least one full tenancy month's written notice, received before the first day of that month. For a weekly tenancy, one tenancy week's notice. A fixed-term lease ends on its last day without notice unless the agreement says otherwise.",
+    a: "For a month-to-month tenancy, at least one full tenancy month's written notice, served on or before the first day of that tenancy month. For a weekly tenancy, one tenancy week's notice. A fixed-term lease ends on its last day without notice, even if the agreement says otherwise.",
   },
   {
     q: "How much notice does my landlord have to give in Alberta?",
@@ -40,7 +40,7 @@ const faqItems = [
   },
   {
     q: "Do I have to give notice when my fixed-term lease ends in Alberta?",
-    a: "Generally no. In Alberta a fixed-term lease ends automatically on its last day, and neither party needs to give notice unless your lease specifically requires it. Check your agreement.",
+    a: "Generally no. In Alberta a fixed-term lease ends automatically on its last day, and neither party needs to give notice, even if your lease says notice is required.",
   },
   {
     q: "Can I be evicted with only 24 hours' notice in Alberta?",
@@ -116,8 +116,8 @@ export default function AlbertaNoticeToEndTenancyPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "Monthly tenants give <strong>one full tenancy month's</strong> written notice, before the first day of that month (one week for weekly).",
-                  "A <strong>fixed-term lease ends automatically</strong> on its last day — usually no notice needed, but check your agreement.",
+                  "Monthly tenants give <strong>one full tenancy month's</strong> written notice, on or before the first day of that tenancy month (one week for weekly).",
+                  "A <strong>fixed-term lease ends automatically</strong> on its last day — no notice needed, even if your agreement says otherwise.",
                   "Landlord reasons on a monthly tenancy (moving in, a completed sale, demolition) need <strong>three tenancy months' notice</strong>; major renovations or a condo conversion need <strong>one year</strong>.",
                   "Unpaid rent or a substantial breach is a <strong>14-day notice</strong>; serious safety or damage cases as little as 24 hours.",
                   "You can only be physically removed by an <strong>order and a civil enforcement bailiff</strong> — never by the landlord.",
@@ -150,12 +150,12 @@ export default function AlbertaNoticeToEndTenancyPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">If You Want to Move Out (Periodic Tenancy)</h2>
-                  <p className="text-slate-700 leading-relaxed">For a <strong>month-to-month tenancy</strong>, you must give at least <strong>one full tenancy month&apos;s written notice</strong>, and it has to be received before the first day of that month. So to leave at the end of a month, the landlord must have your notice before the month begins. For a <strong>weekly</strong> tenancy, the notice is one tenancy week.</p>
+                  <p className="text-slate-700 leading-relaxed">For a <strong>month-to-month tenancy</strong>, you must give at least <strong>one full tenancy month&apos;s written notice</strong>, and it has to be served on or before the first day of that tenancy month. So to leave at the end of a month, the landlord must have your notice by the first day of that month. For a <strong>weekly</strong> tenancy, the notice is one tenancy week.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Fixed-Term Leases End on Their Own</h2>
-                  <p className="text-slate-700 leading-relaxed">A <strong>fixed-term lease</strong> simply ends on the last day of the term — in Alberta neither party has to give notice for it to end, unless your agreement says otherwise. If you want to leave before the end date, that&apos;s breaking the lease; see <Link href="/blog/alberta-breaking-a-lease" className="text-blue-600 hover:underline">breaking a lease in Alberta</Link>.</p>
+                  <p className="text-slate-700 leading-relaxed">A <strong>fixed-term lease</strong> simply ends on the last day of the term — in Alberta neither party has to give notice for it to end, even if your agreement says otherwise. If you want to leave before the end date, that&apos;s breaking the lease; see <Link href="/blog/alberta-breaking-a-lease" className="text-blue-600 hover:underline">breaking a lease in Alberta</Link>.</p>
                 </div>
 
                 <div>

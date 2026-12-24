@@ -37,7 +37,7 @@ const faqItems = [
   },
   {
     q: "How much notice does my landlord need to raise rent in Alberta?",
-    a: "For a month-to-month tenancy, at least three full tenancy months' written notice. For a weekly tenancy, at least 12 tenancy weeks' notice. Rent can't be raised at all during a fixed term.",
+    a: "For a month-to-month tenancy, at least three full tenancy months' written notice. For a weekly tenancy, at least 12 tenancy weeks' notice. For any other periodic tenancy, such as a yearly one, at least 90 days' notice. Rent can't be raised at all during a fixed term.",
   },
   {
     q: "How often can my rent go up in Alberta?",
@@ -151,6 +151,7 @@ export default function AlbertaRentIncreaseRulesPage() {
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
                     <li><strong>Periodic (month-to-month) tenancy:</strong> at least three full tenancy months&apos; written notice.</li>
                     <li><strong>Weekly tenancy:</strong> at least 12 tenancy weeks&apos; written notice.</li>
+                    <li><strong>Other periodic tenancy (such as yearly):</strong> at least 90 days&apos; written notice.</li>
                     <li><strong>Fixed-term lease:</strong> rent can&apos;t be increased during the term — only when it renews or converts, with proper notice.</li>
                   </ul>
                 </div>

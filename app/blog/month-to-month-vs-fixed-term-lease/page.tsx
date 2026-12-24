@@ -260,7 +260,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                     <p className="text-amber-800 leading-relaxed">
                       The same is true in provinces such as BC and Quebec, but not everywhere: <strong>in
                       Alberta a fixed-term tenancy ends on its agreed end date</strong>, and neither side has to
-                      give notice unless the lease requires it. Where a tenancy does continue, a landlord who
+                      give notice, even if the lease says otherwise. Where a tenancy does continue, a landlord who
                       wants to end it must have a valid statutory reason — non-payment of rent, personal
                       use, demolition, or another prescribed ground — and must go through the proper
                       process with the relevant tribunal.
@@ -341,8 +341,8 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                   </div>
                   <p className="text-slate-700 leading-relaxed mt-4">
                     <strong>A note on Alberta:</strong> Under Alberta&apos;s Residential Tenancies Act (RTA),
-                    a fixed-term lease ends automatically on its agreed end date — neither side has to give notice
-                    unless the lease requires it. However, if you stay past the end date and the landlord accepts
+                    a fixed-term lease ends automatically on its agreed end date — neither side has to give notice,
+                    even if the lease says otherwise. However, if you stay past the end date and the landlord accepts
                     rent, a periodic (usually month-to-month) tenancy is created by conduct, which the landlord can
                     then end only for statutory reasons with at least 3 tenancy months&apos; written notice.
                   </p>

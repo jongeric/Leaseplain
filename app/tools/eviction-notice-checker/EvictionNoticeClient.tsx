@@ -97,7 +97,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
       {
         label: "14-Day Notice – Substantial breach",
         requiredDays: 14,
-        note: "14 days' notice for substantial breach of the lease (e.g. damage, disturbance, illegal activity).",
+        note: "At least 14 days' notice for a substantial breach of the lease (e.g. damage, disturbance, illegal activity). The notice must be given at least 14 clear days before the tenancy ends.",
       },
       {
                 label: "3-Month Notice – Landlord ends a monthly periodic tenancy",

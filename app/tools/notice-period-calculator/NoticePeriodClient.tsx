@@ -117,12 +117,12 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
       nonComplianceNote: "Landlord must genuinely intend to use the premises; bad-faith eviction may result in damages.",
     },
     "eviction-nonpayment": {
-      period: "14 days",
+      period: "At least 14 days",
       legalBasis: "Residential Tenancies Act (Alberta), s. 29 — at least 14 days' notice for non-payment of rent (a substantial breach). The notice must say the tenancy won't end if the tenant pays the rent due by the termination date.",
       nonComplianceNote: "Paying the rent due and any overdue rent by the termination date means the tenancy is not terminated (s. 29(3)). Tenant may apply to RTDRS to dispute.",
     },
     "eviction-cause": {
-      period: "14 days",
+      period: "At least 14 clear days",
       legalBasis: "Residential Tenancies Act (Alberta), s. 29 — at least 14 days' notice for a substantial breach (such as damage or disturbing others); s. 30 allows 24 hours for significant damage or assault.",
       nonComplianceNote: "The tenant can object in writing before the termination date (s. 29(4)(b)); the landlord then needs an RTDRS or court order.",
     },

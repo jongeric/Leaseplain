@@ -472,7 +472,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice does my landlord need to raise rent in Alberta?",
     category: "Rent",
     shortAnswer:
-      "For a month-to-month tenancy, at least three full tenancy months' written notice. For a weekly tenancy, at least 12 tenancy weeks' notice. Rent can't be raised at all during a fixed term, and only once every 12 months.",
+      "For a month-to-month tenancy, at least three full tenancy months' written notice. For a weekly tenancy, at least 12 tenancy weeks' notice. For any other periodic tenancy, such as a yearly one, at least 90 days' notice. Rent can't be raised at all during a fixed term, and only once every 12 months.",
     blocks: [
       { type: "p", text: "There's no cap on the amount in Alberta, so the timing and notice rules — plus your option to move at the end of the term — are your main protections." },
     ],
@@ -486,7 +486,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Alberta?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one full tenancy month's written notice, received before the first day of that month. A weekly tenancy needs one tenancy week. A fixed-term lease ends on its last day without notice, unless your agreement says otherwise.",
+      "For a month-to-month tenancy, at least one full tenancy month's written notice, served on or before the first day of that tenancy month. A weekly tenancy needs one tenancy week. A fixed-term lease ends on its last day without notice, even if your agreement says notice is required.",
     blocks: [
       { type: "p", text: "Leaving a fixed term early is breaking the lease — you'll want to assign, sublet, or agree with the landlord to limit what you owe." },
     ],
@@ -515,7 +515,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "When do I get my security deposit back in Alberta?",
     category: "Deposits",
     shortAnswer:
-      "Within 10 days of you giving up possession, your landlord must return the full deposit plus interest if there are no deductions, or the balance with a statement of account listing the deductions (or an estimate of deductions, returning any money that won't be used). If an estimate was given, you must receive a final statement and any money owing within 30 days after the tenancy ends. Deductions are only allowed for unpaid rent or damage beyond normal wear and tear.",
+      "Within 10 days of you giving up possession, your landlord must return the full deposit plus interest if there are no deductions, or the balance with a statement of account listing the deductions (or an estimate of deductions, returning any money that won't be used). If an estimate was given, you must receive a final statement and any money owing within 30 days after the tenancy ends. Deductions can include unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not normal wear and tear.",
     blocks: [
       { type: "p", text: "If you disagree with a deduction, ask for the itemized statement and file a claim through the RTDRS or the Alberta Court of Justice. Move-out photos and the inspection report are strong evidence." },
     ],

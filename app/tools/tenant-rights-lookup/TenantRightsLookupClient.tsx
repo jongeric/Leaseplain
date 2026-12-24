@@ -88,7 +88,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     rent_control: "No provincial rent cap. Rent can't be increased until 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. Periodic tenancy notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy.",
     notice_rent_increase: "Periodic tenancy: 3 full tenancy months (monthly), 12 full tenancy weeks (weekly), 90 days (other); none during a fixed term",
     notice_entry: "24 hours written notice",
-    notice_eviction_nonpayment: "14 days",
+    notice_eviction_nonpayment: "At least 14 days",
     notice_landlord_end: "3 tenancy months (monthly periodic, prescribed reason)",
     subletting: "Written landlord consent required. Landlord cannot refuse without reasonable grounds, must give written reasons within 14 days (or consent is deemed), and cannot charge a consent fee.",
     pets: "No-pet clauses are enforceable in Alberta.",

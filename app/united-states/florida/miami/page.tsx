@@ -54,7 +54,7 @@ const miamiRights = [
   "Landlords must return your security deposit within 15 days if they make no claim, or within 30 days with an itemized written statement of deductions.",
   "Florida has no statewide rent control law. Miami-Dade's Tenant's Bill of Rights (2022) was preempted by Florida HB 1417 (effective July 1, 2023) and is no longer enforceable — Florida law prohibits local tenant protection ordinances beyond state law.",
   "For non-payment of rent, your landlord must give you a written 3-day notice (excluding weekends and legal holidays) before filing for eviction.",
-  "Landlords must give at least 12 hours advance notice before entering your unit for non-emergency repairs or inspections, and may only enter at reasonable times.",
+  "Under Fla. Stat. § 83.53, landlords must give at least 24 hours' advance notice before entering for repairs, and may enter only at reasonable times (between 7:30 a.m. and 8:00 p.m.).",
   "For a lease violation other than non-payment, landlords must give 7 days written notice to cure the violation before proceeding with eviction.",
   "Landlords have a duty to maintain the rental unit in a habitable condition, including working plumbing, structural integrity, pest control, and compliance with building codes — this obligation cannot be waived in the lease.",
 ];

@@ -30,7 +30,7 @@ const californiaProtections = [
 ];
 
 const cities = [
-  { name: "Los Angeles", href: "/united-states/california/los-angeles", desc: "LA RSO, HCIDLA, rent stabilization for pre-1978 buildings" },
+  { name: "Los Angeles", href: "/united-states/california/los-angeles", desc: "LA RSO, LAHD, rent stabilization for pre-1978 buildings" },
 ];
 
 const faqItems = [

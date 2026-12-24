@@ -25,7 +25,7 @@ const protections = [
   "Deposits must be returned within 30 days of move-out, with an itemized written statement of any deductions.",
   "HB 404 also added a statutory duty of habitability — landlords must keep units fit for human habitation.",
   "No rent control: state law preempts any Georgia city or county from capping rent.",
-  "Eviction is a court process (a 'dispossessory' action). A landlord must demand possession before filing, and only a court order can remove a tenant.",
+  "Eviction is a court process (a 'dispossessory' action). Under HB 404 (O.C.G.A. § 44-7-50(c)), for non-payment of rent a landlord must give a 3-business-day written notice to pay or vacate before filing, and only a court order can remove a tenant.",
   "No statutory notice period is fixed for routine landlord entry — the lease governs.",
   "For a month-to-month tenancy, a landlord must give 60 days' notice to terminate; a tenant must give 30 days.",
 ];

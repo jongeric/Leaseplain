@@ -45,7 +45,7 @@ const ROWS: Array<{
   { state: "Illinois", href: "/united-states/illinois", max: "No statewide cap (Chicago: 1 month)", deadline: "30–45 days", statute: "765 ILCS 710 / 765 ILCS 715; Chicago RLTO", note: "No state cap. Landlords with 5+ units must give an itemized statement within 30 days and refund within 45. Chicago's RLTO adds interest and stricter deadlines." },
   { state: "Washington", href: "/united-states/washington", max: "No statutory cap (Seattle: 1 month)", deadline: "30 days", statute: "RCW 59.18.260–.280", note: "No state dollar cap, but a written move-in condition checklist is required. Seattle caps deposits at one month's rent." },
   { state: "Georgia", href: "/united-states/georgia", max: "2 months' rent", deadline: "30 days", statute: "O.C.G.A. § 44-7; HB 404 (2024)", note: "The 2024 Safe at Home Act set Georgia's first deposit cap at two months' rent and requires an itemized refund within 30 days." },
-  { state: "Pennsylvania", href: "/united-states/pennsylvania", max: "2 months (year 1) / 1 month (after)", deadline: "30 days", statute: "68 Pa. Stat. § 250.511a–b", note: "Tiered cap, with interest after five years. Missing the 30-day itemized refund exposes the landlord to double damages." },
+  { state: "Pennsylvania", href: "/united-states/pennsylvania", max: "2 months (year 1) / 1 month (after)", deadline: "30 days", statute: "68 Pa. Stat. § 250.511a–b", note: "Tiered cap, with annual interest starting in year 3 (after two years, less 1% admin fee). Missing the 30-day itemized refund exposes the landlord to double damages." },
 ];
 
 const faqItems = [

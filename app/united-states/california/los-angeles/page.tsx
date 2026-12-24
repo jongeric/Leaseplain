@@ -14,14 +14,14 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Los Angeles Tenant Rights & Lease Review | LA Rent Control Explained | LeasePlain",
-  description: "Understand your rights as an LA renter: LA Rent Stabilization Ordinance (RSO), AB 1482 statewide rent cap, just cause eviction, security deposit limits, and HCIDLA resources.",
+  description: "Understand your rights as an LA renter: LA Rent Stabilization Ordinance (RSO), AB 1482 statewide rent cap, just cause eviction, security deposit limits, and LAHD resources.",
   path: "/united-states/california/los-angeles",
 });
 
 const faqItems = [
                   {
                     q: "Does LA's RSO apply to my apartment?",
-                    a: "The LA RSO applies to most rental units in buildings built on or before October 1, 1978 in the City of Los Angeles. Check the HCIDLA's online rental registry at housing.lacity.gov to confirm your unit's status. If your building is newer, California's AB 1482 may provide a statewide rent cap and just-cause protections after 12 months of tenancy.",
+                    a: "The LA RSO applies to most rental units in buildings built on or before October 1, 1978 in the City of Los Angeles. Check the Los Angeles Housing Department (LAHD) online rental registry at housing.lacity.gov to confirm your unit's status. If your building is newer, California's AB 1482 may provide a statewide rent cap and just-cause protections after 12 months of tenancy.",
                   },
                   {
                     q: "What is 'just cause' eviction and does it apply in LA?",
@@ -29,11 +29,11 @@ const faqItems = [
                   },
                   {
                     q: "What is the Ellis Act and how does it affect LA tenants?",
-                    a: "The Ellis Act is a California state law that allows landlords to remove all units in a building from the rental market (i.e., go out of the rental business entirely). In LA, Ellis Act evictions of RSO tenants require advance notice (120 days, or one year for seniors/disabled tenants) and payment of relocation assistance. Tenants also have a right of first refusal if the units return to the market within 10 years. Ellis Act abuse is a major issue in LA — contact HCIDLA or an attorney if you receive this notice.",
+                    a: "The Ellis Act is a California state law that allows landlords to remove all units in a building from the rental market (i.e., go out of the rental business entirely). In LA, Ellis Act evictions of RSO tenants require advance notice (120 days, or one year for seniors/disabled tenants) and payment of relocation assistance. Tenants also have a right of first refusal if the units return to the market within 10 years. Ellis Act abuse is a major issue in LA — contact LAHD or an attorney if you receive this notice.",
                   },
                   {
                     q: "How much is the security deposit limit in Los Angeles?",
-                    a: "California law (as amended by AB 12 effective July 2024) caps security deposits at 1 month's rent for unfurnished units and 2 months' rent for furnished units. This limit applies to all LA landlords. The deposit must be returned within 21 days of move-out along with an itemized statement of any deductions. Landlords cannot deduct for normal wear and tear.",
+                    a: "California law (Civil Code § 1950.5, amended by AB 12 effective July 1, 2024) caps security deposits at 1 month's rent for all residential units (furnished or unfurnished), with a narrow exception allowing qualifying small landlords (natural persons owning ≤2 properties and ≤4 total units) to charge up to 2 months' rent. The deposit must be returned within 21 days of move-out along with an itemized statement of any deductions. Landlords cannot deduct for normal wear and tear.",
                   },
 ];
 
@@ -49,31 +49,31 @@ const speakableSchema = {
 };
 
 const laTenantProtections = [
-  "The LA Rent Stabilization Ordinance (RSO) applies to most rental units built on or before October 1, 1978 in the City of Los Angeles — covering roughly 650,000 units — and limits annual rent increases to a percentage set each year by HCIDLA.",
+  "The LA Rent Stabilization Ordinance (RSO) applies to most rental units built on or before October 1, 1978 in the City of Los Angeles — covering roughly 650,000 units — and limits annual rent increases to a percentage set each year by LAHD.",
   "AB 1482 (California Tenant Protection Act, 2019) provides a statewide rent cap of 5% plus local CPI (maximum 10%) for most residential units not covered by a local ordinance like the RSO, for tenants who have lived in the unit for 12+ months.",
   "Just Cause eviction requirements apply citywide under both the RSO and AB 1482: after 12 months of tenancy, landlords need a legally recognized reason — non-payment, lease violation, owner move-in, etc. — to terminate a tenancy.",
   "Security deposits are capped at 1 month's rent under California Civil Code 1950.5 (as amended by AB 12, effective July 2024) — a small-landlord exception (2 or fewer rental properties, 4 or fewer total units) allows up to 2 months' rent regardless of whether the unit is furnished. Landlords must return deposits within 21 days of move-out.",
-  "The LA Housing + Community Investment Department (HCIDLA) administers the RSO, accepts complaints about unlawful rent increases, and can order landlords to reduce illegal rents.",
+  "The Los Angeles Housing Department (LAHD, formerly HCIDLA) administers the RSO, accepts complaints about unlawful rent increases, and can order landlords to reduce illegal rents.",
   "Landlords must give at least 24 hours advance written notice before entering a unit for non-emergency repairs, inspections, or showings under California Civil Code 1954.",
   "Tenants in RSO buildings have the right to request relocation assistance when evicted for no-fault reasons such as owner move-in, substantial remodel, or Ellis Act withdrawal — amounts vary by unit and household type.",
   "No-fault evictions under the RSO (e.g., owner move-in, Ellis Act) require payment of relocation assistance — in 2024 amounts ranged from approximately $8,800 to over $23,000 depending on unit size, tenancy length, and household circumstances.",
 ];
 
 const laLeaseRedFlags = [
-  "Rent increases above the RSO allowable amount — if your unit was built before October 1978, any rent increase exceeding the current RSO cap (typically 3–5% in recent years) without prior HCIDLA approval may be illegal.",
+  "Rent increases above the RSO allowable amount — if your unit was built before October 1978, any rent increase exceeding the current RSO cap (typically 3–5% in recent years) without prior LAHD approval may be illegal.",
   "Unlawful eviction tactics and cash-for-keys pressure — under RSO, a landlord offering cash-for-keys must provide at minimum the statutory relocation assistance amount; accepting less may waive your rights if not negotiated carefully.",
-  "Sublease restrictions in RSO buildings — California Civil Code 1995.310 allows landlords to withhold consent to sublease only on reasonable grounds; outright bans on subletting in RSO units may be unenforceable in some circumstances.",
+  "Sublease and roommate restrictions in RSO buildings — LA RSO rules (LAMC § 151.09) govern additional occupants and lease compliance; review any blanket sublease or roommate restriction against current LAHD RSO guidance.",
   "\"No-cause eviction\" language in leases for city-covered buildings — any lease clause purporting to allow no-cause eviction after 12 months in an RSO or AB 1482 unit is unenforceable and may constitute landlord harassment.",
-  "Missing or incomplete rent stabilization disclosure — HCIDLA rules require landlords of RSO units to notify tenants in writing of their RSO rights at the start of tenancy; absence of this disclosure is itself a violation.",
+  "Missing or incomplete rent stabilization disclosure — LAHD rules require landlords of RSO units to notify tenants in writing of their RSO rights at the start of tenancy; absence of this disclosure is itself a violation.",
   "Waiver of habitability rights — California law (Civ. Code 1942.1) prohibits landlords from requiring tenants to waive the implied warranty of habitability; any such clause is void and unenforceable.",
 ];
 
 const laResources = [
-  { name: "LA Housing + Community Investment Dept (HCIDLA)", desc: "Administers the RSO, handles rent increase complaints, and registers rental units. File complaints at housing.lacity.gov." },
+  { name: "Los Angeles Housing Department (LAHD)", desc: "Administers the RSO, handles rent increase complaints, and registers rental units. File complaints at housing.lacity.gov." },
   { name: "LA County Dept of Consumer & Business Affairs", desc: "Provides free tenant-landlord mediation, information about the unincorporated LA County rental market, and housing resources." },
   { name: "Bet Tzedek Legal Services", desc: "Provides free civil legal help to low-income LA residents including tenant representation in eviction court and lease counseling." },
   { name: "ACCE (Alliance of Californians for Community Empowerment)", desc: "Tenant organizing and advocacy group active in LA neighborhoods; runs tenant hotlines and workshops on RSO rights." },
-  { name: "LA Rent Adjustment Commission", desc: "Hears appeals of HCIDLA decisions on RSO rent adjustments; tenants can participate in hearings affecting their building." },
+  { name: "LA Rent Adjustment Commission", desc: "Hears appeals of LAHD decisions on RSO rent adjustments; tenants can participate in hearings affecting their building." },
 ];
 
 export default function LosAngelesPage() {
@@ -144,7 +144,7 @@ export default function LosAngelesPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">The LA Rent Stabilization Ordinance &amp; AB 1482</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Los Angeles operates a two-tiered system of tenant protections. The <strong>LA Rent Stabilization
-                  Ordinance (RSO)</strong>, administered by HCIDLA, applies to most rental units in buildings built
+                  Ordinance (RSO)</strong>, administered by LAHD, applies to most rental units in buildings built
                   on or before October 1, 1978 — roughly 650,000 units citywide. RSO units have strict rent increase
                   limits set annually and require just cause for eviction regardless of tenancy length.
                 </p>
@@ -173,7 +173,7 @@ export default function LosAngelesPage() {
                 <h3 className="font-semibold text-blue-900 mb-3">Is My LA Unit Under RSO or AB 1482?</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   If your building was built before October 1, 1978 and contains two or more units, it is
-                  most likely RSO-covered. You can verify by searching the HCIDLA&apos;s online rental registry
+                  most likely RSO-covered. You can verify by searching LAHD&apos;s online rental registry
                   at <strong>housing.lacity.gov</strong>. If the building was built after 1978 but before 2009
                   (i.e., more than 15 years old), AB 1482 likely applies — check whether you&apos;ve lived there
                   more than 12 months, which triggers just-cause protections. Single-family homes, condos, and

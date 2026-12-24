@@ -26,7 +26,7 @@ export const metadata: Metadata = buildMetadata({
 // Verified against state statutes (Oct 2026). Pending licensed US legal review.
 const ROWS: Array<{ state: string; href?: string; notice: string; hours: string; law: string; note: string }> = [
   { state: "California", href: "/united-states/california", notice: "24 hours, written", hours: "Normal business hours", law: "Cal. Civ. Code § 1954", note: "24 hours' written notice for repairs, inspections, or showings; entry during normal business hours. No notice for a genuine emergency or if you consent." },
-  { state: "Florida", href: "/united-states/florida", notice: "12 hours", hours: "7:30 a.m. – 8:00 p.m.", law: "Fla. Stat. § 83.53", note: "At least 12 hours' notice for repairs, and entry only between 7:30 a.m. and 8 p.m. Entry must be for a reasonable purpose." },
+  { state: "Florida", href: "/united-states/florida", notice: "24 hours", hours: "7:30 a.m. – 8:00 p.m.", law: "Fla. Stat. § 83.53", note: "At least 24 hours' notice for repairs, and entry only between 7:30 a.m. and 8 p.m. Entry must be for a reasonable purpose." },
   { state: "New York", href: "/united-states/new-york", notice: "Reasonable notice (no fixed statute)", hours: "Reasonable hours", law: "Lease + case law; NYC rules", note: "No statewide hours rule. Courts expect reasonable advance notice (commonly treated as ~24 hours), and your lease or a local rule (e.g., NYC) may set specifics." },
   { state: "Texas", href: "/united-states/texas", notice: "Set by the lease", hours: "Per lease", law: "Tex. Prop. Code (no general entry statute)", note: "Texas has no general statutory notice period for entry — the lease governs. If your lease is silent, insist on reasonable advance notice in writing." },
   { state: "Illinois", href: "/united-states/illinois", notice: "Reasonable (Chicago: 2 days)", hours: "Reasonable hours", law: "State: none general; Chicago RLTO", note: "No statewide entry statute. Chicago's RLTO requires at least 2 days' notice and entry at reasonable times; elsewhere the lease governs." },
@@ -38,11 +38,11 @@ const ROWS: Array<{ state: string; href?: string; notice: string; hours: string;
 const faqItems = [
   {
     q: "Can my landlord enter without notice?",
-    a: "Only in a genuine emergency (fire, flood, burst pipe) or if you consent at the time. For routine entry — repairs, inspections, showings — most states require advance notice. California requires 24 hours' written notice and Florida 12 hours; New York, Texas, and Illinois rely on a 'reasonable notice' standard or your lease (Chicago requires 2 days).",
+    a: "Only in a genuine emergency (fire, flood, burst pipe) or if you consent at the time. For routine entry — repairs, inspections, showings — most states require advance notice. California requires 24 hours' written notice and Florida requires 24 hours' notice for repairs; New York, Texas, and Illinois rely on a 'reasonable notice' standard or your lease (Chicago requires 2 days).",
   },
   {
     q: "How much notice does a landlord have to give to enter?",
-    a: "It varies by state. California: 24 hours, written, during business hours. Florida: 12 hours, between 7:30 a.m. and 8 p.m. New York, Texas, and Illinois have no fixed statewide hours rule, so your lease (or a local ordinance like Chicago's 2-day rule) controls — with reasonable advance notice expected.",
+    a: "It varies by state. California: 24 hours, written, during business hours. Florida: 24 hours for repairs, between 7:30 a.m. and 8 p.m. New York, Texas, and Illinois have no fixed statewide hours rule, so your lease (or a local ordinance like Chicago's 2-day rule) controls — with reasonable advance notice expected.",
   },
   {
     q: "What if my state has no entry-notice law?",
@@ -91,7 +91,7 @@ export default function LandlordEntryRulesByStatePage() {
             <div className="max-w-5xl mx-auto space-y-10">
               <KeyTakeaways items={[
                 "Entry without notice is only for a <strong>genuine emergency</strong> (fire, flood, burst pipe) or with your consent.",
-                "Routine-entry notice: <strong>California 24 hours (written), Florida 12 hours</strong>; NY, TX, and IL use a &ldquo;reasonable notice&rdquo; standard (Chicago: 2 days).",
+                "Routine-entry notice: <strong>California 24 hours (written), Florida 24 hours (for repairs)</strong>; NY, TX, and IL use a &ldquo;reasonable notice&rdquo; standard (Chicago: 2 days).",
                 "Florida entry hours are <strong>7:30 a.m.–8 p.m.</strong>; California entry is during business hours.",
                 "Where there's <strong>no entry-notice law</strong>, your lease controls — get the requirement in writing.",
                 "Repeated entry without reasonable notice can <strong>breach your right to quiet enjoyment</strong> — keep an entry log.",
@@ -138,7 +138,7 @@ export default function LandlordEntryRulesByStatePage() {
                 <h2 className="text-2xl font-bold text-slate-900">The big picture</h2>
                 <p className="text-slate-700 leading-relaxed">
                   US entry rules split into two camps. <strong>California and Florida</strong> set a clear
-                  statutory rule (24 hours / 12 hours and specific hours). <strong>New York, Texas, and
+                  statutory rule (24 hours' notice and specific entry hours). <strong>New York, Texas, and
                   Illinois</strong> have no fixed statewide rule, so the lease controls — with courts
                   expecting reasonable notice, and cities like <strong>Chicago</strong> adding a 2-day
                   requirement. Everywhere, a genuine emergency is the exception.

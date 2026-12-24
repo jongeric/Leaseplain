@@ -145,7 +145,7 @@ export default function AlbertaEvictionProcessPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">How to Respond</h2>
-                  <p className="text-slate-700 leading-relaxed">If you disagree with a notice, don&apos;t just move out. For unpaid rent, paying what&apos;s owed can cancel the notice. Otherwise, you can make your case at the <strong>RTDRS</strong> (a faster, cheaper alternative to court) or in the <strong>Alberta Court of Justice</strong>. There&apos;s a modest filing fee, and you can present evidence at a hearing.</p>
+                  <p className="text-slate-700 leading-relaxed">If you disagree with a notice, don&apos;t just move out. For unpaid rent, paying what&apos;s owed can cancel the notice. Otherwise, you can make your case at the <strong>RTDRS</strong> (a faster, cheaper alternative to court) or in the <strong>Alberta Court of Justice</strong>. The RTDRS charges a $75 filing fee for claims of $7,500 or less and $150 above that, with fee waivers available, and you can present evidence at a hearing.</p>
                 </div>
 
                 <div>

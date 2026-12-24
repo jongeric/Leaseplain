@@ -175,6 +175,15 @@ export default async function ProvinceLegalHelpPage({ params }: { params: Promis
                     Check My Lease
                   </Link>
                 </div>
+                <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+                  <h3 className="font-semibold text-slate-900 mb-1.5 text-sm">Represent tenants in {p.name}?</h3>
+                  <p className="text-xs text-slate-600 leading-relaxed mb-3">
+                    Verified lawyers in good standing with the {p.lawSociety} can get a free listing in our {p.name} city directory.
+                  </p>
+                  <Link href="/for-lawyers" className="text-xs font-semibold text-indigo-700 hover:underline">
+                    Get listed free →
+                  </Link>
+                </div>
               </aside>
             </div>
           </section>

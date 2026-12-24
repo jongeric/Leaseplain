@@ -72,7 +72,7 @@ United States, by state:
 
 - [Ontario 2027 Guideline — 1.9%](https://leaseplain.com/blog/ontario-rent-increase-2027-guideline)
 - [Ontario 2026 Guideline — 2.1%](https://leaseplain.com/blog/ontario-rent-increase-guideline-2026)
-- [BC 2026 Limit — 2.3%](https://leaseplain.com/blog/bc-rent-increase-2026)
+- [BC 2026 & 2027 Limit — 2.3% / 2.2%](https://leaseplain.com/blog/bc-rent-increase-2026)
 - [How to Dispute a Rent Increase (Ontario)](https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario)
 - [Above-Guideline Increases (Ontario)](https://leaseplain.com/blog/above-guideline-rent-increase-ontario)
 
@@ -113,6 +113,11 @@ United States, by state:
 - [Editorial Policy](https://leaseplain.com/editorial-policy): How LeasePlain researches and reviews legal content
 - [Methodology](https://leaseplain.com/methodology): How the lease analysis works
 - [Full index for AI agents](https://leaseplain.com/llms-full.txt): Complete list of guides and pages
+
+## Legal Help & Directory
+
+- [Find a Tenant Lawyer or Legal Aid (30 Canadian Cities)](https://leaseplain.com/tenant-lawyer): Free legal clinics, duty counsel, Ontario paralegals, and tenant-rights lawyers across all 10 provinces
+- [For Tenant-Rights Lawyers & Paralegals](https://leaseplain.com/for-lawyers): Free verified directory listings across 30 Canadian cities
 
 ## About
 

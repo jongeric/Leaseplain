@@ -15,25 +15,53 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "For Tenant-Rights Lawyers & Paralegals | Grow Your Practice With LeasePlain",
-  description: "LeasePlain connects tenant-rights lawyers and licensed paralegals with renters who need help. Get listed in our directory, reach high-intent clients, and build your reputation defending renters' rights.",
+  title: "Get Listed as a Tenant-Rights Lawyer or Paralegal | LeasePlain Canada",
+  description: "Reach Canadian renters facing eviction notices, rent increases, and landlord disputes. Verified tenant-rights lawyers across all 10 provinces and licensed Ontario paralegals can get a free basic listing in LeasePlain's 30-city directory.",
   path: "/for-lawyers",
-  ogTitle: "For Tenant-Rights Lawyers & Paralegals | LeasePlain",
-  ogDescription: "Reach renters who need representation, get listed in our directory, and grow your tenant-rights practice.",
+  ogTitle: "For Tenant-Rights Lawyers & Paralegals Across Canada | LeasePlain",
+  ogDescription: "Get listed free in LeasePlain's 30-city Canadian directory for verified tenant-rights lawyers and licensed Ontario paralegals.",
   image: { url: "https://leaseplain.com/og/for-lawyers.png", width: 1200, height: 630 },
 });
 
 const benefits = [
-  { icon: Users, title: "High-intent clients", desc: "Renters find you at the exact moment they're facing an eviction, a bad-faith N12, or a landlord who won't repair — not cold traffic." },
-  { icon: TrendingUp, title: "Authority & backlinks", desc: "A profile on a trusted, jurisdiction-specific tenant-rights platform strengthens your reputation and your search presence." },
-  { icon: BadgeCheck, title: "Verified & credible", desc: "We verify LSO licensing before any listing goes live, so renters trust who they find here — and so do you." },
-  { icon: Scale, title: "Aligned with your mission", desc: "LeasePlain exists to help renters understand and defend their rights. Listing here signals you're on their side." },
+  {
+    icon: Users,
+    title: "High-intent renter enquiries",
+    desc: "Renters find your profile while researching an eviction notice, an illegal rent increase, a withheld deposit, or a landlord who won't repair — not cold directory browsing.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Local authority & direct link",
+    desc: "A verified profile on a jurisdiction-specific tenant-rights platform links directly to your firm website and puts your practice in front of renters in the cities you serve.",
+  },
+  {
+    icon: BadgeCheck,
+    title: "Verified provincial licensing",
+    desc: "We confirm standing with your provincial law society (LSO, LSBC, LSA, Barreau du Québec, LSM, NSBS, LSS, LSNB, LSPEI, or LSNL) before any listing goes live.",
+  },
+  {
+    icon: Scale,
+    title: "Built specifically for tenant representation",
+    desc: "LeasePlain is dedicated to helping renters understand residential tenancy law. Listing here signals to tenants that your practice handles residential tenancy matters.",
+  },
 ];
 
 const steps = [
-  { n: 1, title: "Apply to be listed", desc: "Tell us about your practice and the cities you serve. Takes two minutes." },
-  { n: 2, title: "We verify your licence", desc: "We confirm your standing with the Law Society of Ontario before publishing." },
-  { n: 3, title: "Renters find you", desc: "Your profile appears in our city directory where tenants are actively looking for representation." },
+  {
+    n: 1,
+    title: "Submit your practice details",
+    desc: "Share your name, firm, province, cities served, and practice focus using the form below. It takes about two minutes.",
+  },
+  {
+    n: 2,
+    title: "We verify your credentials",
+    desc: "We confirm your standing in the public directory of your provincial law society (or clinic directory for community legal clinics) before publishing.",
+  },
+  {
+    n: 3,
+    title: "Renters contact you directly",
+    desc: "Your verified profile appears on your city's tenant legal help page with a direct link to your website or intake contact.",
+  },
 ];
 
 const tiers = [
@@ -45,8 +73,8 @@ const tiers = [
     features: [
       "Verified profile in the directory",
       "Listed in one city",
-      "Direct contact link",
-      "“Defends renters' rights” designation",
+      "Direct contact / website link",
+      "Verified provincial licensing check",
     ],
     cta: "Get listed free",
   },
@@ -74,27 +102,36 @@ const tiers = [
       "Exclusive sponsor of a city or practice area",
       "Banner placement on that city's page",
       "First right of referral for local leads",
+      "Co-authored local guides",
     ],
-    cta: "Enquire about sponsorship",
+    cta: "Inquire about sponsorship",
   },
 ];
 
 const faqItems = [
   {
     q: "Who can be listed in the LeasePlain directory?",
-    a: "Licensed paralegals and lawyers in good standing with the Law Society of Ontario who take residential tenant matters, as well as community legal clinics and tenant advocates. We verify licensing before any listing is published.",
+    a: "Lawyers in good standing with any Canadian provincial or territorial law society who handle residential tenant matters, licensed paralegals in good standing with the Law Society of Ontario (who may represent tenants at the Ontario LTB), community legal clinics, and established tenant advocacy organizations. We verify credentials before publishing any listing.",
+  },
+  {
+    q: "Which provinces and cities does the directory cover?",
+    a: "LeasePlain currently has dedicated city directory pages across 30 cities in all 10 Canadian provinces — including Toronto, Ottawa, Mississauga, Hamilton, Brampton, London, Kitchener, Waterloo, Kingston, Oshawa, Vancouver, Burnaby, Surrey, Victoria, Calgary, Edmonton, Montreal, Quebec City, Laval, Winnipeg, Brandon, Halifax, Dartmouth, Regina, Saskatoon, Moncton, Fredericton, Saint John, Charlottetown, and St. John's. If you serve another Canadian city or a US state, apply and note your service area.",
   },
   {
     q: "How much does it cost to be listed?",
-    a: "A basic verified listing is free. Featured placement and city sponsorship are available to the founding cohort now and are arranged directly with us — use the form below to start the conversation.",
+    a: "A basic verified listing is free. Featured placement and city sponsorship are open to our founding cohort and are arranged directly with us — submit the form below and select the option you are interested in.",
   },
   {
-    q: "How do referrals work?",
-    a: "Renters contact you directly through your listing. For sponsors and featured members, we can route qualified local enquiries to you first. We're building lead-routing carefully and transparently — tell us your capacity and preferences when you apply.",
+    q: "Which law societies do you verify?",
+    a: "We check public standing with the relevant regulator for your province: Law Society of Ontario (LSO, for lawyers and licensed paralegals), Law Society of British Columbia (LSBC), Law Society of Alberta (LSA), Barreau du Québec, Law Society of Manitoba (LSM), Nova Scotia Barristers' Society (NSBS), Law Society of Saskatchewan (LSS), Law Society of New Brunswick (LSNB), Law Society of Prince Edward Island (LSPEI), and Law Society of Newfoundland and Labrador (LSNL).",
   },
   {
-    q: "Is this only for Ontario?",
-    a: "We're launching in Ontario, where licensed paralegals can represent tenants at the Landlord and Tenant Board. We're expanding to other provinces — apply now and tell us your region so we can prioritize it.",
+    q: "What appears on my profile and how do renters contact me?",
+    a: "Verified listings show your name, firm or clinic name, cities served, areas of residential tenancy focus, and a direct link to your website or contact page. Renters contact you directly through your listing. For featured members and city sponsors, we can also discuss routing local enquiries based on your capacity and preferences.",
+  },
+  {
+    q: "Can licensed paralegals outside Ontario be listed?",
+    a: "Independent licensed paralegal representation at residential tenancy tribunals is specific to Ontario (regulated by the Law Society of Ontario). Outside Ontario, we list lawyers in good standing with their provincial law society, community legal clinics, and recognized tenant advocacy organizations.",
   },
 ];
 
@@ -104,16 +141,16 @@ export default function ForLawyersPage() {
     "@type": "Service",
     name: "LeasePlain Directory for Tenant-Rights Lawyers & Paralegals",
     description:
-      "A directory connecting Ontario tenant-rights lawyers and licensed paralegals with renters who need representation.",
+      "A 30-city Canadian directory connecting verified tenant-rights lawyers across all 10 provinces and licensed Ontario paralegals with renters who need representation.",
     url: "https://leaseplain.com/for-lawyers",
     provider: { "@type": "Organization", name: "LeasePlain", url: "https://leaseplain.com" },
-    areaServed: "Ontario, Canada",
-    audience: { "@type": "Audience", audienceType: "Tenant-rights lawyers and licensed paralegals" },
+    areaServed: "Canada",
+    audience: { "@type": "Audience", audienceType: "Tenant-rights lawyers, licensed Ontario paralegals, and community legal clinics" },
   };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(proServiceSchema).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(proServiceSchema).replace(/</g, "\u003c") }} />
       <div className="flex flex-col min-h-full">
         <Navbar />
         <main>
@@ -126,22 +163,24 @@ export default function ForLawyersPage() {
               />
               <div className="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-4 py-1.5 text-sm font-semibold mb-6">
                 <Scale className="w-4 h-4" aria-hidden="true" />
-                For tenant-rights lawyers &amp; paralegals
+                For tenant-rights lawyers &amp; paralegals across Canada
               </div>
               <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-5 max-w-3xl">
-                Grow your tenant-rights practice where renters are already looking
+                Grow your tenant-rights practice where Canadian renters are already looking
               </h1>
-              <p className="text-lg text-indigo-100 leading-relaxed max-w-2xl mb-8">
-                Every day, Ontario renters come to LeasePlain to understand an eviction notice, a rent
-                increase, or a landlord who won&apos;t make repairs. Get listed where they&apos;re
-                looking for someone to fight for them — and build your authority defending renters&apos; rights.
+              <p className="speakable-summary text-lg text-indigo-100 leading-relaxed max-w-2xl mb-8">
+                Tenant-rights lawyers across all 10 Canadian provinces and licensed Ontario paralegals
+                can get a free verified listing in LeasePlain&apos;s 30-city directory. Renters come
+                here when facing an eviction notice, rent increase, deposit dispute, or repair issue
+                — ready to find qualified help for the LTB, RTB, RTDRS, TAL, or their provincial
+                tenancy office.
               </p>
               <div className="flex flex-wrap gap-3">
                 <a href="#get-listed" className="inline-flex items-center gap-2 bg-white text-indigo-800 font-semibold px-6 py-3.5 rounded-xl hover:bg-indigo-50 transition-colors">
-                  Get listed <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                  Get listed free <ChevronRight className="w-4 h-4" aria-hidden="true" />
                 </a>
                 <Link href="/tenant-lawyer" className="inline-flex items-center gap-2 bg-indigo-600/40 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-indigo-600/60 transition-colors">
-                  <Search className="w-4 h-4" aria-hidden="true" /> See the directory
+                  <Search className="w-4 h-4" aria-hidden="true" /> Browse the 30-city directory
                 </Link>
               </div>
             </div>
@@ -150,10 +189,11 @@ export default function ForLawyersPage() {
           {/* Why list */}
           <section className="py-16 px-4 bg-surface">
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-3xl font-bold text-ink mb-3">Why list with LeasePlain</h2>
+              <h2 className="text-3xl font-bold text-ink mb-3">Why list your practice on LeasePlain</h2>
               <p className="text-muted max-w-2xl mb-10">
-                We&apos;re not a generic lawyer directory. We&apos;re a tenant-rights platform, so the
-                people who find you already understand their problem and are ready to act.
+                We&apos;re not a generic lawyer directory. We&apos;re a dedicated residential tenancy
+                platform, so the renters who find you already understand their notice or dispute and
+                are looking for jurisdiction-specific representation.
               </p>
               <div className="grid sm:grid-cols-2 gap-6">
                 {benefits.map((b) => (
@@ -172,7 +212,7 @@ export default function ForLawyersPage() {
           {/* How it works */}
           <section className="py-16 px-4 bg-surface-2 border-y border-line">
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-3xl font-bold text-ink mb-10">How it works</h2>
+              <h2 className="text-3xl font-bold text-ink mb-10">How getting listed works</h2>
               <div className="grid sm:grid-cols-3 gap-6">
                 {steps.map((s) => (
                   <div key={s.n} className="relative rounded-2xl bg-card border border-line p-6">
@@ -207,15 +247,15 @@ export default function ForLawyersPage() {
                   >
                     {t.highlight && (
                       <span className="absolute -top-3 left-1/2 -translate-x-1/2 inline-flex items-center gap-1 bg-brand text-brand-fg text-xs font-bold px-3 py-1 rounded-full">
-                        <Star className="w-3 h-3" aria-hidden="true" /> Most visible
+                        <Star className="w-3 h-3" aria-hidden="true" /> Founding cohort
                       </span>
                     )}
-                    <h3 className="font-bold text-lg text-ink">{t.name}</h3>
-                    <p className="text-sm text-muted mb-3">{t.tagline}</p>
-                    <p className="text-2xl font-extrabold text-ink mb-5">{t.price}</p>
-                    <ul className="space-y-2.5 mb-7 flex-1">
+                    <h3 className="text-xl font-bold text-ink mb-1">{t.name}</h3>
+                    <p className="text-xs text-muted mb-4">{t.tagline}</p>
+                    <p className="text-3xl font-bold text-ink mb-6">{t.price}</p>
+                    <ul className="space-y-2.5 text-sm text-muted mb-8 flex-1">
                       {t.features.map((f) => (
-                        <li key={f} className="flex items-start gap-2.5 text-sm text-muted">
+                        <li key={f} className="flex items-start gap-2.5">
                           <span className="w-4 h-4 rounded-full bg-brand-soft flex items-center justify-center flex-shrink-0 mt-0.5">
                             <Check className="w-2.5 h-2.5 text-brand" aria-hidden="true" />
                           </span>
@@ -244,10 +284,11 @@ export default function ForLawyersPage() {
             <div className="max-w-5xl mx-auto">
               <div className="flex items-center gap-2 mb-5">
                 <MapPin className="w-5 h-5 text-brand" aria-hidden="true" />
-                <h2 className="text-2xl font-bold text-ink">Claim your city</h2>
+                <h2 className="text-2xl font-bold text-ink">30 Canadian cities ready for listings</h2>
               </div>
               <p className="text-muted mb-6 max-w-2xl">
-                The directory covers Ontario&apos;s major rental markets. Get listed in the cities you serve.
+                Our directory spans all 10 provinces. Click any city to see its live tenant legal
+                help page, or apply below to get listed in the cities you serve.
               </p>
               <div className="flex flex-wrap gap-2">
                 {DIRECTORY_CITIES.map((c) => (
@@ -257,13 +298,13 @@ export default function ForLawyersPage() {
                     className="inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-4 py-2 text-sm font-medium text-ink hover:border-brand hover:text-brand transition-colors"
                   >
                     <MapPin className="w-3.5 h-3.5" aria-hidden="true" /> {c.name}
+                    <span className="text-xs text-muted">{c.province}</span>
                   </Link>
                 ))}
               </div>
             </div>
           </section>
 
-          {/* Get listed + form */}
           {/* SEO plan P15: backlink badge for verified listings */}
           <section id="badge" className="py-14 px-4 bg-surface scroll-mt-20">
             <div className="max-w-3xl mx-auto">
@@ -271,7 +312,7 @@ export default function ForLawyersPage() {
               <p className="text-muted leading-relaxed mb-5">
                 Once your listing is verified and live, add the &ldquo;Listed on LeasePlain&rdquo; badge to your
                 website so clients can find your city page. Replace <code className="px-1 rounded bg-surface-2">toronto</code> with
-                your city from the list above.
+                your city slug from the list above.
               </p>
               <div className="flex items-center gap-6 flex-wrap mb-5">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -290,13 +331,14 @@ export default function ForLawyersPage() {
                 </div>
                 <h2 className="text-3xl font-bold text-ink mb-3">Get listed</h2>
                 <p className="text-muted leading-relaxed mb-5">
-                  Tell us about your practice. We verify LSO licensing before any listing goes live, and
-                  we&apos;ll follow up about featured placement or sponsorship if you&apos;re interested.
+                  Tell us about your practice. We verify licensing with your provincial law society
+                  before any listing goes live, and we&apos;ll follow up about featured placement
+                  or city sponsorship if you&apos;re interested.
                 </p>
                 <ul className="space-y-2 text-sm text-muted">
-                  <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-brand mt-0.5 flex-shrink-0" aria-hidden="true" /> Free basic listing during launch.</li>
-                  <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-brand mt-0.5 flex-shrink-0" aria-hidden="true" /> Verified, credible, and tenant-focused.</li>
-                  <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-brand mt-0.5 flex-shrink-0" aria-hidden="true" /> No long-term commitment.</li>
+                  <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-brand mt-0.5 flex-shrink-0" aria-hidden="true" /> Free basic listing for verified lawyers, Ontario paralegals, and legal clinics.</li>
+                  <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-brand mt-0.5 flex-shrink-0" aria-hidden="true" /> Covers 30 cities across all 10 Canadian provinces.</li>
+                  <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-brand mt-0.5 flex-shrink-0" aria-hidden="true" /> Direct link to your firm — no long-term commitment.</li>
                 </ul>
               </div>
               <GetListedForm />
@@ -307,19 +349,20 @@ export default function ForLawyersPage() {
           <section className="py-16 px-4 bg-surface">
             <div className="max-w-5xl mx-auto">
               <div className="max-w-2xl mb-10">
-                <h2 className="text-3xl font-bold text-ink mb-3">A platform built on real tenant-rights expertise</h2>
+                <h2 className="text-3xl font-bold text-ink mb-3">A platform built on sourced provincial tenancy guides</h2>
                 <p className="text-muted leading-relaxed">
-                  You&apos;re not listing on a generic lead site. LeasePlain publishes accurate,
-                  jurisdiction-specific tenant-rights content — reviewed against Ontario&apos;s
-                  Residential Tenancies Act — that renters and search engines trust. Being listed here
-                  associates your practice with that authority.
+                  You&apos;re not listing on a generic lead aggregator. LeasePlain publishes
+                  jurisdiction-specific tenant-rights guides cited directly to official provincial
+                  statutes and tenancy boards across Canada — including Ontario&apos;s LTB, BC&apos;s
+                  RTB, Alberta&apos;s RTDRS, Quebec&apos;s TAL, and Atlantic &amp; Prairie tenancy
+                  offices.
                 </p>
               </div>
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 {[
-                  { icon: FileText, label: "In-depth guides", href: "/blog", desc: "Plain-English coverage of N4s, N12s, rent control, deposits, and more." },
-                  { icon: HelpCircle, label: "Tenant Q&A", href: "/answers", desc: "Direct answers to the exact questions renters ask." },
-                  { icon: TrendingUp, label: "Rent-increase data", href: "/ontario-rent-increase-history", desc: "A citable reference of Ontario's guideline history." },
+                  { icon: FileText, label: "In-depth guides", href: "/blog", desc: "Plain-English coverage of eviction notices, rent caps, deposits, and repairs across Canada." },
+                  { icon: HelpCircle, label: "Tenant Q&A", href: "/answers", desc: "Direct answers to the exact questions renters search before calling a lawyer." },
+                  { icon: TrendingUp, label: "Rent-increase data", href: "/rent-increase-rules-canada", desc: "Citable 2026 & 2027 rent-cap rules across every Canadian province." },
                   { icon: BookOpen, label: "Lease glossary", href: "/glossary", desc: "Definitions for every term in a residential lease." },
                 ].map((c) => (
                   <Link key={c.href} href={c.href} className="group rounded-2xl border border-line bg-card p-5 hover:border-brand transition-colors">
@@ -335,9 +378,9 @@ export default function ForLawyersPage() {
                 <BadgeCheck className="w-5 h-5 text-brand flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <p className="text-sm text-muted">
                   <span className="font-semibold text-ink">Contribute your expertise.</span> Featured
-                  members and sponsors can be credited as reviewers on relevant guides — real E-E-A-T
-                  authority that benefits both your practice and the renters we serve. Ask us about it
-                  when you apply.
+                  members and sponsors can be credited as legal reviewers on guides in their
+                  jurisdiction — building visible credibility with both renters and search engines.
+                  Ask us about it when you apply.
                 </p>
               </div>
             </div>

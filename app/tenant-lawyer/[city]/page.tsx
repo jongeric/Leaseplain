@@ -286,9 +286,13 @@ export default async function TenantLawyerCityPage({
                 <p className="text-slate-600 leading-relaxed mb-4">
                   Take tenant cases in {c.name}? Get listed. We check credentials with the {p.lawSociety} first.
                 </p>
-                <p className="text-sm text-slate-500">Free during launch.</p>
+                <p className="text-sm text-slate-500 mb-3">Basic verified listings are free.</p>
+                <p className="text-sm text-slate-600">
+                  Want featured placement, multi-city coverage, or city sponsorship?{" "}
+                  <Link href="/for-lawyers" className="text-indigo-700 font-semibold hover:underline">See all options for legal professionals →</Link>
+                </p>
               </div>
-              <GetListedForm />
+              <GetListedForm defaultCity={c.name} defaultProvince={p.name} lawSociety={p.lawSociety} />
             </div>
           </section>
         </main>

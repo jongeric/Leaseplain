@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import GetListedForm from "@/components/GetListedForm";
+import FAQAccordion from "@/components/FAQAccordion";
 import { ChevronRight, Scale, MapPin, Phone, Info } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS } from "@/lib/legalHelp";
 import { buildMetadata } from "@/lib/seo";
@@ -12,10 +13,10 @@ import { provinceHelpPath } from "@/lib/provinceHelp";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Find a Tenant Lawyer, Paralegal or Advocate in Canada | LeasePlain",
-  description: "How to get tenant legal help across Ontario, BC, and Alberta — community legal clinics, duty counsel, paralegals, advocates, and lawyers. Find help by city, and see who can represent you at the LTB, RTB, or RTDRS.",
+  title: "Find a Tenant Lawyer, Paralegal or Legal Aid in Canada (30 Cities) | LeasePlain",
+  description: "How to get tenant legal help across all 10 Canadian provinces — community legal clinics, duty counsel, Ontario paralegals, and tenant-rights lawyers. Browse 30 cities and see who can represent you at the LTB, RTB, RTDRS, TAL, or your provincial tenancy board.",
   path: "/tenant-lawyer",
-  ogDescription: "Clinics, advocates, paralegals, and lawyers — how to get tenant legal help in Ontario, BC, and Alberta, by city.",
+  ogDescription: "Clinics, advocates, paralegals, and tenant-rights lawyers across 30 Canadian cities in all 10 provinces.",
   image: { url: "https://leaseplain.com/og/tenant-lawyer.png", width: 1200, height: 630 },
 });
 
@@ -56,10 +57,19 @@ export default function TenantLawyerHubPage() {
                 <h1 className="text-4xl font-bold text-slate-900">Find a Tenant Lawyer, Paralegal or Advocate</h1>
               </div>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Facing a rent increase, an eviction notice, or a landlord who won&apos;t make repairs?
-                You have more options than you might think — and some of the best ones are free. Here&apos;s
-                how tenant legal help works in Ontario, BC, and Alberta, and how to find it in your city.
+                Facing an eviction notice, an illegal rent increase, a withheld deposit, or a landlord who
+                won&apos;t make repairs? Start with free community legal clinics and duty counsel, or
+                find a licensed Ontario paralegal or provincial tenant-rights lawyer across 30 Canadian
+                cities in all 10 provinces.
               </p>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <a href="#cities" className="inline-flex items-center gap-2 bg-indigo-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-700 transition-colors text-sm">
+                  Find help in your city <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                </a>
+                <Link href="/for-lawyers" className="inline-flex items-center gap-2 bg-white border border-slate-200 text-slate-800 font-semibold px-5 py-2.5 rounded-xl hover:border-indigo-300 hover:text-indigo-700 transition-colors text-sm">
+                  Are you a tenant lawyer or paralegal? Get listed free →
+                </Link>
+              </div>
             </div>
           </section>
 
@@ -110,7 +120,7 @@ export default function TenantLawyerHubPage() {
           </section>
 
           {/* City grid */}
-          <section className="py-8 px-4 bg-slate-50 border-y border-slate-100">
+          <section id="cities" className="py-8 px-4 bg-slate-50 border-y border-slate-100 scroll-mt-20">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-2xl font-bold text-slate-900 mb-6">Find tenant legal help by city</h2>
               {([
@@ -152,15 +162,42 @@ export default function TenantLawyerHubPage() {
             </div>
           </section>
 
+          {/* FAQ */}
+          <section className="py-12 px-4 border-b border-slate-100">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-2xl font-bold text-slate-900 mb-5">Common questions about hiring a tenant lawyer in Canada</h2>
+              <FAQAccordion
+                items={[
+                  {
+                    q: "Do I need a lawyer for a residential tenancy tribunal hearing?",
+                    a: "Not always. Provincial tenancy tribunals — like Ontario's LTB, BC's RTB, Alberta's RTDRS, and Quebec's TAL — are designed so tenants can represent themselves. However, representation helps in complex eviction disputes (such as bad-faith N12 or renoviction cases), large compensation claims, or appeals. Start by checking whether you qualify for a free community legal clinic or duty counsel.",
+                  },
+                  {
+                    q: "How much does a tenant lawyer or paralegal cost in Canada?",
+                    a: "Costs vary by province, complexity, and whether you hire a lawyer or (in Ontario) a licensed paralegal. Many lawyers and paralegals offer flat fees for discrete steps like reviewing a notice or attending a hearing, while community legal clinics and Tenant Duty Counsel are free for eligible tenants. See our breakdown of tenant lawyer costs in Canada at /blog/tenant-lawyer-cost-canada.",
+                  },
+                  {
+                    q: "Can a paralegal represent me in my province?",
+                    a: "Independent licensed paralegals regulated by the Law Society of Ontario can represent tenants at Ontario's Landlord and Tenant Board. In other provinces, paid legal representation is generally provided by lawyers licensed by that province's law society, alongside free community legal clinics and tenant advocacy groups.",
+                  },
+                  {
+                    q: "How do tenant-rights lawyers and paralegals get listed on LeasePlain?",
+                    a: "Verified lawyers in good standing with any Canadian provincial law society, licensed Ontario paralegals, and community legal clinics can request a free basic listing using the form below or on our /for-lawyers page.",
+                  },
+                ]}
+              />
+            </div>
+          </section>
+
           {/* Get listed */}
-          <section className="py-14 px-4">
+          <section id="get-listed" className="py-14 px-4 scroll-mt-20">
             <div className="max-w-4xl mx-auto grid lg:grid-cols-2 gap-12 items-start">
               <div>
-                <h2 className="text-2xl font-bold text-slate-900 mb-3">Are you a paralegal, advocate, or tenant lawyer?</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-3">Are you a tenant-rights lawyer, paralegal, or clinic?</h2>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  LeasePlain sends a steady stream of tenants across Ontario, BC, and Alberta researching
-                  their rights. Get listed in our directory so renters in your area can find you when they
-                  need help at the LTB, RTB, or RTDRS.
+                  Renters across all 10 Canadian provinces come to LeasePlain when they receive an
+                  eviction notice, face a rent increase, or need help with a landlord dispute. Get
+                  listed in our 30-city directory so tenants in your area can find you.
                 </p>
                 <ul className="space-y-2 text-sm text-slate-700">
                   <li className="flex items-start gap-2"><ChevronRight className="w-4 h-4 text-indigo-500 mt-0.5 flex-shrink-0" aria-hidden="true" /> Reach high-intent tenants actively looking for help.</li>

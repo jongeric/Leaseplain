@@ -250,8 +250,8 @@ United States, by state:
 - [Lease Glossary](https://leaseplain.com/glossary)
 - [Answers](https://leaseplain.com/answers): Short, direct answers to common questions
 - [Editorial Policy](https://leaseplain.com/editorial-policy)
-- [For Lawyers](https://leaseplain.com/for-lawyers): Directory listing for tenant-side lawyers & paralegals
-- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer)
+- [For Lawyers](https://leaseplain.com/for-lawyers): Free verified directory listings for tenant-rights lawyers across all 10 Canadian provinces and licensed Ontario paralegals
+- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer): 30-city Canadian directory of free clinics, duty counsel, paralegals, and tenant lawyers
 - [Tenant Legal Help in Ontario](https://leaseplain.com/tenant-legal-help/ontario)
 - [Tenant Legal Help in British Columbia](https://leaseplain.com/tenant-legal-help/british-columbia)
 - [Tenant Legal Help in Alberta](https://leaseplain.com/tenant-legal-help/alberta)

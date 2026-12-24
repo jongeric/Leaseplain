@@ -27,7 +27,7 @@ export const metadata: Metadata = buildMetadata({
 const faqs = [
   {
     q: "How much does a lawyer charge to review a residential lease in Canada?",
-    a: "Typical costs for a residential lease review by a lawyer in Canada range from $200–$600+ depending on complexity, province, and whether you use a lawyer vs. paralegal. Paralegals (licensed in Ontario) charge less — typically $75–$200. Some tenant legal clinics offer free lease reviews for qualifying tenants.",
+    a: "Fees for a residential lease review vary by lawyer or paralegal, complexity and province, so ask for a quote or a flat fee upfront. Paralegals (licensed in Ontario) often charge less than lawyers. Some tenant legal clinics offer free lease reviews for qualifying tenants.",
   },
   {
     q: "Are there free alternatives to paying a lawyer?",
@@ -179,7 +179,7 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
                 </ul>
               </div>
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-5 text-center">
-                <p className="text-2xl font-bold text-blue-700 mb-1">$75–$200</p>
+                <p className="text-2xl font-bold text-blue-700 mb-1">Fee varies</p>
                 <p className="font-semibold text-slate-900 mb-2">Paralegal Review (Ontario)</p>
                 <ul className="text-xs text-slate-600 space-y-1 text-left">
                   <li>✓ Licensed legal professional</li>
@@ -190,7 +190,7 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
                 </ul>
               </div>
               <div className="bg-indigo-50 border border-indigo-100 rounded-xl p-5 text-center">
-                <p className="text-2xl font-bold text-indigo-700 mb-1">$150–$500+</p>
+                <p className="text-2xl font-bold text-indigo-700 mb-1">Fee varies</p>
                 <p className="font-semibold text-slate-900 mb-2">Lawyer Review</p>
                 <ul className="text-xs text-slate-600 space-y-1 text-left">
                   <li>✓ Full legal advice</li>

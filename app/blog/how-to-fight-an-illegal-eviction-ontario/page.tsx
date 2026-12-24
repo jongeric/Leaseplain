@@ -237,7 +237,7 @@ export default function FightIllegalEvictionOntarioPage() {
                     eviction, a landlord can face:
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed mb-3">
-                    <li>An order to pay the former tenant up to 12 months of rent as a fine</li>
+                    <li>An order to pay the former tenant compensation of up to 12 months of rent</li>
                     <li>An order to allow the tenant to reoccupy the unit at the original rent</li>
                     <li>An administrative penalty payable to the province</li>
                   </ul>

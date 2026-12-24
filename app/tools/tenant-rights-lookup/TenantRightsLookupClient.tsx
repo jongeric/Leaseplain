@@ -39,7 +39,7 @@ const PROVINCES: Record<string, ProvinceData> = {
     slug: "ontario",
     legislation: "Residential Tenancies Act, 2006 (RTA)",
     tribunal: "Landlord and Tenant Board (LTB)",
-    tribunal_url: "ltb.gov.on.ca",
+    tribunal_url: "tribunalsontario.ca/ltb",
     deposit: "Last month's rent only (= 1 month rent, earns interest). No security deposit.",
     rent_control: "2.1% guideline (2026). Units built after Nov 15, 2018 are exempt.",
     notice_rent_increase: "90 days written notice",

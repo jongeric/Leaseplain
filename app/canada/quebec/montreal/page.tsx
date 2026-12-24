@@ -132,7 +132,7 @@ export default function MontrealPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Unlike every other Canadian province, Quebec prohibits landlords from collecting
                   security deposits or any deposit that acts as security for the tenant's obligations
-                  (except for keys and access devices). A Montreal landlord who demands first and last
+                  (including key deposits). A Montreal landlord who demands first and last
                   month's rent, or a damage deposit, is violating Quebec law. If you paid such a
                   deposit, you can apply to the TAL to have it returned. This is one of Quebec's
                   most distinctive — and strongest — tenant protections.

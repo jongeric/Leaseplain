@@ -259,9 +259,9 @@ export default function MovingOutOntarioChecklistPage() {
                     June 30, your notice must be received by your landlord <em>no later than May 1</em>.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    The notice must be given on the official LTB <strong>Form N9</strong>{" "}
-                    (Tenant&apos;s Notice to Terminate the Tenancy). An informal email, text, or
-                    conversation does not count as proper notice in Ontario. You must deliver it in
+                    Give the notice on the official LTB <strong>Form N9</strong>{" "}
+                    (Tenant&apos;s Notice to Terminate the Tenancy). Your notice must be in
+                    writing and signed; a conversation does not count as notice in Ontario. You must deliver it in
                     writing — in person, by registered mail, or by courier — and keep proof.
                   </p>
                   <p className="text-slate-700 leading-relaxed">

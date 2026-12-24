@@ -323,7 +323,7 @@ export default function NormalWearAndTearVsDamageCanadaPage() {
                     of life left).
                   </p>
                   <div className="bg-blue-50 border border-blue-100 rounded-xl p-5">
-                    <p className="font-semibold text-blue-900 text-sm mb-2">Typical Useful Life Estimates Used by Canadian Tribunals</p>
+                    <p className="font-semibold text-blue-900 text-sm mb-2">Typical Useful Life Estimates (Illustrative Only — Tribunals Decide Case by Case)</p>
                     <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-blue-800">
                       {[
                         ["Carpet", "10–15 years"],

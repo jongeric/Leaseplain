@@ -557,7 +557,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can I refuse a rent increase in Quebec?",
     category: "Rent",
     shortAnswer:
-      "Yes. Within one month of receiving the notice, you can refuse a rent increase in writing and stay in your home. Your tenancy continues at the existing rent, and the landlord must apply to the TAL to have the rent fixed — which is often set lower than they asked.",
+      "Yes. Within one month of receiving the notice, you can refuse a rent increase in writing and stay in your home. Your tenancy continues at the existing rent, and the landlord must apply to the TAL to have the rent fixed.",
     blocks: [
       { type: "p", text: "Quebec has no fixed percentage cap; the TAL sets a fair increase based on the landlord's documented costs. Note that units in buildings five years old or newer may carry an 'F' clause that removes the right to contest for that period." },
     ],
@@ -616,7 +616,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much can my landlord raise my rent in Manitoba?",
     category: "Rent",
     shortAnswer:
-      "For most units, no more than the annual rent increase guideline — 1.8% for 2026 — once every 12 months, with at least three months' written notice. Some newer buildings and higher-rent units are exempt from the guideline.",
+      "For most units, no more than the annual rent increase guideline — 3.0% for 2027 (1.8% for 2026) — once every 12 months, with at least three months' written notice. Some newer buildings and higher-rent units are exempt from the guideline.",
     blocks: [
       { type: "p", text: "A landlord who wants more than the guideline must apply to the Residential Tenancies Branch and justify it. You can object, and shouldn't pay above the guideline unless it's approved." },
     ],
@@ -644,7 +644,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice do I have to give to move out in Manitoba?",
     category: "Moving",
     shortAnswer:
-      "For a month-to-month tenancy, at least one full month's written notice, ending on the last day of a rental period. A fixed-term lease ends on its end date and otherwise continues month-to-month.",
+      "For a month-to-month tenancy, at least one full month's written notice, ending on the last day of a rental period. A written fixed-term tenancy ends on its end date if you don't renew; the landlord must offer you a renewal at least 3 months before it ends.",
     blocks: [
       { type: "p", text: "Give notice in writing and keep a copy. To leave at the end of a month, the landlord must receive your notice before that month begins." },
     ],
@@ -658,7 +658,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord evict me without a reason in Manitoba?",
     category: "Eviction",
     shortAnswer:
-      "No. A landlord can only end a tenancy for a permitted reason with the correct notice — about five days for unpaid rent (which you can usually stop by paying), or at least three months for owner-occupation. Only the Residential Tenancies Branch process can force you out.",
+      "No. A landlord can only end a tenancy for a permitted reason with the correct notice — a notice for unpaid rent, which can be given once rent is three days overdue and which you can usually stop by paying in full before the move-out date, or at least three months for owner-occupation. Only the Residential Tenancies Branch process can force you out.",
     blocks: [
       { type: "p", text: "A landlord can't lock you out or remove your belongings without going through the Branch (and the Residential Tenancies Commission on appeal)." },
     ],
@@ -718,7 +718,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Is there rent control in Saskatchewan?",
     category: "Rent",
     shortAnswer:
-      "No. Saskatchewan has no rent control, so there's no percentage cap on rent increases. However, rent can only be increased once every 12 months, not during a fixed term, and only with proper written notice.",
+      "No. Saskatchewan has no rent control, so there's no percentage cap on rent increases. However, on a periodic tenancy a landlord must give long written notice (12 months, or 6 months if the landlord is in good standing with a prescribed landlord association), and increases are limited in how soon and how often they can take effect.",
     blocks: [
       { type: "p", text: "A fixed-term lease locks your rent for the whole term, which can be valuable protection in a rising market." },
     ],
@@ -810,7 +810,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "How much notice does a landlord have to give to enter in Canada?",
     category: "Privacy",
     shortAnswer:
-      "In every Canadian province the standard is 24 hours' written notice, stating the reason and the time of entry, and entry is only allowed during set daytime hours. The two exceptions are a genuine emergency and your own consent at the time.",
+      "In most Canadian provinces the standard is 24 hours' written notice, stating the reason and the time of entry (New Brunswick requires 7 days' written notice for routine maintenance), and entry is only allowed during set daytime hours. The two exceptions are a genuine emergency and your own consent at the time.",
     blocks: [
       { type: "p", text: "The permitted-hours window varies: 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC, 9 a.m.–9 p.m. in Nova Scotia, and 7 a.m.–7 p.m. in Quebec, for example." },
       { type: "p", text: "A routine repair or inspection that simply wasn't scheduled is not an 'emergency.' Repeatedly claiming an emergency to skip notice can amount to harassment." },

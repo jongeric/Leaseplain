@@ -391,10 +391,11 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                       schedule a hearing and both parties can present evidence.
                     </li>
                     <li>
-                      <strong>Direct L2 application for compensation only.</strong> A landlord can
-                      also file an L2 solely for monetary compensation without seeking eviction.
-                      This is more common when the tenant has already moved out and the landlord
-                      wants to be compensated for damage discovered at move-out.
+                      <strong>Application for compensation only.</strong> If the tenant is still living
+                      in the unit, a landlord can apply to the LTB for compensation for damage without
+                      seeking eviction. Once the tenant has moved out, the landlord instead files
+                      Form L10 (Application to Collect Money a Former Tenant Owes), which must be
+                      filed within one year of the move-out (RTA s. 89).
                     </li>
                   </ol>
                   <p className="text-slate-700 leading-relaxed">

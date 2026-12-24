@@ -150,8 +150,7 @@ export default function LavalPage() {
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Laval — like all of Quebec — operates under the Civil Code of Quebec, not the
                   common-law residential tenancy acts used in Ontario, BC, Alberta, and other
-                  provinces. Key differences: Quebec prohibits all security deposits (except for
-                  keys or access devices), leases renew automatically by default, and the TAL uses
+                  provinces. Key differences: Quebec prohibits all security deposits (including key deposits), leases renew automatically by default, and the TAL uses
                   a fixed calculation methodology for rent increases rather than a political guideline.
                   If you have rented in another province, be aware that many rules you know do not
                   apply in Laval.

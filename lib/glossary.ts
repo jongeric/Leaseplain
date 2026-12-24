@@ -324,7 +324,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Signing a 'break clause' that commits you to significant penalties for early termination",
     ],
     provinceConsiderations:
-      "In Ontario, a fixed-term lease ends automatically at the term's expiry — tenants do not need to give notice to vacate at the end of a fixed term. For month-to-month tenancies, tenants must give 60 days' written notice, ending on the last day of a rental period. Landlords can only terminate for specific reasons (non-payment, damage, personal use, etc.). In BC, tenants in a month-to-month tenancy give one full rental month's notice; fixed-term leases end at the agreed date without requiring notice. Alberta requires one full tenancy period notice. In the US, notice requirements vary by state, but month-to-month tenancies usually require 30–60 days' notice.",
+      "In Ontario, a fixed-term lease doesn't end the tenancy by itself: if nobody gives notice it continues month-to-month, and a tenant who wants to leave at the end of the term must give at least 60 days' written notice (RTA s. 47). For month-to-month tenancies, tenants must give 60 days' written notice, ending on the last day of a rental period. Landlords can only terminate for specific reasons (non-payment, damage, personal use, etc.). In BC, tenants in a month-to-month tenancy give one full rental month's notice; a fixed-term tenancy usually continues month-to-month after the end date unless there is a valid vacate clause. Alberta requires one full tenancy period notice. In the US, notice requirements vary by state, but month-to-month tenancies usually require 30–60 days' notice.",
     faqs: [
       {
         q: "Can my landlord evict me without cause?",
@@ -510,7 +510,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Confusing quiet enjoyment with noise regulations — they're different concepts",
     ],
     provinceConsiderations:
-      "All Canadian provinces have statutory quiet enjoyment protections as part of their tenancy legislation. In Ontario, landlords must give 24 hours' written notice before entry (with exceptions for emergencies). BC requires 24 hours. Alberta requires reasonable notice. In the US, the implied covenant of quiet enjoyment exists in all states, with varying rules on notice for entry.",
+      "All Canadian provinces have statutory quiet enjoyment protections as part of their tenancy legislation. In Ontario, landlords must give 24 hours' written notice before entry (with exceptions for emergencies). BC requires 24 hours. Alberta requires at least 24 hours' written notice. In the US, the implied covenant of quiet enjoyment exists in all states, with varying rules on notice for entry.",
     faqs: [
       {
         q: "Can my landlord enter my apartment without notice?",
@@ -802,7 +802,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not claiming compensation or challenging a renoviction that looks like a pretext",
     ],
     provinceConsiderations:
-      "Ontario uses Form N13 with compensation and a right to return at the same rent; bad-faith cases can bring a T5 claim. BC requires a four-month notice, permits, and compensation, with a right of first refusal for major renovations. Rules vary elsewhere — get advice before agreeing to leave.",
+      "Ontario uses Form N13 with compensation and a right to return at the same rent; bad-faith cases can bring a T5 claim. For renovations, BC requires an RTB order (effective at least 4 months after it is made) and one month's rent in compensation, with a right of first refusal in buildings with 5 or more units. Rules vary elsewhere — get advice before agreeing to leave.",
     faqs: [
       { q: "Can my landlord evict me to renovate?", a: "Only for genuinely major work that needs the unit empty, with proper notice, permits, and compensation. You often have a right to return at your old rent once the work is finished." },
       { q: "What if the renoviction is a pretext?", a: "If the landlord didn't really renovate, or re-rented at a higher price instead, you may be entitled to significant compensation. Ontario tenants can file a T5; other provinces have similar remedies." },

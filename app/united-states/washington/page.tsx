@@ -14,14 +14,14 @@ import { UsStateQuickLinks } from "@/components/UsQuickLinks";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Washington Tenant Rights 2026: Rent Cap, Deposits & Eviction | LeasePlain",
+  title: "Washington Tenant Rights (2026–2027): HB 1217 Rent Cap & Eviction | LeasePlain",
   description: "Washington's new statewide rent cap (HB 1217), just-cause eviction, security-deposit rules, and landlord entry notice. A plain-English guide to Washington tenant rights.",
   path: "/united-states/washington",
   ogDescription: "Washington's HB 1217 rent cap, just-cause eviction, deposits, and entry notice.",
 });
 
 const protections = [
-  "Statewide rent cap: under HB 1217 (effective May 7, 2025), most rent increases are limited to the lesser of 7% plus CPI or 10% per 12-month period — 9.683% for 2026. No increase is allowed in the first 12 months of a tenancy.",
+  "Statewide rent cap: under HB 1217 (effective May 7, 2025), most rent increases are limited to the lesser of 7% plus CPI or 10% per 12-month period — 9.683% for 2026 and 10% for 2027 (published by Washington Commerce). No increase is allowed in the first 12 months of a tenancy.",
   "Rent-increase notice went from 60 to 90 days statewide; manufactured-home lots have a lower 5% cap.",
   "Just cause required: since 2021 (RCW 59.18.650), a landlord must have a legally allowed reason to end most tenancies — a lease simply expiring is not enough.",
   "Non-payment eviction uses a 14-day pay-or-vacate notice (increased from 3 days in 2019).",

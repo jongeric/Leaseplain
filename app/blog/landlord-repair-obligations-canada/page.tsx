@@ -266,7 +266,7 @@ Dear [Landlord Name],
 
 I am writing to formally request repairs to my rental unit at [full address]. The issue is [describe problem clearly, e.g., "a persistent leak from the bathroom ceiling that began on [date] and has worsened over the past two weeks"]. I have attached photographs taken on [date] for your reference.
 
-Under [Ontario RTA s.20 / BC RTA s.32 / Alberta RTAA s.16], you are required to maintain the unit in a good state of repair. Please confirm receipt of this request and advise when repairs will be completed, within 7 days of this message.
+Under [Ontario RTA s.20 / BC RTA s.32 / Alberta RTA s. 16], you are required to maintain the unit in a good state of repair. Please confirm receipt of this request and advise when repairs will be completed, within 7 days of this message.
 
 If I do not hear from you by [date], I will contact the local property standards office and, if necessary, file an application with [LTB / RTB / RTDRS / TAL].
 

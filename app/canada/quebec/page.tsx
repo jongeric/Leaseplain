@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Quebec Tenant Rights 2026: Rent, Leases & Eviction | LeasePlain",
-  description: "Understand your rights as a Quebec renter under the Civil Code, the Act Respecting Lessor and Lessee, and the Tribunal administratif du logement (TAL). Learn about the standard bail and rent increase rules.",
+  description: "Understand your rights as a Quebec renter under the Civil Code of Québec and the Tribunal administratif du logement (TAL). Learn about the mandatory standard bail, Bill 31 lease assignment rules, and rent increases.",
   path: "/canada/quebec",
   image: "/canada/quebec/opengraph-image.png",
 });
@@ -93,8 +93,8 @@ export default function QuebecPage() {
               Quebec Tenant Rights: Lease Help Under the Civil Code &amp; Housing Tribunal
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Quebec's tenancy framework is unique in Canada. Governed by the Civil Code of Quebec
-              and the Act Respecting Lessor and Lessee, Quebec renters deal with a mandatory standard
+              Quebec's tenancy framework is unique in Canada. Governed by the Civil Code of Québec
+              and the Act respecting the Administrative Housing Tribunal, Quebec renters deal with a mandatory standard
               lease form, strong renewal rights, and a specialized housing tribunal — the Tribunal
               administratif du logement.
             </p>
@@ -110,8 +110,8 @@ export default function QuebecPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Quebec's Unique Tenancy Framework</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   Unlike other provinces that have standalone residential tenancy statutes, Quebec's
-                  tenancy law is embedded in the <em>Civil Code of Quebec</em> and supplemented by
-                  the <em>Act Respecting Lessor and Lessee</em>. The <strong>Tribunal administratif
+                  tenancy law is embedded in the <em>Civil Code of Québec</em> (articles 1851–2000) and
+                  administered under the <em>Act respecting the Administrative Housing Tribunal</em>. The <strong>Tribunal administratif
                   du logement (TAL)</strong> — formerly the Régie du logement — is the specialized
                   administrative tribunal that hears all residential lease disputes.
                 </p>

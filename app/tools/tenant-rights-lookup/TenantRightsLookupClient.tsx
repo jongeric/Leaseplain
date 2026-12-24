@@ -103,7 +103,7 @@ const PROVINCES: Record<string, ProvinceData> = {
   QC: {
     name: "Quebec",
     slug: "quebec",
-    legislation: "Civil Code of Quebec / Act Respecting Lessor and Lessee",
+    legislation: "Civil Code of Québec / Act respecting the Administrative Housing Tribunal",
     tribunal: "Tribunal administratif du logement (TAL)",
     tribunal_url: "tal.gouv.qc.ca",
     deposit: "No security deposits allowed by law. First month's rent only.",

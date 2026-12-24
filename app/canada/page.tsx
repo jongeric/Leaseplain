@@ -166,8 +166,8 @@ export default function CanadaPage() {
                   Under the Canadian Constitution, property and civil rights fall under provincial
                   jurisdiction. This means every province has enacted its own Residential Tenancies Act
                   (or equivalent), with its own rules about deposits, rent increases, notice periods,
-                  evictions, and dispute resolution. Quebec is the most distinct — it uses the Civil
-                  Code of Quebec and a separate Act Respecting Lessor and Lessee, with disputes heard
+                  evictions, and dispute resolution. Quebec is the most distinct — residential leases are governed by the Civil
+                  Code of Québec and the Act respecting the Administrative Housing Tribunal, with disputes heard
                   at the Tribunal administratif du logement (TAL).
                 </p>
                 <p className="text-slate-700 leading-relaxed">

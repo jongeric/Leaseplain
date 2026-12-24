@@ -63,7 +63,7 @@ const provinces = [
   },
   {
     name: "Quebec",
-    legislation: "Civil Code of Quebec / Act Respecting Lessor and Lessee",
+    legislation: "Civil Code of Québec / Act respecting the Administrative Housing Tribunal",
     body: "Tribunal administratif du logement (TAL)",
     rentControl: "TAL formula-based revision; tenant can refuse any increase and force TAL arbitration",
     deposit: "Security deposits are ILLEGAL in Quebec; no advance payment exceeding 1 month's rent",

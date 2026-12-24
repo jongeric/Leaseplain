@@ -318,35 +318,32 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Alberta</td>
                           <td className="px-4 py-3 text-slate-700">
-                            No automatic conversion (RTAA s.11); tenancy ends unless renewed
+                            No automatic conversion (RTA); fixed-term tenancy ends on its end date unless renewed
                           </td>
-                          <td className="px-4 py-3 text-slate-600">60 days</td>
+                          <td className="px-4 py-3 text-slate-600">None for fixed-term; 1 tenancy month for monthly</td>
                           <td className="px-4 py-3 text-slate-600">
-                            Yes, if no renewal agreement — but proper notice is still required
+                            Fixed term ends automatically with no notice; periodic tenancies need statutory grounds (3 months)
                           </td>
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Quebec</td>
                           <td className="px-4 py-3 text-slate-700">
-                            Tenant has right to renew (Civil Code art.1941); landlord must give notice
-                            of non-renewal
+                            Automatic renewal (Civil Code art. 1941); landlord cannot simply refuse renewal
                           </td>
-                          <td className="px-4 py-3 text-slate-600">3 months (1+ year lease)</td>
+                          <td className="px-4 py-3 text-slate-600">3–6 months before end (12+ mo lease)</td>
                           <td className="px-4 py-3 text-slate-600">
-                            Only for specific permitted reasons; notice of non-renewal (3–6 months)
-                            required
+                            Only for repossession or statutory eviction (6 months&apos; notice for leases over 6 months)
                           </td>
                         </tr>
                       </tbody>
                     </table>
                   </div>
                   <p className="text-slate-700 leading-relaxed mt-4">
-                    <strong>A note on Alberta:</strong> While Alberta&apos;s RTAA s.11 does not provide
-                    automatic conversion, this does not mean a landlord can simply send a text saying
-                    &quot;leave by June 30.&quot; Proper written notice is still required, and landlords
-                    must comply with all RTAA procedural requirements. If a tenant continues to occupy
-                    the unit after the fixed term expires and the landlord accepts rent, a month-to-month
-                    tenancy may arise by conduct.
+                    <strong>A note on Alberta:</strong> Under Alberta&apos;s Residential Tenancies Act (RTA),
+                    a fixed-term lease ends automatically on its agreed end date — neither side has to give notice
+                    unless the lease requires it. However, if you stay past the end date and the landlord accepts
+                    rent, a periodic (usually month-to-month) tenancy is created by conduct, which the landlord can
+                    then end only for statutory reasons with at least 3 tenancy months&apos; written notice.
                   </p>
                   <p className="text-slate-700 leading-relaxed mt-3">
                     <strong>A note on BC vacate clauses:</strong> A clause in a BC fixed-term lease

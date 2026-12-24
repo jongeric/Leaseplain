@@ -72,7 +72,7 @@ const faqItems = [
   },
   {
     question: "What is the TAL and how do I file a complaint?",
-    answer: "The Tribunal administratif du logement (TAL), formerly the Régie du logement, is Quebec's specialized administrative tribunal for all residential rental disputes. It handles rent increase disputes, eviction applications, habitability complaints, harassment claims, and requests to recover illegally collected deposits. Tenants can file online at tal.gouv.qc.ca. Filing fees are $82 for most tenant applications; some applications (such as urgent safety matters) are free. Hearings are often conducted by telephone or in person at regional TAL offices across Quebec. Most matters are resolved within a few months. The TAL can award rent reductions, order repairs, award damages for harassment, and invalidate illegal lease clauses.",
+    answer: "The Tribunal administratif du logement (TAL), formerly the Régie du logement, is Quebec's specialized administrative tribunal for all residential rental disputes. It handles rent increase disputes, eviction applications, habitability complaints, harassment claims, and requests to recover illegally collected deposits. Tenants can file online at tal.gouv.qc.ca. As of November 1, 2026, filing fees are $94 for most applications ($60 or $72 for rent-modification or reduction applications where monthly rent is $600 or less), and recipients of last-resort financial assistance are exempt from paying fees. Hearings are often conducted by telephone or in person at regional TAL offices across Quebec. Most matters are resolved within a few months. The TAL can award rent reductions, order repairs, award damages for harassment, and invalidate illegal lease clauses.",
   },
 ];
 
@@ -360,10 +360,10 @@ export default function QuebecTenantRightsPage() {
                     </thead>
                     <tbody>
                       {[
-                        ["Standard tenant application (damages, deposit recovery, etc.)", "$82"],
-                        ["Urgent applications (serious habitability issues)", "Free"],
-                        ["Rent increase hearing (landlord applies)", "$82 (paid by landlord)"],
-                        ["Eviction application", "$82 (paid by landlord)"],
+                        ["Standard application (damages, repairs, deposit recovery, etc.)", "$94 (eff. Nov 1, 2026)"],
+                        ["Rent modification / reduction (rent $350 or less / $350–$600)", "$60 / $72 ($94 if over $600)"],
+                        ["Eviction / unpaid rent application (landlord applies)", "$94 (paid by landlord)"],
+                        ["Last-resort financial assistance recipients", "Exempt (free)"],
                       ].map(([type, fee]) => (
                         <tr key={type} className="border-b border-slate-100">
                           <td className="p-3 text-slate-700 border border-slate-100">{type}</td>
@@ -598,7 +598,7 @@ export default function QuebecTenantRightsPage() {
                   <div>
                     <strong className="text-slate-700">TAL filing fee (standard):</strong>
                     <br />
-                    $82 for most tenant applications
+                    $94 for most applications (eff. Nov 1, 2026); exempt for last-resort financial assistance
                   </div>
                   <div>
                     <strong className="text-slate-700">Minimum heating requirement:</strong>

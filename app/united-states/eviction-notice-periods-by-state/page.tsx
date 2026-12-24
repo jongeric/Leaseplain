@@ -14,7 +14,7 @@ import { UsTableQuickLinks } from "@/components/UsQuickLinks";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Eviction Notice Periods by State (US) | LeasePlain",
+  title: "Eviction Laws by State: Notice Periods for US Evictions | LeasePlain",
   description: "How much notice a landlord must give before eviction — for non-payment and for ending a month-to-month tenancy — in 8 states including California, New York, Texas and Florida, plus whether 'just cause' is required.",
   path: "/united-states/eviction-notice-periods-by-state",
   ogDescription: "Non-payment notice, month-to-month termination notice, and just-cause rules for key US states.",

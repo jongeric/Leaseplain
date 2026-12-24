@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Moving Out in Ontario: Tenant Checklist for Getting Your Deposit Back | LeasePlain",
+  title: "Tenant Move Out Checklist Ontario: Notice, Last Month's Rent & Deposit | LeasePlain",
   description: "Moving out in Ontario requires 60 days proper notice, unit documentation, and knowing the LMR deposit rules. Follow this checklist to protect yourself and get your money back.",
   path: "/blog/moving-out-ontario-checklist",
   ogDescription: "Serve notice correctly, document the unit, and know your rights around last month's rent. A step-by-step Ontario move-out checklist.",

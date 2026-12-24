@@ -56,7 +56,7 @@ const laTenantProtections = [
   "The Los Angeles Housing Department (LAHD, formerly HCIDLA) administers the RSO, accepts complaints about unlawful rent increases, and can order landlords to reduce illegal rents.",
   "Landlords must give at least 24 hours advance written notice before entering a unit for non-emergency repairs, inspections, or showings under California Civil Code 1954.",
   "Tenants in RSO buildings have the right to request relocation assistance when evicted for no-fault reasons such as owner move-in, substantial remodel, or Ellis Act withdrawal — amounts vary by unit and household type.",
-  "No-fault evictions under the RSO (e.g., owner move-in, Ellis Act) require payment of relocation assistance — in 2024 amounts ranged from approximately $8,800 to over $23,000 depending on unit size, tenancy length, and household circumstances.",
+  "No-fault evictions under the RSO (e.g., owner move-in, Ellis Act) require payment of relocation assistance — for July 1, 2026 through June 30, 2027, LAHD's amounts for RSO units range from $11,000 to $27,400 per unit, depending on tenancy length, income, and whether the household includes a tenant who is 62 or older, disabled, or has a minor dependent child.",
 ];
 
 const laLeaseRedFlags = [

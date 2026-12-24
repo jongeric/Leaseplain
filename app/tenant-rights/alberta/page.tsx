@@ -21,7 +21,7 @@ const depositRules = [
   "Maximum: one month's rent at the time the deposit is collected (RTA s.43) — this cap cannot be exceeded even if a landlord labels additional amounts as 'pet fees' or 'admin fees'",
   "Pet deposits are permitted but the combined total of security deposit plus any pet deposit cannot exceed one month's rent",
   "Landlord must hold the deposit in trust — it cannot be co-mingled with operating funds",
-  "Interest must be paid annually at the prescribed rate (set by regulation each year — typically 0.1–1% in recent years); interest accrues from the date the deposit is received",
+  "Interest must be paid annually at the prescribed rate (set by regulation each year); interest accrues from the date the deposit is received",
   "If no deductions: landlord must return the full deposit with interest within 10 days of tenancy end",
   "If deductions are claimed: landlord must provide an itemized written statement of account within 30 days of the tenant giving up possession",
   "If the landlord misses the 30-day deadline for the itemized statement: the tenant may claim the full deposit back through RTDRS or court",
@@ -64,7 +64,7 @@ const faqItems = [
   },
   {
     question: "How much can a landlord charge as a security deposit in Alberta?",
-    answer: "Under section 34 of the Residential Tenancies Act, the maximum security deposit a landlord can charge is one month's rent as of the time the deposit is collected. This cap is absolute — a landlord cannot charge more by labeling additional amounts as 'pet deposits,' 'admin fees,' or anything else. If a landlord collects a security deposit and a separate pet deposit, the two amounts combined cannot exceed one month's rent. If a landlord collects more than the permitted maximum, the excess must be returned to the tenant.",
+    answer: "Under section 43 of the Residential Tenancies Act, the maximum security deposit a landlord can charge is one month's rent as of the time the deposit is collected. This cap is absolute — a landlord cannot charge more by labeling additional amounts as 'pet deposits,' 'admin fees,' or anything else. If a landlord collects a security deposit and a separate pet deposit, the two amounts combined cannot exceed one month's rent. If a landlord collects more than the permitted maximum, the excess must be returned to the tenant.",
   },
   {
     question: "How long does my landlord have to return my deposit in Alberta?",
@@ -187,7 +187,7 @@ export default function AlbertaTenantRightsPage() {
                   {[
                     {
                       type: "Fixed-Term Tenancy",
-                      description: "A lease with a defined start and end date (e.g., September 1 to August 31). The tenancy ends automatically on the end date — no notice is required from either party. If the tenant stays past the end date without signing a new lease, the tenancy typically converts to a monthly periodic tenancy. A landlord cannot increase rent during a fixed term unless the original lease explicitly includes a clause permitting mid-term increases.",
+                      description: "A lease with a defined start and end date (e.g., September 1 to August 31). The tenancy ends automatically on the end date — no notice is required from either party. It does not convert to a monthly tenancy automatically: it continues only if the landlord and tenant agree, or their conduct shows they intend it to continue, in which case it becomes a monthly periodic tenancy. A landlord cannot increase rent during a fixed term unless the original lease explicitly includes a clause permitting mid-term increases.",
                     },
                     {
                       type: "Periodic Tenancy (Month-to-Month)",
@@ -221,7 +221,7 @@ export default function AlbertaTenantRightsPage() {
                   <p className="text-sm text-blue-800 leading-relaxed">
                     <strong>Interest on deposits:</strong> Unlike some provinces that set a fixed
                     interest rate, Alberta&apos;s prescribed rate is set by regulation and changes
-                    annually. It has been very low in recent years (often under 1%). Landlords must
+                    annually. Landlords must
                     still calculate and pay it — failure to do so is a breach of the Act. Tenants
                     can request the interest payment or claim it through the RTDRS.
                   </p>
@@ -356,7 +356,7 @@ export default function AlbertaTenantRightsPage() {
                     },
                     {
                       ground: "Fixed-term lease expiry — no notice required",
-                      detail: "A fixed-term lease ends automatically on the end date stated in the lease. Neither party is required to give notice unless they wish to continue the tenancy or if the tenant intends to stay (in which case a new agreement should be signed or it converts to periodic).",
+                      detail: "A fixed-term lease ends automatically on the end date stated in the lease. Neither party is required to give notice unless they agree to continue the tenancy after the end date (by agreement or by conduct), in which case it becomes periodic.",
                     },
                   ].map((item) => (
                     <div key={item.ground} className="bg-white border border-slate-100 rounded-xl p-5">

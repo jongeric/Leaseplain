@@ -60,7 +60,7 @@ const faqItems = [
   },
   {
     question: "How do I dispute a rent increase in Quebec?",
-    answer: "When you receive a rent increase notice, you have one month from the date of receiving the notice to respond in writing. You can: (1) Accept the increase — sign and return the notice; (2) Propose a counter-offer at a different amount — the landlord then has one month to accept or apply to the TAL; (3) Simply refuse (if you do not intend to renew the lease). If the landlord receives a refusal or counter-offer and does not apply to the TAL within one month, they are deemed to have accepted your counter-offer or the lease renews at the existing rent. If the landlord does apply to the TAL, a hearing officer will determine a fair rent increase based on the building's operating costs.",
+    answer: "When you receive a rent increase notice, you have one month from the date of receiving the notice to respond in writing. You can: (1) Accept the increase — sign and return the notice; (2) Refuse the increase and renew your lease — you stay, and the landlord then has one month to apply to the TAL to fix the rent; (3) Tell the landlord you will not renew and move out at the end of the lease. If you refuse the increase and the landlord does not apply to the TAL within one month, the lease renews at the existing rent. If the landlord does apply to the TAL, a hearing officer will determine a fair rent increase based on the building's operating costs.",
   },
   {
     question: "What language must my lease be in Quebec?",
@@ -285,8 +285,8 @@ export default function QuebecTenantRightsPage() {
                 <div className="flex flex-col gap-3 mb-5">
                   {[
                     { label: "Accept the increase", detail: "Sign the notice and return it to the landlord. Lease renews at the new rent." },
-                    { label: "Propose a counter-offer", detail: "Submit a written counter-proposal with a different rent amount. The landlord then has 1 month to accept or apply to the TAL. If the landlord does neither within 1 month, they are deemed to have accepted your counter-offer and the lease renews at that amount." },
-                    { label: "Refuse (without counter-offer)", detail: "Treated as giving notice that you are not renewing the lease. You must vacate at the end of the lease term. Be careful: simple refusal without a counter-offer means you are giving up the unit." },
+                    { label: "Refuse the increase and renew your lease", detail: "Tell the landlord in writing that you object to the increase and will renew. You stay in the unit. The landlord then has 1 month to apply to the TAL to fix the rent; if they don't, the lease renews at the existing rent." },
+                    { label: "Do not renew and move out", detail: "Tell the landlord in writing, within the same 1 month, that you will not renew the lease. You then leave at the end of the lease term. An objection is different: refusing the increase does not by itself end your lease, except in limited cases such as some newer buildings where the lease restricts the right to have the rent fixed." },
                     { label: "No response at all", detail: "Silence is treated as acceptance. If you do not respond within 1 month, the lease renews at the rent proposed by the landlord." },
                   ].map((option) => (
                     <div key={option.label} className="flex items-start gap-3">

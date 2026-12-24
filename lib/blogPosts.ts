@@ -238,7 +238,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/nova-scotia-notice-to-end-tenancy",
     title: "How Much Notice to End a Tenancy in Nova Scotia?",
     excerpt:
-      "One month on Form C if you're leaving month-to-month; 15 days (Form D) for unpaid rent. Tenant and landlord notice periods and what makes a notice valid in Nova Scotia.",
+      "One month on Form C if you're leaving month-to-month; 10 days (Form D, served once rent is 3 days late) for unpaid rent. Tenant and landlord notice periods in Nova Scotia.",
     date: "September 14, 2026",
     category: "Nova Scotia",
   },
@@ -350,7 +350,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/quebec-lease-assignment-sublet",
     title: "Assigning or Subletting Your Lease in Quebec",
     excerpt:
-      "Quebec gives tenants a strong right to assign (cession de bail) or sublet — the landlord can only refuse for a serious reason, and silence for 15 days means consent. Which option releases you.",
+      "How lease assignment (cession de bail) and subletting work in Quebec under Bill 31: the 15-day response rule, automatic lease resiliation on a non-serious refusal, and which option releases you.",
     date: "September 11, 2026",
     category: "Quebec",
   },

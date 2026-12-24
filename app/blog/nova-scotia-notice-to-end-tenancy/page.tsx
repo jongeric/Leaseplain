@@ -43,7 +43,7 @@ const faqItems = [
   },
   {
     q: "How much notice does my landlord give for unpaid rent?",
-    a: "A 15-day notice (Form D). You can usually stop the eviction by paying the overdue rent within that window.",
+    a: "A 10-day notice (Form D), which can be served once rent is 3 days late. Paying the overdue rent within that 10-day window cancels the notice.",
   },
 ];
 
@@ -119,7 +119,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
                   "<strong>Year-to-year</strong> tenancies need about <strong>3 months' notice</strong> before the anniversary date.",
                   "Form C is the <strong>Tenant's Notice to Quit</strong> — dated, in writing, ending on the correct date.",
                   "You can end a fixed term early for <strong>domestic violence or care needs</strong>, using Form G or Form H with confirmation.",
-                  "A landlord's unpaid-rent notice is <strong>15 days (Form D)</strong> — paying within the window usually stops it.",
+                  "A landlord's unpaid-rent notice is <strong>10 days (Form D)</strong>, served once rent is 3 days late — paying within 10 days cancels it.",
                 ]} />
                 <ContextCta variant="notice-check" province="NS" ctaId="blog_nova_scotia_notice_to_end_tenancy_after_takeaways" />
                 <ReviewedByline jurisdiction="Nova Scotia's Residential Tenancies Act" updated="September 2026" />
@@ -139,7 +139,7 @@ export default function NovaScotiaNoticeToEndTenancyPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">When the Landlord Ends a Tenancy</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">A landlord needs a valid reason and the right notice, for example:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>Unpaid rent:</strong> a <strong>15-day notice (Form D)</strong> — you can usually stop it by paying what&apos;s owed.</li>
+                    <li><strong>Unpaid rent:</strong> a <strong>10-day notice (Form D)</strong>, served once rent is 3 days late — paying what&apos;s owed within 10 days cancels the notice.</li>
                     <li><strong>Other grounds</strong> (renovation, owner use, breach): specific longer notice periods apply.</li>
                     <li>The notice must be on the correct form, dated, and state the reason.</li>
                   </ul>

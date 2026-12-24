@@ -22,7 +22,7 @@ export const metadata: Metadata = buildMetadata({
   title: "The New Brunswick Eviction Process: Notices & Your Rights | LeasePlain",
   description: "In New Brunswick only a Residential Tenancies Officer or a Court of King's Bench judge can evict you. How the Tenant and Landlord Relations Office handles evictions, unpaid rent notices and retaliation.",
   path: "/blog/new-brunswick-eviction-process",
-  ogDescription: "New Brunswick eviction notice types, pay windows, and the Residential Tenancies Tribunal process.",
+  ogDescription: "New Brunswick eviction notice types, 7-day pay windows, and how the Tenant and Landlord Relations Office handles eviction applications.",
   type: "article",
   publishedTime: "2026-09-11T00:00:00Z",
   modifiedTime: "2026-12-14T00:00:00Z",
@@ -53,7 +53,7 @@ export default function NewBrunswickEvictionProcessPage() {
   return (
     <>
       <ArticleSchema
-        headline={"The New Brunswick Eviction Process: Notices, the Tribunal & Your Rights"}
+        headline={"The New Brunswick Eviction Process: Notices, Officers & Your Rights"}
         description={"How evictions work in New Brunswick: the Landlord Application for Assistance, the tenant's chance to respond, Notice to Vacate and Final Notice to Vacate for unpaid rent, and protection from retaliatory evictions."}
         url="https://leaseplain.com/blog/new-brunswick-eviction-process"
         datePublished="2026-09-11"

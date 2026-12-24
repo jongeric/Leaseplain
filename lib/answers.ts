@@ -600,7 +600,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can I sublet or assign my lease in Quebec?",
     category: "Moving",
     shortAnswer:
-      "Yes. You notify the landlord with the proposed tenant's details, and they have 15 days to respond. They can only refuse for a serious reason — and if they don't respond in 15 days, they're deemed to consent. Assigning (cession de bail) releases you from the lease; subletting keeps you responsible.",
+      "Yes. You notify the landlord with the proposed tenant's details, and they have 15 days to respond (no response means deemed consent). Under Bill 31 (eff. Feb 21, 2024, art. 1978.2 C.C.Q.), if the landlord refuses a lease assignment for a non-serious reason, your lease automatically ends (resiliates) on the proposed assignment date; for a sublet, they can only refuse for a serious reason. Assigning releases you from future obligations; subletting keeps you responsible.",
     blocks: [
       { type: "p", text: "The landlord can only charge reasonable expenses (like a credit check), not a fee or higher rent for agreeing. For a permanent move, assignment is usually the better choice because it ends your obligations." },
     ],

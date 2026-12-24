@@ -17,7 +17,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Assigning or Subletting Your Lease in Quebec | LeasePlain",
-  description: "Quebec gives tenants a strong right to assign or sublet — and a landlord can only refuse for a serious reason. How cession de bail differs from subletting, the 15-day rule, and why assignment is often the cleanest exit.",
+  description: "How lease assignment (cession de bail) and subletting work in Quebec under Bill 31 (Civil Code art. 1978.2): the 15-day landlord response rule, what happens when a landlord refuses for a non-serious reason, and which option releases you.",
   path: "/blog/quebec-lease-assignment-sublet",
   ogDescription: "Cession de bail vs subletting in Quebec: your rights, the 15-day landlord-response rule, and which to choose.",
   type: "article",
@@ -30,11 +30,11 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Can I sublet or assign my lease in Quebec?",
-    a: "Yes. Quebec tenants have a strong right to assign (cession de bail) or sublet. You notify the landlord with the proposed tenant's details, and they have 15 days to respond. They can only refuse for a serious reason.",
+    a: "Yes. Quebec tenants have the right to assign (cession de bail) or sublet. You notify the landlord with the proposed tenant's details, and they have 15 days to respond. Under Bill 31 (effective February 21, 2024), a landlord can refuse an assignment for a non-serious reason — which automatically ends (resiliates) your lease on the proposed assignment date. For a sublet, they can only refuse for a serious reason.",
   },
   {
     q: "What happens if my Quebec landlord doesn't respond in 15 days?",
-    a: "If the landlord doesn't respond to your assignment or sublet request within 15 days, they are deemed to have consented. If they refuse, they must give a serious reason, and the TAL can decide if it's valid.",
+    a: "If the landlord doesn't respond within 15 days, they are deemed to have consented. For a lease assignment (under Bill 31, art. 1978.2 C.C.Q.), if they refuse for a reason other than a serious reason, your lease is automatically resiliated on the proposed assignment date. For a sublet, they can only refuse for a serious reason, which the TAL can review.",
   },
   {
     q: "Does assigning my lease release me in Quebec?",
@@ -51,7 +51,7 @@ export default function QuebecLeaseAssignmentSubletPage() {
     <>
       <ArticleSchema
         headline={"Assigning or Subletting Your Lease in Quebec (Cession de Bail)"}
-        description={"Quebec gives tenants a strong right to assign or sublet — and a landlord can only refuse for a serious reason. How cession de bail differs from subletting, the 15-day rule, and why assignment is often the cleanest exit."}
+        description={"How lease assignment (cession de bail) and subletting work in Quebec under Bill 31 (Civil Code art. 1978.2): the 15-day landlord response rule, what happens when a landlord refuses for a non-serious reason, and which option releases you."}
         url="https://leaseplain.com/blog/quebec-lease-assignment-sublet"
         datePublished="2026-09-11"
         dateModified="2026-09-11"
@@ -116,7 +116,7 @@ export default function QuebecLeaseAssignmentSubletPage() {
                 <KeyTakeaways items={[
                   "Quebec tenants have a <strong>strong right to assign or sublet</strong> — notify the landlord with the proposed tenant's details.",
                   "The landlord has <strong>15 days to respond</strong>; no response means deemed consent.",
-                  "They can only refuse for a <strong>serious reason</strong>, which the TAL can review.",
+                  "Under <strong>Bill 31 (art. 1978.2 C.C.Q.)</strong>, if a landlord refuses an <strong>assignment</strong> for a non-serious reason, your lease automatically ends (resiliates) on the proposed assignment date; for a <strong>sublet</strong>, they still need a serious reason.",
                   "<strong>Assignment (cession de bail)</strong> releases you from future obligations; a sublet keeps you responsible.",
                   "No fee allowed — only <strong>reasonable actual costs</strong> (e.g. a credit check), and no higher rent for consenting.",
                 ]} />
@@ -131,13 +131,13 @@ export default function QuebecLeaseAssignmentSubletPage() {
                 </div>
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">The Landlord Can Only Refuse for a Serious Reason</h2>
-                  <p className="text-slate-700 leading-relaxed">You must notify the landlord of your intention to assign or sublet, and the name and contact of the proposed new tenant. The landlord then has <strong>15 days to respond</strong>. They can only refuse for a <strong>serious reason</strong> (for example, a genuine concern about the candidate) — not just because they&apos;d prefer a new lease at higher rent.</p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">How Landlord Refusals Work Under Bill 31</h2>
+                  <p className="text-slate-700 leading-relaxed">You must notify the landlord of your intention to assign or sublet, with the name and address of the proposed new tenant and the proposed date. The landlord then has <strong>15 days to respond</strong>. Under <strong>Bill 31</strong> (in force February 21, 2024, Civil Code art. 1978.2), a landlord who refuses a <strong>lease assignment</strong> for a reason other than a serious reason automatically <strong>resiliates (ends) your lease</strong> on the proposed assignment date — releasing you from the lease. For a <strong>sublet</strong>, the landlord can still refuse only for a serious reason.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Silence Means Consent</h2>
-                  <p className="text-slate-700 leading-relaxed">If the landlord <strong>doesn&apos;t respond within 15 days</strong>, they&apos;re deemed to have <strong>consented</strong>. If they refuse, they must give their reason — and if you think it isn&apos;t serious, the <strong>TAL</strong> can decide.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord <strong>doesn&apos;t respond within 15 days</strong>, they&apos;re deemed to have <strong>consented</strong>. If they refuse a <strong>sublet</strong> (or cite a serious reason on an assignment that you dispute), you can ask the <strong>TAL</strong> to decide whether the reason is serious. If they refuse an <strong>assignment</strong> for a non-serious reason, the lease simply ends on the proposed assignment date.</p>
                 </div>
 
                 <div>

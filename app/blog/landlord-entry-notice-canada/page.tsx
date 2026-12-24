@@ -330,7 +330,7 @@ export default function LandlordEntryNoticeCanadaPage() {
                     <div className="rounded-xl border border-slate-200 p-4">
                       <h3 className="font-semibold text-slate-900 mb-2">Ontario — T2 Application at the LTB</h3>
                       <p className="text-slate-700 text-sm leading-relaxed">
-                        File a <strong>T2 application</strong> (Tenant Application about Landlord
+                        File a <strong>T2 application</strong> (Tenant Application about Tenant
                         Rights) with the Landlord and Tenant Board. A T2 covers interference with
                         reasonable enjoyment under RTA s.22. Keep a written log of every unauthorized
                         entry: date, time, what the landlord said, what they did, and any witnesses.

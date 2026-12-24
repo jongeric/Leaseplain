@@ -44,7 +44,7 @@ const ROWS: Array<{
   { prov: "Saskatchewan", max: "1 month", deadline: "7 business days", interest: "Only if the tenancy lasts 5+ years", note: "Often collected in instalments over the first months." },
   { prov: "Nova Scotia", max: "½ month", deadline: "10 days", interest: "Yes", note: "Disputes go to the Residential Tenancies Program." },
   { prov: "New Brunswick", max: "1 month (most leases); 1 week for weekly", deadline: "~7 days for landlord to claim after you request it", interest: "No (interest goes to the province)", note: "Deposit is held by the Tenant and Landlord Relations Office (Service NB); on a refund request the landlord has about 7 days to file a claim or it's returned." },
-  { prov: "Prince Edward Island", max: "1 month", deadline: "15 days", interest: "Yes", note: "Held pending any claim through the tribunal." },
+  { prov: "Prince Edward Island", max: "1 month", deadline: "15 days", interest: "Yes", note: "Held by the landlord in trust in an interest-bearing account; IRAC decides deposit disputes." },
   { prov: "Newfoundland & Labrador", max: "¾ of first month (monthly); 2 weeks (weekly)", deadline: "10 days", interest: "Yes", note: "Return unless the landlord has a claim." },
 ];
 

@@ -141,9 +141,9 @@ export default function LandlordEntryRulesCanadaPage() {
               <div className="prose-none space-y-4">
                 <h2 className="text-2xl font-bold text-slate-900">The big picture</h2>
                 <p className="text-slate-700 leading-relaxed">
-                  The rule is remarkably consistent across Canada: <strong>24 hours&apos; written notice,
+                  In most provinces the rule is similar: <strong>24 hours&apos; written notice,
                   stating the reason and time, and entry only during daytime hours</strong>. The main
-                  differences are the exact hours window and whether showings get a shorter notice once
+                  differences are the exact hours window, New Brunswick&apos;s 7 days&apos; written notice for routine maintenance, and whether showings get a shorter notice once
                   you&apos;ve given notice to move out. The two universal exceptions are a genuine
                   emergency and your own consent at the time.
                 </p>

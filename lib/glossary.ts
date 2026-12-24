@@ -35,7 +35,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Tenant agrees to pay a security deposit in the amount of $2,400 (the \"Deposit\") upon execution of this Agreement. The Deposit shall be held by Landlord in a trust account and returned to Tenant within 21 days of the termination of this tenancy, less any deductions for unpaid rent or damages beyond normal wear and tear, accompanied by an itemized written statement of deductions.",
     commonMistakes: [
       "Not documenting the property's condition with photos at move-in and move-out",
-      "Confusing 'last month's rent' (LMR) with security deposit — they're separate in most provinces",
+      "Confusing Ontario's 'last month's rent' (LMR) deposit with a security deposit — in Ontario the LMR deposit can only be applied to the last month's rent, not used for damage",
       "Waiting too long to dispute improper deductions (deadlines depend on your province)",
       "Accepting verbal promises about the deposit instead of getting terms in writing",
     ],
@@ -44,7 +44,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     faqs: [
       {
         q: "Can my landlord use my security deposit for last month's rent?",
-        a: "This depends on your jurisdiction and your lease terms. In Ontario, landlords collect 'last month's rent' separately — and that amount can be used for the last month. In other provinces, a security deposit and last month's rent may both be collected. Check your specific lease and provincial rules.",
+        a: "This depends on your jurisdiction and your lease terms. In Ontario, the deposit a landlord may collect is a last month's rent deposit, and it can only be applied to the last month's rent. In most other provinces the deposit is a security deposit, which is returned at the end of the tenancy (less allowed deductions) rather than applied to rent, and provinces such as New Brunswick don't allow a landlord to ask for both first and last month's rent. Check your specific lease and provincial rules.",
       },
       {
         q: "What counts as 'normal wear and tear' vs. damage?",
@@ -645,7 +645,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
     definition:
       "The transfer of a tenant's entire interest in a lease to a new tenant, who takes over all rights and obligations, generally releasing the original tenant from future liability.",
     plainEnglish:
-      "Assigning your lease means handing it off completely to someone else. Unlike subletting — where you stay on the hook — a proper assignment gets you out for good: the new tenant steps into your shoes and you're released from future obligations. In most provinces the landlord's consent is needed but can't be unreasonably refused, and in Quebec (cession de bail) the landlord has only a short window to object for a serious reason.",
+      "Assigning your lease means handing it off completely to someone else. Unlike subletting — where you stay on the hook — a proper assignment gets you out for good: the new tenant steps into your shoes and you're released from future obligations. In most provinces the landlord's consent is needed but can't be unreasonably refused, and in Quebec (cession de bail) the landlord has 15 days to respond (silence means consent); for assignments notified on or after February 21, 2024, a refusal for a non-serious reason ends your lease on the proposed assignment date.",
     whyItMatters:
       "Assignment is usually the cleanest way to leave a fixed-term lease early without owing the rest of the rent. Knowing the landlord can't unreasonably refuse — and the difference from subletting — can save you months of rent.",
     riskLevel: "medium",
@@ -659,7 +659,7 @@ export const GLOSSARY_DATA: Record<string, GlossaryEntry> = {
       "Not getting the landlord's consent and your release in writing",
     ],
     provinceConsiderations:
-      "In Ontario, a landlord can't arbitrarily refuse an assignment; if they refuse unreasonably or don't respond within seven days, the tenant may give 30 days' notice to end. Quebec's cession de bail requires notifying the landlord, who has 15 days to refuse for a serious reason (silence means consent). BC and Alberta also require consent that generally can't be unreasonably withheld.",
+      "In Ontario, a landlord can't arbitrarily refuse an assignment; if they refuse unreasonably or don't respond within seven days, the tenant may give 30 days' notice to end. Quebec's cession de bail requires notifying the landlord, who has 15 days to respond (silence means consent); for assignments notified on or after February 21, 2024, the landlord may refuse for a serious reason, and a refusal for a non-serious reason ends (resiliates) your lease on the proposed assignment date. BC and Alberta also require consent that generally can't be unreasonably withheld.",
     faqs: [
       { q: "What's the difference between assigning and subletting?", a: "Assignment transfers the whole lease and releases you from future obligations. Subletting puts someone in temporarily while you remain the tenant and stay responsible to the landlord." },
       { q: "Can my landlord refuse to let me assign my lease?", a: "Generally only for a reasonable or serious reason. An unreasonable refusal often gives you the right to end the tenancy on shorter notice — check your province's rules." },

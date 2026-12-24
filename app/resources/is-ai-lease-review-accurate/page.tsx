@@ -12,7 +12,7 @@ import { buildMetadata } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Is AI Lease Review Accurate? What AI Can and Can't Catch | LeasePlain",
+  title: "AI Lease Review: Is It Accurate? What AI Can and Can't Catch | LeasePlain",
   description: "How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment.",
   keywords: [
     "is ai lease review accurate",

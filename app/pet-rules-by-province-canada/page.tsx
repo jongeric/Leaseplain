@@ -62,7 +62,7 @@ const faqItems = [
   },
   {
     q: "Can a landlord charge a pet deposit?",
-    a: "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent. Most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
+    a: "Only where provincial law allows it. BC permits a separate pet damage deposit of up to half a month's rent, and Manitoba allows a separate pet damage deposit of up to one month's rent if pets are permitted (not for service animals). Most other provinces fold any pet-related damage into the single security deposit, and Ontario and Quebec don't allow pet (or any) damage deposits at all.",
   },
   {
     q: "Can a landlord refuse a service animal?",

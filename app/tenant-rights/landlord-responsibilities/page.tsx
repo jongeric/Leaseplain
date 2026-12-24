@@ -64,7 +64,7 @@ const faqItems = [
   },
   {
     q: "Can a landlord increase rent whenever they want?",
-    a: "No. In Ontario, most landlords can only raise rent once every 12 months, and only up to the annual rent increase guideline set by the provincial government (typically 2–2.5% in recent years). The landlord must give 90 days written notice using Form N1 before any increase takes effect. Above-guideline increases require an LTB application and a hearing. Units first occupied for residential purposes after November 15, 2018 are exempt from rent control, but landlords still must give 90 days notice.",
+    a: "No. In Ontario, most landlords can only raise rent once every 12 months, and only up to the annual rent increase guideline set by the provincial government (2.1% for 2026 and 1.9% for 2027). The landlord must give 90 days written notice using Form N1 before any increase takes effect. Above-guideline increases require an LTB application and a hearing. Units first occupied for residential purposes after November 15, 2018 are exempt from rent control, but landlords still must give 90 days notice.",
   },
 ];
 

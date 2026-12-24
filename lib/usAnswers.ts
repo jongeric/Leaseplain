@@ -214,15 +214,15 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "Can my landlord enter without notice in Florida?",
     category: "Privacy",
     shortAnswer:
-      "No. Under Fla. Stat. § 83.53, a landlord must give at least 12 hours' notice to enter for repairs, and may enter only between 7:30 a.m. and 8:00 p.m. Entry must be for a reasonable purpose, and emergencies are the exception.",
+      "No. Under Fla. Stat. § 83.53, a landlord must give at least 24 hours' notice to enter for repairs, and may enter only between 7:30 a.m. and 8:00 p.m. Entry must be for a reasonable purpose, and emergencies are the exception.",
     blocks: [
-      { type: "p", text: "Florida's 12-hour rule is shorter than many states', but it's firm — a landlord can't drop by at will or outside the permitted hours." },
+      { type: "p", text: "Florida's 24-hour notice rule for repairs and 7:30 a.m.–8:00 p.m. entry window are firm — a landlord can't drop by at will or outside permitted hours." },
     ],
     related: [
       { label: "Landlord entry rules by state", href: "/united-states/landlord-entry-rules-by-state" },
       { label: "Florida tenant rights", href: "/united-states/florida" },
     ],
-    keywords: ["can my landlord enter without notice florida", "florida 12 hour notice", "landlord entry florida"],
+    keywords: ["can my landlord enter without notice florida", "florida 24 hour notice", "landlord entry florida"],
   },
 
   // ─── Illinois ────────────────────────────────────────────────────────────
@@ -261,7 +261,7 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "How much notice does a landlord have to give to evict in Illinois?",
     category: "Eviction",
     shortAnswer:
-      "A 5-day written notice for non-payment of rent and a 10-day notice for a lease violation, after which the landlord must file a court case under the Forcible Entry and Detainer Act. To end a month-to-month tenancy, 30 days' notice. Only a court can order an eviction — lockouts are illegal.",
+      "A 5-day written notice for non-payment of rent and a 10-day notice for a lease violation, after which the landlord must file a court case under the Illinois Eviction Act (735 ILCS 5/Art. IX). To end a month-to-month tenancy, 30 days' notice. Only a court can order an eviction — lockouts are illegal.",
     blocks: [
       { type: "p", text: "Chicago's RLTO adds cure rights and other protections, so a Chicago tenant may have more room to fix a non-payment or defend an eviction than one elsewhere in the state." },
     ],
@@ -278,7 +278,7 @@ export const US_ANSWERS: AnswerDef[] = [
     question: "How much can my landlord raise rent in Washington?",
     category: "Rent",
     shortAnswer:
-      "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 — and no increase is allowed in the first 12 months of a tenancy. Manufactured-home lots are capped at 5%.",
+      "Since HB 1217 took effect in May 2025, most increases are capped at the lesser of 7% plus CPI or 10% in any 12-month period — 9.683% for 2026 and 10% for 2027 (published by Washington Dept. of Commerce) — and no increase is allowed in the first 12 months of a tenancy. Manufactured-home lots are capped at 5%.",
     blocks: [
       { type: "p", text: "The cap is new: Washington had no statewide rent limit before HB 1217. A landlord must also give at least 90 days' written notice of an increase (180 days in Seattle)." },
     ],
@@ -389,7 +389,7 @@ export const US_ANSWERS: AnswerDef[] = [
     shortAnswer:
       "Pennsylvania caps deposits at two months' rent during the first year of a lease, dropping to one month's rent from the second year onward. The landlord must return the deposit within 30 days of move-out with an itemized list of deductions.",
     blocks: [
-      { type: "p", text: "If the landlord misses the 30-day deadline (or fails to itemize), the tenant can sue for up to double the amount wrongfully withheld. Deposits held more than five years generally earn interest for the tenant." },
+      { type: "p", text: "If the landlord misses the 30-day deadline (or fails to itemize), the tenant can sue for up to double the amount wrongfully withheld. Starting in the third year of tenancy (after two years), deposits over $100 must be held in an interest-bearing escrow account and interest paid annually, less up to a 1% landlord administrative fee (68 P.S. § 250.511b)." },
     ],
     related: [
       { label: "Pennsylvania tenant rights", href: "/united-states/pennsylvania" },

@@ -48,7 +48,7 @@ const faqItems = [
   },
   {
     q: "What happens if my landlord unreasonably refuses?",
-    a: "If the landlord refuses consent unreasonably, or does not respond within seven days of your request, you have options: you can apply to the LTB for an order allowing the sublet or assignment, or give notice to end your own tenancy on 30 days' notice.",
+    a: "For an assignment request, if the landlord refuses consent generally or unreasonably, or does not respond within 7 days, you can give 30 days' notice to end your tenancy on Form N9 (within 30 days of your request, RTA s. 95(4)) or apply to the LTB on Form A2. For an unreasonable sublet refusal or non-response, your remedy is applying to the LTB on Form A2 (RTA s. 97(5)) — the 30-day N9 termination right applies only to assignments, not sublets.",
   },
   {
     q: "Can I charge my subtenant more than my own rent?",

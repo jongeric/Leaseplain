@@ -68,7 +68,7 @@ const faqItems = [
   },
   {
     question: "How long does my landlord have to return my deposit in Alberta?",
-    answer: "In Alberta, if the landlord makes no deductions, the security deposit (plus accrued interest) must be returned within 10 days of the tenancy ending. If the landlord intends to make deductions, they have 30 days from the date the tenant gives up possession to provide an itemized written statement of account detailing each deduction. If the landlord fails to provide this statement within 30 days, they lose the right to make deductions and the tenant can claim the full deposit back. The tenant can file at the RTDRS or provincial court (small claims) if the landlord does not comply.",
+    answer: "In Alberta, if the landlord makes no deductions, the security deposit (plus accrued interest) must be returned within 10 days of the tenancy ending. If the landlord intends to make deductions, they have 30 days from the date the tenant gives up possession to provide an itemized written statement of account detailing each deduction. If the landlord fails to provide this statement within 30 days, they lose the right to make deductions and the tenant can claim the full deposit back. The tenant can file at the RTDRS or the Alberta Court of Justice (Civil Division) if the landlord does not comply.",
   },
 ];
 
@@ -234,7 +234,7 @@ export default function AlbertaTenantRightsPage() {
                 <div className="bg-amber-50 border border-amber-100 rounded-xl p-4 mb-5">
                   <p className="text-sm text-amber-800 font-semibold mb-1">No rent control — but notice rules are strict</p>
                   <p className="text-sm text-amber-700 leading-relaxed">
-                    Unlike Ontario (guideline of 2.5% for 2024) or BC (3.5% for 2024), Alberta imposes
+                    Unlike Ontario (guideline of 2.1% for 2026 and 1.9% for 2027) or BC (2.3% for 2026 and 2.2% for 2027), Alberta imposes
                     no cap on how much rent can increase. A landlord can raise rent by 10%, 30%, or
                     any amount — as long as they follow the required notice procedure. The 2023
                     amendment to the RTA added one important restriction: only one increase per

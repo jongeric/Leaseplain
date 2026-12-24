@@ -61,7 +61,7 @@ const provincialTable = [
   {
     province: "Ontario",
     rentControl: "Yes (pre-Nov 15, 2018 units)",
-    currentCap: "2.1% (2026)",
+    currentCap: "2.1% (2026); 1.9% (2027)",
     noticePeriod: "90 days minimum",
     form: "Form N1 / N2",
     disputeBody: "Landlord and Tenant Board (LTB)",
@@ -93,7 +93,7 @@ const provincialTable = [
   {
     province: "Manitoba",
     rentControl: "Yes",
-    currentCap: "1.8% (2026)",
+    currentCap: "1.8% (2026); 3.0% (2027)",
     noticePeriod: "3 months minimum",
     form: "Written notice",
     disputeBody: "Residential Tenancies Branch",
@@ -102,7 +102,7 @@ const provincialTable = [
     province: "Saskatchewan",
     rentControl: "No",
     currentCap: "No cap",
-    noticePeriod: "1 month (monthly); 3 months (annual)",
+    noticePeriod: "12 months (6 months for SKLA/NPHPS members)",
     form: "Written notice",
     disputeBody: "Office of Residential Tenancies (ORT)",
   },
@@ -125,7 +125,7 @@ const provincialTable = [
   {
     province: "PEI",
     rentControl: "Yes",
-    currentCap: "2% (2026)",
+    currentCap: "2.0% (2026); 2.1% (2027)",
     noticePeriod: "3 months",
     form: "Written notice",
     disputeBody: "Director of Residential Tenancy (IRAC)",
@@ -135,7 +135,7 @@ const provincialTable = [
 const faqItems = [
   {
     q: "What is the Ontario rent increase guideline for 2026?",
-    a: "The Ontario rent increase guideline for 2026 is 2.1%. This is the maximum a landlord can raise rent for most existing tenants without applying to the Landlord and Tenant Board (LTB) for an above-guideline increase. The guideline is published each fall by the Ministry of Municipal Affairs and Housing and takes effect January 1 of the following year. It is based on the Ontario Consumer Price Index.",
+    a: "The Ontario rent increase guideline is 2.1% for 2026 and 1.9% for 2027. This is the maximum a landlord can raise rent for most existing rent-controlled tenants without applying to the Landlord and Tenant Board (LTB) for an above-guideline increase. The guideline is published each fall by the Ministry of Municipal Affairs and Housing and takes effect January 1 of the following year. It is based on the Ontario Consumer Price Index.",
   },
   {
     q: "Is my apartment exempt from rent control in Ontario?",
@@ -143,7 +143,7 @@ const faqItems = [
   },
   {
     q: "Can my landlord raise rent above the guideline?",
-    a: "In Ontario, a landlord can apply to the LTB for an above-guideline increase (AGI) if they have experienced extraordinary increases in property taxes, municipal utility costs, or have made significant capital expenditures (major repairs or improvements). The landlord must serve you with a copy of the AGI application, and you have the right to contest it at a hearing. Even if an AGI is granted, the increase is phased in over three years.",
+    a: "In Ontario, a landlord can apply to the LTB for an above-guideline increase (AGI) for extraordinary increases in municipal taxes and charges, eligible capital expenditures (major repairs or replacements), or operating costs related to third-party security services (utility costs are no longer an eligible ground). The landlord must serve you with a copy of the AGI application, and you have the right to contest it at a hearing. Even if an AGI is granted, the increase is phased in over three years.",
   },
   {
     q: "How do I dispute a rent increase in BC?",
@@ -544,9 +544,9 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed">
                       The LA Rent Stabilization Ordinance (RSO) covers most residential units in buildings
                       constructed on or before October 1, 1978. The allowable annual increase for the
-                      July 1, 2025–June 30, 2026 period is 3%. The Housing and Community Investment Department (HCIDLA) administers the
+                      July 1, 2025–June 30, 2026 period is 3%. The Housing and Community Investment Department (LAHD) administers the
                       RSO. Landlords must register RSO units and cannot raise rent above the allowable amount
-                      without HCIDLA approval. San Francisco, Oakland, and San Jose each have their own
+                      without LAHD approval. San Francisco, Oakland, and San Jose each have their own
                       separate local rent control ordinances with distinct rules.
                     </p>
                   </div>

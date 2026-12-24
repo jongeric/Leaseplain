@@ -24,7 +24,7 @@ const tenantProtections = [
   "Landlords must return your security deposit with prescribed interest within 10 days of the tenancy ending — or apply to the Residential Tenancies Program to keep any portion.",
   "Landlords must give 24 hours written notice before entering a rental unit, except in genuine emergencies.",
   "Landlords cannot evict a tenant without a formal order from a Residential Tenancies Officer — self-help eviction is illegal.",
-  "Tenants have access to free hearings through the Residential Tenancies Program to resolve disputes with landlords.",
+  "Tenants can apply to the Director of Residential Tenancies (Form J) to resolve disputes — the application fee is $31.15 (waivable if you receive Income Assistance, Social Assistance, or GIS, and you can ask for the fee to be awarded in the decision).",
   "Landlords cannot disconnect utilities or remove doors and windows as a means of forcing a tenant out of the unit.",
 ];
 

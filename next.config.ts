@@ -49,6 +49,7 @@ const nextConfig: NextConfig = {
       // SEO plan P13: thin resource sub-hubs merged into /resources
       { source: "/resources/lease-basics", destination: "/resources#lease-basics", statusCode: 301 },
       { source: "/resources/tenant-guides", destination: "/resources#tenant-guides", statusCode: 301 },
+      { source: "/tenant-guides", destination: "/resources#tenant-guides", statusCode: 301 },
     ];
   },
   // Required for Cloudflare Pages deployment via OpenNext

@@ -383,14 +383,14 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
       who: "A faster, lower-cost alternative to court",
       cost: "Low fee (waivers available)",
       detail:
-        "Most Alberta tenancy disputes can go to the Residential Tenancy Dispute Resolution Service instead of Provincial Court. You can bring an agent or advocate to represent you. Filing fees are modest, and evidence is what wins.",
+        "Most Alberta tenancy disputes can go to the Residential Tenancy Dispute Resolution Service instead of the Alberta Court of Justice. You can bring an agent or advocate to represent you. Filing fees are modest, and evidence is what wins.",
     },
     {
       title: "Tenant lawyers",
       who: "For complex disputes and large claims",
       cost: "Paid (varies)",
       detail:
-        "For complex matters, large claims, or Provincial Court, a lawyer may be the right call. The Law Society of Alberta's Lawyer Referral Service can connect you for a short initial consultation.",
+        "For complex matters, large claims, or the Alberta Court of Justice, a lawyer may be the right call. The Law Society of Alberta's Lawyer Referral Service can connect you for a short initial consultation.",
       contact: "Law Society of Alberta Lawyer Referral Service",
     },
   ],

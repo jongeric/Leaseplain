@@ -107,7 +107,7 @@ export default function LandlordRepairObligationsCanadaPage() {
         <main>
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
-              <div className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
+              <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
                 <Link href="/" className="hover:underline">
                   Home
                 </Link>
@@ -117,7 +117,7 @@ export default function LandlordRepairObligationsCanadaPage() {
                 </Link>
                 <ChevronRight className="w-3 h-3" aria-hidden="true" />
                 <span>How to Get Your Landlord to Fix Something</span>
-              </div>
+              </nav>
               <div className="flex items-center gap-3 mb-5">
                 <span className="inline-flex items-center gap-1.5 bg-slate-50 text-slate-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-slate-200">
                   <Tag className="w-3 h-3" aria-hidden="true" />

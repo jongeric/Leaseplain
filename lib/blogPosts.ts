@@ -62,7 +62,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/tenant-lawyer-cost-canada",
     title: "How Much Does a Tenant Lawyer Cost in Canada?",
     excerpt:
-      "Tenant representation runs from free (legal clinics, duty counsel) to a few hundred dollars for a paralegal to several thousand for a lawyer. What each option really costs — and the free help most renters miss.",
+      "Tenant representation runs from free (legal clinics, duty counsel) to paid paralegals and lawyers, whose fees vary. What each option really costs — and the free help most renters miss.",
     date: "October 16, 2026",
     category: "Canada",
   },

@@ -134,7 +134,7 @@ export default function LandlordHeatACOntarioPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "Heat is a <strong>vital service</strong> under the RTA — the landlord must maintain it and can't cut it off, even if you owe rent.",
-                  "Municipal bylaws set a minimum (Toronto: <strong>at least 21&deg;C from mid-September to early June</strong>).",
+                  "Municipal bylaws set a minimum (Toronto: <strong>at least 21&deg;C from October 1 to May 15</strong>).",
                   "<strong>Air conditioning is generally not required</strong> in Ontario — but if the landlord provides it, they can't simply take it away.",
                   "Tenants can usually <strong>install a window or portable AC</strong>, done safely and within building rules.",
                   "Check your <strong>city's bylaws</strong> for exact figures and any emerging maximum-temperature/cooling rules.",

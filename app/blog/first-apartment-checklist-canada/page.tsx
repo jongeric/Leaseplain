@@ -379,7 +379,7 @@ export default function FirstApartmentChecklistCanadaPage() {
                       <div>
                         <p className="font-semibold text-slate-900 text-sm">Get renters insurance quotes</p>
                         <p className="text-slate-600 text-sm leading-relaxed mt-0.5">
-                          Typically $15–30/month for a first apartment. Not legally required, but
+                          Costs vary by insurer and coverage, so compare quotes. Not legally required, but
                           essential — your landlord&apos;s building insurance covers the building, not
                           your belongings or personal liability.
                         </p>

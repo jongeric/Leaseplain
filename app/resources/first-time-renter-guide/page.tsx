@@ -122,7 +122,7 @@ export default function FirstTimeRenterGuidePage() {
                     },
                     {
                       heading: "Get tenant insurance quotes",
-                      detail: "Many landlords require tenant insurance. It's usually affordable ($15–30/month) and covers your belongings and personal liability.",
+                      detail: "Many landlords require tenant insurance. Get quotes to compare cost, and check that it covers your belongings and personal liability.",
                     },
                   ].map((item) => (
                     <li key={item.heading} className="flex items-start gap-3">

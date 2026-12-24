@@ -65,8 +65,8 @@ const emergencyExamples = [
 
 const rentAbatementInfo = [
   "The LTB can award a rent abatement — a formal reduction in rent — to compensate for periods when the unit was not properly maintained",
-  "Minor issues (e.g., dripping faucet, malfunctioning appliance): typically 5–15% of monthly rent",
-  "Serious issues (no heat in winter, severe mold, significant pest infestation): typically 25–50% of monthly rent",
+  "The size of an abatement depends on how serious the problem was, how long it lasted, and its effect on your use of the unit",
+  "The LTB decides the amount case by case; there is no fixed percentage scale",
   "Uninhabitable conditions (sewage backup, major flooding, structural collapse): up to 100% of monthly rent for the affected period",
   "Abatements cover past periods, not just future periods — you can recover for months you already paid full rent while the unit was in disrepair",
   "The LTB can also order compensation for documented out-of-pocket costs: temporary accommodation, ruined belongings, space heaters purchased because of a broken furnace",
@@ -482,7 +482,7 @@ export default function RepairsMaintenancePage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" ctaId="tenant_rights_repairs_maintenance_before_faq" />
+              <ContextCta variant="lawyer" ctaId="tenant_rights_repairs_maintenance_lawyer_before_faq" />
               {/* Section 10: FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

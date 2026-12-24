@@ -68,7 +68,7 @@ const redFlags = [
     risk: "High",
     example: '"The landlord may enter the unit at any time to conduct periodic inspections."',
     explanation:
-      "In every Canadian province, a landlord must give at least 24 hours written notice before entering for non-emergency reasons, and entry must be at a reasonable time. A clause allowing unrestricted entry violates the law and is unenforceable.",
+      "In most Canadian provinces, a landlord must give at least 24 hours written notice before entering for non-emergency reasons (in New Brunswick, 7 days' written notice for routine maintenance), and entry must be at a reasonable time. A clause allowing unrestricted entry violates the law and is unenforceable.",
     provinces: "All provinces",
   },
   {

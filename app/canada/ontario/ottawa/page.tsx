@@ -135,7 +135,7 @@ export default function OttawaPage() {
                   Many Ottawa landlords near universities offer one-year leases from May to April,
                   aligned with the academic calendar. Once the fixed term ends, the lease automatically
                   becomes a month-to-month tenancy under the Ontario RTA — the landlord cannot require
-                  you to vacate simply because the original term has ended. No notice is required by either party at the point of natural expiry. To end the resulting month-to-month tenancy, a tenant must give 60 days notice (Form N9), or the landlord must follow the proper LTB process for a valid reason.
+                  you to vacate simply because the original term has ended. If you want to leave at the end of the fixed term, you still need to give at least 60 days' written notice (RTA s. 47); if neither side ends it, the tenancy continues month-to-month. To end the resulting month-to-month tenancy, a tenant must give 60 days notice (Form N9), or the landlord must follow the proper LTB process for a valid reason.
                 </p>
                 <p className="text-sm text-blue-800 leading-relaxed mt-3">
                   Signed a lease but need to leave before the term is up (a co-op term, a job change)? See{" "}

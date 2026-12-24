@@ -17,7 +17,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "How Much Does a Tenant Lawyer Cost in Canada? (2026 Rates & Free Help) | LeasePlain",
-  description: "Compare tenant lawyer rates ($200–$500+/hr), Ontario paralegal flat fees ($500–$2,500), and free legal aid or Tenant Duty Counsel options across Canada.",
+  description: "What affects the cost of a tenant lawyer or Ontario paralegal, how hourly and flat fees differ, and the free legal aid, clinic and Tenant Duty Counsel options across Canada.",
   path: "/blog/tenant-lawyer-cost-canada",
   ogDescription: "Hourly rates, flat fees, and the free tenant-help options most renters miss — plus when you actually need a lawyer.",
   type: "article",
@@ -30,7 +30,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "How much does a tenant lawyer cost in Canada?",
-    a: "It varies widely. A licensed paralegal (who can represent you at Ontario's Landlord and Tenant Board) typically charges $75–$250 per hour, or a flat fee of roughly $500–$2,500 to handle a hearing. A lawyer usually costs $200–$500+ per hour. But many tenants pay nothing — community legal clinics and tenant duty counsel offer free help to those who qualify.",
+    a: "It varies widely. Licensed paralegals (who can represent you at Ontario's Landlord and Tenant Board) and lawyers set their own fees, hourly or flat, so ask for a written quote or fee agreement before you hire anyone. But many tenants pay nothing — community legal clinics and tenant duty counsel offer free help to those who qualify.",
   },
   {
     q: "Are there free options instead of paying a lawyer?",
@@ -121,8 +121,8 @@ export default function TenantLawyerCostPage() {
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
                   "<strong>Community legal clinics and duty counsel</strong> can represent you for free if you qualify.",
-                  "A licensed <strong>paralegal</strong> (Ontario LTB) runs ~$75–$250/hour, or ~$500–$2,500 flat for a hearing.",
-                  "A <strong>lawyer</strong> typically costs ~$200–$500+/hour.",
+                  "A licensed <strong>paralegal</strong> (Ontario LTB) charges fees that vary by case; ask for a written quote.",
+                  "A <strong>lawyer</strong> charges fees that vary by province and complexity; ask for a written quote.",
                   "You can <strong>represent yourself</strong> at the LTB — help matters most for evictions, large claims, or a bad-faith N12.",
                   "Don't assume you'll <strong>recover your costs</strong> — tribunals award them sparingly.",
                 ]} />
@@ -134,10 +134,10 @@ export default function TenantLawyerCostPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Short Answer</h2>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
                     <li><strong>Community legal clinic / duty counsel:</strong> free if you qualify.</li>
-                    <li><strong>Licensed paralegal (Ontario LTB):</strong> ~$75–$250/hour, or a flat ~$500–$2,500 for a hearing.</li>
-                    <li><strong>Lawyer:</strong> ~$200–$500+/hour.</li>
+                    <li><strong>Licensed paralegal (Ontario LTB):</strong> fees vary by case, charged hourly or as a flat fee.</li>
+                    <li><strong>Lawyer:</strong> fees vary by province and complexity, charged hourly or as a flat fee.</li>
                   </ul>
-                  <p className="text-slate-700 leading-relaxed mt-3">Figures are typical ranges across Canada — your actual cost depends on the province, the complexity, and whether the matter settles or goes to a full hearing.</p>
+                  <p className="text-slate-700 leading-relaxed mt-3">There's no official published fee schedule for private lawyers or paralegals — your cost depends on the province, the complexity, and whether the matter settles or goes to a full hearing.</p>
                 </div>
 
                 <div>
@@ -174,12 +174,12 @@ export default function TenantLawyerCostPage() {
                         </tr>
                         <tr>
                           <td className="px-4 py-3 font-medium">Licensed Paralegal (Ontario LTB)</td>
-                          <td className="px-4 py-3">~$75–$250/hr or ~$500–$2,500 flat</td>
+                          <td className="px-4 py-3">Varies; ask for a written quote</td>
                           <td className="px-4 py-3">N4/N12/N13 hearings, T2/T6 applications, routine LTB disputes</td>
                         </tr>
                         <tr>
                           <td className="px-4 py-3 font-medium">Tenant-Rights Lawyer</td>
-                          <td className="px-4 py-3">~$200–$500+/hr (or flat scope)</td>
+                          <td className="px-4 py-3">Varies; ask for a written quote</td>
                           <td className="px-4 py-3">Complex evictions, large claims, appeals, provinces without independent paralegals</td>
                         </tr>
                       </tbody>

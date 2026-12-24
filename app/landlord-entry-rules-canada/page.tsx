@@ -55,7 +55,7 @@ const faqItems = [
   },
   {
     q: "How much notice does a landlord have to give to enter in Canada?",
-    a: "In every province the standard is 24 hours' written notice, stating the reason and the time of entry. Entry is also limited to specific daytime hours that vary by province (for example 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC).",
+    a: "In most provinces the standard is 24 hours' written notice (New Brunswick requires 7 days' written notice for routine maintenance), stating the reason and the time of entry. Entry is also limited to specific daytime hours that vary by province (for example 8 a.m.–8 p.m. in Ontario, 8 a.m.–9 p.m. in BC).",
   },
   {
     q: "Can I refuse to let my landlord in?",

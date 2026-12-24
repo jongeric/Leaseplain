@@ -554,7 +554,7 @@ export default function BreakingALeasePage() {
                   </p>
                 </div>
 
-                <ContextCta variant="lease-check" ctaId="tenant_rights_breaking_a_lease_before_faq" />
+                <ContextCta variant="lawyer" ctaId="tenant_rights_breaking_a_lease_lawyer_before_faq" />
                 {/* FAQ */}
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-6">

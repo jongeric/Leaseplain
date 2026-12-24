@@ -432,7 +432,7 @@ export default function TenantMaintenanceDutiesOntarioPage() {
                   </div>
                 </div>
 
-                <ContextCta variant="lease-check" province="ON" ctaId="blog_tenant_maintenance_duties_ontario_before_faq" />
+                <ContextCta variant="lawyer" province="ON" ctaId="blog_tenant_maintenance_duties_ontario_lawyer_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />

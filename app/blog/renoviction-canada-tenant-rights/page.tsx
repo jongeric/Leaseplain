@@ -19,7 +19,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Renoviction in Canada: How to Fight Back When Your Landlord Claims Renovations | LeasePlain",
-  description: "Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and BC's renovation order process, how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
+  description: "Renoviction rights in Canada. Learn your rights under N13 (Ontario) and BC's renovation order process, how to preserve your right of first refusal, and when a renovation is a bad-faith eviction.",
   path: "/blog/renoviction-canada-tenant-rights",
   image: "/blog/renoviction-canada-tenant-rights/opengraph-image.png",
   type: "article",
@@ -63,7 +63,7 @@ export default function RenovictionCanadaTenantRightsPage() {
     <>
       <ArticleSchema
         headline="Renoviction in Canada: How to Fight Back When Your Landlord Wants You Out for Renovations"
-        description="Renovictions are rising across Canada. Learn your rights under N13 (Ontario) and BC's renovation order process, how to preserve your right of first refusal, and when a renovation is a bad-faith eviction."
+        description="Renoviction rights in Canada. Learn your rights under N13 (Ontario) and BC's renovation order process, how to preserve your right of first refusal, and when a renovation is a bad-faith eviction."
         url="https://leaseplain.com/blog/renoviction-canada-tenant-rights"
         datePublished="2026-06-03"
         dateModified="2026-12-06"
@@ -280,8 +280,9 @@ export default function RenovictionCanadaTenantRightsPage() {
                   <p className="text-slate-700 leading-relaxed">
                     If your landlord fails to notify you that the unit is ready, re-rents it to
                     someone else, or otherwise fails to honour your right of first refusal, you can
-                    file a <strong>T5 application</strong> (Bad Faith) with the LTB within 2 years
-                    of the failure. Remedies can include a rent abatement, punitive damages, and an
+                    file an application with the LTB (under RTA s. 57.1) no later than
+                    the second anniversary of the day you moved out, or six months after the repairs or renovations
+                    are completed, whichever is later. Remedies can include a rent abatement, punitive damages, and an
                     order permitting you to return to the unit.
                   </p>
                 </div>

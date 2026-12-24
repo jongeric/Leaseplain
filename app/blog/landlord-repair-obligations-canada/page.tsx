@@ -297,8 +297,8 @@ Sincerely,
                         primary remedy under the RTA. You file Form T6 with the LTB. At a hearing, the
                         LTB can order your landlord to carry out the repairs and can award a{" "}
                         <strong>rent abatement</strong> — a retroactive reduction in the rent you were
-                        charged during the period the unit was substandard. Abatements typically range
-                        from 5% to 25% for moderate ongoing issues, and can reach 100% of rent for
+                        charged during the period the unit was substandard. The amount depends on how serious the problem was and how long it lasted,
+                        and can reach 100% of rent for
                         severe habitability failures such as a unit rendered completely unusable.
                       </p>
                       <p className="text-slate-700 leading-relaxed">

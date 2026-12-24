@@ -127,7 +127,7 @@ const comparisonRows = [
     feature: "Cost",
     chatgpt: "Free (Plus tier for file upload)",
     leaseplain: "Free",
-    lawyer: "$150–350+/hour",
+    lawyer: "Varies; ask for a quote",
   },
   {
     feature: "Speed",

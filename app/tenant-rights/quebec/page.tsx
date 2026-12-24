@@ -512,7 +512,7 @@ export default function QuebecTenantRightsPage() {
                 </div>
               </div>
 
-              <ContextCta variant="lease-check" province="QC" ctaId="tenant_rights_quebec_before_faq" />
+              <ContextCta variant="lawyer" province="QC" ctaId="tenant_rights_quebec_lawyer_before_faq" />
               {/* FAQ */}
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-6">Frequently Asked Questions</h2>

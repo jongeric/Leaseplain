@@ -18,7 +18,7 @@ const provinceData = [
   { province: "Ontario", law: "Residential Tenancies Act", body: "LTB", rentControl: "Yes (guideline)", deposit: "1 month (last month's rent)", href: "/canada/ontario" },
   { province: "British Columbia", law: "Residential Tenancy Act", body: "RTB", rentControl: "Yes (CPI cap)", deposit: "0.5x monthly", href: "/canada/british-columbia" },
   { province: "Alberta", law: "Residential Tenancies Act", body: "RTDRS", rentControl: "No", deposit: "1x monthly", href: "/canada/alberta" },
-  { province: "Quebec", law: "Civil Code + Act re: Rental", body: "TAL", rentControl: "Yes (formula)", deposit: "None permitted", href: "/canada/quebec" },
+  { province: "Quebec", law: "Civil Code of Québec + TAL Act", body: "TAL", rentControl: "Yes (formula)", deposit: "None permitted", href: "/canada/quebec" },
   { province: "Manitoba", law: "Residential Tenancies Act", body: "RTB", rentControl: "Limited", deposit: "0.5x monthly", href: "/canada/manitoba" },
   { province: "Saskatchewan", law: "Residential Tenancies Act", body: "ORT", rentControl: "No", deposit: "1x monthly", href: "/canada/saskatchewan" },
   { province: "Nova Scotia", law: "Residential Tenancies Act", body: "RTO", rentControl: "Yes (5% cap)", deposit: "0.5x monthly (gov't held)", href: "/canada/nova-scotia" },

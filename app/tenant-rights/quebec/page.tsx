@@ -64,7 +64,7 @@ const faqItems = [
   },
   {
     question: "What language must my lease be in Quebec?",
-    answer: "Under the Charter of the French Language, all residential leases must be provided in French by default. However, a tenant has the right to request a lease in English (or another language), and the landlord must accommodate this request if both parties agree. The mandatory TAL lease form is available in both French and English. The French version takes legal precedence if there is any conflict between the two versions.",
+    answer: "Under the Charter of the French Language, residential leases must be drawn up in French, and an English (or other-language) version can be used only if both the landlord and the tenant expressly agree. The mandatory TAL lease form is available in both French and English. The French version takes legal precedence if there is any conflict between the two versions.",
   },
   {
     question: "Can my landlord evict me to renovate in Quebec?",
@@ -196,11 +196,10 @@ export default function QuebecTenantRightsPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   <strong>Language of the lease:</strong> Under the Charter of the French Language,
-                  the lease must be provided in French by default. However, a tenant has the right
-                  to request a lease in English or another language; the landlord must accommodate
-                  this if the tenant explicitly requests it before signing. If both French and English
-                  versions exist, the French version takes precedence in case of conflict.
-                </p>
+                  a residential lease, as a contract of adhesion, must be drawn up in French. The
+                  landlord must provide the French version; an English or other-language version can
+                  be used only if both parties expressly agree to it. If both French and English
+                  versions exist, the French version takes precedence in case of conflict.</p>
                 <p className="text-slate-700 leading-relaxed mb-4">
                   The prescribed bail form includes specific required sections:
                 </p>

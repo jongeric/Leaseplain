@@ -17,7 +17,7 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Can a Landlord Ask for Bank Statements or Your SIN on a Rental Application? | LeasePlain",
+  title: "Can a Landlord Ask for Bank Statements or a Notice of Assessment? | LeasePlain",
   description: "You don't have to give a landlord your SIN to rent. Credit checks need consent, income can't be judged by a 30% rule in Ontario, and protected grounds can't be used to screen you.",
   path: "/blog/rental-application-what-landlords-can-ask-canada",
   ogDescription: "What a Canadian landlord can and can't ask on a rental application: SIN, credit checks, income proof, fees, guarantors and human-rights limits.",

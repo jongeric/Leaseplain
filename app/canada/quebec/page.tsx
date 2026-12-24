@@ -34,7 +34,7 @@ const quebecLeaseIssues = [
   "Rent increase notices that do not comply with the prescribed format or are sent outside the required notice window — these may be invalid.",
   "Clauses purporting to waive the tenant's right to maintain occupancy or to contest a repossession.",
   "Informal \"handshake\" lease arrangements that omit key terms required by the Civil Code.",
-  "Clauses in English-only leases — Quebec law requires leases to be in French; an English version may be provided but the French governs.",
+  "Clauses in English-only leases — Quebec law requires leases to be drawn up in French; an English version can be used only if both parties expressly agree, and the French version governs if there is a conflict.",
 ];
 
 const cities = [

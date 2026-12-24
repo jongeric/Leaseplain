@@ -17,7 +17,7 @@ import ToolsHubCard from "@/components/ToolsHubCard";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Can a Landlord Enter Without Notice or When You're Not Home? | LeasePlain",
+  title: "Can a Landlord Enter Without You Present or Without Notice? | LeasePlain",
   description: "Most Canadian provinces require at least 24 hours' written notice before a landlord can enter (and New Brunswick requires 7 days for routine maintenance). See permitted hours and remedies by province, and whether you have to be home.",
   path: "/blog/landlord-entry-notice-canada",
   image: "/blog/landlord-entry-notice-canada/opengraph-image.png",

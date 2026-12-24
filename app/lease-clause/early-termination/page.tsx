@@ -24,7 +24,7 @@ const speakableSchema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Early Termination Clause in a Lease: Are Break Fees Legal? (2026) | LeasePlain",
+  title: "Early Termination Clause in a Lease: Penalty for Breaking a Lease & Break Fees | LeasePlain",
   description: "Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable.",
   path: "/lease-clause/early-termination",
   keywords: ["early termination clause", "break a lease Ontario", "lease break fee Canada", "tenant rights early exit", "ending tenancy early Ontario"],

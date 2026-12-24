@@ -17,7 +17,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quiet Enjoyment & Noise Complaints: Tenant Rights in Canada | LeasePlain",
+  title: "What Does Quiet Enjoyment Mean in a Lease? Noise Complaints & Tenant Rights | LeasePlain",
   description: "Your right to 'quiet enjoyment' means more than silence. What it covers, what to do about noisy neighbours or a disruptive landlord, how to document it, and when a breach can reduce your rent or end your lease.",
   path: "/blog/quiet-enjoyment-noise-complaints-canada",
   ogDescription: "What 'quiet enjoyment' really means, how to handle noisy neighbours, and when a breach can reduce your rent.",

@@ -306,7 +306,7 @@ export default function CanadaTenantRightsPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-3">Provincial Tribunal Comparison</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6 max-w-3xl">
               Every province has a dedicated body for resolving landlord-tenant disputes. Filing fees
-              for tenants are low or free in most jurisdictions — never let cost be a barrier to
+              for tenants vary by province, from $20 in Newfoundland and Labrador to $100 in British Columbia, and many provinces offer fee waivers — never let cost be a barrier to
               asserting your rights.
             </p>
             <div className="overflow-x-auto rounded-xl border border-slate-100 shadow-sm">
@@ -395,8 +395,8 @@ export default function CanadaTenantRightsPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-3">Rent Increase Rules Across Canada</h2>
             <p className="text-slate-600 text-sm leading-relaxed mb-6 max-w-3xl">
               Whether and how much a landlord can raise your rent depends entirely on your province.
-              Some have strict caps; others have no cap at all. All provinces require proper written
-              notice and limit increases to once every 12 months.
+              Some have strict caps; others have no cap at all. Provinces require written
+              notice of an increase, and most limit increases to once every 12 months; in Quebec, rent is revised when the lease is renewed.
             </p>
             <div className="grid md:grid-cols-3 gap-4 mb-8">
               <div className="bg-green-50 border border-green-100 rounded-xl p-5">
@@ -457,7 +457,7 @@ export default function CanadaTenantRightsPage() {
                 },
                 {
                   theme: "Notice Periods Range from 30 to 90+ Days",
-                  detail: "Most provinces require 30–60 days written notice from tenants to end a tenancy. Landlord-initiated notice periods are longer and vary by reason — personal use, sale, renovation, or non-payment — typically 60–120 days.",
+                  detail: "Tenant notice to end a month-to-month tenancy is one month in most provinces, but Ontario requires 60 days and Quebec's rules depend on the lease. Landlord notice periods vary by province and reason — personal use, sale, renovation, or non-payment.",
                 },
                 {
                   theme: "Dispute Mechanisms are Province-Specific",

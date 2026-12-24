@@ -435,7 +435,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   MB: [
     {
       title: "Residential Tenancies Branch",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Info is free; a tenant claim for compensation costs $50",
       detail:
         "Manitoba's Residential Tenancies Branch (RTB) provides information, mediates disputes, and issues orders on rent, repairs, and deposits. It's the first stop for most tenant questions and claims, with the Residential Tenancies Commission handling appeals.",
@@ -473,7 +473,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   NS: [
     {
       title: "Residential Tenancies Program",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Filing costs $31.15 (Form J); fee waivers available",
       detail:
         "Nova Scotia's Residential Tenancies Program (Access Nova Scotia) provides information and resolves disputes over rent, deposits, and evictions, with decisions by the Director and appeals to Small Claims Court.",
@@ -511,7 +511,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   SK: [
     {
       title: "Office of Residential Tenancies (ORT)",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Free info; low filing fee",
       detail:
         "Saskatchewan's Office of Residential Tenancies handles most tenancy disputes — rent, deposits, and evictions — with hearings and binding orders. Its website has plain-language guides and forms.",
@@ -549,7 +549,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   NB: [
     {
       title: "Tenant and Landlord Relations Office",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Free",
       detail:
         "New Brunswick's Tenant and Landlord Relations Office (1-888-762-8600, renting@gnb.ca) holds security deposits and takes tenant applications such as rent-increase reviews; evictions go to the Residential Tenancies Tribunal. It's the first stop for most tenant questions.",
@@ -580,7 +580,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   PE: [
     {
       title: "Residential Tenancy Office (IRAC)",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Free info; low filing fee",
       detail:
         "PEI's Residential Tenancy Office, part of the Island Regulatory and Appeals Commission (IRAC), sets the allowable rent increase, provides forms, and decides disputes on rent, deposits, and evictions.",
@@ -611,7 +611,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
   NL: [
     {
       title: "Residential Tenancies (Government Services)",
-      who: "Free information and dispute resolution",
+      who: "Information and dispute resolution",
       cost: "Free info; low filing fee",
       detail:
         "Newfoundland and Labrador's Residential Tenancies section (Government Services) provides information and forms and decides disputes on rent, deposits, and evictions.",

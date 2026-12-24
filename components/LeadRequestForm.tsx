@@ -65,7 +65,7 @@ export default function LeadRequestForm({ city }: { city?: string }) {
           <option>Landlord won&apos;t make repairs</option>
           <option>Deposit / last month&apos;s rent issue</option>
           <option>Illegal entry or harassment</option>
-          <option>Bad-faith eviction (T5)</option>
+          <option>Bad-faith eviction</option>
           <option>Something else</option>
         </select>
       </div>

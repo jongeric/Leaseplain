@@ -19,7 +19,7 @@ import ReviewedBy from "@/components/ReviewedBy";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Tenant Maintenance Duties in Ontario: What You Are Legally Required to Upkeep | LeasePlain",
+  title: "Tenant Cleaning Responsibilities in Ontario: Maintenance Duties Under the RTA | LeasePlain",
   description: "Ontario's RTA s.33 and s.34 impose specific maintenance duties on tenants — ordinary cleanliness, no undue damage, and responsibility for guests. Here is exactly what Ontario law requires and what happens if you do not comply.",
   path: "/blog/tenant-maintenance-duties-ontario",
   ogTitle: "Tenant Maintenance Duties in Ontario: What You Must Upkeep | LeasePlain",

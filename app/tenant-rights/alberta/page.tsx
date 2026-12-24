@@ -23,8 +23,8 @@ const depositRules = [
   "Landlord must hold the deposit in trust — it cannot be co-mingled with operating funds",
   "Interest must be paid annually at the prescribed rate (set by regulation each year); interest accrues from the date the deposit is received",
   "If no deductions: landlord must return the full deposit with interest within 10 days of tenancy end",
-  "If deductions are claimed: landlord must provide an itemized written statement of account within 30 days of the tenant giving up possession",
-  "If the landlord misses the 30-day deadline for the itemized statement: the tenant may claim the full deposit back through RTDRS or court",
+  "If deductions are claimed: within 10 days of the tenant giving up possession, the landlord must deliver the balance with a statement of account (or an estimated statement); if an estimate was given, a final statement and any remaining money must be delivered within 30 days",
+  "If the landlord doesn't return the deposit or provide a statement within the deadline: the tenant can claim the deposit back through the RTDRS or the Alberta Court of Justice",
 ];
 
 const noticePeriods = [
@@ -68,7 +68,7 @@ const faqItems = [
   },
   {
     question: "How long does my landlord have to return my deposit in Alberta?",
-    answer: "In Alberta, if the landlord makes no deductions, the security deposit (plus accrued interest) must be returned within 10 days of the tenancy ending. If the landlord intends to make deductions, they have 30 days from the date the tenant gives up possession to provide an itemized written statement of account detailing each deduction. If the landlord fails to provide this statement within 30 days, they lose the right to make deductions and the tenant can claim the full deposit back. The tenant can file at the RTDRS or the Alberta Court of Justice (Civil Division) if the landlord does not comply.",
+    answer: "In Alberta, if the landlord makes no deductions, the security deposit (plus accrued interest) must be returned within 10 days of the tenancy ending. If the landlord makes deductions, within 10 days of the tenant giving up possession they must either return the balance with a statement of account listing the deductions, or give an estimated statement of deductions and return any money that will not be used. If an estimate was given, the tenant must receive a final statement and any money owing within 30 days after the tenancy ends. If the tenant does not receive the deposit, a statement of account or an estimated statement within the 10 days, they can ask the landlord in writing for it and claim the deposit back through the RTDRS or court. The tenant can file at the RTDRS or the Alberta Court of Justice (Civil Division) if the landlord does not comply.",
   },
 ];
 
@@ -451,7 +451,7 @@ export default function AlbertaTenantRightsPage() {
                     { label: "Rent control", value: "None — any amount permitted" },
                     { label: "Security deposit cap", value: "1 month's rent (RTA s.43)" },
                     { label: "Deposit return (no deductions)", value: "10 days" },
-                    { label: "Deposit statement (deductions)", value: "30 days" },
+                    { label: "Deposit statement (deductions)", value: "10 days (final statement within 30 days if estimated)" },
                     { label: "Rent increase notice", value: "3 full months (periodic)" },
                     { label: "Non-payment notice", value: "14 days (voidable if paid)" },
                     { label: "RTDRS max claim", value: "$100,000" },

@@ -13,7 +13,7 @@ import { provinceHelpPath } from "@/lib/provinceHelp";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Find a Tenant Lawyer or Lawyer for Renters | 30 Canadian Cities",
+  title: "Find a Tenant Lawyer or Paralegal Near You | 30 Canadian Cities",
   description: "How to get tenant legal help across all 10 Canadian provinces — community legal clinics, duty counsel, Ontario paralegals, and tenant-rights lawyers. Browse 30 cities and see who can represent you at the LTB, RTB, RTDRS, TAL, or your provincial tenancy board.",
   path: "/tenant-lawyer",
   ogDescription: "Clinics, advocates, paralegals, and tenant-rights lawyers across 30 Canadian cities in all 10 provinces.",

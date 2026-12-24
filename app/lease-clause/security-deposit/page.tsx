@@ -199,7 +199,7 @@ export default function SecurityDepositPage() {
                   { q: "What is a security deposit?", a: "A security deposit is money paid to the landlord before moving in, held to cover potential damages beyond normal wear and tear or unpaid rent. Most Canadian provinces cap the amount at one month's rent or half a month's rent." },
                   { q: "Can a landlord keep my entire security deposit?", a: "No. Landlords can only deduct for damages that exceed normal wear and tear, unpaid rent, or unpaid utilities — they must provide an itemized written statement. Taking the entire deposit without documentation is illegal in every Canadian province." },
                   { q: "What is the difference between a security deposit and last month's rent?", a: "A security deposit is for damages; last month's rent is applied to your final month of tenancy. Ontario only permits last month's rent (not a separate damage deposit). Other provinces (like BC and Alberta) allow a separate security deposit." },
-                  { q: "How long does a landlord have to return my deposit?", a: "Return timelines vary by province: BC requires 15 days, Alberta 10 days, Manitoba 14 days, and Saskatchewan 7 business days after tenancy end. Penalties for late return vary by province — some require the full deposit be returned without deductions, others allow tribunal applications for damages. Check your province's specific rules." },
+                  { q: "How long does a landlord have to return my deposit?", a: "Return timelines vary by province: BC requires 15 days after the later of the end of the tenancy and the date the landlord receives your forwarding address in writing, Alberta 10 days, Manitoba 14 days, and Saskatchewan 7 business days after tenancy end. Penalties for late return vary by province — some require the full deposit be returned without deductions, others allow tribunal applications for damages. Check your province's specific rules." },
                   { q: "What counts as normal wear and tear?", a: "Normal wear and tear includes minor scuffs on walls, small nail holes from pictures, carpet worn from normal use, and faded paint. Landlords cannot deduct for these — only for damage caused by negligence, misuse, or accidents." }
                 ]} />
               </div>
@@ -231,6 +231,7 @@ export default function SecurityDepositPage() {
                     { label: "Maintenance Responsibilities", href: "/lease-clause/maintenance" },
                     { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
                     { label: "Breaking a Lease", href: "/tenant-rights/breaking-a-lease" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

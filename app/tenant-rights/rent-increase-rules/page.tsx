@@ -41,7 +41,7 @@ const ontarioGuidelines = [
 
 const ontarioRules = [
   "Rent can only be increased once every 12 months for the same tenant.",
-  "The landlord must give at least 90 days written notice using Form N1 (within-guideline) or Form N2 (above-guideline application).",
+  "The landlord must give at least 90 days written notice using Form N1, or Form N2 for a unit partly exempt from the guideline (such as one first occupied for residential purposes after November 15, 2018).",
   "The increase must not exceed the annual Rent Increase Guideline unless a legal exemption applies.",
   "Units first occupied for residential purposes after November 15, 2018 have no rent control — the guideline does not apply.",
   "Non-profit housing and some care homes may also be exempt from the guideline.",

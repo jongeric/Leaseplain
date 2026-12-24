@@ -235,6 +235,7 @@ export default function MaintenancePage() {
                     { label: "Landlord Responsibilities", href: "/tenant-rights/landlord-responsibilities" },
                     { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
                     { label: "Subletting Clause", href: "/lease-clause/subletting" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

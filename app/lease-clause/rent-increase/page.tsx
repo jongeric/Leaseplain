@@ -33,8 +33,8 @@ const rights = [
   "Rent can only be increased once every 12 months, regardless of what the lease says.",
   "The increase must comply with the provincial Rent Increase Guideline unless a rent exemption applies.",
   "New builds occupied for the first time after November 15, 2018 are currently exempt from the guideline.",
-  "You may agree in writing to a rent increase above the guideline — but this must be voluntary and informed.",
-  "A rent increase notice served on the wrong form (not Form N1) is invalid.",
+  "You and your landlord can agree to an increase above the guideline only in exchange for a specified capital expenditure or a new or additional service (RTA s. 121). The agreement must be on the form approved by the LTB, the increase can be no more than the guideline plus 3%, and you can cancel it in writing within five days after signing.",
+  "A rent increase notice must be on a form approved by the LTB (Form N1, or Form N2 for units partly exempt from the guideline), or the increase is void (RTA s. 116).",
 ];
 
 const redFlags = [
@@ -226,6 +226,7 @@ export default function RentIncreasePage() {
                     { label: "Late Fees", href: "/lease-clause/late-fees" },
                     { label: "Early Termination", href: "/lease-clause/early-termination" },
                     { label: "Subletting", href: "/lease-clause/subletting" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

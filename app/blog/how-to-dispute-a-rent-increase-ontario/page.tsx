@@ -32,7 +32,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "When is a rent increase illegal in Ontario?",
-    a: "An increase is invalid if it lacks proper written notice (Form N1) at least 90 days ahead, happens more than once in 12 months, or exceeds the annual guideline for a rent-controlled unit without LTB approval. Any of these makes the increase ineffective.",
+    a: "An increase is invalid if it lacks proper written notice (Form N1, or Form N2 for a unit partly exempt from the guideline) at least 90 days ahead, happens more than once in 12 months, or exceeds the annual guideline for a rent-controlled unit without LTB approval. Any of these makes the increase ineffective.",
   },
   {
     q: "How do I dispute a rent increase in Ontario?",
@@ -116,7 +116,7 @@ export default function HowToDisputeARentIncreaseOntarioPage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "An increase is <strong>invalid</strong> without Form N1 and 90 days' notice, if it happens more than once in 12 months, or if it exceeds the guideline without LTB approval.",
+                  "An increase is <strong>invalid</strong> without a proper notice form (Form N1, or Form N2 if the unit is partly exempt from the guideline) and 90 days' notice, if it happens more than once in 12 months, or if it exceeds the guideline without LTB approval.",
                   "Put your <strong>objection in writing</strong> and keep paying your lawful rent.",
                   "Don't pay the <strong>above-guideline portion</strong> until the LTB orders it.",
                   "Participate in the <strong>LTB hearing</strong> for any above-guideline (AGI) application.",

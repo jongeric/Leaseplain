@@ -271,6 +271,7 @@ export default function RepairsClausePage() {
                     { label: "Landlord Responsibilities", href: "/tenant-rights/landlord-responsibilities" },
                     { label: "Repairs & Maintenance Rights", href: "/tenant-rights/repairs-maintenance" },
                     { label: "All Lease Clauses", href: "/lease-clauses" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

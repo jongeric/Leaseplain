@@ -31,7 +31,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const tenantRights = [
-  "You can end a fixed-term tenancy by giving 60 days written notice before the end of the term (Form N9).",
+  "You can end a fixed-term tenancy at the end of the term by giving 60 days written notice (Form N9). An N9 generally cannot end a fixed-term lease before its end date, so to leave earlier, look at assignment, an agreement with your landlord (Form N11), or the other options below.",
   "You can sublet or assign your lease to another person — the landlord cannot unreasonably withhold consent.",
   "If your landlord refuses to allow an assignment, you can terminate with 30 days notice.",
   "Victims of domestic violence or sexual violence can end a tenancy with 28 days notice.",
@@ -44,7 +44,7 @@ const redFlags = [
   "Forfeiture of your entire security deposit for early termination",
   "Clause waives your right to sublet or assign the lease",
   "Clause requires “advertising costs” or “re-leasing fees” payable to the landlord",
-  "Short notice periods (less than 60 days for fixed-term, less than 60 days for monthly)",
+  "A clause that requires more notice than the Residential Tenancies Act does to end the tenancy",
   "Clause prevents you from leaving even in safety-related circumstances",
 ];
 
@@ -221,6 +221,7 @@ export default function EarlyTerminationPage() {
                     { label: "Breaking a Lease in Ontario", href: "/tenant-rights/breaking-a-lease" },
                     { label: "Subletting Clause", href: "/lease-clause/subletting" },
                     { label: "Security Deposit", href: "/lease-clause/security-deposit" },
+                    { label: "Find a Tenant Lawyer or Paralegal", href: "/tenant-lawyer" },
                   ].map((l) => (
                     <li key={l.href}>
                       <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

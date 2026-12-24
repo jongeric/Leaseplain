@@ -76,7 +76,7 @@ const faqItems = [
   },
   {
     q: "How do I report a heat complaint in Toronto?",
-    a: "Call 311 (Toronto's main city services line) to report a heat complaint. Toronto Municipal Code Chapter 497 requires landlords to maintain at least 21°C from September 15 to June 1. Bylaw enforcement officers can inspect and issue orders. You should also document the issue in writing to your landlord and file a T6 application at the LTB if the problem is not promptly resolved. Both routes (city bylaw and LTB) can be pursued simultaneously.",
+    a: "Call 311 (Toronto's main city services line) to report a heat complaint. Toronto Municipal Code Chapter 497 requires landlords to maintain at least 21°C from October 1 to May 15. Bylaw enforcement officers can inspect and issue orders. You should also document the issue in writing to your landlord and file a T6 application at the LTB if the problem is not promptly resolved. Both routes (city bylaw and LTB) can be pursued simultaneously.",
   },
   {
     q: "What are my rights as a Toronto condo tenant?",
@@ -217,7 +217,7 @@ export default function TorontoTenantRightsPage() {
                     <div>
                       <p className="text-xs text-orange-600 font-semibold uppercase tracking-wide mb-1">Heating Season</p>
                       <p className="font-bold text-orange-900 text-lg">Min. 21°C</p>
-                      <p className="text-sm text-orange-800">September 15 to June 1</p>
+                      <p className="text-sm text-orange-800">October 1 to May 15</p>
                       <p className="text-xs text-orange-600 mt-1">(Provincial standard: 20°C, Sept 1–June 15)</p>
                     </div>
                     <div>

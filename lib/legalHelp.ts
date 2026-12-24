@@ -163,7 +163,7 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
   NS: {
     code: "NS",
     name: "Nova Scotia",
-    tribunal: "Residential Tenancies",
+    tribunal: "Residential Tenancies Program",
     tribunalFull: "Residential Tenancies Program",
     lawSociety: "Nova Scotia Barristers' Society",
     legalAid: "Nova Scotia Legal Aid",
@@ -227,7 +227,7 @@ export const PROVINCE_META: Record<Province, ProvinceMeta> = {
   NL: {
     code: "NL",
     name: "Newfoundland & Labrador",
-    tribunal: "Residential Tenancies",
+    tribunal: "Residential Tenancies Office",
     tribunalFull: "Residential Tenancies (Service NL)",
     lawSociety: "Law Society of Newfoundland and Labrador",
     legalAid: "Newfoundland and Labrador Legal Aid",

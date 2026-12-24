@@ -17,7 +17,7 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const lavalRights = [
-  "Quebec's Civil Code and Act Respecting the Rental of Immovables apply to all Laval residential rentals.",
+  "Quebec's Civil Code and the Act respecting the Administrative Housing Tribunal apply to all Laval residential rentals.",
   "Laval tenants have the right to lease renewal unless the landlord has a valid legal reason (repossession, or eviction to subdivide, enlarge or change the use).",
   "Rent increase proposals must be delivered in writing at least 3 months before lease renewal using the TAL's calculation method.",
   "Tenants who receive a renewal notice can refuse the proposed rent increase by responding in writing within 1 month.",

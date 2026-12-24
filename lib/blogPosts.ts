@@ -166,7 +166,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/pei-rent-increase-rules",
     title: "PEI Rent Increase Rules: The IRAC Allowable Increase",
     excerpt:
-      "PEI sets an annual allowable increase through IRAC — 2% for 2026, capped at 3% by law — once a year with three months' notice. How the cap works and how to respond.",
+      "PEI sets an annual allowable increase through IRAC — 2.1% for 2027 (2% in 2026), capped at 3% by law — once a year with three months' notice. How the cap works and how to respond.",
     date: "September 14, 2026",
     category: "Prince Edward Island",
   },
@@ -294,7 +294,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/manitoba-rent-increase-rules",
     title: "Manitoba Rent Increase Rules: The Guideline & Your Rights",
     excerpt:
-      "Manitoba's 2026 rent guideline is 1.8%, with increases limited to once a year and three months' notice. How the guideline works, what's exempt, and how to object.",
+      "Manitoba's rent guideline is 3.0% for 2027 (1.8% in 2026), with increases limited to once a year and three months' notice. How the guideline works, what's exempt, and how to object.",
     date: "September 13, 2026",
     category: "Manitoba",
   },

@@ -206,7 +206,7 @@ export default function LandlordResponsibilitiesPage() {
                     <ul className="flex flex-col gap-2 text-sm text-orange-800">
                       <li className="flex items-start gap-2">
                         <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-orange-600 flex-shrink-0" aria-hidden="true" />
-                        Minimum <strong>21°C</strong> from <strong>September 15 to June 1</strong>
+                        Minimum <strong>21°C</strong> from <strong>October 1 to May 15</strong>
                       </li>
                       <li className="flex items-start gap-2">
                         <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-orange-600 flex-shrink-0" aria-hidden="true" />

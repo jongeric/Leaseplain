@@ -205,7 +205,7 @@ export default function KingstonPage() {
                         name: "How do I apply to the LTB from Kingston, Ontario?",
                         acceptedAnswer: {
                           "@type": "Answer",
-                          text: "File your application online at tribunalsontario.ca. Kingston is served by the East region of the LTB. Hearings are typically held by videoconference. Most tenant applications have no filing fee. Free legal assistance from Tenant Duty Counsel is available at hearings. Queen's Student Legal Services can also help you prepare your application.",
+                          text: "File your application online at tribunalsontario.ca. Kingston is served by the East region of the LTB. Hearings are typically held by videoconference. Most tenant applications cost $53 to file, or $48 through the Tribunals Ontario Portal. Free legal assistance from Tenant Duty Counsel is available at hearings. Queen's Student Legal Services can also help you prepare your application.",
                         },
                       },
                     ],

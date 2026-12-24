@@ -123,7 +123,7 @@ export default function WaterlooPage() {
                 <h3 className="font-semibold text-blue-900 mb-3">Co-op Sublets in Waterloo — Your Legal Rights</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
                   Under s. 97 of the Ontario RTA, a tenant may sublet their unit to another person with
-                  the consent of the landlord. Critically, s. 97(4) specifies that a landlord cannot
+                  the consent of the landlord. Critically, s. 97(2) specifies that a landlord cannot
                   arbitrarily or unreasonably withhold consent to a sublet. A "no sublet" clause in
                   your lease is void under the RTA and cannot be enforced. The practical process: give
                   your landlord written notice of the proposed sublet, provide reasonable information
@@ -166,7 +166,7 @@ export default function WaterlooPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>Landlord and Tenant Board (LTB)</strong> — online applications at Tribunals Ontario; no filing fee for most tenant applications</span>
+                    <span><strong>Landlord and Tenant Board (LTB)</strong> — online applications at Tribunals Ontario; most tenant applications cost $53 to file ($48 online)</span>
                   </li>
                 </ul>
               </div>

@@ -20,7 +20,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "PEI Rent Increase Rules: The IRAC Allowable Increase | LeasePlain",
-  description: "PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond.",
+  description: "PEI sets an annual allowable rent increase through IRAC — 2.1% for 2027 (2% in 2026), capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond.",
   path: "/blog/pei-rent-increase-rules",
   ogDescription: "PEI's 2026 allowable rent increase (2%), the once-a-year rule, and the 3-month notice.",
   type: "article",
@@ -62,7 +62,7 @@ export default function PeiRentIncreaseRulesPage() {
     <>
       <ArticleSchema
         headline={"PEI Rent Increase Rules: The IRAC Allowable Increase and Your Rights"}
-        description={"PEI sets an annual allowable rent increase through IRAC — 2% for 2026, capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond."}
+        description={"PEI sets an annual allowable rent increase through IRAC — 2.1% for 2027 (2% in 2026), capped at 3% by law — with increases allowed once a year and three months' notice. How the cap works and how to respond."}
         url="https://leaseplain.com/blog/pei-rent-increase-rules"
         datePublished="2026-09-11"
         dateModified="2026-12-06"

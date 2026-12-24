@@ -12,7 +12,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent | LeasePlain",
-  description: "Complete guide to Alberta tenant rights — the Residential Tenancies Act (RSA 2000), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
+  description: "Complete guide to Alberta tenant rights — the Residential Tenancies Act (SA 2004), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
   path: "/tenant-rights/alberta",
   keywords: ["Alberta tenant rights", "Residential Tenancies Act Alberta", "RTDRS Alberta", "Alberta rent increase rules", "Alberta security deposit", "Alberta eviction notice", "rent control Alberta"],
 });
@@ -77,7 +77,7 @@ export default function AlbertaTenantRightsPage() {
     <>
       <ArticleSchema
         headline="Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent"
-        description="Complete guide to Alberta tenant rights — the Residential Tenancies Act (RSA 2000), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained."
+        description="Complete guide to Alberta tenant rights — the Residential Tenancies Act (SA 2004), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained."
         url="https://leaseplain.com/tenant-rights/alberta"
         datePublished="2026-05-06"
         dateModified="2026-05-29"
@@ -129,7 +129,7 @@ export default function AlbertaTenantRightsPage() {
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
               Alberta tenants are governed by the{" "}
-              <em>Residential Tenancies Act</em> (RSA 2000, c. R-17.1), amended in 2023 to limit
+              <em>Residential Tenancies Act</em> (SA 2004, c. R-17.1), amended in 2023 to limit
               rent increases to once per year. Alberta is notable among Canadian provinces for
               having <strong>no rent control</strong> — but it has clear rules on deposits, notices,
               eviction, and dispute resolution through the RTDRS.
@@ -147,7 +147,7 @@ export default function AlbertaTenantRightsPage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Residential Tenancies Act (Alberta) Overview</h2>
                 <p className="text-slate-700 leading-relaxed mb-4">
-                  The <em>Residential Tenancies Act</em> (RTA), RSA 2000, c. R-17.1, governs most
+                  The <em>Residential Tenancies Act</em> (RTA), SA 2004, c. R-17.1, governs most
                   residential tenancies in Alberta — apartments, houses, townhouses, basement suites,
                   and condominiums rented from a private landlord. It does not apply to hotels, motels,
                   or social and supportive housing under specific programs.
@@ -446,7 +446,7 @@ export default function AlbertaTenantRightsPage() {
                 <h3 className="font-semibold text-slate-900 mb-3 text-sm">Quick Reference</h3>
                 <div className="flex flex-col gap-3 text-xs text-slate-700">
                   {[
-                    { label: "Governing law", value: "Residential Tenancies Act, RSA 2000, c R-17.1" },
+                    { label: "Governing law", value: "Residential Tenancies Act, SA 2004, c R-17.1" },
                     { label: "2023 key change", value: "Max 1 rent increase per 365 days" },
                     { label: "Rent control", value: "None — any amount permitted" },
                     { label: "Security deposit cap", value: "1 month's rent (RTA s.43)" },

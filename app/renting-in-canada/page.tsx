@@ -99,7 +99,7 @@ const faqSchema = {
       name: "How much notice do I need to give before moving out in Canada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Notice requirements vary by province. In Ontario and BC, you generally need to give 60 days written notice before the end of a rental period. In Quebec, it is 1 to 3 months depending on the lease term. In Alberta, 1 calendar month for a monthly tenancy. Always check your province's rules and the specific terms of your lease.",
+        text: "Notice requirements vary by province. In Ontario, you generally need to give 60 days written notice before the end of a rental period; in BC, a tenant on a monthly tenancy gives one month's notice. In Quebec, it is 1 to 3 months depending on the lease term. In Alberta, 1 calendar month for a monthly tenancy. Always check your province's rules and the specific terms of your lease.",
       },
     },
     {

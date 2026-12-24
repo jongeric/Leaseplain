@@ -258,9 +258,10 @@ export default function MonthToMonthVsFixedTermLeasePage() {
                       eviction notice simply because your lease end date has arrived.
                     </p>
                     <p className="text-amber-800 leading-relaxed">
-                      The same principle applies in all Canadian provinces: <strong>lease expiry alone
-                      is never sufficient grounds to evict a tenant</strong>. A landlord who wants to
-                      end a tenancy must have a valid statutory reason — non-payment of rent, personal
+                      The same is true in provinces such as BC and Quebec, but not everywhere: <strong>in
+                      Alberta a fixed-term tenancy ends on its agreed end date</strong>, and neither side has to
+                      give notice unless the lease requires it. Where a tenancy does continue, a landlord who
+                      wants to end it must have a valid statutory reason — non-payment of rent, personal
                       use, demolition, or another prescribed ground — and must go through the proper
                       process with the relevant tribunal.
                     </p>

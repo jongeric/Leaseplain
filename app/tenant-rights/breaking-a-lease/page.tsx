@@ -32,7 +32,7 @@ const legalPaths = [
     description:
       "Subletting means you temporarily hand your unit to another person (the subtenant) for a defined period, then return and resume the tenancy. You remain the tenant of record and remain responsible for rent and any damage the subtenant causes.",
     keyPoints: [
-      "Landlord must consent, but cannot arbitrarily or unreasonably refuse (RTA s. 97(4)).",
+      "Landlord must consent, but cannot arbitrarily or unreasonably refuse (RTA s. 97(2)).",
       "If the landlord refuses without a valid reason, you can apply to the LTB for an order permitting the sublet.",
       "You stay on the hook — if the subtenant doesn't pay, the landlord looks to you.",
       "Best for work secondments, travel, or medical absences where you plan to return.",

@@ -178,7 +178,7 @@ export default function StudentLeaseGuidePage() {
                     },
                     {
                       step: "Submit a written request to your landlord",
-                      detail: "Ask for consent to sublet in writing. Include the proposed subtenant's information if possible. The landlord has up to 7 days to request an interview with the subtenant. If the landlord does not respond within 7 days of receiving the sublet request, their silence is treated as consent under the Ontario RTA.",
+                      detail: "Ask for consent to sublet in writing. Include the proposed subtenant's information if possible. If the landlord refuses, or doesn't answer, you can apply to the LTB (Form A2) for an order deciding whether consent was arbitrarily or unreasonably withheld (RTA ss. 97–98). Unlike an assignment request, a landlord's silence on a sublet request does not let you end the tenancy on 30 days' notice.",
                     },
                     {
                       step: "Get landlord approval",

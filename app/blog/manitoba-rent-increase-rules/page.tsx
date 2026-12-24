@@ -20,7 +20,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Manitoba Rent Increase Rules: The Guideline & Your Rights | LeasePlain",
-  description: "Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object.",
+  description: "Manitoba's rent increase guideline is 3.0% for 2027 (1.8% in 2026), and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object.",
   path: "/blog/manitoba-rent-increase-rules",
   ogDescription: "Manitoba's 2026 rent guideline is 1.8%. How the cap, notice, exemptions, and objections work.",
   type: "article",
@@ -62,7 +62,7 @@ export default function ManitobaRentIncreaseRulesPage() {
     <>
       <ArticleSchema
         headline={"Manitoba Rent Increase Rules: The Annual Guideline and Your Rights"}
-        description={"Manitoba sets an annual rent increase guideline — 1.8% for 2026 — and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object."}
+        description={"Manitoba's rent increase guideline is 3.0% for 2027 (1.8% in 2026), and rent can rise only once a year with three months' notice. How the guideline works, what's exempt, and how to object."}
         url="https://leaseplain.com/blog/manitoba-rent-increase-rules"
         datePublished="2026-09-11"
         dateModified="2026-12-06"

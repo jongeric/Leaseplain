@@ -184,11 +184,11 @@ export default function LandlordRepairObligationsCanadaPage() {
                     natural gas — whether as retaliation or otherwise.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
-                    Ontario also sets minimum heat standards. Under the Ontario Building Code, heat
+                    Ontario also sets minimum heat standards. Under O. Reg. 516/06 (s. 4), where the landlord supplies heat, heat
                     must be maintained at a minimum of{" "}
                     <strong>20°C from September 1 to June 15</strong>. The City of Toronto sets a
                     higher municipal standard of{" "}
-                    <strong>21°C from September 15 to June 1</strong>.
+                    <strong>21°C from October 1 to May 15</strong>.
                   </p>
                   <p className="text-slate-700 leading-relaxed mb-3">
                     In <strong>British Columbia</strong>, section 32 of the{" "}

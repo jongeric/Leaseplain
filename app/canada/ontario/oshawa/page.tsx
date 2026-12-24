@@ -159,7 +159,7 @@ export default function OshawaPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>Tribunals Ontario (LTB)</strong> — file tenant applications online at no cost; videoconference hearings available for Durham Region</span>
+                    <span><strong>Tribunals Ontario (LTB)</strong> — file tenant applications online (most tenant applications cost $53, or $48 online); videoconference hearings available for Durham Region</span>
                   </li>
                 </ul>
               </div>
@@ -200,7 +200,7 @@ export default function OshawaPage() {
                         name: "How do I file an LTB complaint from Oshawa?",
                         acceptedAnswer: {
                           "@type": "Answer",
-                          text: "File your application online at tribunalsontario.ca. Select the appropriate tenant application form (T1 through T6 depending on the issue). Most tenant applications have no filing fee. Durham Region hearings are typically held by videoconference. Tenant Duty Counsel is available for free assistance at hearings.",
+                          text: "File your application online at tribunalsontario.ca. Select the appropriate tenant application form (T1 through T6 depending on the issue). Most tenant applications cost $53 to file, or $48 through the Tribunals Ontario Portal. Durham Region hearings are typically held by videoconference. Tenant Duty Counsel is available for free assistance at hearings.",
                         },
                       },
                     ],

@@ -339,8 +339,8 @@ export default function RentIncreaseRulesPage() {
                     "2025 allowable increase: 3.0%. 2026: 2.3%. 2027: 2.2%.",
                     "Since 2019 the limit equals BC inflation (the formula used to add 2% on top). In some years, such as 2021 and 2023, the province set it below inflation.",
                     "Rent can only be increased once every 12 months for the same tenant in the same unit.",
-                    "Landlords must give at least 3 full rental months written notice before the increase takes effect. The effective date must be the last day of a rental period.",
-                    "Proper notice can be given using RTB-7 form or a written letter that includes the amount of the increase and the date it takes effect.",
+                    "Landlords must give written notice of a rent increase at least 3 months before the effective date of the increase.",
+                    "The notice must be in the approved form (RTB-7, Notice of Rent Increase).",
                     "If the notice does not meet legal requirements, the increase is not enforceable.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
@@ -374,10 +374,9 @@ export default function RentIncreaseRulesPage() {
                 </div>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "Rent can only be increased once every 12 months for the same tenant (in force since 2023 amendments to the Residential Tenancies Statutes Amendment Act).",
-                    "For annual (fixed-term) tenancies: at least 3 full months written notice required.",
-                    "For periodic (month-to-month) tenancies: one full rental period written notice required.",
-                    "Notice must state the new rent amount and the date it takes effect.",
+                    "Rent can only be increased once every 365 days for the same tenant (RTA s. 14(4)).",
+                    "On a periodic tenancy, written notice is required: at least 3 full tenancy months (monthly), 12 full tenancy weeks (weekly), or 90 days (any other periodic tenancy).",
+                    "The notice must be dated and signed by the landlord and state the date the increase takes effect. An increase during a fixed term is not allowed unless the 365 days have passed and the term has ended.",
                     "Tenants cannot challenge the amount of an increase at the RTDRS — only procedural violations (improper notice, more than one increase in 12 months) can be disputed.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
@@ -406,7 +405,7 @@ export default function RentIncreaseRulesPage() {
                     "If the tenant refuses the proposed increase, the landlord can apply to the TAL to fix the rent. If the landlord does not apply within 1 month, the lease renews at the tenant's proposed rent.",
                     "Typical TAL-guided increases vary by building type — recent years have seen suggested increases of 4–8% depending on property expenses, taxes, and operating costs.",
                     "Security deposits of any kind are illegal in Quebec.",
-                    "Any tenant can challenge a proposed increase at the TAL without paying a filing fee.",
+                    "A tenant who refuses a proposed increase can contest it at the TAL, which charges a filing fee (lower for some rent-modification applications).",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
                       <CheckCircle className="w-4 h-4 text-indigo-600 mt-0.5 flex-shrink-0" aria-hidden="true" />
@@ -422,8 +421,8 @@ export default function RentIncreaseRulesPage() {
                 <p className="text-sm text-slate-500 mb-5">The Residential Tenancies Act · Residential Tenancies Branch</p>
                 <ul className="flex flex-col gap-3 mb-5">
                   {[
-                    "Manitoba has provincial rent control through the Rent Stabilization Program.",
-                    "The annual guideline was 3% for 2025; for 2026 it dropped to 1.8%.",
+                    "Manitoba has provincial rent regulation: most units can only go up by the annual guideline unless the RTB approves more.",
+                    "The annual guideline was 1.8% for 2026 and is 3.0% for 2027.",
                     "Landlords must give at least 3 months written notice before a rent increase takes effect.",
                     "Rent can only be raised once every 12 months.",
                     "Landlords may apply to the Residential Tenancies Branch for an above-guideline increase in exceptional circumstances.",
@@ -449,9 +448,9 @@ export default function RentIncreaseRulesPage() {
                 </div>
                 <ul className="flex flex-col gap-3">
                   {[
-                    "Rent can only be raised once every 12 months for an existing tenant.",
-                    "For month-to-month tenancies: at least 1 full rental month written notice required.",
-                    "For annual fixed-term tenancies: at least 3 months written notice required.",
+                    "On a periodic tenancy, landlords who are not members of a prescribed association must give 12 months' written notice; landlords in good standing with a prescribed association (SKLA or NPHPS) give 6 months.",
+                    "A periodic increase can't take effect until the later of 18 months after the tenancy began and 12 months after the last increase (s. 54).",
+                    "During a fixed term, rent can rise only as the written agreement specifies; for a renewal the landlord uses the ORT's Two Month Notice of Intention.",
                     "Tenants can file with the ORT if procedural notice rules are violated, but cannot challenge the amount of the increase.",
                   ].map((r) => (
                     <li key={r} className="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
@@ -483,17 +482,17 @@ export default function RentIncreaseRulesPage() {
                     <p className="text-sm text-slate-700 leading-relaxed">
                       Nova Scotia's Interim Residential Rental Increase Cap Act set a 5% annual cap, which has
                       been extended through 2027. Landlords must give at least 4 months written notice.
-                      Disputes are handled by the Residential Tenancies Program — free for tenants.
+                      Disputes go to the Residential Tenancies Program; applying costs $31.15 (Form J), which can be waived on income grounds.
                     </p>
                   </div>
 
                   <div className="border border-slate-100 rounded-xl p-5">
                     <h3 className="font-semibold text-slate-900 mb-1">Prince Edward Island</h3>
-                    <p className="text-xs text-slate-500 mb-3">Rental of Residential Property Act · Director of Residential Tenancy (IRAC)</p>
+                    <p className="text-xs text-slate-500 mb-3">Residential Tenancy Act · Director of Residential Tenancy (IRAC)</p>
                     <p className="text-sm text-slate-700 leading-relaxed">
                       The Director of Residential Tenancy (part of the Island Regulatory and Appeals Commission)
-                      sets annual increase caps. The cap was 3% for both 2024 and 2025, dropping to 2% for
-                      2026. Landlords must give 3 months written notice. Disputes are filed with IRAC at no cost.
+                      sets annual increase caps. The allowable increase was 3% for 2024, 2.3% for 2025 and
+                      2% for 2026, and is 2.1% for 2027. Landlords must give 3 months written notice. Disputes are filed with the Residential Tenancy Office (IRAC).
                     </p>
                   </div>
                 </div>

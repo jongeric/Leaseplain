@@ -36,7 +36,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is my landlord required to provide heat in Ontario?",
-    a: "Yes. Heat is a vital service under the Residential Tenancies Act. Where the landlord supplies heat, they must maintain it, and municipal bylaws set a minimum temperature during the heating season (in Toronto, for example, at least 21°C from mid-September to the start of June). A landlord can never shut off heat or another vital service, even if you owe rent.",
+    a: "Yes. Heat is a vital service under the Residential Tenancies Act. Where the landlord supplies heat, they must maintain it, and municipal bylaws set a minimum temperature during the heating season (in Toronto, for example, at least 21°C from October 1 to May 15). A landlord can never shut off heat or another vital service, even if you owe rent.",
   },
   {
     q: "Is my landlord required to provide air conditioning?",
@@ -157,7 +157,7 @@ export default function LandlordHeatACOntarioPage() {
                     During the heating season, <strong>municipal property-standards bylaws</strong> set a
                     minimum indoor temperature. There&apos;s no single provincial number, but many Ontario
                     cities require around <strong>21°C</strong>. In Toronto, for example, landlords must
-                    maintain at least 21°C from roughly mid-September to the start of June. Check your own
+                    maintain at least 21°C from October 1 to May 15. Check your own
                     municipality for the exact temperature and dates.
                   </p>
                 </div>

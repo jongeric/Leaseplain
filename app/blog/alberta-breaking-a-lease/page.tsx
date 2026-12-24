@@ -33,7 +33,7 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Can I break a fixed-term lease early in Alberta?",
-    a: "Not just by giving notice. You can ask to assign or sublet (the landlord can't unreasonably refuse), reach a mutual written agreement to end, or end early in specific situations like fleeing domestic violence. If you leave otherwise, the landlord must still try to re-rent.",
+    a: "Not just by giving notice. You can ask to assign or sublet (you need the landlord's written consent, which can't be refused without reasonable grounds), reach a mutual written agreement to end, or end early in specific situations like fleeing domestic violence. If you leave otherwise, the landlord must still try to re-rent.",
   },
   {
     q: "Does my Alberta landlord have to try to re-rent if I leave early?",
@@ -54,7 +54,7 @@ export default function AlbertaBreakingALeasePage() {
     <>
       <ArticleSchema
         headline={"Breaking a Lease in Alberta: How to End a Fixed-Term Tenancy Early"}
-        description={"You generally can't just give notice to leave a fixed-term lease early in Alberta — but you have options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the situations that end a tenancy early."}
+        description={"You can't just give notice to leave a fixed-term lease early in Alberta — but you have options: assignment, subletting, mutual agreement, and the landlord's duty to limit your losses. Plus the situations that end a tenancy early."}
         url="https://leaseplain.com/blog/alberta-breaking-a-lease"
         datePublished="2026-09-11"
         dateModified="2026-09-11"
@@ -117,7 +117,7 @@ export default function AlbertaBreakingALeasePage() {
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
               <div className="lg:col-span-2 space-y-8">
                 <KeyTakeaways items={[
-                  "You <strong>can't end a fixed term by notice alone</strong> — assign or sublet (landlord can't unreasonably refuse) or agree in writing to end early.",
+                  "You <strong>can't end a fixed term by notice alone</strong> — assign or sublet (written landlord consent needed; can't be refused without reasonable grounds) or agree in writing to end early.",
                   "The landlord has a <strong>duty to re-rent</strong>; you owe rent only until a new tenant moves in (plus reasonable costs), not the whole term.",
                   "You can end early to <strong>flee domestic violence</strong>, using a certificate confirming the circumstances.",
                   "A flat multi-month <strong>penalty clause may not be enforceable</strong> — get advice.",
@@ -134,7 +134,7 @@ export default function AlbertaBreakingALeasePage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Assign or Sublet</h2>
-                  <p className="text-slate-700 leading-relaxed">You can ask to <strong>assign</strong> (transfer the lease to a new tenant) or <strong>sublet</strong> (someone lives there while you stay the tenant). Your landlord&apos;s consent is usually required, but they can&apos;t withhold it unreasonably. This is often the cleanest way to limit your costs — line up a qualified replacement and put the landlord&apos;s approval in writing.</p>
+                  <p className="text-slate-700 leading-relaxed">You can ask to <strong>assign</strong> (transfer the lease to a new tenant) or <strong>sublet</strong> (someone lives there while you stay the tenant). You need your landlord&apos;s written consent. The landlord can&apos;t refuse without reasonable grounds and must give you written reasons within 14 days of receiving your request; if they don&apos;t answer within 14 days, you can assume they agree. They can&apos;t charge a fee for consenting. This is often the cleanest way to limit your costs — line up a qualified replacement and put the landlord&apos;s approval in writing.</p>
                 </div>
 
                 <div>

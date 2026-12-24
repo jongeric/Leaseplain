@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     q: "Can I stop an eviction for unpaid rent in Alberta?",
-    a: "Often, yes. A 14-day notice for unpaid rent can usually be cancelled by paying the overdue amount by the termination date. Keep proof of payment. If you can't pay, you can still attend the hearing to explain your circumstances.",
+    a: "Yes. A 14-day notice for unpaid rent is void if you pay the rent due and any overdue rent by the termination date in the notice. Keep proof of payment. If you can't pay, you can still attend the hearing to explain your circumstances.",
   },
   {
     q: "How long does eviction take in Alberta?",
@@ -119,7 +119,7 @@ export default function AlbertaEvictionProcessPage() {
                 <KeyTakeaways items={[
                   "A landlord can't remove you without an <strong>order</strong> from the RTDRS or Court, carried out by a <strong>civil enforcement bailiff</strong>; lockouts are illegal.",
                   "The <strong>RTDRS</strong> is Alberta's faster, lower-cost alternative to court for most tenancy disputes.",
-                  "A <strong>14-day unpaid-rent notice</strong> can usually be cancelled by paying by the termination date — keep proof.",
+                  "A <strong>14-day unpaid-rent notice</strong> is void if you pay the rent due by the termination date in the notice — keep proof.",
                   "Even if you can't pay, <strong>attend the hearing</strong> to explain your circumstances.",
                   "Only after an order is granted can a bailiff schedule the <strong>actual removal</strong>.",
                 ]} />
@@ -136,7 +136,7 @@ export default function AlbertaEvictionProcessPage() {
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The Main Notice Types</h2>
                   <p className="text-slate-700 leading-relaxed mb-3">What you&apos;re facing depends on the notice:</p>
                   <ul className="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
-                    <li><strong>14-day notice for unpaid rent:</strong> you can usually stop it by paying the overdue rent by the termination date.</li>
+                    <li><strong>14-day notice for unpaid rent:</strong> it's void if you pay the rent due and any overdue rent by the termination date in the notice.</li>
                     <li><strong>14-day notice for a substantial breach:</strong> for serious or repeated problems; you can dispute it.</li>
                     <li><strong>24-hour notice:</strong> only for the most serious situations, like major damage or a threat to safety.</li>
                     <li><strong>Three-month notice:</strong> to end a monthly tenancy for landlord reasons such as the landlord or a relative moving in, or a completed sale where the buyer asks in writing. Major renovations that need the unit empty, or a condo conversion, need <strong>one year&apos;s</strong> notice.</li>

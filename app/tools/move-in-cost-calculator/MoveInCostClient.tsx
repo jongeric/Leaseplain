@@ -52,7 +52,7 @@ const PROVINCE_DATA: Record<string, ProvinceData> = {
     petDepositCap: null,
     petDepositNote: "Included within the security deposit cap — no separate pet deposit",
     notAllowed:
-      "Alberta landlords cannot charge a separate pet deposit beyond the security deposit cap of 1× monthly rent. Application fees and last month's rent deposits are not permitted.",
+      "Alberta landlords cannot charge a separate pet deposit beyond the security deposit cap of 1× monthly rent. Last month's rent deposits are not permitted. Alberta's Residential Tenancies Act doesn't prohibit rental application fees.",
   },
   QC: {
     firstMonth: true,

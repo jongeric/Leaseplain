@@ -197,7 +197,7 @@ const SCENARIOS: Scenario[] = [
     results: {
       ON: { verdict: "no", detail: "Application fees are illegal in Ontario." },
       BC: { verdict: "no", detail: "Application fees are illegal in BC." },
-      AB: { verdict: "no", detail: "Application fees are generally not permitted in Alberta." },
+      AB: { verdict: "yes", detail: "Alberta's Residential Tenancies Act doesn't prohibit rental application fees. Check whether the application says the fee is refundable." },
       QC: { verdict: "no", detail: "Application fees are not permitted in Quebec." },
       MB: { verdict: "no", detail: "Application fees are generally not permitted in Manitoba." },
       SK: { verdict: "no", detail: "Application fees are generally not permitted in Saskatchewan." },

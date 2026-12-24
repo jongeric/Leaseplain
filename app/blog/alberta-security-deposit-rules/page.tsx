@@ -39,7 +39,7 @@ const faqItems = [
   },
   {
     q: "When do I get my deposit back in Alberta?",
-    a: "Generally within 10 days of moving out, the landlord must return the deposit or provide a statement of any deductions with the balance (or a good-faith estimate). A final statement and any money owing must reach you within 30 days of the tenancy ending. Deductions can include unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not normal wear and tear.",
+    a: "Within 10 days of moving out, the landlord must return the deposit or provide a statement of any deductions with the balance (or a good-faith estimate). A final statement and any money owing must reach you within 30 days of the tenancy ending. Deductions can include unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not normal wear and tear.",
   },
   {
     q: "What can I do if my Alberta landlord keeps my deposit unfairly?",
@@ -137,12 +137,12 @@ export default function AlbertaSecurityDepositRulesPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">Inspection Reports Protect You</h2>
-                  <p className="text-slate-700 leading-relaxed">Alberta requires a <strong>move-in and move-out inspection report</strong>. The landlord must give you the chance to be present for both, and complete a written report. Without a proper inspection, it&apos;s much harder for a landlord to justify keeping your deposit for damage. Always get a copy and note existing damage at move-in.</p>
+                  <p className="text-slate-700 leading-relaxed">Alberta requires a <strong>move-in and move-out inspection report</strong>. The landlord must give you the chance to be present for both, and complete a written report. If the inspection report requirements aren&apos;t met, the landlord can&apos;t deduct for damages or cleaning costs, though they can still take legal action to recover those costs. Always get a copy and note existing damage at move-in.</p>
                 </div>
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">The 10-Day Refund Rule</h2>
-                  <p className="text-slate-700 leading-relaxed">After you move out, the landlord generally has <strong>10 days</strong> to return your deposit, or — if there are deductions — to provide a <strong>statement of account</strong> with any balance owing (or a good-faith estimate). A <strong>final statement and any remaining money</strong> must reach you within <strong>30 days</strong> of the tenancy ending. They can deduct for unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not for normal wear and tear, and must account for every dollar.</p>
+                  <p className="text-slate-700 leading-relaxed">After you move out, the landlord has <strong>10 days</strong> to return your deposit, or — if there are deductions — to provide a <strong>statement of account</strong> with any balance owing (or a good-faith estimate). A <strong>final statement and any remaining money</strong> must reach you within <strong>30 days</strong> of the tenancy ending. They can deduct for unpaid rent, cleaning, repairs or other costs such as utilities, late fees or legal fees, but not for normal wear and tear, and must account for every dollar.</p>
                 </div>
 
                 <div>

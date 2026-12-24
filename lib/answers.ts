@@ -828,7 +828,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "Can my landlord enter without notice in Alberta?",
     category: "Privacy",
     shortAnswer:
-      "No. In Alberta a landlord must give at least 24 hours' written notice before entering, and entry must be during daytime hours (generally 8 a.m. to 8 p.m.). The exceptions are a genuine emergency or your consent at the time.",
+      "No. In Alberta a landlord must give at least 24 hours' written notice before entering, and entry must be between 8 a.m. and 8 p.m. The exceptions are a genuine emergency or your consent at the time.",
     blocks: [
       { type: "p", text: "The notice must state why the landlord is entering. After-hours entry isn't allowed without an emergency or your agreement." },
       { type: "p", text: "If a landlord enters repeatedly without proper notice, keep a dated log — it can support a complaint about interference with your right to peaceful enjoyment." },

@@ -40,7 +40,7 @@ const faqItems = [
   },
   {
     q: "Do I have to give notice when my fixed-term lease ends in Alberta?",
-    a: "Generally no. In Alberta a fixed-term lease ends automatically on its last day, and neither party needs to give notice, even if your lease says notice is required.",
+    a: "No. In Alberta a fixed-term lease ends automatically on its last day, and neither party needs to give notice, even if your lease says notice is required.",
   },
   {
     q: "Can I be evicted with only 24 hours' notice in Alberta?",

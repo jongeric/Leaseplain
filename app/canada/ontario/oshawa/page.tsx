@@ -132,6 +132,14 @@ export default function OshawaPage() {
               </div>
 
               <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Oshawa&apos;s Residential Rental Housing Licensing</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Under Oshawa&apos;s Licensing By-law, residential rental properties located around Durham College and Ontario Tech University must have a residential rental housing licence. Licensed rental properties must comply with standards including the Fire Code, Electrical Code, Building Code and the City&apos;s zoning and property standards by-laws. The City publishes a map of the Residential Rental Licensing Area, including the Simcoe Street corridor, so you can check whether a property falls inside it. Licensing doesn&apos;t change your rights under the Residential Tenancies Act, and tenancy disputes are still decided by the Landlord and Tenant Board.{" "}
+                  <a href="https://www.oshawa.ca/business-development/housing-permits-and-licences/residential-rental-housing/" className="text-blue-600 hover:underline" rel="noopener">City of Oshawa: Residential Rental Housing</a>
+                </p>
+              </div>
+
+              <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Common Lease Issues in Oshawa</h2>
                 <ul className="flex flex-col gap-3">
                   {cityLeaseIssues.map((i) => (

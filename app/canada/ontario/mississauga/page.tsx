@@ -39,7 +39,8 @@ const faqItems = [
                   { q: "What lease rights do Mississauga condo tenants have?", a: "Condo tenants in Mississauga are protected by both the Ontario Residential Tenancies Act and the condo corporation's declaration and rules. Condo rules that are more restrictive than the RTA (e.g., no-smoking rules, quiet hours) are generally enforceable." },
                   { q: "Are there tenant legal aid resources in Mississauga?", a: "Mississauga Legal Aid and Peel Community Legal Services offer free or low-cost assistance to tenants with LTB applications, eviction notices, and lease review." },
                   { q: "What is the difference between a basement apartment and a legal secondary suite in Mississauga?", a: "A legal secondary suite meets Mississauga's zoning and building code requirements. Tenants in illegal units still have most RTA rights, but the unit may not have required fire safety features. Check with the City of Mississauga if uncertain." },
-                  { q: "Can a Mississauga landlord raise rent after lease expiry?", a: "After the first year, the landlord can raise rent by the provincial guideline amount with 90 days' written notice (N1 form). If the unit is exempt from rent control, any amount is permissible with 90 days' notice." }
+                  { q: "Can a Mississauga landlord raise rent after lease expiry?", a: "After the first year, the landlord can raise rent by the provincial guideline amount with 90 days' written notice (N1 form). If the unit is exempt from rent control, any amount is permissible with 90 days' notice." },
+                  { q: "Does Mississauga have a renoviction by-law?", a: "Yes. Mississauga's Rental Repairs and Renovations Licensing By-law took effect on September 1, 2026. A landlord who issues an N13 notice must apply for a City licence within seven days, and the work can't begin until both a building permit and the City licence are in place. Tenants receive a Tenant Information Package, and depending on their situation may be entitled to a one-time Moving Contribution and monthly Top-up Payments under the by-law. Only the Landlord and Tenant Board can decide whether an eviction is valid." },
 ];
 
 const speakableSchema = {
@@ -135,6 +136,14 @@ export default function MississaugaPage() {
                   can raise the rent by any amount, provided they give 90 days written notice. All
                   other RTA protections — including eviction rules, maintenance standards, and deposit
                   limits — still apply in full.
+                </p>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Mississauga&apos;s Rental Repairs and Renovations Licensing By-law</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Mississauga&apos;s Rental Repairs and Renovations Licensing By-law took effect on September 1, 2026, adding City oversight when major repairs or renovations require a tenant to leave (&ldquo;renovictions&rdquo;). A landlord who issues an N13 notice must apply for a City licence within seven days of issuing it, showing the work is necessary and requires the unit to be empty, holding a valid building permit, and providing the required notices and information to tenants. Renovation or major repair work can&apos;t begin until both a building permit and a City licence are in place. Tenants receive a Tenant Information Package explaining their options, and a tenant who chooses to return must be allowed to move back, with rent no higher than would have been legally allowed if they hadn&apos;t moved out. Depending on their situation, tenants may be entitled to compensation under the Residential Tenancies Act, a one-time Moving Contribution under the by-law, and monthly Top-up Payments if they temporarily relocate and plan to return. The by-law works alongside provincial rules: the City manages licensing and enforcement, while the Landlord and Tenant Board decides whether an eviction is valid and resolves disputes about tenant rights under the Act.{" "}
+                  <a href="https://www.mississauga.ca/city-of-mississauga-news/news/attention-landlords-and-tenants-new-renovation-and-repair-rules-start-september-1/" className="text-blue-600 hover:underline" rel="noopener">City of Mississauga: New renovation and repair rules</a>
                 </p>
               </div>
 

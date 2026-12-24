@@ -89,6 +89,8 @@ export default function WashingtonPage() {
                 { label: "Seattle tenant rights", href: "/united-states/washington/seattle" },
                 { label: "Tacoma tenant rights", href: "/united-states/washington/tacoma" },
                 { label: "Spokane tenant rights", href: "/united-states/washington/spokane" },
+                { label: "Bellevue tenant rights", href: "/united-states/washington/bellevue" },
+                { label: "Vancouver tenant rights", href: "/united-states/washington/vancouver" },
               ]} />
             </div>
           </section>

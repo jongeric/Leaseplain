@@ -42,6 +42,16 @@ export const US_CITY_GUIDES = [
   { label: "El Paso", href: "/united-states/texas/el-paso" },
   { label: "Arlington", href: "/united-states/texas/arlington" },
   { label: "Fort Lauderdale", href: "/united-states/florida/fort-lauderdale" },
+  { label: "Mountain View", href: "/united-states/california/mountain-view" },
+  { label: "Richmond", href: "/united-states/california/richmond" },
+  { label: "Hayward", href: "/united-states/california/hayward" },
+  { label: "Pasadena", href: "/united-states/california/pasadena" },
+  { label: "Inglewood", href: "/united-states/california/inglewood" },
+  { label: "West Hollywood", href: "/united-states/california/west-hollywood" },
+  { label: "Albany", href: "/united-states/new-york/albany" },
+  { label: "Yonkers", href: "/united-states/new-york/yonkers" },
+  { label: "Bellevue", href: "/united-states/washington/bellevue" },
+  { label: "Vancouver", href: "/united-states/washington/vancouver" },
 ];
 
 interface LinkItem {

@@ -97,6 +97,12 @@ export default function CaliforniaPage() {
               { label: "Santa Monica tenant rights", href: "/united-states/california/santa-monica" },
               { label: "Long Beach tenant rights", href: "/united-states/california/long-beach" },
               { label: "Fresno tenant rights", href: "/united-states/california/fresno" },
+              { label: "Mountain View tenant rights", href: "/united-states/california/mountain-view" },
+              { label: "Richmond tenant rights", href: "/united-states/california/richmond" },
+              { label: "Hayward tenant rights", href: "/united-states/california/hayward" },
+              { label: "Pasadena tenant rights", href: "/united-states/california/pasadena" },
+              { label: "Inglewood tenant rights", href: "/united-states/california/inglewood" },
+              { label: "West Hollywood tenant rights", href: "/united-states/california/west-hollywood" },
             ]} />
           </div>
         </section>

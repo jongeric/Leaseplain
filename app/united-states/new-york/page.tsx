@@ -33,6 +33,8 @@ const cities = [
   { name: "New York City", href: "/united-states/new-york/new-york-city", desc: "Rent stabilization, DHCR, free right to counsel in evictions" },
   { name: "Buffalo", href: "/united-states/new-york/buffalo", desc: "Statewide HSTPA protections; Good Cause not yet adopted locally" },
   { name: "Rochester", href: "/united-states/new-york/rochester", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
+  { name: "Albany", href: "/united-states/new-york/albany", desc: "First city outside NYC to opt into Good Cause Eviction; HSTPA rules" },
+  { name: "Yonkers", href: "/united-states/new-york/yonkers", desc: "ETPA rent stabilization; increases set by the Westchester Rent Guidelines Board" },
 ];
 
 const faqItems = [
@@ -93,6 +95,8 @@ export default function NewYorkPage() {
               { label: "New York City tenant rights", href: "/united-states/new-york/new-york-city" },
               { label: "Buffalo tenant rights", href: "/united-states/new-york/buffalo" },
               { label: "Rochester tenant rights", href: "/united-states/new-york/rochester" },
+              { label: "Albany tenant rights", href: "/united-states/new-york/albany" },
+              { label: "Yonkers tenant rights", href: "/united-states/new-york/yonkers" },
             ]} />
           </div>
         </section>

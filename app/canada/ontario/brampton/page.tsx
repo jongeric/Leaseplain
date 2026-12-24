@@ -40,7 +40,8 @@ const faqItems = [
                   { q: "Is basement apartment renting common in Brampton?", a: "Yes, Brampton has a high concentration of basement apartments. Tenants in these units have the same RTA rights as those in full apartments, but should confirm the unit is a legal secondary suite to ensure proper fire and safety compliance." },
                   { q: "What resources do Brampton tenants have?", a: "Brampton Legal Aid, Peel Community Legal Services, and the Ontario LTB all serve Brampton tenants. For free lease review, LeasePlain's AI can flag issues in minutes." },
                   { q: "Can a Brampton landlord include a no-guest rule in a lease?", a: "Landlords can restrict guests, but extreme clauses limiting any overnight guests may be unenforceable under the RTA, which gives tenants the right to reasonable enjoyment of their unit. Review any guest policy carefully before signing." },
-                  { q: "How much notice does a Brampton landlord need to enter my unit?", a: "Under the Ontario RTA, landlords must give at least 24 hours' written notice before entering a tenant's unit for inspections, repairs, or other permitted purposes. Emergency entry is allowed without notice." }
+                  { q: "How much notice does a Brampton landlord need to enter my unit?", a: "Under the Ontario RTA, landlords must give at least 24 hours' written notice before entering a tenant's unit for inspections, repairs, or other permitted purposes. Emergency entry is allowed without notice." },
+                  { q: "Does Brampton require landlords to license rental units?", a: "Yes, for most small rentals. Brampton's Residential Rental Licensing program requires a licence for rental properties with one to four residential units, including a house with a rented basement apartment or other additional residential unit. It has applied in all wards since January 1, 2026, and the pilot program continues until December 31, 2028. Properties with five or more units don't need this licence. Tenancy disputes are still handled by the Landlord and Tenant Board." },
 ];
 
 const speakableSchema = {
@@ -137,6 +138,14 @@ export default function BramptonPage() {
                   disclaim maintenance obligations simply because the unit is in a basement. If your
                   basement unit does not meet these standards, you can contact the City of Brampton's
                   property standards office or file a maintenance application with the LTB.
+                </p>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Brampton&apos;s Residential Rental Licensing Program</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  Under Brampton&apos;s Residential Rental Licensing (RRL) program, part of the City&apos;s Rent Safe Brampton framework, anyone who owns or operates a rental property with one to four residential units needs a Residential Rental Licence before advertising the rental, collecting rent or letting anyone move in. This includes a whole house or townhouse rented out, and a principal residence with one or more additional residential units, such as a rented basement apartment. The requirement has applied in all wards since January 1, 2026, and the pilot program continues until December 31, 2028. Properties with five or more residential units, licensed lodging homes and short-term rentals don&apos;t need this licence, and additional residential units must be registered with the City before a licence can be issued. Licensing doesn&apos;t change your rights under the Residential Tenancies Act, and tenancy disputes are still decided by the Landlord and Tenant Board.{" "}
+                  <a href="https://www.brampton.ca/EN/Business/Licensing/Residential-Rental-Licensing" className="text-blue-600 hover:underline" rel="noopener">City of Brampton: Residential Rental Licensing</a>
                 </p>
               </div>
 

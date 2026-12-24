@@ -39,7 +39,8 @@ const faqItems = [
                   { q: "What are a London Ontario landlord's maintenance obligations?", a: "Under the Residential Tenancies Act, London landlords must maintain rental units in a good state of repair, fit for habitation, and compliant with health and safety standards. Tenants can file a T6 application with the LTB if maintenance is not done." },
                   { q: "Does London have any student-specific rental protections?", a: "Students in London renting from private landlords have the same RTA protections as any tenant. University-managed housing (on-campus) is generally exempt from the RTA. Off-campus students should read their lease carefully." },
                   { q: "Are there legal aid resources for London Ontario tenants?", a: "Middlesex London Legal Aid and Community Legal Services at Western University's law school both offer free or low-cost tenant assistance, including help with LTB applications and lease review." },
-                  { q: "Can a London Ontario landlord ask for first and last month's rent?", a: "Yes. Ontario landlords are permitted to collect first and last month's rent deposits only — no additional damage deposit. The last month's rent deposit must earn interest at the rent-increase guideline rate each year." }
+                  { q: "Can a London Ontario landlord ask for first and last month's rent?", a: "Yes. Ontario landlords are permitted to collect first and last month's rent deposits only — no additional damage deposit. The last month's rent deposit must earn interest at the rent-increase guideline rate each year." },
+                  { q: "Does London require landlords to license rental units?", a: "Often, yes. Under London's Residential Rental Unit Licensing By-law, a rental licence is generally required for a building with four or fewer rental units, and for some larger converted dwellings. Units in an apartment building, stacked townhouse or townhouse are exempt, as are some situations where the owner lives in the property. You can use the City's Property Inquiry System to check whether a property has an active rental licence. Tenancy disputes themselves are still handled by the Landlord and Tenant Board." },
 ];
 
 const speakableSchema = {
@@ -137,6 +138,14 @@ export default function LondonPage() {
                   are in a student house, each co-tenant who has signed is equally protected and equally
                   responsible. Western University Community Legal Services and Fanshawe Community Legal
                   Services can provide free advice before you sign.
+                </p>
+              </div>
+
+              <div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">London&apos;s Residential Rental Unit Licensing By-law</h2>
+                <p className="text-slate-700 text-sm leading-relaxed">
+                  London&apos;s Residential Rental Unit Licensing (RRUL) By-law sets standards for rental units, with the stated goal of protecting the health and safety of people living in rental premises. A licence is generally required for a building with four or fewer rental units, and for a building with five or more units that is a converted dwelling. Units in an apartment building, a stacked townhouse or a townhouse are exempt, as is a property where the owner lives and rents to no more than three tenants at one time. New licence applications need property standards and fire inspections, the licence is valid for one year, and it must be posted near the front entrance. The City&apos;s Property Inquiry System lets anyone check whether a property has an active rental licence. Licensing doesn&apos;t change your rights under the Residential Tenancies Act, and tenancy disputes are still decided by the Landlord and Tenant Board.{" "}
+                  <a href="https://london.ca/business-development/business-licences/residential-rental-unit-licences" className="text-blue-600 hover:underline" rel="noopener">City of London: Residential rental unit licences</a>
                 </p>
               </div>
 

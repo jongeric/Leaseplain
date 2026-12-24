@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
 const tenantProtections = [
   "Rent increases are limited to an annual guideline set by the provincial government, calculated using the Consumer Price Index (CPI).",
   "Landlords must give at least three months' written notice before a rent increase takes effect, and may only raise rent once per 12-month period.",
-  "Security deposits are capped at half a month's rent and must be held in trust; landlords cannot charge additional pet deposits.",
+  "Security deposits are capped at half a month's rent (held by the landlord); if pets are allowed, a separate pet damage deposit of up to one full month's rent is permitted (not for service animals).",
   "Tenants have the right to file complaints with the Residential Tenancies Branch (RTB) at low cost, with hearings conducted by Residential Tenancies Officers.",
   "A landlord must provide at least one month's written notice to end a month-to-month tenancy, and the reason must be lawful under The Residential Tenancies Act.",
   "Landlords are required to keep rental units in a good state of repair and comply with all health, safety, and housing standards.",
@@ -30,7 +30,7 @@ const tenantProtections = [
 ];
 
 const watchInLeases = [
-  "Clauses requiring additional deposits beyond the permitted half-month security deposit — separate pet deposits are prohibited under Manitoba law.",
+  "Clauses requiring illegal extra deposits (such as cleaning or key deposits) or pet deposits above one month's rent (or for a service animal).",
   "Rent increase provisions that do not comply with the annual CPI-based guideline or the required three-month notice period.",
   "Lease terms stating the tenant is responsible for repairs that are the landlord's statutory obligation under the Act.",
   "No-pets clauses that purport to impose penalties exceeding what the Act permits — understand your specific lease terms carefully.",
@@ -43,10 +43,10 @@ const cities = [
 
 const faqItems = [
                   { q: "Does Manitoba have rent control?", a: "Yes. Manitoba's Residential Tenancies Branch sets an annual rent increase guideline — 1.8% for 2026 and 3.0% for 2027 (effective January 1, 2027) — with at least 3 months' written notice required. Exemptions include buildings first occupied after March 7, 2005 (for 20 years) and units renting at $1,670+ in 2026 ($2,000+ from 2027)." },
-                  { q: "What is the security deposit limit in Manitoba?", a: "Manitoba limits security deposits to half a month's rent. In Manitoba, landlords hold security deposits in trust. The deposit must be returned within 14 days of move-out if there is no dispute." },
+                  { q: "What is the security deposit limit in Manitoba?", a: "Manitoba limits security deposits to half a month's rent (calculated on the full rent), plus a separate pet damage deposit of up to one month's rent if the landlord allows a pet (not for service animals). Landlords hold the deposit and must return it with interest within 14 days of move-out if there is no claim (or send notice of a claim within 28 days)." },
                   { q: "How do I file a tenancy dispute in Manitoba?", a: "Contact Manitoba's Residential Tenancies Branch (RTB) at 1-800-782-8403 (the single province-wide phone line from January 1, 2027) or online. The RTB handles rent increases, deposits, maintenance complaints, evictions, and other landlord-tenant disputes across Manitoba." },
                   { q: "What notice is required to end a month-to-month tenancy in Manitoba?", a: "In Manitoba, tenants must give one full rental period notice (e.g., one month for monthly rentals). Landlords must give at least one rental period's notice unless evicting for cause, which may require a shorter or longer period." },
-                  { q: "Can I get my Manitoba security deposit back?", a: "Yes, provided you have no outstanding rent or damages above normal wear and tear. The Residential Tenancies Branch holds deposits and releases them after the tenancy ends, usually within 14–28 days of a claim." }
+                  { q: "Can I get my Manitoba security deposit back?", a: "Yes, provided you have no outstanding rent or damages above normal wear and tear. In Manitoba, the landlord holds the deposit during the tenancy and must return it with interest within 14 days of the tenancy ending if there is no claim (or notify you of a claim within 28 days; disputes go to the RTB)." }
 ];
 
 const speakableSchema = {

@@ -39,12 +39,12 @@ const provinceRules = [
   { province: "British Columbia", max: "0.5× one month's rent", petDeposit: "Additional 0.5× one month's rent", returnDeadline: "15 days after tenancy end or last day of fixed term", interest: "Yes — annual rate set by RTB" },
   { province: "Alberta", max: "1× one month's rent (includes pet deposit)", petDeposit: "Part of overall 1× cap", returnDeadline: "10 days after tenancy end", interest: "Yes — rate varies annually by regulation" },
   { province: "Quebec", max: "No security deposit permitted", petDeposit: "Not permitted", returnDeadline: "N/A", interest: "N/A" },
-  { province: "Manitoba", max: "0.5× one month's rent", petDeposit: "Part of overall 0.5× cap", returnDeadline: "14 days after tenancy end", interest: "Yes — prescribed rate" },
-  { province: "Saskatchewan", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "7 days after tenancy end", interest: "No" },
+  { province: "Manitoba", max: "0.5× one month's rent", petDeposit: "Separate pet damage deposit up to 1× month's rent (not service animals)", returnDeadline: "14 days (28 days if landlord makes a claim)", interest: "Yes — prescribed rate" },
+  { province: "Saskatchewan", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "7 business days after tenancy end", interest: "Only if tenancy lasts 5+ years" },
   { province: "Nova Scotia", max: "0.5× one month's rent", petDeposit: "Not permitted (no separate pet deposit allowed)", returnDeadline: "10 days after tenancy end", interest: "Yes — rate via provincial Security Deposit Interest Calculator" },
   { province: "New Brunswick", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "Landlord has 7 days from tenancy end to claim; tenant applies for return", interest: "No" },
-  { province: "PEI", max: "1× one month's rent", petDeposit: "Included in overall cap", returnDeadline: "10 days after tenancy end", interest: "Yes — at prescribed rate" },
-  { province: "Newfoundland & Labrador", max: "75% of one month's rent", petDeposit: "No specific provision", returnDeadline: "15 days after tenancy end", interest: "No" },
+  { province: "PEI", max: "1× one month's rent", petDeposit: "Included in overall cap", returnDeadline: "15 days after tenancy end", interest: "Yes — at prescribed rate" },
+  { province: "Newfoundland & Labrador", max: "75% of one month's rent", petDeposit: "Included in overall 75% cap", returnDeadline: "10 days after tenancy end", interest: "Yes — prescribed rate while held (RTA 2018 s. 14)" },
 ];
 
 const faqItems = [

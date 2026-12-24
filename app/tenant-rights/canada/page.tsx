@@ -113,7 +113,7 @@ const depositTable = [
   { province: "British Columbia", securityDeposit: "0.5 months rent", lastMonthRent: "Not separate", petDeposit: "0.5 months rent (if pets allowed)", keyDeposit: "No", interest: "Yes (set by RTB)" },
   { province: "Alberta", securityDeposit: "1 month rent (max)", lastMonthRent: "No", petDeposit: "No separate limit", keyDeposit: "No", interest: "Yes, annually" },
   { province: "Quebec", securityDeposit: "ILLEGAL", lastMonthRent: "ILLEGAL", petDeposit: "ILLEGAL", keyDeposit: "No", interest: "N/A" },
-  { province: "Manitoba", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes" },
+  { province: "Manitoba", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "Up to 1 month (not service animals)", keyDeposit: "No", interest: "Yes" },
   { province: "Saskatchewan", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "0.5 months rent", keyDeposit: "No", interest: "No" },
   { province: "New Brunswick", securityDeposit: "1 month rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "No" },
   { province: "Nova Scotia", securityDeposit: "0.5 months rent", lastMonthRent: "No", petDeposit: "No", keyDeposit: "No", interest: "Yes" },

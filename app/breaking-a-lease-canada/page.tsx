@@ -8,6 +8,7 @@ import ReviewedByline from "@/components/ReviewedByline";
 import { DoorClosed } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ClusterRelated from "@/components/ClusterRelated";
+import ContextCta from "@/components/ContextCta";
 
 export const dynamic = "force-static";
 
@@ -59,6 +60,14 @@ const faqItems = [
     id: "lease-break-penalty",
     q: "What's the penalty for breaking a lease in Canada?",
     a: "No Canadian province imposes an automatic flat penalty. You're generally liable only for the landlord's actual loss — rent until the unit is re-rented plus reasonable re-renting costs (such as advertising) — and the landlord has a legal duty to try to re-rent and reduce what you owe. A fixed 'lease-break fee' is only enforceable if it's a genuine estimate of those costs, not a punishment. The strongest move is usually to assign or sublet rather than simply move out, and many provinces also allow early termination for domestic or family violence, usually with shortened notice and supporting documentation.",
+  },
+  {
+    q: "What is the penalty for breaking a lease in Quebec?",
+    a: "Quebec has no set penalty for leaving early. The strongest option is to assign the lease. Under Bill 31 (in effect since February 21, 2024), if the landlord refuses an assignment for a reason that is not serious, the lease ends on the proposed assignment date, and you only reimburse the landlord's reasonable expenses. If you sublet or simply move out, you can remain responsible for rent for the rest of the term. Quebec leases also renew automatically, so if you want to leave at the end of the term you must give notice in time.",
+  },
+  {
+    q: "What is the penalty for breaking a lease in Alberta?",
+    a: "Alberta has no set penalty. A fixed-term lease is binding until it ends, but the landlord must make reasonable efforts to re-rent the unit and reduce your loss. If you leave early, you can owe rent until the unit is re-rented, plus the landlord's actual costs. Assigning or subletting the unit, or agreeing with the landlord to end the lease, limits what you owe.",
   },
   {
     q: "Does my landlord have to try to re-rent?",
@@ -157,6 +166,7 @@ export default function BreakingALeaseCanadaPage() {
                 </p>
               </div>
 
+              <ContextCta variant="lawyer" ctaId="breaking_a_lease_canada_lawyer_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />

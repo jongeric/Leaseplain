@@ -122,9 +122,9 @@ export const LETTERS: LetterDef[] = [
     title: "Last Month's Rent Interest Request Letter (Ontario)",
     h1: "Last Month's Rent Interest Request Letter",
     metaDescription:
-      "Free letter template for Ontario tenants to request the annual interest owed on their last month's rent deposit — a payment most tenants never claim.",
+      "Free letter template for Ontario tenants to request the annual interest owed on their last month's rent deposit.",
     intro:
-      "In Ontario, your landlord must pay interest on your last month's rent deposit every year, at the rent increase guideline rate (2.1% for 2026; 1.9% for 2027). Most tenants never claim it. This letter requests the interest you're owed, including for past years.",
+      "In Ontario, your landlord must pay interest on your last month's rent deposit every year, at the rent increase guideline rate (2.1% for 2026; 1.9% for 2027). This letter requests the interest you're owed, including for past years.",
     note:
       "The deposit itself is applied to your final month of rent — this letter is specifically about the annual interest. It can also be adapted to request the return of an illegal damage or cleaning deposit.",
     fields: [

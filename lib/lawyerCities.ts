@@ -77,7 +77,7 @@ export const TRIBUNAL_INFO: Record<Province, TribunalInfo> = {
     sourceHref: "https://peirentaloffice.ca/contact-us/",
   },
   NL: {
-    name: "Residential Tenancies, Department of Government Services",
+    name: "Residential Tenancies Office (Department of Government Services)",
     contact: ["Email landlordtenant@gov.nl.ca", "Mail: Consumer Affairs Division, P.O. Box 8700, St. John's, NL A1B 4J6"],
     fee: "An Application for Dispute Resolution costs $20, except a tenant's application only for the return of a security deposit, which is free.",
     sourceLabel: "Gov NL: Application fee",

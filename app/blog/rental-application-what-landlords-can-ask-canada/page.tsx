@@ -30,6 +30,10 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
+    q: "Can a landlord ask for a notice of assessment?",
+    a: "A landlord can ask about your income to confirm you can pay the rent, and a notice of assessment is one way to show income. In Ontario, income information can only be considered on its own when no other information is available (Ontario Human Rights Commission), and privacy guidance says only necessary information should be collected. You can offer a notice of assessment, pay stub or employment letter as proof of income.",
+  },
+  {
     q: "Can a landlord ask for my SIN on a rental application?",
     a: "A landlord can ask, but you don't have to give it. Service Canada says you do not have to provide your SIN to rent a property, and the Office of the Privacy Commissioner of Canada says an organization that asks for a SIN outside a legal requirement must clearly mark it as optional. If a landlord insists, explain that it isn't required by law and offer another form of ID.",
   },

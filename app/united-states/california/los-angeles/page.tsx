@@ -60,7 +60,7 @@ const laTenantProtections = [
 ];
 
 const laLeaseRedFlags = [
-  "Rent increases above the RSO allowable amount — if your unit was built before October 1978, any rent increase exceeding the current RSO cap (typically 3–5% in recent years) without prior LAHD approval may be illegal.",
+  "Rent increases above the RSO allowable amount — if your unit was built before October 1978, any rent increase exceeding the current RSO cap (3% for July 1, 2026 to June 30, 2027) without prior LAHD approval may be illegal.",
   "Unlawful eviction tactics and cash-for-keys pressure — under RSO, a landlord offering cash-for-keys must provide at minimum the statutory relocation assistance amount; accepting less may waive your rights if not negotiated carefully.",
   "Sublease and roommate restrictions in RSO buildings — LA RSO rules (LAMC § 151.09) govern additional occupants and lease compliance; review any blanket sublease or roommate restriction against current LAHD RSO guidance.",
   "\"No-cause eviction\" language in leases for city-covered buildings — any lease clause purporting to allow no-cause eviction after 12 months in an RSO or AB 1482 unit is unenforceable and may constitute landlord harassment.",

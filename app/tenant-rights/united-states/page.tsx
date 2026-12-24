@@ -649,7 +649,7 @@ export default function UnitedStatesTenantRightsPage() {
             <div className="flex flex-col gap-3">
               {[
                 "Lease waiving your right to a habitable unit — unenforceable in all 50 states (implied warranty of habitability)",
-                "Excessive late fees beyond what state law permits (many states cap late fees at $50–$100 or 5% of rent)",
+                "Excessive late fees beyond what state law permits (limits vary by state; some states set a dollar or percentage cap)",
                 "Lease purporting to allow eviction without court process — landlords must use courts in all US states",
                 "Failure to disclose lead-based paint in pre-1978 buildings — a federal violation",
                 "Discrimination based on a protected class in lease application or terms",

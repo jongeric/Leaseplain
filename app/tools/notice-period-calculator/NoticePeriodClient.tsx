@@ -518,7 +518,7 @@ export default function NoticePeriodClient({ children }: { children?: React.Reac
             },
             {
               q: "Do notice periods differ for fixed-term vs month-to-month leases?",
-              a: "Yes. Month-to-month tenancies have clear notice rules. Fixed-term leases typically end automatically unless renewed — the landlord doesn't need to give notice to end a fixed-term lease in most provinces, but must give notice if they want the tenant to vacate at end of term.",
+              a: "Yes. Month-to-month tenancies have clear notice rules. What happens at the end of a fixed term depends on the province. In Ontario and some other provinces, a fixed-term tenancy continues as a periodic tenancy unless the tenant gives written notice or the landlord has a legal ground to end it. In Alberta and New Brunswick, a fixed-term lease ends on its end date. Check your province's rules below.",
             },
           ]} />
         </div>

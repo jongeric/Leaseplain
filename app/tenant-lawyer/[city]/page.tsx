@@ -36,10 +36,8 @@ export async function generateMetadata({
   const c = getCity(city);
   if (!c) return { title: "City Not Found | LeasePlain" };
   const p = PROVINCE_META[c.province];
-  const title = c.province === "ON"
-    ? `Tenant Lawyers & Paralegals in ${c.name} | LeasePlain`
-    : `Tenant Lawyers & Legal Help in ${c.name} | LeasePlain`;
-  const description = `Tenant legal help in ${c.name}, ${p.name}: free legal clinics, advocates and lawyers for rent increase, eviction and repair disputes at the ${p.tribunal}.`;
+  const title = `Tenant & Landlord and Tenant Lawyers in ${c.name} | LeasePlain`;
+  const description = `Looking for a tenant lawyer in ${c.name}, ${p.name}? Free legal clinics, advocates and landlord and tenant lawyers for rent increase, eviction and repair disputes at the ${p.tribunal}.` + (c.province === "ON" ? " Licensed paralegals too." : "");
   return buildMetadata({
     title,
     description,

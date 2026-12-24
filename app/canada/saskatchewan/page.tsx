@@ -116,7 +116,7 @@ export default function SaskatchewanPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   The ORT handles applications related to security deposits, rent disputes, repair orders,
-                  illegal lockouts, and eviction proceedings. Both landlords and tenants pay a modest
+                  illegal lockouts, and eviction proceedings. Both landlords and tenants pay a $50
                   filing fee to bring applications. Hearings are generally conducted in person or by
                   telephone and are designed to be accessible without legal representation. ORT orders
                   are legally binding and can be filed in court for enforcement.

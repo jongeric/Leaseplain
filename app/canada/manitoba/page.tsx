@@ -117,7 +117,7 @@ export default function ManitobaPage() {
                 <p className="text-slate-700 leading-relaxed">
                   The RTB provides information services, mediates disputes, and conducts formal hearings
                   through Residential Tenancies Officers. Either a landlord or a tenant can file an
-                  application with the RTB. The filing fees are modest, and hearing officers have broad
+                  application with the RTB. A tenant claim for compensation costs $50, and hearing officers have broad
                   authority to order remedies including rent abatements, repairs, and in appropriate cases,
                   the termination of a tenancy. The RTB also publishes the annual rent increase guideline
                   each year and provides landlords and tenants with standard lease forms.

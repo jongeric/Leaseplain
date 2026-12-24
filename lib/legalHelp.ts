@@ -345,7 +345,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
       who: "The default at the Residential Tenancy Branch",
       cost: "$100 filing fee; fee waivers available",
       detail:
-        "The RTB dispute process is designed to be used without a lawyer, and you can bring an agent or advocate to help. Filing is done online; a modest fee applies, with fee waivers available. Preparation and evidence matter more than formal representation.",
+        "The RTB dispute process is designed to be used without a lawyer, and you can bring an agent or advocate to help. Filing is done online; the filing fee is $100, with fee waivers available. Preparation and evidence matter more than formal representation.",
     },
     {
       title: "Tenant lawyers",
@@ -381,9 +381,9 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the RTDRS",
       who: "A faster, lower-cost alternative to court",
-      cost: "Low fee (waivers available)",
+      cost: "$75–$150 (fee waivers available)",
       detail:
-        "Most Alberta tenancy disputes can go to the Residential Tenancy Dispute Resolution Service instead of the Alberta Court of Justice. You can bring an agent or advocate to represent you. Filing fees are modest, and evidence is what wins.",
+        "Most Alberta tenancy disputes can go to the Residential Tenancy Dispute Resolution Service instead of the Alberta Court of Justice. You can bring an agent or advocate to represent you. The filing fee is $75 for claims of $7,500 or less and $150 for claims over $7,500, and evidence is what wins.",
     },
     {
       title: "Tenant lawyers",
@@ -419,9 +419,9 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the TAL",
       who: "Common at the housing tribunal",
-      cost: "Low fee (waivers available)",
+      cost: "$60–$94 filing fee",
       detail:
-        "Many tenants present their own case at the TAL, often with a housing committee's help to prepare. Filing carries a modest fee, and evidence — your lease, photos, and written communications — is what decides the case.",
+        "Many tenants present their own case at the TAL, often with a housing committee's help to prepare. Most tenant applications cost $94, and rent-related ones cost $60, $72 or $94. Evidence — your lease, photos, and written communications — is what decides the case.",
     },
     {
       title: "Tenant lawyers",
@@ -495,7 +495,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself",
       who: "Common in the Residential Tenancies Program",
-      cost: "Low fee (waivers available)",
+      cost: "$31.15 (fee waivers available)",
       detail:
         "The Program is designed to be used without a lawyer. Your lease, rent records, photos, and written communications are what decide a case.",
     },
@@ -512,7 +512,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Office of Residential Tenancies (ORT)",
       who: "Information and dispute resolution",
-      cost: "Free info; low filing fee",
+      cost: "Free info; $50 filing fee",
       detail:
         "Saskatchewan's Office of Residential Tenancies handles most tenancy disputes — rent, deposits, and evictions — with hearings and binding orders. Its website has plain-language guides and forms.",
     },
@@ -533,7 +533,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Representing yourself at the ORT",
       who: "Common at the Office",
-      cost: "Low fee (waivers available)",
+      cost: "$50 (fee waivers available)",
       detail:
         "The ORT is built to be accessible without a lawyer. Preparation and evidence — your lease, payment records, and inspection photos — matter most.",
     },
@@ -612,7 +612,7 @@ export const HELP_OPTIONS_BY_PROVINCE: Record<Province, HelpOption[]> = {
     {
       title: "Residential Tenancies (Government Services)",
       who: "Information and dispute resolution",
-      cost: "Free info; low filing fee",
+      cost: "Free info; $20 filing fee",
       detail:
         "Newfoundland and Labrador's Residential Tenancies section (Government Services) provides information and forms and decides disputes on rent, deposits, and evictions.",
     },

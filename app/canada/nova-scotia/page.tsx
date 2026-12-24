@@ -116,7 +116,7 @@ export default function NovaScotiaPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   Nova Scotia&apos;s Residential Tenancies Program is designed to be accessible — tenants do not
-                  need a lawyer to file an application (there is a modest filing fee, with fee waivers
+                  need a lawyer to file an application (the Form J application fee is $31.15, with fee waivers
                   available based on income). Hearings can be held by telephone or in person, and Residential
                   Tenancies Officers decide disputes over security deposits, rent increases, repairs, and
                   notices to quit.

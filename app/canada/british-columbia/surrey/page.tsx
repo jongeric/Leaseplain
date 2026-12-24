@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const surreyRights = [
   "BC's Residential Tenancy Act applies in full to all private residential rentals in Surrey, including basement suites, townhouses, and condominiums.",
-  "The Residential Tenancy Branch (RTB) is the dispute resolution body for all BC tenancies — Surrey tenants can file applications at a low filing fee.",
+  "The Residential Tenancy Branch (RTB) is the dispute resolution body for all BC tenancies — Surrey tenants can file applications for $100, with fee waivers for low-income tenants.",
   "Security deposits are capped at half a month's rent; pet deposits are also capped at half a month's rent, and the two do not combine above one month's total.",
   "Annual rent increases are tied to the provincial CPI guideline — Surrey landlords cannot raise rent above this cap without an RTB order.",
   "To end a tenancy for major renovations, a landlord needs the permits and an order from the Residential Tenancy Branch; the order takes effect at least four months after it's made, with one month's rent in compensation.",
@@ -174,7 +174,7 @@ export default function SurreyPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>BC Residential Tenancy Branch (RTB)</strong> — file dispute applications online at gov.bc.ca/rtb; low filing fee for tenants</span>
+                    <span><strong>BC Residential Tenancy Branch (RTB)</strong> — file dispute applications online at gov.bc.ca/rtb; $100 filing fee, with fee waivers for low-income tenants</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>

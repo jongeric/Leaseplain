@@ -18,7 +18,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
   title: "Alberta Security Deposit Rules (2026): 10-Day Refund, Interest & Deductions | LeasePlain",
-  description: "Alberta security deposits are capped at 1 month's rent, earn prescribed trust-account interest, and must be refunded (or itemized) within 10 days of move-out. No inspection report means no damage deductions.",
+  description: "Alberta security deposits max out at 1 month's rent. Within 10 days the landlord returns the deposit or balance with a statement; final statement within 30 days.",
   path: "/blog/alberta-security-deposit-rules",
   ogDescription: "Deposit caps, interest, inspection reports, and the 10-day refund rule in Alberta.",
   type: "article",
@@ -52,7 +52,7 @@ export default function AlbertaSecurityDepositRulesPage() {
     <>
       <ArticleSchema
         headline={"Alberta Security Deposit Rules: Damage Deposits, Interest & Refunds"}
-        description={"In Alberta a security (damage) deposit can't exceed one month's rent, must be held in an interest-bearing trust account, and has to be returned within 10 days of move-out. The rules on deductions, interest, and inspections."}
+        description={"Alberta caps security deposits at one month's rent. Within 10 days of move-out the landlord returns the deposit or its balance with a statement or estimate; final statement within 30 days."}
         url="https://leaseplain.com/blog/alberta-security-deposit-rules"
         datePublished="2026-09-11"
         dateModified="2026-12-24"

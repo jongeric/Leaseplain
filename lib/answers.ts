@@ -503,7 +503,7 @@ export const ANSWERS: AnswerDef[] = [
     shortAnswer:
       "No more than one month's rent as of the start of the tenancy. Alberta doesn't allow a separate additional pet deposit on top — the total security (damage) deposit is capped at one month's rent, and it must be held in an interest-bearing trust account.",
     blocks: [
-      { type: "p", text: "The landlord must pay interest at the prescribed rate, and generally return the deposit or provide a written statement of deductions within 10 days of move-out." },
+      { type: "p", text: "The landlord must pay interest at the prescribed rate. Within 10 days of the tenant giving up possession, the landlord must return the full deposit plus interest if there are no deductions, or the balance with a statement of account or an estimate of deductions. Any final statement and money owing are due within 30 days." },
     ],
     related: [
       { label: "Alberta security deposit rules", href: "/blog/alberta-security-deposit-rules" },
@@ -515,7 +515,7 @@ export const ANSWERS: AnswerDef[] = [
     question: "When do I get my security deposit back in Alberta?",
     category: "Deposits",
     shortAnswer:
-      "Generally within 10 days of moving out, your landlord must either return the deposit (with interest) or give you a written statement of any deductions along with the remaining balance. Deductions are only allowed for unpaid rent or damage beyond normal wear and tear.",
+      "Within 10 days of you giving up possession, your landlord must return the full deposit plus interest if there are no deductions, or the balance with a statement of account listing the deductions (or an estimate of deductions, returning any money that won't be used). If an estimate was given, you must receive a final statement and any money owing within 30 days after the tenancy ends. Deductions are only allowed for unpaid rent or damage beyond normal wear and tear.",
     blocks: [
       { type: "p", text: "If you disagree with a deduction, ask for the itemized statement and file a claim through the RTDRS or the Alberta Court of Justice. Move-out photos and the inspection report are strong evidence." },
     ],

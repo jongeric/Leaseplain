@@ -14,7 +14,7 @@ import Link from "next/link";
 const PROVINCE_LIMITS: Record<string, { year: number; limit: number | null; note: string }> = {
   ON: { year: 2027, limit: 1.9, note: "Ontario Rent Increase Guideline (1.9% for 2027; 2.1% for 2026)" },
   BC: { year: 2027, limit: 2.2, note: "BC Allowable Rent Increase (2.2% for 2027; 2.3% for 2026)" },
-  AB: { year: 2027, limit: null, note: "Alberta has no rent increase cap — any amount is legal with 3 full tenancy months' notice (once per 365 days)" },
+  AB: { year: 2027, limit: null, note: "Alberta has no rent increase cap — any amount is legal with proper notice (3 full tenancy months month-to-month, 12 full tenancy weeks week-to-week, 90 days other periodic), only once every 365 days, and not during a fixed term" },
   QC: { year: 2027, limit: null, note: "Quebec has no fixed percentage cap — tenants can refuse an increase and have the TAL fix the rent" },
   MB: { year: 2027, limit: 3.0, note: "Manitoba Rent Increase Guideline (3.0% for 2027; 1.8% for 2026; exemptions apply)" },
   SK: { year: 2027, limit: null, note: "Saskatchewan has no provincial cap on rent increases (12 months' notice, or 6 months for SKLA/NPHPS members)" },
@@ -187,7 +187,7 @@ export default function RentIncreaseClient({ children }: { children?: React.Reac
 
           <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
           <FAQAccordion items={[
-            { q: "How much notice must a landlord give before raising rent?", a: "In Ontario, landlords must give at least 90 days' written notice before a rent increase. In BC it's 3 months. Alberta requires 3 months. Notice periods differ elsewhere: Saskatchewan requires 12 months (6 months for landlords in approved associations), and New Brunswick and Newfoundland and Labrador require 6 months. The notice must state the exact amount and effective date." },
+            { q: "How much notice must a landlord give before raising rent?", a: "In Ontario, landlords must give at least 90 days' written notice before a rent increase. In BC it's 3 months. In Alberta it's 3 full tenancy months for a month-to-month tenancy, 12 full tenancy weeks week-to-week, or 90 days for other periodic tenancies, and rent can't be increased during a fixed term. Notice periods differ elsewhere: Saskatchewan requires 12 months (6 months for landlords in approved associations), and New Brunswick and Newfoundland and Labrador require 6 months. The notice must state the exact amount and effective date." },
             { q: "Can my landlord raise rent during a fixed-term lease?", a: "Generally no. During a fixed-term lease, your rent is locked in at the agreed amount. Landlords can only raise rent at renewal, and even then they must follow the provincial guideline and give proper notice." },
             { q: "What should I do if my landlord raises rent above the legal limit?", a: "First, confirm the guideline for your province and year. Then write to your landlord in writing stating the increase exceeds the legal maximum. If they don't correct it, file a complaint with your provincial tenancy authority (e.g. Landlord and Tenant Board in Ontario, RTB in BC)." },
             { q: "Does the rent increase guideline apply to all rentals?", a: "Not always. In Ontario, units first occupied for residential purposes after November 15, 2018 are exempt from rent increase guidelines. In BC, all residential tenancies are covered. Check your province's specific exemptions." },

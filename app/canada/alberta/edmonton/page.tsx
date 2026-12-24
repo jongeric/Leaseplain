@@ -111,7 +111,7 @@ export default function EdmontonPage() {
                   The early 2020s brought rising rents to Edmonton as interprovincial migration
                   accelerated and the construction pipeline lagged demand. Without rent control,
                   tenants in Edmonton face potentially significant rent increases at renewal — though
-                  the 3-month notice requirement gives them some lead time to plan.
+                  the notice requirement for periodic tenancies (3 full tenancy months for month-to-month) gives them some lead time to plan.
                 </p>
               </div>
 

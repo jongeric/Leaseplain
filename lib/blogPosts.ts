@@ -454,7 +454,7 @@ export const BLOG_POSTS: BlogPost[] = [
     href: "/blog/alberta-security-deposit-rules",
     title: "Alberta Security Deposit Rules: Damage Deposits & Refunds",
     excerpt:
-      "In Alberta a damage deposit can't exceed one month's rent, must earn interest in a trust account, and has to be returned within 10 days. Deductions, inspections, and how to dispute unfair claims.",
+      "Alberta damage deposits max out at one month's rent. Within 10 days the landlord returns the deposit or balance with a statement; final statement within 30 days.",
     date: "September 11, 2026",
     category: "Alberta",
   },

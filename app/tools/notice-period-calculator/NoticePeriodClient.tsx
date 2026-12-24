@@ -97,7 +97,7 @@ const NOTICE_DATA: Record<string, Record<NoticeType, NoticeInfo>> = {
   },
   AB: {
     "rent-increase": {
-      period: "3 months",
+      period: "3 tenancy months (monthly)",
       legalBasis: "Residential Tenancies Act (Alberta), s. 14 — at least 3 tenancy months' written notice for a monthly tenancy (12 tenancy weeks for weekly; 90 days for other periodic tenancies). No provincial cap.",
       nonComplianceNote: "An increase without 3 months' notice is unenforceable for the period without proper notice.",
     },

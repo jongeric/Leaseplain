@@ -57,7 +57,7 @@ const SCENARIOS: Scenario[] = [
     results: {
       ON: { verdict: "no", detail: "12-month minimum between increases required." },
       BC: { verdict: "no", detail: "12-month minimum between increases required." },
-      AB: { verdict: "depends", detail: "No provincial cap, but most leases specify terms. 3 months notice required." },
+      AB: { verdict: "no", detail: "Alberta has no rent cap, but rent can't be increased until 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. A periodic tenancy needs written notice: 3 full tenancy months month-to-month, 12 full tenancy weeks week-to-week, or 90 days for other periodic tenancies." },
       QC: { verdict: "no", detail: "TAL controls rent increase process — once per year." },
       MB: { verdict: "no", detail: "12-month minimum between increases required." },
       SK: { verdict: "depends", detail: "No provincial cap, but increases must follow lease terms." },

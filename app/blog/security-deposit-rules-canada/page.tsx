@@ -37,7 +37,7 @@ export const metadata: Metadata = buildMetadata({
 const provinceRules = [
   { province: "Ontario", max: "Last month's rent only (no damage deposit)", petDeposit: "Not permitted", returnDeadline: "Applied to final month's rent — no separate return step", interest: "Yes — based on rent increase guideline rate" },
   { province: "British Columbia", max: "0.5× one month's rent", petDeposit: "Additional 0.5× one month's rent", returnDeadline: "15 days after the later of the tenancy end and written forwarding address", interest: "Yes — annual rate set by RTB" },
-  { province: "Alberta", max: "1× one month's rent (includes pet deposit)", petDeposit: "Part of overall 1× cap", returnDeadline: "10 days after tenancy end", interest: "Yes — rate varies annually by regulation" },
+  { province: "Alberta", max: "1× one month's rent (includes pet deposit)", petDeposit: "Part of overall 1× cap", returnDeadline: "10 days (deposit or balance with statement/estimate); final statement within 30 days", interest: "Yes — rate varies annually by regulation" },
   { province: "Quebec", max: "No security deposit permitted", petDeposit: "Not permitted", returnDeadline: "N/A", interest: "N/A" },
   { province: "Manitoba", max: "0.5× one month's rent", petDeposit: "Separate pet damage deposit up to 1× month's rent (not service animals)", returnDeadline: "14 days (28 days if landlord makes a claim)", interest: "Yes — prescribed rate" },
   { province: "Saskatchewan", max: "1× one month's rent", petDeposit: "Included in 1× cap", returnDeadline: "7 business days after tenancy end", interest: "Only if tenancy lasts 5+ years" },

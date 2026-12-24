@@ -131,15 +131,15 @@ const PROVINCE_RULES: Record<string, ProvinceRule> = {
   },
   PE: {
     name: "Prince Edward Island",
-    mitigation: "Partial — IRAC approval is required to end a fixed-term lease.",
-    mitigationRequired: false,
-    realisticExposure: "Varies — subject to IRAC ruling",
+    mitigation: "Required if you abandon the unit — the landlord must mitigate damages (RTA s. 46).",
+    mitigationRequired: true,
+    realisticExposure: "Rent until the unit is re-rented, reduced if the landlord doesn't mitigate",
     realisticMonths: null,
     actionSteps: [
-      "Apply to the Island Regulatory and Appeals Commission (IRAC) to end the lease early.",
-      "Do not simply vacate — you remain liable until IRAC approves the termination.",
-      "Contact IRAC directly for the correct application form and process.",
-      "Consider negotiating a mutual release with your landlord.",
+      "Ask your landlord in writing to agree to end the lease early.",
+      "Consider assigning the lease: you need the landlord's written consent, which can't be arbitrarily or unreasonably withheld (RTA s. 30).",
+      "If you leave early, ask the landlord to advertise and re-rent the unit promptly.",
+      "Contact the PEI Rental Office if there's a dispute, and keep records of all written communication.",
     ],
   },
   NL: {

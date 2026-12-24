@@ -21,7 +21,7 @@ const edmontonRights = [
   "Alberta's Residential Tenancies Act (RTA) applies fully to all private residential rentals in Edmonton.",
   "Security deposits are capped at one month's rent — no exceptions regardless of market conditions.",
   "Landlords can only raise rent once every 365 days, and not during a fixed term; there is no limit on the amount. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy.",
-  "Edmonton tenants can apply to the RTDRS — there is a dedicated Edmonton office for in-person hearings.",
+  "Edmonton tenants can apply to the RTDRS. Hearings are scheduled by telephone; a party can ask for an in-person hearing at the Edmonton or Calgary RTDRS office if the other party consents and the Tenancy Dispute Officer agrees.",
   "If there are deductions, within 10 days of the tenant giving up possession the landlord must return the balance with a statement of account or give an estimated statement; any final statement and money owing are due within 30 days after the tenancy ends.",
   "Tenant obligations must be specified in writing; landlords cannot impose new obligations mid-tenancy without mutual agreement.",
 ];
@@ -161,7 +161,7 @@ export default function EdmontonPage() {
                 <ul className="flex flex-col gap-2 text-sm text-slate-700">
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>
-                    <span><strong>RTDRS Edmonton Office</strong> — in-person and phone hearings for tenancy disputes</span>
+                    <span><strong>RTDRS</strong> — apply online, by fax or by mail; hearings are scheduled by telephone, with in-person hearings at the Edmonton or Calgary office only if both parties agree and the Tenancy Dispute Officer decides to hold one</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-blue-600 font-bold flex-shrink-0">→</span>

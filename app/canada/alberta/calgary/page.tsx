@@ -130,8 +130,9 @@ export default function CalgaryPage() {
               <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
                 <h3 className="font-semibold text-blue-900 mb-3">The RTDRS in Calgary</h3>
                 <p className="text-sm text-blue-800 leading-relaxed">
-                  The Residential Tenancy Dispute Resolution Service (RTDRS) offers in-person and
-                  telephone hearings in Calgary. Filing fees are $75 for claims of $7,500 or less and $150 for claims over $7,500, and the process is designed
+                  The Residential Tenancy Dispute Resolution Service (RTDRS) schedules hearings by
+                  telephone; a party can ask for an in-person hearing at the Calgary or Edmonton RTDRS
+                  office if the other party consents and the Tenancy Dispute Officer agrees. Filing fees are $75 for claims of $7,500 or less and $150 for claims over $7,500, and the process is designed
                   to be accessible without a lawyer. RTDRS orders are enforceable as court judgments.
                   Common Calgary disputes involve security deposit deductions, abandoned property,
                   early lease termination claims, and landlord entry violations. The RTDRS website

@@ -23,7 +23,7 @@ const albertaProtections = [
   "Within 10 days of the tenant giving up possession, the landlord must return the deposit plus interest, or return the balance with a statement of account (or an estimate of deductions). Any final statement and money owing are due within 30 days after the tenancy ends.",
   "A fixed-term lease ends on its end date without notice from either side, unless you both agree to continue.",
   "To end a month-to-month tenancy, a landlord needs a reason the Act allows and at least 3 tenancy months' written notice (one year for major renovations or a condo conversion); week-to-week tenancies need one week's notice.",
-  "Alberta has no province-wide rent control — landlords can raise rent by any amount, but only once per year and with 3 months written notice.",
+  "Alberta has no province-wide rent control — landlords can raise rent by any amount, but not until at least 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy.",
   "Tenants can apply to the Residential Tenancy Dispute Resolution Service (RTDRS) for most tenancy disputes.",
   "Landlords cannot enter a unit without proper notice — at least 24 hours for most purposes.",
   "Tenants can't withhold rent over repairs. If a landlord fails to maintain the unit, your options include reporting it to public health and applying to the RTDRS or court.",
@@ -31,7 +31,7 @@ const albertaProtections = [
 
 const albertaLeaseIssues = [
   "Security deposits above one month's rent — any amount above the statutory cap is not legally collectible.",
-  "Rent increase clauses in the lease purporting to allow increases more than once a year or without 3 months notice.",
+  "Rent increase clauses in the lease purporting to allow increases more than once every 365 days, during a fixed term, or without the required written notice for a periodic tenancy.",
   "Early termination penalties above what is recoverable at common law — Alberta does not cap these by statute, but courts apply mitigation principles.",
   "Clauses requiring tenants to pay for routine maintenance or repairs that are a landlord's statutory obligation.",
   "Lease provisions waiving the RTDRS dispute process or requiring disputes to be resolved only in court — these cannot override a tenant's statutory right to RTDRS.",
@@ -43,7 +43,7 @@ const cities = [
 ];
 
 const faqItems = [
-                  { q: "Does Alberta have rent control?", a: "No. Alberta has no province-wide rent control. Landlords can increase rent by any amount, but must give tenants at least 3 months' written notice before any increase takes effect." },
+                  { q: "Does Alberta have rent control?", a: "No. Alberta has no province-wide rent control. Landlords can increase rent by any amount, but not until at least 365 days have passed since the last increase or the start of the tenancy, and not during a fixed term. For a periodic tenancy, the landlord must give written notice: 3 full tenancy months for month-to-month, 12 full tenancy weeks for week-to-week, or 90 days for any other periodic tenancy." },
                   { q: "What is the security deposit limit in Alberta?", a: "Alberta landlords can charge a maximum security deposit equal to one month's rent. They cannot charge a separate damage deposit, pet deposit beyond that cap, or additional security fees." },
                   { q: "How do I dispute a landlord-tenant issue in Alberta?", a: "You can apply to the Residential Tenancy Dispute Resolution Service (RTDRS) for a fast, affordable hearing, or file a claim in the Alberta Court of Justice. The RTDRS is available throughout Alberta and often faster than court." },
                   { q: "What notice does an Alberta landlord need to end a tenancy?", a: "For a month-to-month tenancy, landlords can only end it for a reason the Act allows, such as the landlord or a relative moving in, and must give at least 3 tenancy months' written notice (one year for major renovations or a condo conversion). A fixed-term lease ends on its end date without notice from either side, unless you both agree to continue." },
@@ -117,7 +117,9 @@ export default function AlbertaPage() {
                 </p>
                 <p className="text-slate-700 leading-relaxed">
                   Unlike Ontario&apos;s LTB or BC&apos;s RTB, Alberta&apos;s RTDRS operates more like an arbitration
-                  service: hearings are conducted in-person or by telephone, and either party can
+                  service: hearings are scheduled by telephone, although a party can ask for an
+                  in-person hearing at the Edmonton or Calgary RTDRS office if the other party
+                  consents and the Tenancy Dispute Officer agrees. Either party can
                   apply. RTDRS orders are legally binding and enforceable as court judgments.
                 </p>
               </div>
@@ -126,10 +128,14 @@ export default function AlbertaPage() {
                 <h3 className="font-semibold text-amber-900 mb-3">No Rent Control in Alberta</h3>
                 <p className="text-sm text-amber-800 leading-relaxed">
                   Alberta has no province-wide rent control. A landlord can raise your rent by any
-                  amount — but they can only do so <strong>once per year</strong>, and they must give
-                  you at least <strong>3 months written notice</strong> before the increase takes
-                  effect. If your landlord tries to raise rent more frequently or with shorter notice,
-                  the increase is not valid. You do not have to pay it.
+                  amount — but not until at least <strong>365 days</strong> have passed since the
+                  last increase or the start of the tenancy, and not during a fixed term. For a
+                  periodic tenancy, the landlord must give you written notice before the increase
+                  takes effect: <strong>3 full tenancy months</strong> for month-to-month,{" "}
+                  <strong>12 full tenancy weeks</strong> for week-to-week, or <strong>90 days</strong>{" "}
+                  for any other periodic tenancy. If your landlord tries to raise rent sooner, during
+                  a fixed term, or with shorter notice, the increase is not valid. You do not have to
+                  pay it.
                 </p>
               </div>
 
@@ -138,7 +144,7 @@ export default function AlbertaPage() {
                   <source type="image/webp" srcSet="/diagrams/renting-alberta-key-numbers.webp" />
                   <img
                   src="/diagrams/renting-alberta-key-numbers.png"
-                  alt="Alberta renting key numbers: no rent increase cap but increases only once every 12 months, 3 months written notice before a rent increase, security deposits capped at one month's rent, and deposits returned within 10 days"
+                  alt="Alberta renting key numbers: no rent increase cap but increases only once every 365 days and not during a fixed term, 3 months written notice for a month-to-month rent increase (12 weeks weekly, 90 days other periodic), security deposits capped at one month's rent, and deposits returned within 10 days"
                   width={1200}
                   height={630}
                   loading="lazy"

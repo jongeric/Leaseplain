@@ -224,7 +224,7 @@ const provincialQuickRef = [
     flag: "AB",
     forms: [
       { name: "14-Day Notice", description: "Non-payment of rent", period: "14 days; tenant can remedy by paying" },
-      { name: "14-Day Notice", description: "Substantial breach (damage, conduct)", period: "14 days; no voiding right" },
+      { name: "14-Day Notice", description: "Substantial breach (damage, conduct)", period: "At least 14 clear days; tenant can object in writing before the 14 days are over, and the landlord can then apply to the RTDRS or court" },
       { name: "24-Hour Notice", description: "Emergency: endangerment to safety", period: "24 hours — requires serious grounds" },
     ],
     note: "Alberta's Residential Tenancy Dispute Resolution Service (RTDRS) or the Alberta Court of Justice handles disputes.",

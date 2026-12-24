@@ -32,7 +32,7 @@ const noticePeriods = [
   { who: "Tenant (weekly)", period: "1 week", detail: "Effective at the end of a weekly tenancy period" },
   { who: "Landlord — personal use (monthly periodic)", period: "3 full tenancy months", detail: "Landlord or close family member requires the unit for personal use" },
   { who: "Landlord — non-payment (14-day)", period: "14 days", detail: "If tenant pays all arrears within 14 days of receiving the notice, the notice is void" },
-  { who: "Landlord — substantial breach", period: "14 days", detail: "Significant damage, disturbance, or repeated late payment; tenant can remedy within 14 days in some cases" },
+  { who: "Landlord — substantial breach", period: "At least 14 clear days", detail: "For example, significant damage, disturbing others or not paying rent. A tenant who objects to the reasons must give the landlord a written objection before the 14 days are over; if the tenant objects or doesn't leave, the landlord can apply to the RTDRS or court, and the tenant may stay until an order is issued. An unpaid-rent notice is void if the tenant pays by the termination date" },
   { who: "Fixed-term lease", period: "End date (no notice)", detail: "Ends on the agreed-upon end date — no notice required unless parties agree to renew or convert to periodic" },
 ];
 
@@ -345,7 +345,7 @@ export default function AlbertaTenantRightsPage() {
                     },
                     {
                       ground: "Substantial breach (damage or serious disturbance) — 14-day notice",
-                      detail: "For significant damage to the property, repeated disturbances, or other substantial breaches of the lease. The landlord must specify the breach in writing. For some breaches, the tenant may be able to remedy the breach within the 14-day period; for others (e.g., deliberate destruction), the notice may be unconditional.",
+                      detail: "For a substantial breach such as disturbing other tenants, endangering others, significant damage, or not keeping the premises clean, the landlord can give at least 14 days' notice to end the tenancy, or apply to the RTDRS or court. The notice must be given at least 14 clear days before the tenancy ends: the day it is given and the day the tenancy ends don't count. If the tenant objects to the reasons, the tenant must give the landlord a written explanation of why they disagree before the 14 days are over. If the tenant objects or doesn't leave, the landlord can apply to the RTDRS or court, and the tenant may stay until an order is issued.",
                     },
                     {
                       ground: "Repeated late payment or significant breach — 14-day notice",

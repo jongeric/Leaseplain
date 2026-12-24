@@ -52,6 +52,10 @@ const faqItems = [
     a: "A BC landlord can't serve a renovation notice. Since July 1, 2021, they must have all necessary permits and approvals and apply to the Residential Tenancy Branch for an order ending the tenancy (RTA s. 49.2). An arbitrator grants it only if the work requires the unit to be vacant, is needed to prolong or sustain the building's use, and ending the tenancy is the only reasonable way to get vacancy. The order of possession can't take effect earlier than 4 months after it's made, and you get compensation equal to 1 month's rent. (RTB-30 is the 10-day notice for unpaid rent, not a renovation form.)",
   },
   {
+    q: "How much notice does an Alberta landlord need to give for renovations?",
+    a: "One year's notice to end a periodic tenancy, if the landlord intends to do major renovations that require the rental premises to be vacant or to convert the premises to a condo unit. Major renovations do not include painting, replacing floor coverings, or routine maintenance.",
+  },
+  {
     q: "What compensation am I entitled to for a renovation eviction in Ontario?",
     a: "In a building with 5 or more units, an N13 entitles you to 3 months' rent; in a building with fewer than 5 units, it's 1 month's rent (or the landlord can offer another acceptable unit). If you move back in after repairs or renovations, it's the lesser of that amount and the rent for the time the work takes. This compensation is owed regardless of how long you have lived in the unit. You are also entitled to your right of first refusal if you give written notice before vacating.",
   },
@@ -448,7 +452,7 @@ export default function RenovictionCanadaTenantRightsPage() {
                         </tr>
                         <tr className="hover:bg-slate-50 transition-colors">
                           <td className="px-4 py-3 font-medium text-slate-900">Alberta</td>
-                          <td className="px-4 py-3 text-slate-700">Standard termination rules</td>
+                          <td className="px-4 py-3 text-slate-700">1 year (periodic tenancy, major renovations needing the unit vacant, or condo conversion)</td>
                           <td className="px-4 py-3 text-slate-700">No specific renovation compensation</td>
                           <td className="px-4 py-3 text-slate-700">No specific provision</td>
                         </tr>
@@ -469,12 +473,13 @@ export default function RenovictionCanadaTenantRightsPage() {
                     evictions has applied since June 6, 2024 and, under a law in force since December 11, 2026, runs until June 6, 2029, with limited exceptions.
                   </p>
                   <p className="text-slate-700 leading-relaxed">
-                    <strong>Alberta</strong> has no specific renoviction statute. Standard
-                    termination notice rules apply, and tenants who believe a renovation eviction
-                    is in bad faith can challenge it at the Residential Tenancy Dispute Resolution
-                    Service (RTDRS). The absence of formal protections makes it especially
-                    important for Alberta tenants to document any signs of bad faith and seek
-                    legal advice promptly.
+                    <strong>Alberta</strong> requires <strong>one year&apos;s notice</strong> to end a
+                    periodic tenancy if the landlord intends to do major renovations that need the
+                    rental premises to be vacant, or to convert the premises to a condo unit.
+                    Painting, replacing floor coverings and routine maintenance don&apos;t count as
+                    major renovations. If you believe a renovation notice isn&apos;t genuine, you can
+                    raise it with the Residential Tenancy Dispute Resolution Service (RTDRS) and
+                    seek legal advice promptly.
                   </p>
                 </div>
 

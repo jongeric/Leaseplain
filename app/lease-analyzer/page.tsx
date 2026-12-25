@@ -129,7 +129,7 @@ const faqs = [
   { q: "What is an AI lease review?", a: "An AI lease review uses a large language model to read your lease and explain it in plain English: the key terms, the money you'll owe, clauses that look unusual, one-sided or possibly unenforceable, and questions worth asking before you sign. It is information, not legal advice." },
   { q: "Is LeasePlain's AI lease review really free?", a: "Yes. The lease review is free and you don't need an account to run one. You can create an account if you want to save your reports." },
   { q: "How accurate is AI lease review?", a: "It is good at reading standard residential lease clauses and explaining them clearly. It is less reliable for unusual or heavily customized clauses, enforceability questions and anything that depends on facts not in the lease. Treat flagged items as things to check, and verify anything important against your province's or state's rules or with a lawyer." },
-  { q: "Which AI model does LeasePlain use?", a: "LeasePlain's analysis is powered by Claude, an AI model made by Anthropic, using a prompt written for residential lease review." },
+  { q: "Which AI model does LeasePlain use?", a: "LeasePlain's analysis runs on Cloudflare Workers AI using a structured prompt written for residential lease review, backed by an automatic in-site rule-based analyzer." },
   { q: "Is my lease kept private?", a: "Your lease is sent securely to our servers and to our AI provider to generate your report. We don't sell your lease and we don't use it to train AI models. Our privacy policy has the full details." },
   { q: "What kinds of leases and files can I check?", a: "Residential leases for apartments, houses, condos, basement suites, rooms and student housing in Canada and the U.S. You can paste the text or upload a PDF up to 10MB. LeasePlain works best with English leases; French-language leases (common in Quebec) may work with reduced accuracy." },
   { q: "Does it check my lease against my province's or state's law?", a: "The AI points out clauses that commonly conflict with tenancy law, but it is not a line-by-line legal check against your province's or state's statute. Use our province and state guides to confirm anything it flags, and speak to a lawyer, paralegal or legal clinic for a firm answer." },
@@ -143,10 +143,11 @@ export default function LeaseAnalyzerPage() {
 
       <main id="main-content">
         {/* Hero: the upload box is above the fold so the page converts on its own */}
-        <section className="bg-slate-50 border-b border-slate-100 py-10 sm:py-14 px-4">
-          <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+        <section className="bg-surface-2 border-b border-line py-6 sm:py-10 lg:py-12 px-4 sm:px-6">
+          <div className="max-w-6xl mx-auto">
             <BreadcrumbNav className="mb-5" items={[{ label: "Home", href: "/" }, { label: "AI Lease Analyzer" }]} />
-            <div>
+            <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div className="lg:col-span-5 lg:pt-1">
               <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
                 <Zap className="w-3.5 h-3.5" aria-hidden="true" />
                 AI lease analyzer
@@ -179,8 +180,9 @@ export default function LeaseAnalyzerPage() {
                 . Not legal advice.
               </p>
             </div>
-            <div id="check-your-lease">
+            <div id="check-your-lease" className="lg:col-span-7">
               <LeaseUploadForm pageType="lease-analyzer" submitCtaId="lease_analyzer_submit" textareaRows={8} />
+            </div>
             </div>
           </div>
         </section>
@@ -326,7 +328,7 @@ export default function LeaseAnalyzerPage() {
             </h2>
             <ul className="flex flex-col gap-3 text-slate-700 leading-relaxed">
               <li className="flex items-start gap-2.5"><ShieldCheck className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />If you upload a text-based PDF, your browser extracts the text and only the text is sent. Scanned, image-only PDFs are uploaded as the file.</li>
-              <li className="flex items-start gap-2.5"><ShieldCheck className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />The lease is sent securely to our servers and to our AI provider, Anthropic, only to generate your report.</li>
+              <li className="flex items-start gap-2.5"><ShieldCheck className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />The lease is sent securely over HTTPS to our Cloudflare servers only to generate your report.</li>
               <li className="flex items-start gap-2.5"><ShieldCheck className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />We don&apos;t sell your lease, and we don&apos;t use it to train AI models.</li>
               <li className="flex items-start gap-2.5"><ShieldCheck className="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" aria-hidden="true" />You can remove names and addresses before pasting if you prefer; the review works on the clauses.</li>
             </ul>

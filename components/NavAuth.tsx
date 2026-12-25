@@ -4,6 +4,7 @@
 // auth client (better-auth) and its /api/auth/get-session request are only
 // loaded after the page is interactive. See NavAuthSlot in Navbar.tsx.
 
+import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { LogOut, LayoutDashboard } from "lucide-react";
@@ -20,12 +21,19 @@ export default function NavAuth({
 }) {
   const { data: session } = useSession();
   const router = useRouter();
+  const [signingOut, setSigningOut] = useState(false);
   const user = session?.user;
 
   const handleSignOut = async () => {
-    await signOut();
-    router.push("/");
-    router.refresh();
+    if (signingOut) return;
+    setSigningOut(true);
+    try {
+      await signOut();
+      router.push("/");
+      router.refresh();
+    } finally {
+      setSigningOut(false);
+    }
   };
 
   if (variant === "desktop") {
@@ -44,6 +52,7 @@ export default function NavAuth({
         </Link>
         <button
           type="button"
+          disabled={signingOut}
           onClick={handleSignOut}
           className="text-sm font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 text-muted hover:text-ink transition-colors"
         >

@@ -597,17 +597,27 @@ function NavAuthSlot({
   pathname: string | null;
   closeMobile?: () => void;
 }) {
+  const isAuthAwarePath =
+    pathname === "/dashboard" ||
+    pathname === "/login" ||
+    pathname === "/signup" ||
+    pathname === "/upload" ||
+    Boolean(pathname?.startsWith("/analysis/"));
   const [ready, setReady] = useState(false);
   useEffect(() => {
+    if (isAuthAwarePath) {
+      setReady(true);
+      return;
+    }
     type IdleWindow = Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number };
     const w = window as IdleWindow;
     if (typeof w.requestIdleCallback === "function") {
-      w.requestIdleCallback(() => setReady(true), { timeout: 3000 });
+      w.requestIdleCallback(() => setReady(true), { timeout: 1500 });
       return;
     }
-    const t = setTimeout(() => setReady(true), 1500);
+    const t = setTimeout(() => setReady(true), 800);
     return () => clearTimeout(t);
-  }, []);
+  }, [isAuthAwarePath]);
   if (ready) return <NavAuth variant={variant} pathname={pathname} closeMobile={closeMobile} />;
   if (variant === "desktop") {
     return (

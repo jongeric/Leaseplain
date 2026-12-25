@@ -10,8 +10,52 @@ import { LEASE_CHECK_PRIVACY } from "@/lib/cta";
 
 type InputMode = "paste" | "upload";
 
-async function extractTextFromPDF(file: File): Promise<{ text: string | null; pageCount: number | null }> {
+const MAX_OCR_PAGES = 6;
+
+async function ocrPdfPages(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  pdf: any,
+  onProgress: (status: string) => void,
+): Promise<string | null> {
+  const totalToScan = Math.min(pdf.numPages ?? 0, MAX_OCR_PAGES);
+  if (totalToScan <= 0) return null;
+
+  onProgress(`Scanning PDF pages (1 of ${totalToScan})…`);
+  const { createWorker } = await import("tesseract.js");
+  const worker = await createWorker("eng");
   try {
+    const ocrPages: string[] = [];
+    for (let i = 1; i <= totalToScan; i++) {
+      onProgress(`Scanning PDF page ${i} of ${totalToScan}…`);
+      const page = await pdf.getPage(i);
+      const viewport = page.getViewport({ scale: 1.5 });
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.ceil(viewport.width);
+      canvas.height = Math.ceil(viewport.height);
+      const ctx = canvas.getContext("2d");
+      if (!ctx) continue;
+      await page.render({ canvasContext: ctx, viewport }).promise;
+      const { data } = await worker.recognize(canvas);
+      if (data?.text?.trim()) {
+        ocrPages.push(data.text.trim());
+      }
+      // Free canvas memory promptly on mobile browsers
+      canvas.width = 0;
+      canvas.height = 0;
+    }
+    const combined = ocrPages.join("\n\n").trim();
+    return combined.length >= 100 ? combined : null;
+  } finally {
+    await worker.terminate();
+  }
+}
+
+async function extractTextFromPDF(
+  file: File,
+  onProgress: (status: string) => void,
+): Promise<{ text: string | null; pageCount: number | null; usedOcr: boolean }> {
+  try {
+    onProgress("Reading PDF…");
     const pdfjsLib = await import("pdfjs-dist");
     // Use the local worker copied to /public — avoids CDN version mismatches
     pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
@@ -31,10 +75,24 @@ async function extractTextFromPDF(file: File): Promise<{ text: string | null; pa
     }
 
     const text = pages.join("\n").trim();
-    return { text: text.length > 100 ? text : null, pageCount: pdf.numPages };
+    if (text.length >= 100) {
+      return { text, pageCount: pdf.numPages, usedOcr: false };
+    }
+
+    // Scanned / image-only PDF: run lazy-loaded browser OCR (100% free, client-side)
+    try {
+      const ocrText = await ocrPdfPages(pdf, onProgress);
+      if (ocrText) {
+        return { text: ocrText, pageCount: pdf.numPages, usedOcr: true };
+      }
+    } catch (ocrErr) {
+      console.warn("[upload] Client-side OCR failed:", ocrErr);
+    }
+
+    return { text: null, pageCount: pdf.numPages, usedOcr: false };
   } catch (err) {
     console.warn("[upload] PDF text extraction failed:", err);
-    return { text: null, pageCount: null };
+    return { text: null, pageCount: null, usedOcr: false };
   }
 }
 
@@ -63,12 +121,12 @@ export default function LeaseUploadForm({
   const [leaseText, setLeaseText] = useState("");
   const [file, setFile] = useState<File | null>(null);
   const [extractedText, setExtractedText] = useState<string | null>(null);
+  const [usedOcr, setUsedOcr] = useState(false);
+  const [extractStatus, setExtractStatus] = useState("Reading PDF…");
   const [dragOver, setDragOver] = useState(false);
   const [extracting, setExtracting] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  // Analytics: page count of the chosen PDF (if readable) and whether the
-  // paste-start event has already been sent for this page visit.
   const pageCountRef = useRef<number | null>(null);
   const textStartTrackedRef = useRef(false);
 
@@ -94,14 +152,16 @@ export default function LeaseUploadForm({
     setFile(selected);
     setError(null);
     setExtractedText(null);
+    setUsedOcr(false);
+    setExtractStatus("Reading PDF…");
     setExtracting(true);
-    const { text, pageCount } = await extractTextFromPDF(selected);
+    const { text, pageCount, usedOcr: didOcr } = await extractTextFromPDF(selected, setExtractStatus);
     pageCountRef.current = pageCount;
     setExtractedText(text);
+    setUsedOcr(didOcr);
     setExtracting(false);
     if (!text) {
-      // will fall back to PDF binary upload — warn the user it may be slower
-      console.warn("[upload] No text extracted — will upload PDF binary");
+      console.warn("[upload] No readable text extracted from PDF");
     }
   };
 
@@ -136,8 +196,6 @@ export default function LeaseUploadForm({
     setLoading(true);
     const startedAt = Date.now();
     const method = mode === "paste" ? "text" : "pdf";
-    // Set when the failure is an HTTP error so the catch block can report a
-    // coarse error_type (never the message text itself).
     let errorType = "network_error";
 
     try {
@@ -147,10 +205,9 @@ export default function LeaseUploadForm({
         formData.append("text", leaseText);
       } else if (file) {
         if (extractedText) {
-          // Send extracted text — fast, no server-side timeout risk
           formData.append("text", extractedText);
+          formData.append("filename", file.name);
         } else {
-          // Scanned / image-only PDF: fall back to binary upload
           formData.append("file", file);
         }
       }
@@ -186,7 +243,12 @@ export default function LeaseUploadForm({
       if (data.analysis) {
         sessionStorage.setItem(
           `lp_analysis_${data.id}`,
-          JSON.stringify({ teaser: data.teaser, ruleBasedFallback: data.ruleBasedFallback ?? false, ...data.analysis })
+          JSON.stringify({
+            teaser: data.teaser,
+            ruleBasedFallback: data.ruleBasedFallback ?? false,
+            analysisSource: data.analysisSource,
+            ...data.analysis,
+          })
         );
       }
       router.push(`/analysis/${data.id}${data.teaser ? "?teaser=1" : ""}`);
@@ -204,7 +266,7 @@ export default function LeaseUploadForm({
         <button
           type="button"
           aria-pressed={mode === "paste"}
-          onClick={() => { setMode("paste"); setFile(null); setExtractedText(null); setError(null); }}
+          onClick={() => { setMode("paste"); setFile(null); setExtractedText(null); setUsedOcr(false); setError(null); }}
           className={cn(
             "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg text-sm font-medium transition-colors",
             mode === "paste"
@@ -243,7 +305,6 @@ export default function LeaseUploadForm({
             onChange={(e) => {
               setLeaseText(e.target.value);
               setError(null);
-              // Typed (not pasted) text counts once it reaches the 100-char minimum.
               if (e.target.value.trim().length >= 100) trackTextStarted();
             }}
             onPaste={(e) => {
@@ -299,22 +360,24 @@ export default function LeaseUploadForm({
                 {extracting && (
                   <p className="text-xs text-indigo-600 flex items-center gap-1">
                     <Loader2 className="w-3 h-3 animate-spin" />
-                    Reading PDF…
+                    {extractStatus}
                   </p>
                 )}
                 {!extracting && extractedText && (
                   <p className="text-xs text-green-600 flex items-center gap-1">
                     <CheckCircle className="w-3 h-3" />
-                    Ready — {Math.round(extractedText.length / 1000)}k characters extracted
+                    {usedOcr
+                      ? `Scanned PDF read — ${Math.max(1, Math.round(extractedText.length / 1000))}k characters recognized`
+                      : `Ready — ${Math.max(1, Math.round(extractedText.length / 1000))}k characters extracted`}
                   </p>
                 )}
                 {!extracting && !extractedText && file && (
                   <p className="text-xs text-amber-600">
-                    Image-based PDF — will upload directly
+                    Could not read text from this PDF — try a clearer scan or paste text
                   </p>
                 )}
                 <button
-                  onClick={(e) => { e.stopPropagation(); setFile(null); setExtractedText(null); }}
+                  onClick={(e) => { e.stopPropagation(); setFile(null); setExtractedText(null); setUsedOcr(false); }}
                   className="mt-1 text-xs text-red-500 hover:underline flex items-center gap-1"
                 >
                   <X className="w-3 h-3" /> Remove
@@ -328,7 +391,7 @@ export default function LeaseUploadForm({
                     Drop your PDF here
                   </p>
                   <p className="text-xs text-slate-400 mt-1">
-                    or click to browse — PDF only, max 10MB
+                    or click to browse — PDF only, max 10MB (text &amp; scanned PDFs supported)
                   </p>
                 </div>
               </div>
@@ -344,13 +407,11 @@ export default function LeaseUploadForm({
         </div>
       )}
 
-      {/* Privacy line — keep factual: lease text is sent to our server and the AI
-          provider, and /api/analyze attempts to save it (see lib/db.ts). */}
+      {/* Privacy line */}
       <p className="mt-3 flex items-start gap-1.5 text-xs text-slate-500">
         <Lock className="w-3.5 h-3.5 mt-px flex-shrink-0" aria-hidden="true" />
         <span>
-          {LEASE_CHECK_PRIVACY}. Your lease is sent securely to our servers and our AI provider to
-          generate your report.{" "}
+          {LEASE_CHECK_PRIVACY}. Your lease is sent securely to our servers to generate your report.{" "}
           <Link href="/privacy" className="underline hover:text-slate-700">Privacy policy</Link>
         </span>
       </p>
@@ -367,7 +428,7 @@ export default function LeaseUploadForm({
                 <button
                   type="button"
                   className="underline font-semibold hover:text-red-900"
-                  onClick={() => { setMode("paste"); setFile(null); setExtractedText(null); setError(null); }}
+                  onClick={() => { setMode("paste"); setFile(null); setExtractedText(null); setUsedOcr(false); setError(null); }}
                 >
                   paste your lease text instead
                 </button>
@@ -395,7 +456,7 @@ export default function LeaseUploadForm({
         ) : extracting ? (
           <>
             <Loader2 className="w-4 h-4 animate-spin" />
-            Reading PDF…
+            {extractStatus}
           </>
         ) : (
           <>
@@ -406,7 +467,7 @@ export default function LeaseUploadForm({
       </button>
 
       <p className="text-center text-xs text-slate-400 mt-4">
-        Analysis usually takes 30–60 seconds. Not legal advice.
+        Analysis usually takes 10–25 seconds. Not legal advice.
       </p>
     </div>
   );

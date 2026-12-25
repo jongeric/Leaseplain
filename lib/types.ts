@@ -3,6 +3,8 @@ export interface LeaseAnalysis {
   createdAt: string;
   filename?: string;
   teaser?: boolean;
+  ruleBasedFallback?: boolean;
+  analysisSource?: "workers-ai" | "rule-based";
   summary: string;
   financialTerms: FinancialTerm[];
   redFlags: RedFlag[];

@@ -154,6 +154,19 @@ const NAV_TENANT_RIGHTS = {
   ] as NavLink[],
 };
 
+const NAV_LAWYERS = [
+  {
+    label: "Canada — Lawyers & Paralegals",
+    href: "/for-lawyers",
+    desc: "Canadian tenant-rights lawyers & Ontario paralegals",
+  },
+  {
+    label: "United States — Tenant Attorneys",
+    href: "/for-attorneys",
+    desc: "U.S. tenant-rights attorneys, legal aid & clinics",
+  },
+];
+
 const NAV_RESOURCES = [
   {
     heading: "Lease Basics",
@@ -246,7 +259,7 @@ function PanelFooterLink({ href, label, close }: { href: string; label: string; 
 // The panel is positioned against the centered header container (which is
 // `relative`), and centered within it, so it can never clip past a viewport edge.
 
-type MenuKey = "tools" | "rights" | "locations" | "resources";
+type MenuKey = "tools" | "rights" | "locations" | "resources" | "lawyers";
 
 interface DisclosureProps {
   menuKey: MenuKey;
@@ -256,10 +269,13 @@ interface DisclosureProps {
   onToggle: () => void;
   onClose: (returnFocus?: boolean) => void;
   panelId: string;
+  /** "center" centers the panel in the header; "end" aligns a compact panel's right edge with its trigger. */
+  align?: "center" | "end";
+  panelClassName?: string;
   children: React.ReactNode;
 }
 
-function Disclosure({ menuKey, label, isActive, open, onToggle, onClose, panelId, children }: DisclosureProps) {
+function Disclosure({ menuKey, label, isActive, open, onToggle, onClose, panelId, align = "center", panelClassName, children }: DisclosureProps) {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
 
@@ -288,7 +304,7 @@ function Disclosure({ menuKey, label, isActive, open, onToggle, onClose, panelId
   }
 
   return (
-    <div ref={wrapRef} className="flex items-center" onKeyDown={handleKeyDown} data-nav-menu={menuKey}>
+    <div ref={wrapRef} className={`flex items-center ${align === "end" ? "relative" : ""}`} onKeyDown={handleKeyDown} data-nav-menu={menuKey}>
       <button
         ref={buttonRef}
         type="button"
@@ -309,7 +325,9 @@ function Disclosure({ menuKey, label, isActive, open, onToggle, onClose, panelId
         role="region"
         aria-label={`${label} menu`}
         hidden={!open}
-        className="absolute left-1/2 -translate-x-1/2 top-full mt-px z-50 max-w-[calc(100vw-2rem)] rounded-2xl border border-line bg-surface shadow-xl pt-4 pb-0 overflow-hidden"
+        className={`${
+          align === "end" ? "absolute right-0" : "absolute left-1/2 -translate-x-1/2"
+        } top-full mt-px z-50 max-w-[calc(100vw-2rem)] rounded-2xl border border-line bg-surface shadow-xl ${panelClassName ?? "pt-4 pb-0"} overflow-hidden`}
       >
         {children}
       </div>
@@ -425,6 +443,33 @@ function LocationsPanel({ close }: { close: () => void }) {
         </div>
       </div>
       <PanelFooterLink href="/locations" label="All cities & locations" close={close} />
+    </div>
+  );
+}
+
+function LawyersPanel({ close, pathname }: { close: () => void; pathname: string }) {
+  return (
+    <div className="w-[360px] max-w-full px-2">
+      <p className={PANEL_HEADING + " px-3"}>Get listed by country</p>
+      <div className="flex flex-col gap-0.5">
+        {NAV_LAWYERS.map((l) => {
+          const active = pathname === l.href || pathname.startsWith(l.href + "/");
+          return (
+            <Link
+              key={l.href}
+              href={l.href}
+              onClick={close}
+              aria-current={active ? "page" : undefined}
+              className={`flex flex-col justify-center min-h-12 px-3 py-2 rounded-lg transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                active ? "bg-surface-3" : "hover:bg-surface-3"
+              }`}
+            >
+              <span className={`text-sm font-medium ${active ? "text-accent" : "text-ink"}`}>{l.label}</span>
+              <span className="text-xs text-subtle">{l.desc}</span>
+            </Link>
+          );
+        })}
+      </div>
     </div>
   );
 }
@@ -566,7 +611,7 @@ export default function Navbar() {
   const isLocationActive =
     p.startsWith("/canada") || p.startsWith("/united-states") || p === "/locations" || p.startsWith("/lease-review");
   const isResourcesActive = p.startsWith("/resources") || p.startsWith("/blog");
-  const isLawyersActive = p.startsWith("/for-lawyers");
+  const isLawyersActive = p.startsWith("/for-lawyers") || p.startsWith("/for-attorneys");
 
   function MobileLinks({ links }: { links: { label: string; href: string }[] }) {
     return (
@@ -689,13 +734,19 @@ export default function Navbar() {
             <ResourcesPanel close={closeMenu} />
           </Disclosure>
 
-          <Link
-            href="/for-lawyers"
-            aria-current={isLawyersActive ? "page" : undefined}
-            className={`${TOP_LINK} ${topState(isLawyersActive)}`}
+          <Disclosure
+            menuKey="lawyers"
+            label="For Lawyers"
+            isActive={isLawyersActive}
+            open={openMenu === "lawyers"}
+            onToggle={() => toggleMenu("lawyers")}
+            onClose={closeMenu}
+            panelId={panelId("lawyers")}
+            align="end"
+            panelClassName="py-3"
           >
-            For Lawyers
-          </Link>
+            <LawyersPanel close={closeMenu} pathname={p} />
+          </Disclosure>
         </nav>
 
         {/* Desktop right */}
@@ -772,9 +823,43 @@ export default function Navbar() {
               Blog
             </Link>
 
-            <Link href="/for-lawyers" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">
-              For Lawyers
-            </Link>
+            <div>
+              <button
+                type="button"
+                onClick={() => toggle("lawyers")}
+                aria-expanded={expanded === "lawyers"}
+                className={`w-full flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-slate-50 ${
+                  isLawyersActive ? "text-ink" : "text-slate-700"
+                }`}
+              >
+                For Lawyers
+                <ChevronDown
+                  className={`w-4 h-4 text-slate-400 transition-transform duration-150 ${expanded === "lawyers" ? "rotate-180" : ""}`}
+                  aria-hidden="true"
+                />
+              </button>
+              {expanded === "lawyers" && (
+                <div className="ml-3 pl-3 border-l-2 border-slate-100 mt-1 mb-2 flex flex-col gap-0.5">
+                  {NAV_LAWYERS.map((l) => {
+                    const active = p === l.href || p.startsWith(l.href + "/");
+                    return (
+                      <Link
+                        key={l.href}
+                        href={l.href}
+                        onClick={closeMobile}
+                        aria-current={active ? "page" : undefined}
+                        className={`flex flex-col justify-center min-h-11 py-2 px-2 rounded-md hover:bg-slate-50 ${
+                          active ? "bg-slate-50" : ""
+                        }`}
+                      >
+                        <span className={`text-sm font-medium ${active ? "text-accent" : "text-ink"}`}>{l.label}</span>
+                        <span className="text-xs text-subtle">{l.desc}</span>
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
 
             <Link href="/partners" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">
               Partners

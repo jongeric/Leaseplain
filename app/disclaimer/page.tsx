@@ -29,7 +29,7 @@ export default function DisclaimerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-3xl mx-auto">
             <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "Legal Disclaimer" }]} />

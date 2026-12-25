@@ -104,7 +104,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
         <Navbar />
         <ReadingProgress />
 
-        <main>
+        <main id="main-content">
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
               <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -143,7 +143,7 @@ export default function MonthToMonthVsFixedTermLeasePage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
-              <div className="lg:col-span-2 space-y-8">
+              <div className="lg:col-span-2 min-w-0 space-y-8">
                 <KeyTakeaways items={[
                   "In Ontario a fixed-term lease <strong>automatically becomes month-to-month</strong> at expiry (RTA s.38) — you can't be evicted just because it ended.",
                   "<strong>Neither type is less secure</strong> — the RTA protects you from no-cause eviction either way.",

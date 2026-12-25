@@ -99,7 +99,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
         <Navbar />
         <ReadingProgress />
 
-        <main>
+        <main id="main-content">
           {/* Hero */}
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
@@ -136,7 +136,7 @@ export default function LandlordSellingPropertyTenantRightsPage() {
           {/* Body */}
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
-              <div className="lg:col-span-2 space-y-8">
+              <div className="lg:col-span-2 min-w-0 space-y-8">
                 <KeyTakeaways items={[
                   "A sale <strong>doesn't end your tenancy by itself</strong>; nothing changes until you get a formal written notice.",
                   "<strong>Ontario:</strong> a purchaser N12 needs 60+ days' notice, complex of 3 units or fewer, a signed purchase agreement and one month's compensation from the landlord.",

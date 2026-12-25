@@ -37,7 +37,7 @@ export default function LTBFormsHubPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema).replace(/</g, "\\u003c") }} />
       <div className="flex flex-col min-h-full">
         <Navbar />
-        <main>
+        <main id="main-content">
           <section className="bg-surface-2 border-b border-line py-16 px-4">
             <div className="max-w-4xl mx-auto">
               <BreadcrumbNav className="mb-4" items={[{ label: "Home", href: "/" }, { label: "LTB Forms" }]} />

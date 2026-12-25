@@ -156,7 +156,7 @@ export default function FirstApartmentChecklistCanadaPage() {
         <Navbar />
         <ReadingProgress />
 
-        <main>
+        <main id="main-content">
           {/* Hero */}
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">

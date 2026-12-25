@@ -58,7 +58,7 @@ export default async function ChecklistPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\\u003c") }} />
       <div className="flex flex-col min-h-full">
         <Navbar />
-        <main>
+        <main id="main-content">
           <section className="bg-slate-50 border-b border-slate-100 py-14 px-4">
             <div className="max-w-3xl mx-auto">
               <BreadcrumbNav

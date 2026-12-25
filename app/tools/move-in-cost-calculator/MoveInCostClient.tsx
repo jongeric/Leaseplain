@@ -166,7 +166,7 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -186,8 +186,8 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
-                <select
+                <label htmlFor="move-in-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
+                <select id="move-in-field-1"
                   value={province}
                   onChange={(e) => setProvince(e.target.value)}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-300"
@@ -207,10 +207,10 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Monthly Rent</label>
+                <label htmlFor="move-in-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Monthly Rent</label>
                 <div className="relative">
                   <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                  <input
+                  <input id="move-in-field-2"
                     type="number"
                     value={monthlyRent}
                     onChange={(e) => setMonthlyRent(e.target.value)}
@@ -220,8 +220,8 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
                 </div>
               </div>
 
-              <label className="flex items-center gap-3 cursor-pointer select-none">
-                <input
+              <label htmlFor="move-in-field-3" className="flex items-center gap-3 cursor-pointer select-none">
+                <input id="move-in-field-3"
                   type="checkbox"
                   checked={hasPet}
                   onChange={(e) => setHasPet(e.target.checked)}
@@ -232,7 +232,7 @@ export default function MoveInCostClient({ children }: { children?: React.ReactN
             </div>
 
             {showResult && (
-              <div className="mt-6 bg-green-50 border border-green-200 rounded-xl p-5">
+              <div aria-live="polite" className="mt-6 bg-green-50 border border-green-200 rounded-xl p-5">
                 <p className="text-xs font-semibold text-green-600 uppercase tracking-wide mb-4">
                   {PROVINCE_LABELS[province]} — Maximum Legal Move-In Costs
                 </p>

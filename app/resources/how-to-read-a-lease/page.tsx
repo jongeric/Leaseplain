@@ -140,7 +140,7 @@ export default function HowToReadALeasePage() {
       <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -222,7 +222,6 @@ export default function HowToReadALeasePage() {
                   a clause satisfactorily, consider getting legal advice before you proceed.
                 </p>
               </div>
-            </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -234,7 +233,7 @@ export default function HowToReadALeasePage() {
                   { q: "Can I use LeasePlain to help me understand my lease?", a: "Yes. Paste your lease text or upload a PDF and LeasePlain will explain the key terms, flag unusual or potentially illegal clauses, and give you specific questions to ask and negotiation suggestions." }
                 ]} />
               </div>
-
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

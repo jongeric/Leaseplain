@@ -202,6 +202,8 @@ export default function LeaseUploadForm({
       {/* Mode toggle */}
       <div className="flex gap-2 p-1 bg-slate-100 rounded-xl mb-6">
         <button
+          type="button"
+          aria-pressed={mode === "paste"}
           onClick={() => { setMode("paste"); setFile(null); setExtractedText(null); setError(null); }}
           className={cn(
             "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg text-sm font-medium transition-colors",
@@ -214,6 +216,8 @@ export default function LeaseUploadForm({
           Paste Text
         </button>
         <button
+          type="button"
+          aria-pressed={mode === "upload"}
           onClick={() => { setMode("upload"); setLeaseText(""); setError(null); }}
           className={cn(
             "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg text-sm font-medium transition-colors",
@@ -230,10 +234,11 @@ export default function LeaseUploadForm({
       {/* Paste mode */}
       {mode === "paste" && (
         <div>
-          <label className="block text-sm font-medium text-slate-700 mb-2">
+          <label htmlFor="lease-text-input" className="block text-sm font-medium text-slate-700 mb-2">
             Paste your lease text
           </label>
           <textarea
+            id="lease-text-input"
             value={leaseText}
             onChange={(e) => {
               setLeaseText(e.target.value);
@@ -261,10 +266,19 @@ export default function LeaseUploadForm({
       {mode === "upload" && (
         <div>
           <div
+            role={file ? undefined : "button"}
+            tabIndex={file ? undefined : 0}
+            aria-label={file ? undefined : "Upload PDF lease file"}
             onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
             onDragLeave={() => setDragOver(false)}
             onDrop={handleDrop}
             onClick={() => !file && fileInputRef.current?.click()}
+            onKeyDown={(e) => {
+              if (!file && (e.key === "Enter" || e.key === " ")) {
+                e.preventDefault();
+                fileInputRef.current?.click();
+              }
+            }}
             className={cn(
               "border-2 border-dashed rounded-xl p-10 text-center transition-colors",
               file ? "cursor-default" : "cursor-pointer",
@@ -343,7 +357,7 @@ export default function LeaseUploadForm({
 
       {/* Error message */}
       {error && (
-        <div className="mt-4 flex items-start gap-2 text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl p-3">
+        <div role="alert" className="mt-4 flex items-start gap-2 text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl p-3">
           <AlertCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
           <div>
             <p>{error}</p>
@@ -392,7 +406,7 @@ export default function LeaseUploadForm({
       </button>
 
       <p className="text-center text-xs text-slate-400 mt-4">
-        Analysis takes 10–30 seconds. Not legal advice.
+        Analysis usually takes 30–60 seconds. Not legal advice.
       </p>
     </div>
   );

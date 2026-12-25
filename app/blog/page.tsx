@@ -61,7 +61,7 @@ export default function BlogPage() {
       ]} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-surface-2 border-b border-line py-16 px-4">
           <div className="max-w-5xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-brand mb-4">

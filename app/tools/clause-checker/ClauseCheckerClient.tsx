@@ -212,7 +212,7 @@ export default function ClauseCheckerClient({ children }: { children?: React.Rea
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -234,10 +234,10 @@ export default function ClauseCheckerClient({ children }: { children?: React.Rea
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">
+                <label htmlFor="clause-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">
                   Lease clause text
                 </label>
-                <textarea
+                <textarea id="clause-field-1"
                   value={text}
                   onChange={(e) => { setText(e.target.value); setResults(null); }}
                   placeholder="Paste a lease clause here…"
@@ -256,7 +256,7 @@ export default function ClauseCheckerClient({ children }: { children?: React.Rea
 
             {/* Results */}
             {results !== null && (
-              <div className="mt-6 flex flex-col gap-3">
+              <div aria-live="polite" className="mt-6 flex flex-col gap-3">
                 {results.length === 0 ? (
                   <div className="flex items-start gap-3 bg-green-50 border border-green-200 rounded-xl p-4">
                     <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />

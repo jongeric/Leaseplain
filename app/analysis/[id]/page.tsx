@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { headers } from "next/headers";
+import { getServerSession } from "@/lib/auth";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import DisclaimerBanner from "@/components/DisclaimerBanner";
@@ -21,8 +23,11 @@ export default async function AnalysisPage({
 }) {
   const { id } = await params;
 
-  // Try to get metadata from D1 (filename, createdAt)
-  const fromDB = await getAnalysisById(id);
+  // Check session so logged-out renters aren't sent to a login wall on 'Back to Dashboard'
+  const [fromDB, session] = await Promise.all([
+    getAnalysisById(id),
+    getServerSession(await headers()),
+  ]);
   // LeasePlain is free — every analysis is shown in full, no paywall.
   const isTeaser = false;
 
@@ -33,14 +38,14 @@ export default async function AnalysisPage({
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main className="flex-1 py-10 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-10 px-4 bg-slate-50">
         <div className="max-w-3xl mx-auto">
           <Link
-            href="/dashboard"
+            href={session ? "/dashboard" : "/upload"}
             className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-800 mb-6"
           >
-            <ArrowLeft className="w-4 h-4" />
-            Back to Dashboard
+            <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+            {session ? "Back to Dashboard" : "Analyze Another Lease"}
           </Link>
 
           {/* Header */}
@@ -76,8 +81,11 @@ export default async function AnalysisPage({
               Analyze Another Lease
             </Link>
             <ShareButton id={id} />
-            <Link href="/dashboard" className="flex-1 text-center bg-white border border-slate-200 text-slate-700 font-semibold py-3 rounded-xl hover:bg-slate-50 transition-colors text-sm">
-              Back to Dashboard
+            <Link
+              href={session ? "/dashboard" : "/"}
+              className="flex-1 text-center bg-white border border-slate-200 text-slate-700 font-semibold py-3 rounded-xl hover:bg-slate-50 transition-colors text-sm"
+            >
+              {session ? "Back to Dashboard" : "Back to Home"}
             </Link>
           </div>
 

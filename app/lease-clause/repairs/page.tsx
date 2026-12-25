@@ -110,7 +110,7 @@ export default function RepairsClausePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "<") }} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -235,7 +235,6 @@ export default function RepairsClausePage() {
                   ))}
                 </div>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -245,6 +244,7 @@ export default function RepairsClausePage() {
                 <FAQAccordion items={faqs} />
                 <ClusterRelated cluster="repairs" current="/lease-clause/repairs" />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

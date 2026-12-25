@@ -67,7 +67,7 @@ export default function FirstTimeRenterGuidePage() {
       />
       <div className="flex flex-col min-h-full">
       <Navbar />
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -245,7 +245,6 @@ export default function FirstTimeRenterGuidePage() {
                   ))}
                 </div>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -259,6 +258,7 @@ export default function FirstTimeRenterGuidePage() {
                   { q: "Can a landlord reject my rental application?", a: "Yes, but not for discriminatory reasons. Landlords cannot reject applicants based on race, gender, religion, disability, family status, sexual orientation, or source of income (in provinces that prohibit it). Rejection based on credit, income, or references is generally permitted." }
                 ]} />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

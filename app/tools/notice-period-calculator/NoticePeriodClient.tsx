@@ -391,7 +391,7 @@ export default function NoticePeriodClient({ children }: { children?: React.Reac
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -411,8 +411,8 @@ export default function NoticePeriodClient({ children }: { children?: React.Reac
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
-                <select
+                <label htmlFor="notice-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
+                <select id="notice-field-1"
                   value={province}
                   onChange={(e) => setProvince(e.target.value)}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-300"
@@ -432,8 +432,8 @@ export default function NoticePeriodClient({ children }: { children?: React.Reac
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Notice Type</label>
-                <select
+                <label htmlFor="notice-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Notice Type</label>
+                <select id="notice-field-2"
                   value={noticeType}
                   onChange={(e) => setNoticeType(e.target.value as NoticeType | "")}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-300"
@@ -449,7 +449,7 @@ export default function NoticePeriodClient({ children }: { children?: React.Reac
             </div>
 
             {result && province && noticeType && (
-              <div className="mt-6 bg-blue-50 border border-blue-200 rounded-xl p-5">
+              <div aria-live="polite" className="mt-6 bg-blue-50 border border-blue-200 rounded-xl p-5">
                 <div className="flex items-start gap-3 mb-4">
                   <Clock className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
                   <div>

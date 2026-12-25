@@ -153,12 +153,12 @@ export default function ForLawyersPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(proServiceSchema).replace(/</g, "\u003c") }} />
       <div className="flex flex-col min-h-full">
         <Navbar />
-        <main>
+        <main id="main-content">
           {/* Hero */}
-          <section className="relative overflow-hidden bg-gradient-to-br from-indigo-700 via-indigo-800 to-violet-900 text-white">
+          <section className="relative overflow-hidden bg-brand text-brand-fg">
             <div className="max-w-5xl mx-auto px-4 py-20">
               <BreadcrumbNav
-                className="mb-6 [&_a]:text-indigo-200 [&_span]:text-indigo-300"
+                className="mb-6 [&_a]:text-brand-fg/80 [&_a]:hover:text-brand-fg [&_span]:text-brand-fg/70"
                 items={[{ label: "Home", href: "/" }, { label: "For Lawyers" }]}
               />
               <div className="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-4 py-1.5 text-sm font-semibold mb-6">
@@ -168,7 +168,7 @@ export default function ForLawyersPage() {
               <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-5 max-w-3xl">
                 Grow your tenant-rights practice where Canadian renters are already looking
               </h1>
-              <p className="speakable-summary text-lg text-indigo-100 leading-relaxed max-w-2xl mb-8">
+              <p className="speakable-summary text-lg text-brand-fg/85 leading-relaxed max-w-2xl mb-8">
                 Tenant-rights lawyers across all 10 Canadian provinces and licensed Ontario paralegals
                 can get a free verified listing in LeasePlain&apos;s 30-city directory. Renters come
                 here when facing an eviction notice, rent increase, deposit dispute, or repair issue
@@ -176,10 +176,10 @@ export default function ForLawyersPage() {
                 tenancy office.
               </p>
               <div className="flex flex-wrap gap-3">
-                <a href="#get-listed" className="inline-flex items-center gap-2 bg-white text-indigo-800 font-semibold px-6 py-3.5 rounded-xl hover:bg-indigo-50 transition-colors">
+                <a href="#get-listed" className="inline-flex items-center gap-2 bg-accent text-accent-fg font-semibold px-6 py-3.5 rounded-xl hover:opacity-90 transition-opacity">
                   Get listed free <ChevronRight className="w-4 h-4" aria-hidden="true" />
                 </a>
-                <Link href="/tenant-lawyer" className="inline-flex items-center gap-2 bg-indigo-600/40 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-indigo-600/60 transition-colors">
+                <Link href="/tenant-lawyer" className="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-brand-fg font-semibold px-6 py-3.5 rounded-xl hover:bg-white/20 transition-colors">
                   <Search className="w-4 h-4" aria-hidden="true" /> Browse the 30-city directory
                 </Link>
               </div>

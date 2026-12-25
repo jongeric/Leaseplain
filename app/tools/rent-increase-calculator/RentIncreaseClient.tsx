@@ -57,7 +57,7 @@ export default function RentIncreaseClient({ children }: { children?: React.Reac
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -77,8 +77,8 @@ export default function RentIncreaseClient({ children }: { children?: React.Reac
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
-                <select
+                <label htmlFor="rent-inc-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
+                <select id="rent-inc-field-1"
                   value={province}
                   onChange={(e) => { setProvince(e.target.value); setResult(null); }}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300"
@@ -99,10 +99,10 @@ export default function RentIncreaseClient({ children }: { children?: React.Reac
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Current Monthly Rent</label>
+                  <label htmlFor="rent-inc-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Current Monthly Rent</label>
                   <div className="relative">
                     <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                    <input
+                    <input id="rent-inc-field-2"
                       type="number"
                       value={currentRent}
                       onChange={(e) => { setCurrentRent(e.target.value); setResult(null); }}
@@ -112,10 +112,10 @@ export default function RentIncreaseClient({ children }: { children?: React.Reac
                   </div>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Proposed New Rent</label>
+                  <label htmlFor="rent-inc-field-3" className="block text-sm font-medium text-slate-700 mb-1.5">Proposed New Rent</label>
                   <div className="relative">
                     <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                    <input
+                    <input id="rent-inc-field-3"
                       type="number"
                       value={newRent}
                       onChange={(e) => { setNewRent(e.target.value); setResult(null); }}
@@ -136,7 +136,7 @@ export default function RentIncreaseClient({ children }: { children?: React.Reac
             </div>
 
             {result && (
-              <div className={`mt-6 rounded-xl border p-4 ${
+              <div aria-live="polite" className={`mt-6 rounded-xl border p-4 ${
                 result.overLimit
                   ? "bg-red-50 border-red-200"
                   : result.overLimit === false && result.limitPct !== null

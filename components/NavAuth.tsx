@@ -35,8 +35,8 @@ export default function NavAuth({
       <>
         <Link
           href="/dashboard"
-          className={`text-sm font-medium flex items-center gap-1.5 transition-colors hover:text-ink ${
-            pathname === "/dashboard" ? "text-blue-600" : "text-slate-600"
+          className={`text-sm font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 transition-colors hover:text-ink ${
+            pathname === "/dashboard" ? "text-brand dark:text-accent" : "text-muted"
           }`}
         >
           <LayoutDashboard className="w-4 h-4" aria-hidden="true" />
@@ -45,7 +45,7 @@ export default function NavAuth({
         <button
           type="button"
           onClick={handleSignOut}
-          className="text-sm font-medium flex items-center gap-1.5 text-muted hover:text-ink transition-colors"
+          className="text-sm font-medium whitespace-nowrap shrink-0 flex items-center gap-1.5 text-muted hover:text-ink transition-colors"
         >
           <LogOut className="w-4 h-4" aria-hidden="true" />
           Sign out
@@ -54,7 +54,7 @@ export default function NavAuth({
     ) : (
       <Link
         href="/login"
-        className="text-sm font-medium text-muted hover:text-ink transition-colors"
+        className="text-sm font-medium whitespace-nowrap shrink-0 text-muted hover:text-ink transition-colors"
       >
         Log in
       </Link>

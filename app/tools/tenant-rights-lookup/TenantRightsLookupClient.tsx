@@ -268,7 +268,7 @@ export default function TenantRightsLookupClient({ children }: { children?: Reac
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-3xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -290,10 +290,10 @@ export default function TenantRightsLookupClient({ children }: { children?: Reac
 
           {/* Province selector */}
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
-            <label className="block text-sm font-medium text-slate-700 mb-1.5">
+            <label htmlFor="rights-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">
               Select your province
             </label>
-            <select
+            <select id="rights-field-1"
               value={province}
               onChange={(e) => setProvince(e.target.value)}
               className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-300"
@@ -307,7 +307,7 @@ export default function TenantRightsLookupClient({ children }: { children?: Reac
 
           {/* Results card */}
           {data && (
-            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden mb-6">
+            <div aria-live="polite" className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden mb-6">
               {/* Card header */}
               <div className="bg-blue-600 px-6 py-5">
                 <h2 className="text-xl font-bold text-white mb-1">{data.name}</h2>

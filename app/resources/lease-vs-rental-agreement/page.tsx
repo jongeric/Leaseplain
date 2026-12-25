@@ -58,7 +58,7 @@ export default function LeaseVsRentalAgreementPage() {
       />
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -212,7 +212,6 @@ export default function LeaseVsRentalAgreementPage() {
                   </p>
                 </div>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -220,6 +219,7 @@ export default function LeaseVsRentalAgreementPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

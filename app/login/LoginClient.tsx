@@ -56,7 +56,7 @@ export default function LoginClient() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main className="flex-1 flex items-center justify-center px-4 py-16 bg-slate-50">
+      <main id="main-content" className="flex-1 flex items-center justify-center px-4 py-16 bg-slate-50">
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
 

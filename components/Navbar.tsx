@@ -197,10 +197,11 @@ const NAV_RESOURCES = [
 interface MegaMenuProps {
   label: string;
   isActive: boolean;
+  align?: "left" | "right";
   children: React.ReactNode;
 }
 
-function MegaMenu({ label, isActive, children }: MegaMenuProps) {
+function MegaMenu({ label, isActive, align = "left", children }: MegaMenuProps) {
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -233,8 +234,8 @@ function MegaMenu({ label, isActive, children }: MegaMenuProps) {
         aria-haspopup="true"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className={`flex items-center gap-1 text-sm font-medium transition-colors hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded px-1 ${
-          isActive ? "text-blue-600" : "text-slate-600"
+        className={`flex items-center gap-1 whitespace-nowrap shrink-0 text-sm font-medium transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded px-1.5 py-1.5 ${
+          isActive ? "text-brand dark:text-accent" : "text-muted"
         }`}
       >
         {label}
@@ -244,16 +245,15 @@ function MegaMenu({ label, isActive, children }: MegaMenuProps) {
         />
       </button>
 
-      {/* Always rendered for SEO; toggled with CSS visibility */}
+      {/* Hidden from layout & focus when closed to avoid overflow and aria-hidden-focus */}
       <div
         role="menu"
-        className={`absolute left-0 top-full mt-2 z-50 bg-white rounded-2xl shadow-xl border border-slate-100 py-4 transition-all duration-150 ${
+        className={`absolute ${align === "right" ? "right-0 left-auto" : "left-0"} top-full mt-2 z-50 bg-white rounded-2xl shadow-xl border border-slate-100 py-4 transition-all duration-150 ${
           open
-            ? "opacity-100 translate-y-0 pointer-events-auto"
-            : "opacity-0 -translate-y-1 pointer-events-none"
+            ? "block opacity-100 translate-y-0 pointer-events-auto"
+            : "hidden"
         }`}
         style={{ minWidth: "min-content" }}
-        aria-hidden={!open}
       >
         {children}
       </div>
@@ -611,7 +611,7 @@ function NavAuthSlot({
   if (ready) return <NavAuth variant={variant} pathname={pathname} closeMobile={closeMobile} />;
   if (variant === "desktop") {
     return (
-      <Link href="/login" className="text-sm font-medium text-muted hover:text-ink transition-colors">
+      <Link href="/login" className="text-sm font-medium text-muted hover:text-ink transition-colors whitespace-nowrap shrink-0">
         Log in
       </Link>
     );
@@ -629,11 +629,24 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
   const pathname = usePathname();
+  const mobileBtnRef = useRef<HTMLButtonElement>(null);
 
-  const closeMobile = () => {
+  const closeMobile = useCallback(() => {
     setMobileOpen(false);
     setExpanded(null);
-  };
+  }, []);
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        closeMobile();
+        mobileBtnRef.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [mobileOpen, closeMobile]);
 
   const toggle = (key: string) => setExpanded((v) => (v === key ? null : key));
 
@@ -737,11 +750,11 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-1">
+        <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-0.5">
           <Link
             href="/lease-analyzer"
-            className={`px-2.5 py-1.5 text-sm font-medium transition-colors hover:text-ink rounded ${
-              pathname === "/lease-analyzer" ? "text-brand" : "text-muted"
+            className={`px-2 py-1.5 text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
+              pathname === "/lease-analyzer" ? "text-brand dark:text-accent" : "text-muted"
             }`}
           >
             Lease Analyzer
@@ -763,14 +776,14 @@ export default function Navbar() {
             <TenantRightsPanel close={() => {}} />
           </MegaMenu>
 
-          <MegaMenu label="Resources" isActive={isResourcesActive}>
+          <MegaMenu label="Resources" isActive={isResourcesActive} align="right">
             <ResourcesPanel close={() => {}} />
           </MegaMenu>
 
           <Link
             href="/blog"
-            className={`px-2.5 py-1.5 text-sm font-medium transition-colors hover:text-ink rounded ${
-              isBlogActive ? "text-brand" : "text-muted"
+            className={`px-2 py-1.5 text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
+              isBlogActive ? "text-brand dark:text-accent" : "text-muted"
             }`}
           >
             Blog
@@ -778,8 +791,10 @@ export default function Navbar() {
 
           <Link
             href="/for-lawyers"
-            className={`px-2.5 py-1.5 text-sm font-semibold transition-colors rounded ${
-              pathname === "/for-lawyers" ? "text-brand" : "text-brand hover:text-brand-hover"
+            className={`px-2 py-1.5 text-sm font-semibold whitespace-nowrap shrink-0 transition-colors rounded ${
+              pathname === "/for-lawyers"
+                ? "text-brand dark:text-accent"
+                : "text-brand hover:text-brand-hover dark:text-accent dark:hover:text-ink"
             }`}
           >
             For Lawyers
@@ -787,8 +802,8 @@ export default function Navbar() {
 
           <Link
             href="/contact"
-            className={`px-2.5 py-1.5 text-sm font-medium transition-colors hover:text-ink rounded ${
-              pathname === "/contact" ? "text-brand" : "text-muted"
+            className={`px-2 py-1.5 text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
+              pathname === "/contact" ? "text-brand dark:text-accent" : "text-muted"
             }`}
           >
             Contact
@@ -796,13 +811,13 @@ export default function Navbar() {
         </nav>
 
         {/* Desktop right */}
-        <div className="hidden xl:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-2.5 shrink-0">
           <SiteSearch variant="bar" />
           <ThemeToggle />
           <NavAuthSlot variant="desktop" pathname={pathname} />
           <Link
             href="/upload"
-            className="inline-flex items-center gap-1.5 bg-accent text-accent-fg text-sm font-semibold px-4 py-2.5 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 bg-accent text-accent-fg text-sm font-semibold px-3.5 py-2 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             Check My Lease
           </Link>
@@ -813,6 +828,7 @@ export default function Navbar() {
           <SiteSearch variant="icon" />
           <ThemeToggle />
           <button
+          ref={mobileBtnRef}
           type="button"
           className="p-2 text-muted hover:text-ink rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
           onClick={() => setMobileOpen((v) => !v)}
@@ -859,7 +875,7 @@ export default function Navbar() {
               Blog
             </Link>
 
-            <Link href="/for-lawyers" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-semibold text-brand hover:bg-brand-soft">
+            <Link href="/for-lawyers" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-semibold text-brand dark:text-accent hover:bg-brand-soft">
               For Lawyers
             </Link>
 

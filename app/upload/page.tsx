@@ -41,7 +41,7 @@ export default function UploadPage() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main className="flex-1 py-8 sm:py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-8 sm:py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav className="mb-5" items={[{ label: "Home", href: "/" }, { label: "Analyze Your Lease" }]} />
           <div className="text-center mb-6">

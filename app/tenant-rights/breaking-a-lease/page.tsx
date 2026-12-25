@@ -273,7 +273,7 @@ export default function BreakingALeasePage() {
       <div className="flex flex-col min-h-full">
         <Navbar />
 
-        <main>
+        <main id="main-content">
           {/* Hero */}
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
@@ -306,7 +306,7 @@ export default function BreakingALeasePage() {
           {/* Main Content + Sidebar */}
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
-              <div className="lg:col-span-2 space-y-14">
+              <div className="lg:col-span-2 min-w-0 space-y-14">
                 <ContextCta variant="lease-check" ctaId="tenant_rights_breaking_a_lease_after_intro" />
 
                 {/* Merged from /blog/how-to-break-a-lease-ontario (P8), which now 301s here */}
@@ -350,8 +350,8 @@ export default function BreakingALeasePage() {
                               {path.badge}
                             </span>
                             {path.form && (
-                              <div className="flex items-center gap-1 text-xs bg-slate-50 text-slate-600 px-2 py-1 rounded-full border border-slate-200 flex-shrink-0">
-                                <FileText className="w-3 h-3" aria-hidden="true" />
+                              <div className="inline-flex items-center gap-1 text-xs bg-slate-50 text-slate-600 px-2 py-1 rounded-full border border-slate-200 max-w-full whitespace-normal break-words">
+                                <FileText className="w-3 h-3 shrink-0" aria-hidden="true" />
                                 {path.form}
                               </div>
                             )}

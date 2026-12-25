@@ -219,7 +219,7 @@ export default function AboutPage() {
       />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <div className="bg-gradient-to-br from-slate-900 to-indigo-950 text-white py-16 px-4">
           <div className="max-w-4xl mx-auto">

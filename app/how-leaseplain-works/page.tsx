@@ -154,7 +154,7 @@ export default function HowLeasePlainWorksPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema).replace(/</g, "\u003c") }}
       />
 
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <div className="bg-gradient-to-br from-slate-900 to-indigo-950 text-white py-16 px-4">
           <div className="max-w-4xl mx-auto">

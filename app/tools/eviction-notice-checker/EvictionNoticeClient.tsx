@@ -223,7 +223,7 @@ export default function EvictionNoticeClient({ children }: { children?: React.Re
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -244,11 +244,11 @@ export default function EvictionNoticeClient({ children }: { children?: React.Re
             <div className="flex flex-col gap-4">
               {/* Step 1: Province */}
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">
+                <label htmlFor="eviction-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">
                   <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-slate-200 text-slate-700 text-xs font-bold mr-2">1</span>
                   Province
                 </label>
-                <select
+                <select id="eviction-field-1"
                   value={province}
                   onChange={(e) => handleProvinceChange(e.target.value)}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-slate-300"
@@ -262,11 +262,11 @@ export default function EvictionNoticeClient({ children }: { children?: React.Re
 
               {/* Step 2: Notice type */}
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">
+                <label htmlFor="eviction-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">
                   <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-slate-200 text-slate-700 text-xs font-bold mr-2">2</span>
                   Notice Type
                 </label>
-                <select
+                <select id="eviction-field-2"
                   value={noticeIndex}
                   onChange={(e) => handleNoticeChange(e.target.value)}
                   disabled={!provinceData}
@@ -281,11 +281,11 @@ export default function EvictionNoticeClient({ children }: { children?: React.Re
 
               {/* Step 3: Days given */}
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">
+                <label htmlFor="eviction-field-3" className="block text-sm font-medium text-slate-700 mb-1.5">
                   <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-slate-200 text-slate-700 text-xs font-bold mr-2">3</span>
                   Days of Notice Given
                 </label>
-                <input
+                <input id="eviction-field-3"
                   type="number"
                   value={daysGiven}
                   onChange={(e) => { setDaysGiven(e.target.value); setResult(null); }}
@@ -306,7 +306,7 @@ export default function EvictionNoticeClient({ children }: { children?: React.Re
             </div>
 
             {result && (
-              <div className="mt-6 space-y-4">
+              <div aria-live="polite" className="mt-6 space-y-4">
                 {/* Main verdict */}
                 <div className={`rounded-xl border p-4 ${
                   result.status === "valid"

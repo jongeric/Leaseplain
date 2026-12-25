@@ -58,7 +58,7 @@ export default function PrinceEdwardIslandPage() {
       <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

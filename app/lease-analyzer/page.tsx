@@ -141,7 +141,7 @@ export default function LeaseAnalyzerPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Hero: the upload box is above the fold so the page converts on its own */}
         <section className="bg-slate-50 border-b border-slate-100 py-10 sm:py-14 px-4">
           <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">

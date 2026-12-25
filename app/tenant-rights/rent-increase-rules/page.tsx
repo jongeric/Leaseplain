@@ -192,7 +192,7 @@ export default function RentIncreaseRulesPage() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -218,7 +218,7 @@ export default function RentIncreaseRulesPage() {
 
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
-            <div className="lg:col-span-2 space-y-16">
+            <div className="lg:col-span-2 min-w-0 space-y-16">
               <ContextCta variant="rent-increase" ctaId="tenant_rights_rent_increase_rules_after_intro" />
 
               {/* ── Ontario ── */}
@@ -242,7 +242,7 @@ export default function RentIncreaseRulesPage() {
                   for the following calendar year. The guideline is tied to the Ontario Consumer Price Index
                   and represents the maximum allowable increase for rent-controlled units.
                 </p>
-                <div className="overflow-hidden rounded-xl border border-slate-100 shadow-sm mb-2">
+                <div className="overflow-x-auto rounded-xl border border-slate-100 shadow-sm mb-2">
                   <table className="w-full text-sm">
                     <caption className="sr-only">Ontario Annual Rent Increase Guidelines by Year</caption>
                     <thead>

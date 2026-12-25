@@ -67,7 +67,7 @@ export default function KitchenerPage() {
       ]} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -182,14 +182,13 @@ export default function KitchenerPage() {
                 </ul>
               </div>
 
-            </div>
 
               <div>
                 <ContextCta variant="lease-check" province="ON" ctaId="canada_ontario_kitchener_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
-
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

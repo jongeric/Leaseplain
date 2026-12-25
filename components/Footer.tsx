@@ -102,12 +102,12 @@ export default function Footer() {
           >
             <span className="text-white">Lease</span>
             <span className="text-accent">Plain</span>
-            <span className="text-slate-400 font-normal text-sm ml-0.5">.com</span>
+            <span className="text-slate-300 font-normal text-sm ml-0.5">.com</span>
           </Link>
-          <p className="text-sm text-slate-400 leading-relaxed">
-            AI-powered lease analysis for Canadian renters. Understand your lease in plain English.
+          <p className="text-sm text-slate-300 leading-relaxed">
+            AI-powered lease analysis for renters across Canada and the U.S. Understand your lease in plain English.
           </p>
-          <p className="text-xs text-slate-500">Not a law firm. Not legal advice.</p>
+          <p className="text-xs text-slate-300">Not a law firm. Not legal advice.</p>
         </div>
 
         {/* Link columns */}
@@ -123,7 +123,7 @@ export default function Footer() {
                     <li key={l.href}>
                       <Link
                         href={l.href}
-                        className="text-sm text-slate-400 hover:text-white transition-colors leading-snug"
+                        className="text-sm text-slate-300 hover:text-white transition-colors leading-snug"
                       >
                         {l.label}
                       </Link>
@@ -136,7 +136,7 @@ export default function Footer() {
         </nav>
 
         {/* Bottom bar */}
-        <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
           <p>&copy; {new Date().getFullYear()} LeasePlain. All rights reserved.</p>
           <p className="text-center sm:text-right">
             LeasePlain provides general information only and is not a substitute for professional legal advice.

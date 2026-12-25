@@ -59,7 +59,7 @@ export default function DepositInterestCalculatorClient({ children }: { children
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -81,18 +81,18 @@ export default function DepositInterestCalculatorClient({ children }: { children
             <div className="flex flex-col gap-4">
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">LMR Deposit Paid</label>
+                  <label htmlFor="dep-int-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">LMR Deposit Paid</label>
                   <div className="relative">
                     <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                    <input type="number" value={deposit}
+                    <input id="dep-int-field-1" type="number" value={deposit}
                       onChange={(e) => { setDeposit(e.target.value); setResult(null); }}
                       placeholder="2,000"
                       className="w-full border border-slate-200 rounded-xl pl-8 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
                   </div>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Year You Paid It</label>
-                  <select value={startYear}
+                  <label htmlFor="dep-int-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Year You Paid It</label>
+                  <select id="dep-int-field-2" value={startYear}
                     onChange={(e) => { setStartYear(e.target.value); setResult(null); }}
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
                     <option value="">Select year…</option>
@@ -108,7 +108,7 @@ export default function DepositInterestCalculatorClient({ children }: { children
             </div>
 
             {result && (
-              <div className="mt-6 space-y-3">
+              <div aria-live="polite" className="mt-6 space-y-3">
                 <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-4">
                   <div className="flex items-center gap-3">
                     <CheckCircle className="w-5 h-5 text-indigo-600 flex-shrink-0" />

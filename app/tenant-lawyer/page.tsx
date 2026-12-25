@@ -285,7 +285,35 @@ export default function TenantLawyerHubPage() {
                 depend on where you rent. Each province page lists the local free services, legal aid, and
                 filing details.
               </p>
-              <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+              {/* Mobile: stacked province cards so no column is cut off */}
+              <div className="md:hidden space-y-3">
+                {PROVINCES.map((prov) => {
+                  const row = PROVINCE_ROWS[prov.code];
+                  return (
+                    <div key={prov.code} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                      <h3 className="font-bold text-slate-900 mb-3">{prov.label}</h3>
+                      <dl className="space-y-2 text-sm">
+                        <div>
+                          <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">Tenancy law</dt>
+                          <dd className="text-slate-700">{row.law}</dd>
+                        </div>
+                        <div>
+                          <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">Where disputes are heard</dt>
+                          <dd className="text-slate-700">{row.tribunal}</dd>
+                        </div>
+                        <div>
+                          <dt className="text-xs font-semibold uppercase tracking-wide text-slate-500">Who can represent you</dt>
+                          <dd className="text-slate-700">{row.representation}</dd>
+                        </div>
+                      </dl>
+                      <Link href={provinceHelpPath(prov.code)} className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-indigo-700 hover:underline">
+                        {prov.label} help <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                      </Link>
+                    </div>
+                  );
+                })}
+              </div>
+              <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
                 <table className="w-full text-sm text-left">
                   <thead className="bg-slate-100 text-slate-700">
                     <tr>

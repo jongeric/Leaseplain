@@ -234,7 +234,7 @@ function MegaMenu({ label, isActive, align = "left", children }: MegaMenuProps) 
         aria-haspopup="true"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className={`flex items-center gap-1 whitespace-nowrap shrink-0 text-sm font-medium transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded px-1.5 py-1.5 ${
+        className={`flex items-center gap-0.5 whitespace-nowrap shrink-0 text-[13px] 2xl:text-sm font-medium transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded px-1.5 py-1.5 ${
           isActive ? "text-brand dark:text-accent" : "text-muted"
         }`}
       >
@@ -753,7 +753,7 @@ export default function Navbar() {
         <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-0.5">
           <Link
             href="/lease-analyzer"
-            className={`px-2 py-1.5 text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
+            className={`px-1.5 2xl:px-2 py-1.5 text-[13px] 2xl:text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
               pathname === "/lease-analyzer" ? "text-brand dark:text-accent" : "text-muted"
             }`}
           >
@@ -782,7 +782,7 @@ export default function Navbar() {
 
           <Link
             href="/blog"
-            className={`px-2 py-1.5 text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
+            className={`px-1.5 2xl:px-2 py-1.5 text-[13px] 2xl:text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
               isBlogActive ? "text-brand dark:text-accent" : "text-muted"
             }`}
           >
@@ -791,7 +791,7 @@ export default function Navbar() {
 
           <Link
             href="/for-lawyers"
-            className={`px-2 py-1.5 text-sm font-semibold whitespace-nowrap shrink-0 transition-colors rounded ${
+            className={`px-1.5 2xl:px-2 py-1.5 text-[13px] 2xl:text-sm font-semibold whitespace-nowrap shrink-0 transition-colors rounded ${
               pathname === "/for-lawyers"
                 ? "text-brand dark:text-accent"
                 : "text-brand hover:text-brand-hover dark:text-accent dark:hover:text-ink"
@@ -802,7 +802,7 @@ export default function Navbar() {
 
           <Link
             href="/contact"
-            className={`px-2 py-1.5 text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
+            className={`px-1.5 2xl:px-2 py-1.5 text-[13px] 2xl:text-sm font-medium whitespace-nowrap shrink-0 transition-colors hover:text-ink rounded ${
               pathname === "/contact" ? "text-brand dark:text-accent" : "text-muted"
             }`}
           >
@@ -811,13 +811,14 @@ export default function Navbar() {
         </nav>
 
         {/* Desktop right */}
-        <div className="hidden xl:flex items-center gap-2.5 shrink-0">
-          <SiteSearch variant="bar" />
+        <div className="hidden xl:flex items-center gap-2 shrink-0">
+          <span className="hidden 2xl:inline-flex"><SiteSearch variant="bar" /></span>
+          <span className="2xl:hidden inline-flex"><SiteSearch variant="icon" /></span>
           <ThemeToggle />
           <NavAuthSlot variant="desktop" pathname={pathname} />
           <Link
             href="/upload"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 bg-accent text-accent-fg text-sm font-semibold px-3.5 py-2 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 bg-accent text-accent-fg text-[13px] 2xl:text-sm font-semibold px-3 2xl:px-3.5 py-2 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             Check My Lease
           </Link>

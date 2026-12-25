@@ -37,7 +37,11 @@ function classifyApiError(msg: string): string {
 // Workers logs / `wrangler tail`. The low-credit / billing case gets its own
 // distinct marker so an exhausted Anthropic balance is easy to alert on.
 // This only logs — it never changes the user-facing fallback behavior.
-function logAiUnavailable(path: "text" | "pdf", err: unknown): void {
+function logAiUnavailable(
+  path: "text" | "pdf",
+  err: unknown,
+  outcome: "fallback" | "error" = "fallback",
+): void {
   const msg = err instanceof Error ? err.message : String(err);
   // The Anthropic SDK throws APIError objects carrying an HTTP `status`.
   const status =
@@ -51,7 +55,11 @@ function logAiUnavailable(path: "text" | "pdf", err: unknown): void {
     ? "[analyze][AI_CREDIT_EXHAUSTED]"
     : "[analyze][AI_UNAVAILABLE]";
   console.error(
-    `${marker} path=${path} status=${status ?? "n/a"} — degraded to rule-based fallback:`,
+    `${marker} path=${path} status=${status ?? "n/a"} — ${
+      outcome === "fallback"
+        ? "degraded to rule-based fallback"
+        : "no readable text, returning error (no rule-based fallback)"
+    }:`,
     msg,
   );
 }
@@ -91,10 +99,10 @@ async function handlePOST(req: NextRequest): Promise<NextResponse> {
   } catch { /* local dev — no CF context */ }
 
   const anthropicApiKey = cfApiKey ?? process.env.ANTHROPIC_API_KEY;
+  // Never log any characters of the API key.
   console.log(
     "[analyze] key present:", !!anthropicApiKey,
     "| source:", cfApiKey ? "cf_env" : process.env.ANTHROPIC_API_KEY ? "process_env" : "NONE",
-    "| key prefix:", anthropicApiKey?.slice(0, 7) ?? "n/a",
   );
 
   // ── 2. Session ──────────────────────────────────────────────────────────────
@@ -224,8 +232,8 @@ async function handlePOST(req: NextRequest): Promise<NextResponse> {
         console.log("[analyze] Analysis complete");
       } catch (err) {
         const msg = err instanceof Error ? err.message : String(err);
-        logAiUnavailable("pdf", err);
         const textForFallback = extractedText ?? "";
+        logAiUnavailable("pdf", err, textForFallback.length > 100 ? "fallback" : "error");
         if (textForFallback.length > 100) {
           analysisData = analyzeLeaseRuleBased(textForFallback);
           ruleBasedFallback = true;

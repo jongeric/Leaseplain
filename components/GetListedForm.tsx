@@ -23,6 +23,9 @@ const PROVINCE_OPTIONS = [
   "New Brunswick",
   "Prince Edward Island",
   "Newfoundland & Labrador",
+  "Yukon",
+  "Northwest Territories",
+  "Nunavut",
   "Other / United States",
 ];
 
@@ -118,8 +121,9 @@ export default function GetListedForm({
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
           <label htmlFor="gl-province" className="block text-xs font-semibold text-slate-700 mb-1">Province / region</label>
-          <select id="gl-province" name="province" defaultValue={defaultProvince || "Ontario"}
+          <select id="gl-province" name="province" defaultValue={defaultProvince} required
             className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100">
+            <option value="" disabled>Select your province or territory</option>
             {PROVINCE_OPTIONS.map((prov) => (
               <option key={prov} value={prov}>{prov}</option>
             ))}
@@ -144,7 +148,7 @@ export default function GetListedForm({
 
       <div>
         <label htmlFor="gl-msg" className="block text-xs font-semibold text-slate-700 mb-1">Practice focus &amp; anything else we should know</label>
-        <textarea id="gl-msg" name="message" rows={3} placeholder="e.g. Evictions (N12/N13/RTB), rent disputes, repairs, languages spoken, free consultations"
+        <textarea id="gl-msg" name="message" rows={3} placeholder="e.g. Evictions, rent disputes, deposit disputes, repairs, languages spoken, free consultations"
           className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
       </div>
 

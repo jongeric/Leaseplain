@@ -24,7 +24,7 @@ const PAGES: SearchDoc[] = [
   { type: "Page", title: "Check My Lease (Free Analysis)", url: "/upload", description: "Upload your lease and get a plain-English breakdown — red flags, financial terms, and questions to ask.", keywords: "analyze upload pdf review" },
   { type: "Page", title: "How LeasePlain Works", url: "/how-it-works", description: "How the free lease analyzer works, step by step." },
   { type: "Page", title: "For Lawyers — Get Listed", url: "/for-lawyers", description: "Tenant-rights lawyers and paralegals: reach renters who need representation and grow your practice.", keywords: "paralegal listing directory referral sponsor" },
-  { type: "Page", title: "Find a Tenant Lawyer or Paralegal", url: "/tenant-lawyer", description: "How to get tenant legal help in Ontario — clinics, duty counsel, paralegals, and lawyers by city.", keywords: "legal help LTB representation" },
+  { type: "Page", title: "Find a Tenant Lawyer in Canada", url: "/tenant-lawyer", description: "How to find tenant legal help anywhere in Canada — legal aid, clinics, tenant advocates, lawyers, and Ontario paralegals, by province and city.", keywords: "tenant lawyer canada legal help legal aid clinic advocate paralegal LTB RTB RTDRS TAL representation" },
   { type: "Page", title: "Partners", url: "/partners", description: "Embed our free tenant tools or partner with LeasePlain." },
   { type: "Page", title: "Contact Us", url: "/contact", description: "Get in touch with LeasePlain." },
   { type: "Page", title: "Tenant Q&A (Answers)", url: "/answers", description: "Straight answers to common Ontario tenant questions." },

@@ -93,6 +93,7 @@ export default function TexasPage() {
                 { label: "Fort Worth tenant rights", href: "/united-states/texas/fort-worth" },
                 { label: "El Paso tenant rights", href: "/united-states/texas/el-paso" },
                 { label: "Arlington tenant rights", href: "/united-states/texas/arlington" },
+                { label: "Plano tenant rights", href: "/united-states/texas/plano" },
               ]} />
             </div>
           </section>

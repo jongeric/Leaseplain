@@ -52,6 +52,16 @@ export const US_CITY_GUIDES = [
   { label: "Yonkers", href: "/united-states/new-york/yonkers" },
   { label: "Bellevue", href: "/united-states/washington/bellevue" },
   { label: "Vancouver", href: "/united-states/washington/vancouver" },
+  { label: "Santa Ana", href: "/united-states/california/santa-ana" },
+  { label: "East Palo Alto", href: "/united-states/california/east-palo-alto" },
+  { label: "Culver City", href: "/united-states/california/culver-city" },
+  { label: "Beverly Hills", href: "/united-states/california/beverly-hills" },
+  { label: "Concord", href: "/united-states/california/concord" },
+  { label: "Kingston", href: "/united-states/new-york/kingston" },
+  { label: "Ithaca", href: "/united-states/new-york/ithaca" },
+  { label: "Savannah", href: "/united-states/georgia/savannah" },
+  { label: "St. Petersburg", href: "/united-states/florida/st-petersburg" },
+  { label: "Plano", href: "/united-states/texas/plano" },
 ];
 
 interface LinkItem {

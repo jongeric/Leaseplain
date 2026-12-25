@@ -103,6 +103,11 @@ export default function CaliforniaPage() {
               { label: "Pasadena tenant rights", href: "/united-states/california/pasadena" },
               { label: "Inglewood tenant rights", href: "/united-states/california/inglewood" },
               { label: "West Hollywood tenant rights", href: "/united-states/california/west-hollywood" },
+              { label: "Santa Ana tenant rights", href: "/united-states/california/santa-ana" },
+              { label: "East Palo Alto tenant rights", href: "/united-states/california/east-palo-alto" },
+              { label: "Culver City tenant rights", href: "/united-states/california/culver-city" },
+              { label: "Beverly Hills tenant rights", href: "/united-states/california/beverly-hills" },
+              { label: "Concord tenant rights", href: "/united-states/california/concord" },
             ]} />
           </div>
         </section>

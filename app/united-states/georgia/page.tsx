@@ -87,6 +87,7 @@ export default function GeorgiaPage() {
               </p>
               <UsStateQuickLinks cities={[
                 { label: "Atlanta tenant rights", href: "/united-states/georgia/atlanta" },
+                { label: "Savannah tenant rights", href: "/united-states/georgia/savannah" },
               ]} />
             </div>
           </section>

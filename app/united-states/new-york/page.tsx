@@ -35,6 +35,8 @@ const cities = [
   { name: "Rochester", href: "/united-states/new-york/rochester", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
   { name: "Albany", href: "/united-states/new-york/albany", desc: "First city outside NYC to opt into Good Cause Eviction; HSTPA rules" },
   { name: "Yonkers", href: "/united-states/new-york/yonkers", desc: "ETPA rent stabilization; increases set by the Westchester Rent Guidelines Board" },
+  { name: "Kingston", href: "/united-states/new-york/kingston", desc: "First upstate city to adopt ETPA rent stabilization; recent rent freezes" },
+  { name: "Ithaca", href: "/united-states/new-york/ithaca", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
 ];
 
 const faqItems = [
@@ -97,6 +99,8 @@ export default function NewYorkPage() {
               { label: "Rochester tenant rights", href: "/united-states/new-york/rochester" },
               { label: "Albany tenant rights", href: "/united-states/new-york/albany" },
               { label: "Yonkers tenant rights", href: "/united-states/new-york/yonkers" },
+              { label: "Kingston tenant rights", href: "/united-states/new-york/kingston" },
+              { label: "Ithaca tenant rights", href: "/united-states/new-york/ithaca" },
             ]} />
           </div>
         </section>

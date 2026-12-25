@@ -468,7 +468,7 @@ export default function LeaseUploadForm({
               </div>
             ) : (
               <div className="flex flex-col items-center gap-3 max-w-sm">
-                <div className="w-12 h-12 rounded-xl bg-accent-soft text-accent-fg flex items-center justify-center">
+                <div className="w-12 h-12 rounded-xl bg-accent-soft text-accent-fg dark:text-accent flex items-center justify-center">
                   <Upload className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>

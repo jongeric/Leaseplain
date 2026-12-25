@@ -113,10 +113,10 @@ export default function UploadPage() {
               items={[{ label: "Home", href: "/" }, { label: "Analyze Your Lease" }]}
             />
 
-            <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-              {/* Left column: headline, value prop, what's checked, trust cues */}
+            <div className="grid lg:grid-cols-12 gap-6 lg:gap-x-10 lg:gap-y-6 items-start">
+              {/* Header: top-left on desktop, first on mobile */}
               <div className="lg:col-span-5 lg:pt-1">
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider bg-accent-soft text-accent-fg px-3 py-1 rounded-full mb-4">
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider bg-accent-soft text-accent-fg dark:text-accent px-3 py-1 rounded-full mb-4">
                   Free · No account needed
                 </span>
                 <h1 className="text-3xl sm:text-4xl font-bold text-ink leading-tight mb-3">
@@ -126,7 +126,7 @@ export default function UploadPage() {
                   Upload a PDF or paste your lease text — we&apos;ll translate it into plain English
                   and flag risky clauses before you sign.
                 </p>
-                <p className="text-sm text-muted mb-6">
+                <p className="text-sm text-muted">
                   Not sure what you&apos;ll get?{" "}
                   <Link
                     href="/example-report"
@@ -136,9 +136,16 @@ export default function UploadPage() {
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </Link>
                 </p>
+              </div>
 
-                {/* What your report checks — crisp 2x2 grid on desktop */}
-                <div className="grid sm:grid-cols-2 gap-3 mb-6">
+              {/* Interactive analyzer card: right column on desktop, immediately below header on mobile */}
+              <div className="lg:col-span-7 lg:row-span-2">
+                <LeaseUploadForm />
+              </div>
+
+              {/* Highlights + trust cues: bottom-left on desktop, below the form on mobile */}
+              <div className="lg:col-span-5">
+                <div className="grid sm:grid-cols-2 gap-3 mb-5">
                   {reportHighlights.map((item) => (
                     <div
                       key={item.title}
@@ -172,11 +179,6 @@ export default function UploadPage() {
                     </li>
                   ))}
                 </ul>
-              </div>
-
-              {/* Right column: interactive analyzer card */}
-              <div className="lg:col-span-7">
-                <LeaseUploadForm />
               </div>
             </div>
           </div>
@@ -213,7 +215,7 @@ export default function UploadPage() {
                     className="bg-surface-2/70 rounded-xl border border-line p-5 flex flex-col gap-2.5"
                   >
                     <div className="flex items-center gap-2.5">
-                      <span className="w-7 h-7 rounded-full bg-accent-soft text-accent-fg text-xs font-bold flex items-center justify-center flex-shrink-0">
+                      <span className="w-7 h-7 rounded-full bg-accent-soft text-accent-fg dark:text-accent text-xs font-bold flex items-center justify-center flex-shrink-0">
                         {i + 1}
                       </span>
                       <h3 className="font-sans text-sm font-semibold text-ink">

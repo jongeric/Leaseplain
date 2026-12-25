@@ -106,6 +106,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/glossary/renoviction": "2026-09-14T00:00:00+00:00",
   "/tenant-rights": "2026-06-07T03:28:25+00:00",
   "/for-lawyers": "2026-08-16T00:00:00+00:00",
+  "/for-attorneys": "2026-12-25T00:00:00+00:00",
   "/ltb-forms": "2026-08-16T00:00:00+00:00",
   "/ltb-fees-timeline": "2026-12-06T00:00:00+00:00",
   "/ltb-forms/n1": "2026-08-16T00:00:00+00:00",
@@ -646,6 +647,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ── Tenant Rights ─────────────────────────────────────────────────────────
     url("/tenant-rights",                            0.9, "monthly"),
     url("/for-lawyers",                             0.9, "monthly"),
+    url("/for-attorneys",                           0.9, "monthly"),
     url("/ltb-forms",                               0.8, "monthly"),
     url("/ltb-fees-timeline",                       0.7, "monthly"),
     url("/ltb-forms/n1", 0.6, "monthly"),

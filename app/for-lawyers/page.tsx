@@ -183,6 +183,13 @@ export default function ForLawyersPage() {
                   <Search className="w-4 h-4" aria-hidden="true" /> Browse the 30-city directory
                 </Link>
               </div>
+              <p className="mt-6 text-sm text-brand-fg/80">
+                Practicing in the United States? Apply on our{" "}
+                <Link href="/for-attorneys" className="font-semibold underline underline-offset-2 hover:text-brand-fg">
+                  U.S. Tenant-Rights Attorneys page
+                </Link>
+                .
+              </p>
             </div>
           </section>
 

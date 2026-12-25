@@ -251,6 +251,7 @@ United States, by state:
 - [Answers](https://leaseplain.com/answers): Short, direct answers to common questions
 - [Editorial Policy](https://leaseplain.com/editorial-policy)
 - [For Lawyers](https://leaseplain.com/for-lawyers): Free verified directory listings for tenant-rights lawyers across all 10 Canadian provinces and licensed Ontario paralegals
+- [For U.S. Attorneys](https://leaseplain.com/for-attorneys): Free verified listings for U.S. tenant-rights attorneys, legal aid organizations, and tenant advocacy groups
 - [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer): 30-city Canadian directory of free clinics, duty counsel, paralegals, and tenant lawyers
 - [Tenant Legal Help in Ontario](https://leaseplain.com/tenant-legal-help/ontario)
 - [Tenant Legal Help in British Columbia](https://leaseplain.com/tenant-legal-help/british-columbia)

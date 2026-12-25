@@ -301,6 +301,18 @@ export default function UnitedStatesPage() {
                 </p>
               </div>
 
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
+                <h2 className="font-semibold text-slate-900 mb-2">U.S. tenant-rights attorneys and legal aid</h2>
+                <p className="text-sm text-slate-700 leading-relaxed">
+                  Are you a tenant-rights attorney, legal aid organization, or tenant advocacy group in the
+                  United States?{" "}
+                  <Link href="/for-attorneys" className="font-semibold text-blue-600 hover:underline">
+                    Apply for a free verified listing
+                  </Link>{" "}
+                  so renters researching their rights can find you.
+                </p>
+              </div>
+
               <div>
                 <ContextCta variant="lease-check" ctaId="united_states_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

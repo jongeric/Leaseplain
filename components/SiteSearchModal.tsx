@@ -22,15 +22,34 @@ export default function SiteSearchModal({ onClose }: { onClose: () => void }) {
   const [q, setQ] = useState("");
   const [active, setActive] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
+  // OS-aware shortcut hint (⌘K on Apple devices, Ctrl K elsewhere).
+  const [shortcut, setShortcut] = useState("Ctrl K");
+  const onCloseRef = useRef(onClose);
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
 
   const results = useMemo(() => searchDocs(q), [q]);
   const flat = results; // already ranked & flat; we group only for display
 
   useEffect(() => {
+    const nav = navigator as Navigator & { userAgentData?: { platform?: string } };
+    const platform = nav.userAgentData?.platform || navigator.platform || navigator.userAgent;
+    setShortcut(/mac|iphone|ipad|ipod/i.test(platform) ? "⌘K" : "Ctrl K");
+    const previouslyFocused = document.activeElement as HTMLElement | null;
     const t = setTimeout(() => inputRef.current?.focus(), 20);
     document.body.style.overflow = "hidden";
-    return () => { clearTimeout(t); document.body.style.overflow = ""; };
+    // Escape closes the dialog from anywhere inside it.
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onCloseRef.current(); };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      clearTimeout(t);
+      document.body.style.overflow = "";
+      document.removeEventListener("keydown", onKey);
+      previouslyFocused?.focus?.();
+    };
   }, []);
 
   const go = useCallback((doc: SearchDoc) => {
@@ -60,7 +79,13 @@ export default function SiteSearchModal({ onClose }: { onClose: () => void }) {
       className="fixed inset-0 z-[100] flex items-start justify-center p-4 sm:pt-24 bg-slate-900/40 backdrop-blur-sm"
       onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}
     >
-      <div className="w-full max-w-xl rounded-2xl bg-card border border-line shadow-2xl overflow-hidden">
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Search LeasePlain"
+        className="w-full max-w-xl rounded-2xl bg-card border border-line shadow-2xl overflow-hidden"
+      >
         <div className="flex items-center gap-3 px-4 border-b border-line">
           <Search className="w-5 h-5 text-subtle flex-shrink-0" aria-hidden="true" />
           <input
@@ -70,8 +95,9 @@ export default function SiteSearchModal({ onClose }: { onClose: () => void }) {
             onKeyDown={onKeyDown}
             placeholder="Search guides, answers, tools, lawyers…"
             className="flex-1 py-4 bg-transparent text-ink placeholder:text-subtle outline-none text-[15px]"
-            aria-label="Search"
+            aria-label="Search LeasePlain"
           />
+          <kbd className="hidden sm:inline-flex shrink-0 text-[10px] font-semibold border border-line rounded px-1.5 py-0.5 text-subtle" aria-hidden="true">{shortcut}</kbd>
           <button type="button" onClick={() => onClose()} className="p-1.5 text-subtle hover:text-ink" aria-label="Close search">
             <X className="w-4 h-4" aria-hidden="true" />
           </button>

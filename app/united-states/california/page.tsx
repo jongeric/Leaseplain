@@ -108,6 +108,10 @@ export default function CaliforniaPage() {
               { label: "Culver City tenant rights", href: "/united-states/california/culver-city" },
               { label: "Beverly Hills tenant rights", href: "/united-states/california/beverly-hills" },
               { label: "Concord tenant rights", href: "/united-states/california/concord" },
+              { label: "Alameda tenant rights", href: "/united-states/california/alameda" },
+              { label: "Antioch tenant rights", href: "/united-states/california/antioch" },
+              { label: "Glendale tenant rights", href: "/united-states/california/glendale" },
+              { label: "San Rafael tenant rights", href: "/united-states/california/san-rafael" },
             ]} />
           </div>
         </section>

@@ -62,6 +62,16 @@ export const US_CITY_GUIDES = [
   { label: "Savannah", href: "/united-states/georgia/savannah" },
   { label: "St. Petersburg", href: "/united-states/florida/st-petersburg" },
   { label: "Plano", href: "/united-states/texas/plano" },
+  { label: "Alameda", href: "/united-states/california/alameda" },
+  { label: "Antioch", href: "/united-states/california/antioch" },
+  { label: "Glendale", href: "/united-states/california/glendale" },
+  { label: "San Rafael", href: "/united-states/california/san-rafael" },
+  { label: "New Rochelle", href: "/united-states/new-york/new-rochelle" },
+  { label: "Poughkeepsie", href: "/united-states/new-york/poughkeepsie" },
+  { label: "Augusta", href: "/united-states/georgia/augusta" },
+  { label: "Aurora", href: "/united-states/illinois/aurora" },
+  { label: "Corpus Christi", href: "/united-states/texas/corpus-christi" },
+  { label: "Hialeah", href: "/united-states/florida/hialeah" },
 ];
 
 interface LinkItem {

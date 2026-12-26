@@ -87,6 +87,7 @@ export default function IllinoisPage() {
               </p>
               <UsStateQuickLinks cities={[
                 { label: "Chicago tenant rights", href: "/united-states/illinois/chicago" },
+                { label: "Aurora tenant rights", href: "/united-states/illinois/aurora" },
               ]} />
             </div>
           </section>

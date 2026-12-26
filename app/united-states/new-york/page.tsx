@@ -37,6 +37,8 @@ const cities = [
   { name: "Yonkers", href: "/united-states/new-york/yonkers", desc: "ETPA rent stabilization; increases set by the Westchester Rent Guidelines Board" },
   { name: "Kingston", href: "/united-states/new-york/kingston", desc: "First upstate city to adopt ETPA rent stabilization; recent rent freezes" },
   { name: "Ithaca", href: "/united-states/new-york/ithaca", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
+  { name: "New Rochelle", href: "/united-states/new-york/new-rochelle", desc: "ETPA rent stabilization plus Good Cause Eviction (adopted 2025)" },
+  { name: "Poughkeepsie", href: "/united-states/new-york/poughkeepsie", desc: "City and town opted into Good Cause Eviction; statewide HSTPA rules" },
 ];
 
 const faqItems = [
@@ -101,6 +103,8 @@ export default function NewYorkPage() {
               { label: "Yonkers tenant rights", href: "/united-states/new-york/yonkers" },
               { label: "Kingston tenant rights", href: "/united-states/new-york/kingston" },
               { label: "Ithaca tenant rights", href: "/united-states/new-york/ithaca" },
+              { label: "New Rochelle tenant rights", href: "/united-states/new-york/new-rochelle" },
+              { label: "Poughkeepsie tenant rights", href: "/united-states/new-york/poughkeepsie" },
             ]} />
           </div>
         </section>

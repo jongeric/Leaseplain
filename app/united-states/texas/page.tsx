@@ -94,6 +94,7 @@ export default function TexasPage() {
                 { label: "El Paso tenant rights", href: "/united-states/texas/el-paso" },
                 { label: "Arlington tenant rights", href: "/united-states/texas/arlington" },
                 { label: "Plano tenant rights", href: "/united-states/texas/plano" },
+                { label: "Corpus Christi tenant rights", href: "/united-states/texas/corpus-christi" },
               ]} />
             </div>
           </section>

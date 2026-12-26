@@ -213,3 +213,49 @@ h1, h2, h3, .font-display {
 /* Colored icon accents stay legible (e.g. text-indigo-500 markers) */
 .dark .text-blue-500, .dark .text-indigo-500, .dark .text-sky-500 { color: #8fa9f0; }
 .dark .text-green-500, .dark .text-emerald-500 { color: #5fce8f; }
+
+/* ── Blog UX: dark-mode contrast for brand-coloured text ─────────────────────
+   In dark mode --brand is a raised slate (#2a3444) meant for backgrounds, so
+   text-brand labels ("Read more", breadcrumbs, active TOC links) nearly vanish
+   on dark cards. Use the accessible link colour for text only; --brand itself
+   stays unchanged for backgrounds. */
+.dark .text-brand { color: var(--link); }
+.dark .hover\:text-brand:hover,
+.dark .group:hover .group-hover\:text-brand,
+.dark .group\/q:hover .group-hover\/q\:text-brand { color: var(--link); }
+
+/* Visible keyboard focus in dark mode (brand outline is too dark there). */
+.dark :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline-color: var(--accent);
+}
+
+/* ── Blog UX: wide tables scroll horizontally on small screens ───────────────
+   Some articles wrap tables in overflow-hidden, which clips wide tables on
+   mobile. Allow horizontal scrolling without editing each page. */
+.overflow-hidden:has(> table) { overflow-x: auto; }
+
+/* ── Blog UX: hanging indent for lists ──────────────────────────────────────
+   list-inside puts wrapped lines under the bullet/number. Use an outside
+   marker with padding so wrapped lines align with the text. */
+:where(ul, ol).list-inside {
+  list-style-position: outside;
+  padding-inline-start: 1.4em;
+}
+
+/* ── Blog UX: table of contents ─────────────────────────────────────────────
+   Collapsed <details> on mobile/tablet; always expanded on large screens,
+   where the component moves itself to the top of the article sidebar. */
+.toc-summary::-webkit-details-marker { display: none; }
+.toc-summary { list-style: none; }
+@media (min-width: 1024px) {
+  .toc-details > .toc-summary { cursor: default; }
+  .toc-details > .toc-summary .toc-chevron { display: none; }
+  .toc-details:not([open]) > .toc-body { display: block; }
+}
+
+/* ── Blog UX: prevent mobile horizontal overflow in article columns ─────────
+   Grid items default to min-width:auto, so a wide child (e.g. the inline CTA
+   button) can stretch the article column past the viewport on phones. */
+@media (max-width: 1023.98px) {
+  main .grid > .lg\:col-span-2 { min-width: 0; }
+}

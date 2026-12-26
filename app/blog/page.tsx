@@ -6,6 +6,8 @@ import { ChevronRight } from "lucide-react";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import BlogIndex from "@/components/BlogIndex";
 import { BLOG_POSTS } from "@/lib/blogPosts";
+import { readingMinutes } from "@/lib/blogReadingTime";
+import { ArrowRight, Scale, FileSearch } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -17,7 +19,13 @@ export const metadata: Metadata = buildMetadata({
   image: "/blog/opengraph-image.png",
 });
 
-const posts = BLOG_POSTS;
+// Newest first (stable for posts sharing a date), with each article's reading time.
+const posts = BLOG_POSTS.map((post, i) => ({ ...post, i, minutes: readingMinutes(post.href) }))
+  .sort((a, b) => Date.parse(b.date) - Date.parse(a.date) || a.i - b.i)
+  .map(({ i, ...post }) => {
+    void i;
+    return post;
+  });
 
 const itemListSchema = {
   "@context": "https://schema.org",
@@ -62,7 +70,7 @@ export default function BlogPage() {
       <Navbar />
 
       <main id="main-content">
-        <section className="bg-surface-2 border-b border-line py-16 px-4">
+        <section className="bg-surface-2 border-b border-line py-10 sm:py-16 px-4">
           <div className="max-w-5xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-brand mb-4">
               <Link href="/" className="hover:underline">Home</Link>
@@ -73,8 +81,9 @@ export default function BlogPage() {
               Tenant Rights Blog
             </h1>
             <p className="text-lg text-muted max-w-2xl leading-relaxed speakable-summary">
-              Plain-English guides, provincial law updates, and practical advice for Canadian
-              renters — covering rent increases, eviction rules, deposits, and more.
+              Plain-English guides, law updates, and practical advice for renters in Canada and
+              the United States — covering rent increases, eviction rules, deposits, lease
+              clauses, and when to get legal help.
             </p>
           </div>
         </section>
@@ -82,6 +91,50 @@ export default function BlogPage() {
         <section className="py-14 px-4">
           <div className="max-w-5xl mx-auto">
             <BlogIndex posts={posts} />
+          </div>
+        </section>
+
+        <section aria-labelledby="blog-cta-heading" className="px-4 pb-16">
+          <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-5">
+            <div className="rounded-3xl border border-line bg-card p-7 sm:p-8 flex flex-col">
+              <span className="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-accent-soft mb-4">
+                <FileSearch className="w-5 h-5 text-ink" aria-hidden="true" />
+              </span>
+              <h2 id="blog-cta-heading" className="text-xl font-bold text-ink mb-2">Renting or about to sign a lease?</h2>
+              <p className="text-sm text-muted leading-relaxed mb-5 flex-1">
+                Upload your lease for a free plain-English review that flags clauses worth a closer look,
+                or use our calculators and checkers for rent increases, deposits, and notice periods.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link href="/upload" className="inline-flex items-center gap-2 rounded-xl bg-brand text-brand-fg px-4 py-2.5 text-sm font-semibold hover:bg-brand-hover transition-colors">
+                  Free lease check <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+                <Link href="/tools" className="inline-flex items-center gap-2 rounded-xl border border-line px-4 py-2.5 text-sm font-semibold text-ink hover:border-accent transition-colors">
+                  Browse renter tools
+                </Link>
+              </div>
+            </div>
+            <div className="rounded-3xl border border-line bg-card p-7 sm:p-8 flex flex-col">
+              <span className="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-accent-soft mb-4">
+                <Scale className="w-5 h-5 text-ink" aria-hidden="true" />
+              </span>
+              <h2 className="text-xl font-bold text-ink mb-2">Need legal help, or are you a lawyer?</h2>
+              <p className="text-sm text-muted leading-relaxed mb-5 flex-1">
+                Renters can find tenant lawyers and paralegals in Canada. Lawyers and attorneys can list
+                their practice so renters with a dispute can find them.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link href="/tenant-lawyer" className="inline-flex items-center gap-2 rounded-xl bg-brand text-brand-fg px-4 py-2.5 text-sm font-semibold hover:bg-brand-hover transition-colors">
+                  Find a tenant lawyer <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+                <Link href="/for-lawyers" className="inline-flex items-center rounded-xl border border-line px-4 py-2.5 text-sm font-semibold text-ink hover:border-accent transition-colors">
+                  For lawyers (Canada)
+                </Link>
+                <Link href="/for-attorneys" className="inline-flex items-center rounded-xl border border-line px-4 py-2.5 text-sm font-semibold text-ink hover:border-accent transition-colors">
+                  For attorneys (U.S.)
+                </Link>
+              </div>
+            </div>
           </div>
         </section>
       </main>

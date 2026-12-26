@@ -50,7 +50,7 @@ export default function StudentLeaseGuidePage() {
       />
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -239,7 +239,6 @@ export default function StudentLeaseGuidePage() {
                   ))}
                 </ul>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -253,6 +252,7 @@ export default function StudentLeaseGuidePage() {
                   { q: "Should students get renters insurance?", a: "Yes. Renters insurance costs vary by insurer and coverage; it covers theft, fire, and liability. Many student apartments lack adequate coverage, and landlord insurance does not protect tenant belongings." }
                 ]} />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

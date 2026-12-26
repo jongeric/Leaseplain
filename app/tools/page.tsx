@@ -16,7 +16,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Free Tenant Tools for Canadian Renters | LeasePlain",
   description: "Free interactive tools for Canadian renters — rent increase calculator, notice period calculator, lease break estimator, eviction checker, deposit calculator, and more.",
   path: "/tools",
-  ogDescription: "9 free calculators and tools for Canadian tenants — know your rights in seconds.",
+  ogDescription: "13 free calculators and tools for Canadian tenants — know your rights in seconds.",
   image: "/tools/opengraph-image.png",
 });
 
@@ -162,7 +162,7 @@ export default function ToolsPage() {
       ]} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-surface-2 border-b border-line py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -186,7 +186,7 @@ export default function ToolsPage() {
               Free Tools for Canadian Renters
             </h1>
             <p className="speakable-summary text-lg text-muted max-w-2xl leading-relaxed">
-              9 free calculators and reference tools covering rent increases, notice periods, lease
+              13 free calculators and reference tools covering rent increases, notice periods, lease
               breaks, eviction notices, deposits, and more. No sign-up required.
             </p>
           </div>

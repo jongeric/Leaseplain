@@ -12,5 +12,9 @@ export async function GET(
   if (!analysis) {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
-  return NextResponse.json(analysis);
+  const safe = { ...(analysis as unknown as Record<string, unknown>) };
+  delete safe.rawText;
+  delete safe.userId;
+  delete safe.pdfKey;
+  return NextResponse.json(safe);
 }

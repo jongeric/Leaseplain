@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { FileText, Loader2, AlertCircle } from "lucide-react";
-import { signIn, signUp } from "@/lib/auth-client";
+import { signIn, signUp, useSession } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -14,14 +14,23 @@ type Mode = "login" | "signup";
 export default function LoginClient() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const redirect = searchParams.get("redirect") ?? "/dashboard";
+  const rawRedirect = searchParams.get("redirect") ?? "/dashboard";
+  const redirect = rawRedirect.startsWith("/") && !rawRedirect.startsWith("//") ? rawRedirect : "/dashboard";
+  const initialMode: Mode = searchParams.get("mode") === "signup" ? "signup" : "login";
 
-  const [mode, setMode] = useState<Mode>("login");
+  const { data: session } = useSession();
+  const [mode, setMode] = useState<Mode>(initialMode);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (session?.user && !loading) {
+      router.replace(redirect);
+    }
+  }, [session?.user, loading, redirect, router]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -37,6 +46,7 @@ export default function LoginClient() {
         if (err) throw new Error(err.message ?? "Invalid email or password.");
       }
       router.push(redirect);
+      router.refresh();
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
     } finally {
@@ -56,7 +66,7 @@ export default function LoginClient() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main className="flex-1 flex items-center justify-center px-4 py-16 bg-slate-50">
+      <main id="main-content" className="flex-1 flex items-center justify-center px-4 py-16 bg-slate-50">
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
 
@@ -119,7 +129,7 @@ export default function LoginClient() {
                   id="password"
                   type="password"
                   required
-                  minLength={8}
+                  minLength={mode === "signup" ? 8 : undefined}
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"

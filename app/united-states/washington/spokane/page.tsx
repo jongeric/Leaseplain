@@ -88,7 +88,7 @@ export default function SpokanePage() {
           { name: "Spokane", href: "https://leaseplain.com/united-states/washington/spokane" },
         ]} />
         <Navbar />
-        <main>
+        <main id="main-content">
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
               <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">

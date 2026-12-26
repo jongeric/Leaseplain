@@ -1,5 +1,10 @@
+// Cache per Worker isolate so we don't run 5 DDL round-trips on every auth request.
+let tablesEnsured = false;
+
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function ensureTables(d1: any): Promise<void> {
+  if (tablesEnsured) return;
+
   const stmts = [
     `CREATE TABLE IF NOT EXISTS user (
       id TEXT PRIMARY KEY,
@@ -56,4 +61,5 @@ export async function ensureTables(d1: any): Promise<void> {
   for (const sql of stmts) {
     await d1.prepare(sql).run();
   }
+  tablesEnsured = true;
 }

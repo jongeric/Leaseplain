@@ -1,16 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useRef, useEffect, useCallback } from "react";
+import { useState, useRef, useEffect, useCallback, useId } from "react";
 import { usePathname } from "next/navigation";
-import {
-  Menu, X, ChevronDown, ChevronRight,
-} from "lucide-react";
+import { Menu, X, ChevronDown, ChevronRight } from "lucide-react";
 import dynamic from "next/dynamic";
 import ThemeToggle from "@/components/ThemeToggle";
 import SiteSearch from "@/components/SiteSearch";
 
 // ─── Navigation data ────────────────────────────────────────────────────────
+
+type NavLink = { label: string; href: string };
 
 const NAV_LOCATIONS = {
   canada: {
@@ -27,7 +27,7 @@ const NAV_LOCATIONS = {
       { label: "Saskatchewan", href: "/canada/saskatchewan" },
       { label: "P.E.I.", href: "/canada/prince-edward-island" },
       { label: "Newfoundland", href: "/canada/newfoundland-and-labrador" },
-    ],
+    ] as NavLink[],
   },
   cities: [
     { label: "Toronto", href: "/canada/ontario/toronto" },
@@ -46,7 +46,7 @@ const NAV_LOCATIONS = {
     { label: "Kitchener", href: "/canada/ontario/kitchener" },
     { label: "Quebec City", href: "/canada/quebec/quebec-city" },
     { label: "Laval", href: "/canada/quebec/laval" },
-  ],
+  ] as NavLink[],
   us: {
     heading: "United States",
     hub: { label: "All United States", href: "/united-states" },
@@ -59,18 +59,18 @@ const NAV_LOCATIONS = {
       { label: "Washington", href: "/united-states/washington" },
       { label: "Georgia", href: "/united-states/georgia" },
       { label: "Pennsylvania", href: "/united-states/pennsylvania" },
-    ],
+    ] as NavLink[],
     cities: [
       { label: "Los Angeles", href: "/united-states/california/los-angeles" },
       { label: "New York City", href: "/united-states/new-york/new-york-city" },
       { label: "Miami", href: "/united-states/florida/miami" },
-    ],
+    ] as NavLink[],
     dataHubs: [
       { label: "Security deposit limits", href: "/united-states/security-deposit-limits-by-state" },
       { label: "Rent control", href: "/united-states/rent-control-by-state" },
       { label: "Eviction notice periods", href: "/united-states/eviction-notice-periods-by-state" },
       { label: "Landlord entry rules", href: "/united-states/landlord-entry-rules-by-state" },
-    ],
+    ] as NavLink[],
   },
 };
 
@@ -82,14 +82,14 @@ const NAV_LEASE_REVIEW = {
     { label: "Vancouver", href: "/lease-review/vancouver" },
     { label: "Alberta", href: "/lease-review/alberta" },
     { label: "Quebec", href: "/lease-review/quebec" },
-  ],
+  ] as NavLink[],
 };
 
 const NAV_TOOLS = [
   { label: "Rent Increase Calculator", href: "/tools/rent-increase-calculator", desc: "Is the increase legal?" },
   { label: "Deposit Return Calculator", href: "/tools/deposit-calculator", desc: "How much do I get back?" },
   { label: "Deposit Interest Calculator", href: "/tools/deposit-interest-calculator", desc: "Interest owed on your deposit" },
-  { label: "Above-Guideline Increase Checker", href: "/tools/agi-checker", desc: "Is the increase legal?" },
+  { label: "Above-Guideline Increase Checker", href: "/tools/agi-checker", desc: "Will an above-guideline raise hold up?" },
   { label: "When Can My Rent Be Raised?", href: "/tools/rent-increase-date-calculator", desc: "Earliest legal increase date" },
   { label: "Move-Out Notice Calculator", href: "/tools/move-out-notice-calculator", desc: "Last day to give notice" },
   { label: "Notice Period Calculator", href: "/tools/notice-period-calculator", desc: "How much notice is required?" },
@@ -100,6 +100,21 @@ const NAV_TOOLS = [
   { label: "Landlord Action Quiz", href: "/tools/landlord-quiz", desc: "Is my landlord allowed to?" },
   { label: "Tenant Rights Lookup", href: "/tools/tenant-rights-lookup", desc: "Rights by province" },
 ];
+
+// The 8 most useful tools shown in the desktop Tools dropdown (2 columns × 4).
+const NAV_TOOLS_FEATURED_HREFS = [
+  "/tools/rent-increase-calculator",
+  "/tools/deposit-calculator",
+  "/tools/clause-checker",
+  "/tools/move-out-notice-calculator",
+  "/tools/agi-checker",
+  "/tools/deposit-interest-calculator",
+  "/tools/eviction-notice-checker",
+  "/tools/notice-period-calculator",
+];
+const NAV_TOOLS_FEATURED = NAV_TOOLS_FEATURED_HREFS.map(
+  (href) => NAV_TOOLS.find((t) => t.href === href)!,
+);
 
 const NAV_CLAUSES = {
   hub: { label: "All Lease Clauses", href: "/lease-clauses" },
@@ -114,7 +129,7 @@ const NAV_CLAUSES = {
     { label: "Pets", href: "/lease-clause/pets" },
     { label: "Guests", href: "/lease-clause/guests" },
     { label: "Repairs", href: "/lease-clause/repairs" },
-  ],
+  ] as NavLink[],
 };
 
 const NAV_TENANT_RIGHTS = {
@@ -122,22 +137,35 @@ const NAV_TENANT_RIGHTS = {
     { label: "Tenant Rights", href: "/tenant-rights" },
     { label: "Canada Tenant Rights", href: "/tenant-rights/canada" },
     { label: "US Tenant Rights", href: "/tenant-rights/united-states" },
-  ],
+  ] as NavLink[],
   canada: [
     { label: "Ontario", href: "/tenant-rights/ontario" },
     { label: "Toronto", href: "/tenant-rights/toronto" },
     { label: "British Columbia", href: "/tenant-rights/british-columbia" },
     { label: "Alberta", href: "/tenant-rights/alberta" },
     { label: "Quebec", href: "/tenant-rights/quebec" },
-  ],
+  ] as NavLink[],
   topics: [
     { label: "Rent Increase Rules", href: "/tenant-rights/rent-increase-rules" },
     { label: "Breaking a Lease", href: "/tenant-rights/breaking-a-lease" },
     { label: "Landlord Responsibilities", href: "/tenant-rights/landlord-responsibilities" },
     { label: "Eviction Notices", href: "/tenant-rights/eviction-notices" },
     { label: "Repairs & Maintenance", href: "/tenant-rights/repairs-maintenance" },
-  ],
+  ] as NavLink[],
 };
+
+const NAV_LAWYERS = [
+  {
+    label: "Canada — Lawyers & Paralegals",
+    href: "/for-lawyers",
+    desc: "Canadian tenant-rights lawyers & Ontario paralegals",
+  },
+  {
+    label: "United States — Tenant Attorneys",
+    href: "/for-attorneys",
+    desc: "U.S. tenant-rights attorneys, legal aid & clinics",
+  },
+];
 
 const NAV_RESOURCES = [
   {
@@ -148,7 +176,7 @@ const NAV_RESOURCES = [
       { label: "How to Read a Lease", href: "/resources/how-to-read-a-lease" },
       { label: "Lease Agreement Explained", href: "/resources/lease-agreement-explained" },
       { label: "Lease vs Rental Agreement", href: "/resources/lease-vs-rental-agreement" },
-    ],
+    ] as NavLink[],
   },
   {
     heading: "Before You Sign",
@@ -158,7 +186,7 @@ const NAV_RESOURCES = [
       { label: "Lease Red Flags", href: "/resources/lease-red-flags" },
       { label: "Questions to Ask", href: "/resources/questions-before-signing" },
       { label: "Hidden Lease Fees", href: "/resources/hidden-lease-fees" },
-    ],
+    ] as NavLink[],
   },
   {
     heading: "AI Lease Review",
@@ -168,7 +196,7 @@ const NAV_RESOURCES = [
       { label: "AI vs Lawyer", href: "/resources/ai-lease-review-vs-lawyer" },
       { label: "Is AI Lease Review Accurate?", href: "/resources/is-ai-lease-review-accurate" },
       { label: "LeasePlain vs ChatGPT", href: "/resources/leaseplain-vs-chatgpt" },
-    ],
+    ] as NavLink[],
   },
   {
     heading: "Tenant Guides",
@@ -178,7 +206,7 @@ const NAV_RESOURCES = [
       { label: "Student Lease Guide", href: "/resources/student-lease-guide" },
       { label: "Condo Lease Guide", href: "/resources/condo-lease-guide" },
       { label: "Apartment Lease Guide", href: "/resources/apartment-lease-guide" },
-    ],
+    ] as NavLink[],
   },
   {
     heading: "Landlord Guides",
@@ -188,54 +216,103 @@ const NAV_RESOURCES = [
       { label: "Common Lease Mistakes", href: "/resources/landlord-lease-mistakes" },
       { label: "Should You Pay a Lawyer?", href: "/resources/should-you-pay-lawyer-review-lease" },
       { label: "Upload Lease for Review", href: "/resources/upload-lease-for-review" },
-    ],
+    ] as NavLink[],
   },
 ];
 
-// ─── MegaMenu wrapper ────────────────────────────────────────────────────────
+// Desktop Resources dropdown: 3 wider columns (groups stacked per column).
+const RESOURCE_COLUMNS: number[][] = [[0, 1], [3, 2], [4]];
 
-interface MegaMenuProps {
+// ─── Shared styles ───────────────────────────────────────────────────────────
+
+const TOP_LINK =
+  "relative inline-flex items-center gap-0.5 whitespace-nowrap shrink-0 rounded-md px-2 xl:px-2.5 h-9 text-sm font-medium transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-accent";
+
+function topState(active: boolean) {
+  return active
+    ? "text-ink after:absolute after:left-2 after:right-2 xl:after:left-2.5 xl:after:right-2.5 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-accent"
+    : "text-muted";
+}
+
+const PANEL_HEADING = "block px-2 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-subtle";
+const PANEL_LINK =
+  "flex items-center min-h-8 px-2 py-1.5 rounded-lg text-sm leading-snug text-muted hover:text-ink hover:bg-surface-3 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent";
+const PANEL_HUB =
+  "flex items-center gap-1 min-h-8 px-2 py-1.5 rounded-lg text-sm font-semibold text-ink hover:bg-surface-3 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent";
+const PANEL_FOOTER =
+  "flex items-center justify-between gap-2 min-h-10 px-4 text-sm font-semibold text-ink hover:bg-surface-3 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent";
+
+function PanelFooterLink({ href, label, close }: { href: string; label: string; close: () => void }) {
+  return (
+    <div className="mt-3 border-t border-line">
+      <Link href={href} onClick={close} className={PANEL_FOOTER + " pt-1"}>
+        {label}
+        <ChevronRight className="w-4 h-4 text-accent" aria-hidden="true" />
+      </Link>
+    </div>
+  );
+}
+
+// ─── Disclosure dropdown ─────────────────────────────────────────────────────
+// Accessible disclosure pattern: a button with aria-expanded/aria-controls that
+// reveals a panel of ordinary links (no role="menu"), so Tab order is natural.
+// The panel is positioned against the centered header container (which is
+// `relative`), and centered within it, so it can never clip past a viewport edge.
+
+type MenuKey = "tools" | "rights" | "locations" | "resources" | "lawyers";
+
+interface DisclosureProps {
+  menuKey: MenuKey;
   label: string;
   isActive: boolean;
+  open: boolean;
+  onToggle: () => void;
+  onClose: (returnFocus?: boolean) => void;
+  panelId: string;
+  /** "center" centers the panel in the header; "end" aligns a compact panel's right edge with its trigger. */
+  align?: "center" | "end";
+  panelClassName?: string;
   children: React.ReactNode;
 }
 
-function MegaMenu({ label, isActive, children }: MegaMenuProps) {
-  const [open, setOpen] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
+function Disclosure({ menuKey, label, isActive, open, onToggle, onClose, panelId, align = "center", panelClassName, children }: DisclosureProps) {
   const buttonRef = useRef<HTMLButtonElement>(null);
-
-  const close = useCallback(() => setOpen(false), []);
+  const wrapRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!open) return;
-    function handlePointer(e: MouseEvent) {
-      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
-        close();
-      }
+    function handlePointer(e: MouseEvent | TouchEvent) {
+      const target = e.target as Node;
+      const panel = document.getElementById(panelId);
+      if (wrapRef.current?.contains(target) || panel?.contains(target)) return;
+      onClose(false);
     }
     document.addEventListener("mousedown", handlePointer);
-    return () => document.removeEventListener("mousedown", handlePointer);
-  }, [open, close]);
+    document.addEventListener("touchstart", handlePointer);
+    return () => {
+      document.removeEventListener("mousedown", handlePointer);
+      document.removeEventListener("touchstart", handlePointer);
+    };
+  }, [open, onClose, panelId]);
 
   function handleKeyDown(e: React.KeyboardEvent) {
-    if (e.key === "Escape") {
-      close();
+    if (e.key === "Escape" && open) {
+      e.stopPropagation();
+      onClose(true);
       buttonRef.current?.focus();
     }
   }
 
   return (
-    <div ref={containerRef} className="relative" onKeyDown={handleKeyDown}>
+    <div ref={wrapRef} className={`flex items-center ${align === "end" ? "relative" : ""}`} onKeyDown={handleKeyDown} data-nav-menu={menuKey}>
       <button
         ref={buttonRef}
         type="button"
-        aria-haspopup="true"
         aria-expanded={open}
-        onClick={() => setOpen((v) => !v)}
-        className={`flex items-center gap-1 text-sm font-medium transition-colors hover:text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded px-1 ${
-          isActive ? "text-blue-600" : "text-slate-600"
-        }`}
+        aria-controls={panelId}
+        aria-current={isActive ? "page" : undefined}
+        onClick={onToggle}
+        className={`${TOP_LINK} ${topState(isActive || open)}`}
       >
         {label}
         <ChevronDown
@@ -243,17 +320,14 @@ function MegaMenu({ label, isActive, children }: MegaMenuProps) {
           aria-hidden="true"
         />
       </button>
-
-      {/* Always rendered for SEO; toggled with CSS visibility */}
       <div
-        role="menu"
-        className={`absolute left-0 top-full mt-2 z-50 bg-white rounded-2xl shadow-xl border border-slate-100 py-4 transition-all duration-150 ${
-          open
-            ? "opacity-100 translate-y-0 pointer-events-auto"
-            : "opacity-0 -translate-y-1 pointer-events-none"
-        }`}
-        style={{ minWidth: "min-content" }}
-        aria-hidden={!open}
+        id={panelId}
+        role="region"
+        aria-label={`${label} menu`}
+        hidden={!open}
+        className={`${
+          align === "end" ? "absolute right-0" : "absolute left-1/2 -translate-x-1/2"
+        } top-full mt-px z-50 max-w-[calc(100vw-2rem)] rounded-2xl border border-line bg-surface shadow-xl ${panelClassName ?? "pt-4 pb-0"} overflow-hidden`}
       >
         {children}
       </div>
@@ -261,222 +335,56 @@ function MegaMenu({ label, isActive, children }: MegaMenuProps) {
   );
 }
 
-// ─── Mega menu panel content ─────────────────────────────────────────────────
-
-function LocationsPanel({ close }: { close: () => void }) {
-  return (
-    <div className="flex gap-0 px-1" style={{ width: 940 }}>
-      {/* Canada provinces */}
-      <div className="px-4" style={{ minWidth: 180 }}>
-        <Link
-          href={NAV_LOCATIONS.canada.hub.href}
-          role="menuitem"
-          onClick={close}
-          className="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2 hover:text-blue-600 transition-colors"
-        >
-          {NAV_LOCATIONS.canada.heading}
-        </Link>
-        <Link
-          href={NAV_LOCATIONS.canada.hub.href}
-          role="menuitem"
-          onClick={close}
-          className="flex items-center gap-1 text-sm font-semibold text-blue-600 hover:underline mb-2"
-        >
-          {NAV_LOCATIONS.canada.hub.label}
-          <ChevronRight className="w-3 h-3" aria-hidden="true" />
-        </Link>
-        {NAV_LOCATIONS.canada.provinces.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="block px-1 py-1 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-          >
-            {l.label}
-          </Link>
-        ))}
-      </div>
-
-      <div className="w-px bg-slate-100 mx-1" />
-
-      {/* Canadian cities */}
-      <div className="px-4" style={{ minWidth: 190 }}>
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">
-          Canadian Cities
-        </p>
-        <div className="grid grid-cols-2 gap-x-2 gap-y-0">
-          {NAV_LOCATIONS.cities.map((c) => (
-            <Link
-              key={c.href}
-              href={c.href}
-              role="menuitem"
-              onClick={close}
-              className="block px-1 py-1 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-            >
-              {c.label}
-            </Link>
-          ))}
-        </div>
-        <Link
-          href="/locations"
-          role="menuitem"
-          onClick={close}
-          className="flex items-center gap-1 text-xs font-semibold text-blue-600 hover:underline mt-2 pl-1"
-        >
-          All locations
-          <ChevronRight className="w-3 h-3" aria-hidden="true" />
-        </Link>
-      </div>
-
-      <div className="w-px bg-slate-100 mx-1" />
-
-      {/* United States */}
-      <div className="px-4" style={{ minWidth: 230 }}>
-        <Link
-          href={NAV_LOCATIONS.us.hub.href}
-          role="menuitem"
-          onClick={close}
-          className="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2 hover:text-blue-600 transition-colors"
-        >
-          {NAV_LOCATIONS.us.heading}
-        </Link>
-        <Link
-          href={NAV_LOCATIONS.us.hub.href}
-          role="menuitem"
-          onClick={close}
-          className="flex items-center gap-1 text-sm font-semibold text-blue-600 hover:underline mb-2"
-        >
-          {NAV_LOCATIONS.us.hub.label}
-          <ChevronRight className="w-3 h-3" aria-hidden="true" />
-        </Link>
-        <div className="grid grid-cols-2 gap-x-2 gap-y-0">
-          {NAV_LOCATIONS.us.states.map((s) => (
-            <Link
-              key={s.href}
-              href={s.href}
-              role="menuitem"
-              onClick={close}
-              className="block px-1 py-1 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-            >
-              {s.label}
-            </Link>
-          ))}
-        </div>
-
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mt-3 mb-1">Compare by state</p>
-        {NAV_LOCATIONS.us.dataHubs.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="block px-1 py-1 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-          >
-            {l.label}
-          </Link>
-        ))}
-
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mt-3 mb-1">Cities</p>
-        <div className="flex flex-wrap gap-x-3 gap-y-0.5 pl-1">
-          {NAV_LOCATIONS.us.cities.map((c) => (
-            <Link
-              key={c.href}
-              href={c.href}
-              role="menuitem"
-              onClick={close}
-              className="text-sm text-slate-500 hover:text-blue-600 transition-colors"
-            >
-              {c.label}
-            </Link>
-          ))}
-        </div>
-      </div>
-
-      <div className="w-px bg-slate-100 mx-1" />
-
-      {/* Lease Review */}
-      <div className="px-4" style={{ minWidth: 160 }}>
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">
-          Lease Review
-        </p>
-        <Link
-          href={NAV_LEASE_REVIEW.hub.href}
-          role="menuitem"
-          onClick={close}
-          className="flex items-center gap-1 text-sm font-semibold text-blue-600 hover:underline mb-2"
-        >
-          {NAV_LEASE_REVIEW.hub.label}
-          <ChevronRight className="w-3 h-3" aria-hidden="true" />
-        </Link>
-        {NAV_LEASE_REVIEW.links.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="block px-1 py-1 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-          >
-            {l.label}
-          </Link>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function ClausesPanel({ close }: { close: () => void }) {
-  return (
-    <div className="px-4" style={{ width: 380 }}>
-      <Link
-        href={NAV_CLAUSES.hub.href}
-        role="menuitem"
-        onClick={close}
-        className="flex items-center gap-1 text-sm font-semibold text-blue-600 hover:underline mb-3 pb-3 border-b border-slate-100"
-      >
-        {NAV_CLAUSES.hub.label}
-        <ChevronRight className="w-3 h-3" aria-hidden="true" />
-      </Link>
-      <div className="grid grid-cols-2 gap-x-4 gap-y-0.5">
-        {NAV_CLAUSES.links.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="px-1 py-1.5 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-          >
-            {l.label}
-          </Link>
-        ))}
-      </div>
-    </div>
-  );
-}
+// ─── Dropdown panels ─────────────────────────────────────────────────────────
 
 function ToolsPanel({ close }: { close: () => void }) {
   return (
-    <div className="px-4" style={{ width: 400 }}>
-      <Link
-        href="/tools"
-        role="menuitem"
-        onClick={close}
-        className="flex items-center gap-1 text-sm font-semibold text-blue-600 hover:underline mb-3 pb-3 border-b border-slate-100"
-      >
-        All Free Tools
-        <ChevronRight className="w-3 h-3" aria-hidden="true" />
-      </Link>
-      <div className="grid grid-cols-1 gap-0.5">
-        {NAV_TOOLS.map((t) => (
+    <div className="w-[640px] max-w-full">
+      <div className="grid grid-cols-2 gap-x-3 gap-y-0.5 px-3">
+        {NAV_TOOLS_FEATURED.map((t) => (
           <Link
             key={t.href}
             href={t.href}
-            role="menuitem"
             onClick={close}
-            className="flex items-center justify-between px-2 py-2 rounded-lg hover:bg-slate-50 transition-colors group"
+            className="flex flex-col justify-center min-h-12 px-3 py-1.5 rounded-lg hover:bg-surface-3 transition-colors group focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
-            <span className="text-sm text-slate-700 group-hover:text-blue-600 transition-colors font-medium">{t.label}</span>
-            <span className="text-xs text-slate-400 group-hover:text-slate-500 ml-3 shrink-0">{t.desc}</span>
+            <span className="text-sm font-medium text-ink">{t.label}</span>
+            <span className="text-xs text-subtle">{t.desc}</span>
+          </Link>
+        ))}
+      </div>
+      <PanelFooterLink href="/tools" label={`All ${NAV_TOOLS.length} Free Tools`} close={close} />
+    </div>
+  );
+}
+
+function Column({ heading, headingHref, hub, links, close, twoCol = false }: {
+  heading: string;
+  headingHref?: string;
+  hub?: NavLink;
+  links: NavLink[];
+  close: () => void;
+  twoCol?: boolean;
+}) {
+  return (
+    <div className="min-w-0">
+      {headingHref ? (
+        <Link href={headingHref} onClick={close} className={PANEL_HEADING + " hover:text-ink transition-colors"}>
+          {heading}
+        </Link>
+      ) : (
+        <p className={PANEL_HEADING}>{heading}</p>
+      )}
+      {hub && (
+        <Link href={hub.href} onClick={close} className={PANEL_HUB}>
+          {hub.label}
+          <ChevronRight className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+        </Link>
+      )}
+      <div className={twoCol ? "grid grid-cols-2 gap-x-2" : "flex flex-col"}>
+        {links.map((l) => (
+          <Link key={l.href} href={l.href} onClick={close} className={PANEL_LINK}>
+            {l.label}
           </Link>
         ))}
       </div>
@@ -486,57 +394,81 @@ function ToolsPanel({ close }: { close: () => void }) {
 
 function TenantRightsPanel({ close }: { close: () => void }) {
   return (
-    <div className="flex gap-0 px-1" style={{ width: 560 }}>
-      {/* Main hubs */}
-      <div className="px-4" style={{ minWidth: 160 }}>
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Overview</p>
-        {NAV_TENANT_RIGHTS.hubs.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="block px-1 py-1.5 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors font-medium"
-          >
-            {l.label}
-          </Link>
-        ))}
+    <div className="w-[860px] max-w-full">
+      <div className="grid grid-cols-[1.1fr_1fr_1.25fr_1.35fr] gap-x-4 px-3">
+        <Column heading="Overview" links={NAV_TENANT_RIGHTS.hubs} close={close} />
+        <div className="border-l border-line pl-4">
+          <Column heading="Canada" links={NAV_TENANT_RIGHTS.canada} close={close} />
+        </div>
+        <div className="border-l border-line pl-4">
+          <Column heading="Key Topics" links={NAV_TENANT_RIGHTS.topics} close={close} />
+        </div>
+        <div className="border-l border-line pl-4">
+          <Column heading="Lease Clauses" hub={NAV_CLAUSES.hub} links={NAV_CLAUSES.links} close={close} />
+        </div>
       </div>
+      <PanelFooterLink href="/tenant-rights" label="All Tenant Rights" close={close} />
+    </div>
+  );
+}
 
-      <div className="w-px bg-slate-100 mx-1" />
-
-      {/* Canada provinces */}
-      <div className="px-4" style={{ minWidth: 160 }}>
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Canada</p>
-        {NAV_TENANT_RIGHTS.canada.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="block px-1 py-1.5 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-          >
-            {l.label}
-          </Link>
-        ))}
+function LocationsPanel({ close }: { close: () => void }) {
+  return (
+    <div className="w-[720px] max-w-full">
+      <div className="grid grid-cols-2 gap-x-4 px-3">
+        <Column
+          heading={NAV_LOCATIONS.canada.heading}
+          headingHref={NAV_LOCATIONS.canada.hub.href}
+          hub={NAV_LOCATIONS.canada.hub}
+          links={NAV_LOCATIONS.canada.provinces}
+          close={close}
+        />
+        <div className="border-l border-line pl-4">
+          <Column
+            heading={NAV_LOCATIONS.us.heading}
+            headingHref={NAV_LOCATIONS.us.hub.href}
+            hub={NAV_LOCATIONS.us.hub}
+            links={NAV_LOCATIONS.us.states}
+            close={close}
+            twoCol
+          />
+          <p className={PANEL_HEADING + " mt-2"}>Compare by state</p>
+          <div className="flex flex-col">
+            {NAV_LOCATIONS.us.dataHubs.map((l) => (
+              <Link key={l.href} href={l.href} onClick={close} className={PANEL_LINK}>
+                {l.label}
+              </Link>
+            ))}
+          </div>
+        </div>
       </div>
+      <PanelFooterLink href="/locations" label="All cities & locations" close={close} />
+    </div>
+  );
+}
 
-      <div className="w-px bg-slate-100 mx-1" />
-
-      {/* Key topics */}
-      <div className="px-4" style={{ minWidth: 180 }}>
-        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Key Topics</p>
-        {NAV_TENANT_RIGHTS.topics.map((l) => (
-          <Link
-            key={l.href}
-            href={l.href}
-            role="menuitem"
-            onClick={close}
-            className="block px-1 py-1.5 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors"
-          >
-            {l.label}
-          </Link>
-        ))}
+function LawyersPanel({ close, pathname }: { close: () => void; pathname: string }) {
+  return (
+    <div className="w-[360px] max-w-full px-2">
+      <p className={PANEL_HEADING + " px-3"}>Get listed by country</p>
+      <div className="flex flex-col gap-0.5">
+        {NAV_LAWYERS.map((l) => {
+          const active = pathname === l.href || pathname.startsWith(l.href + "/");
+          return (
+            <Link
+              key={l.href}
+              href={l.href}
+              onClick={close}
+              aria-current={active ? "page" : undefined}
+              className={`flex flex-col justify-center min-h-12 px-3 py-2 rounded-lg transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                active ? "bg-surface-3" : "hover:bg-surface-3"
+              }`}
+            >
+              <span className={`text-sm font-medium ${active ? "text-accent" : "text-ink"}`}>{l.label}</span>
+              <span className="text-xs text-subtle">{l.desc}</span>
+            </Link>
+          );
+        })}
       </div>
     </div>
   );
@@ -544,33 +476,29 @@ function TenantRightsPanel({ close }: { close: () => void }) {
 
 function ResourcesPanel({ close }: { close: () => void }) {
   return (
-    <div className="flex gap-0 px-1" style={{ width: 820 }}>
-      {NAV_RESOURCES.map((cat, i) => (
-        <div key={cat.heading} className="flex">
-          {i > 0 && <div className="w-px bg-slate-100 mx-1" />}
-          <div className="px-4" style={{ minWidth: 155 }}>
-            <Link
-              href={cat.hub}
-              role="menuitem"
-              onClick={close}
-              className="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2 hover:text-blue-600 transition-colors"
-            >
-              {cat.heading}
-            </Link>
-            {cat.links.map((l) => (
-              <Link
-                key={l.href}
-                href={l.href}
-                role="menuitem"
-                onClick={close}
-                className="block px-1 py-1.5 text-sm text-slate-700 hover:text-blue-600 hover:bg-slate-50 rounded-lg transition-colors leading-tight"
-              >
-                {l.label}
-              </Link>
-            ))}
+    <div className="w-[780px] max-w-full">
+      <div className="grid grid-cols-3 gap-x-4 px-3">
+        {RESOURCE_COLUMNS.map((group, ci) => (
+          <div key={ci} className={`flex flex-col gap-3 min-w-0 ${ci > 0 ? "border-l border-line pl-4" : ""}`}>
+            {group.map((idx) => {
+              const cat = NAV_RESOURCES[idx];
+              return (
+                <Column key={cat.heading} heading={cat.heading} headingHref={cat.hub} links={cat.links} close={close} />
+              );
+            })}
+            {ci === RESOURCE_COLUMNS.length - 1 && (
+              <div>
+                <p className={PANEL_HEADING}>From the blog</p>
+                <Link href="/blog" onClick={close} className={PANEL_HUB}>
+                  Blog
+                  <ChevronRight className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+                </Link>
+              </div>
+            )}
           </div>
-        </div>
-      ))}
+        ))}
+      </div>
+      <PanelFooterLink href="/resources" label="All Resources" close={close} />
     </div>
   );
 }
@@ -584,8 +512,9 @@ interface MobileSection {
 }
 
 // Signed-out links render immediately (same markup the server sends). The auth
-// client then loads once the browser is idle and swaps in Dashboard / Sign out
-// for signed-in users, so it no longer sits in every page's first-load JS.
+// client then loads once the browser is idle and swaps in the Account menu /
+// Dashboard + Sign out for signed-in users, so it no longer sits in every
+// page's first-load JS.
 const NavAuth = dynamic(() => import("@/components/NavAuth"), { ssr: false });
 
 function NavAuthSlot({
@@ -597,21 +526,31 @@ function NavAuthSlot({
   pathname: string | null;
   closeMobile?: () => void;
 }) {
+  const isAuthAwarePath =
+    pathname === "/dashboard" ||
+    pathname === "/login" ||
+    pathname === "/signup" ||
+    pathname === "/upload" ||
+    Boolean(pathname?.startsWith("/analysis/"));
   const [ready, setReady] = useState(false);
   useEffect(() => {
+    if (isAuthAwarePath) {
+      setReady(true);
+      return;
+    }
     type IdleWindow = Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number };
     const w = window as IdleWindow;
     if (typeof w.requestIdleCallback === "function") {
-      w.requestIdleCallback(() => setReady(true), { timeout: 3000 });
+      w.requestIdleCallback(() => setReady(true), { timeout: 1500 });
       return;
     }
-    const t = setTimeout(() => setReady(true), 1500);
+    const t = setTimeout(() => setReady(true), 800);
     return () => clearTimeout(t);
-  }, []);
+  }, [isAuthAwarePath]);
   if (ready) return <NavAuth variant={variant} pathname={pathname} closeMobile={closeMobile} />;
   if (variant === "desktop") {
     return (
-      <Link href="/login" className="text-sm font-medium text-muted hover:text-ink transition-colors">
+      <Link href="/login" className="text-sm font-medium text-muted hover:text-ink transition-colors whitespace-nowrap shrink-0 px-1">
         Log in
       </Link>
     );
@@ -628,21 +567,51 @@ function NavAuthSlot({
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
+  const [openMenu, setOpenMenu] = useState<MenuKey | null>(null);
   const pathname = usePathname();
+  const mobileBtnRef = useRef<HTMLButtonElement>(null);
+  const idBase = useId();
 
-  const closeMobile = () => {
+  const closeMobile = useCallback(() => {
     setMobileOpen(false);
     setExpanded(null);
-  };
+  }, []);
+
+  const closeMenu = useCallback(() => setOpenMenu(null), []);
+
+  // Close any open desktop dropdown (and the mobile menu) on route change.
+  // Adjusting state during render when the route changes avoids an extra effect pass.
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    setOpenMenu(null);
+    setMobileOpen(false);
+    setExpanded(null);
+  }
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        closeMobile();
+        mobileBtnRef.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [mobileOpen, closeMobile]);
 
   const toggle = (key: string) => setExpanded((v) => (v === key ? null : key));
+  const toggleMenu = (key: MenuKey) => setOpenMenu((v) => (v === key ? null : key));
 
-  const isLocationActive = pathname.startsWith("/canada") || pathname.startsWith("/united-states") || pathname === "/locations" || pathname.startsWith("/lease-review");
-  const isClausesActive = pathname.startsWith("/lease-clause");
-  const isRightsActive = pathname.startsWith("/tenant-rights");
-  const isResourcesActive = pathname.startsWith("/resources");
-  const isToolsActive = pathname.startsWith("/tools");
-  const isBlogActive = pathname.startsWith("/blog");
+  const p = pathname ?? "";
+  const isAnalyzerActive = p === "/lease-analyzer" || p === "/upload" || p.startsWith("/analysis/");
+  const isToolsActive = p.startsWith("/tools");
+  const isRightsActive = p.startsWith("/tenant-rights") || p.startsWith("/lease-clause");
+  const isLocationActive =
+    p.startsWith("/canada") || p.startsWith("/united-states") || p === "/locations" || p.startsWith("/lease-review");
+  const isResourcesActive = p.startsWith("/resources") || p.startsWith("/blog");
+  const isLawyersActive = p.startsWith("/for-lawyers") || p.startsWith("/for-attorneys");
 
   function MobileLinks({ links }: { links: { label: string; href: string }[] }) {
     return (
@@ -721,15 +690,18 @@ export default function Navbar() {
     },
   ];
 
+  const panelId = (k: MenuKey) => `${idBase}-nav-${k}`;
+
   return (
     <header className="sticky top-0 z-50 bg-surface/85 backdrop-blur-md border-b border-line">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      {/* `relative`: dropdown panels are positioned against this centered container */}
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 flex items-center h-16 gap-4 xl:gap-6">
 
         {/* Logo */}
         <Link
           href="/"
           aria-label="LeasePlain home"
-          className="flex items-center font-display font-bold text-xl tracking-tight select-none shrink-0"
+          className="flex items-center font-display font-bold text-xl tracking-tight select-none shrink-0 mr-auto xl:mr-0"
         >
           <span className="text-ink">Lease</span>
           <span className="text-accent">Plain</span>
@@ -737,90 +709,82 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop nav */}
-        <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-1">
+        <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-0.5 xl:gap-1 min-w-0">
           <Link
             href="/lease-analyzer"
-            className={`px-2.5 py-1.5 text-sm font-medium transition-colors hover:text-ink rounded ${
-              pathname === "/lease-analyzer" ? "text-brand" : "text-muted"
-            }`}
+            aria-current={isAnalyzerActive ? "page" : undefined}
+            className={`${TOP_LINK} ${topState(isAnalyzerActive)}`}
           >
             Lease Analyzer
           </Link>
 
-          <MegaMenu label="Free Tools" isActive={isToolsActive}>
-            <ToolsPanel close={() => {}} />
-          </MegaMenu>
+          <Disclosure menuKey="tools" label="Tools" isActive={isToolsActive} open={openMenu === "tools"} onToggle={() => toggleMenu("tools")} onClose={closeMenu} panelId={panelId("tools")}>
+            <ToolsPanel close={closeMenu} />
+          </Disclosure>
 
-          <MegaMenu label="Locations" isActive={isLocationActive}>
-            <LocationsPanel close={() => {}} />
-          </MegaMenu>
+          <Disclosure menuKey="rights" label="Tenant Rights" isActive={isRightsActive} open={openMenu === "rights"} onToggle={() => toggleMenu("rights")} onClose={closeMenu} panelId={panelId("rights")}>
+            <TenantRightsPanel close={closeMenu} />
+          </Disclosure>
 
-          <MegaMenu label="Lease Clauses" isActive={isClausesActive}>
-            <ClausesPanel close={() => {}} />
-          </MegaMenu>
+          <Disclosure menuKey="locations" label="Locations" isActive={isLocationActive} open={openMenu === "locations"} onToggle={() => toggleMenu("locations")} onClose={closeMenu} panelId={panelId("locations")}>
+            <LocationsPanel close={closeMenu} />
+          </Disclosure>
 
-          <MegaMenu label="Tenant Rights" isActive={isRightsActive}>
-            <TenantRightsPanel close={() => {}} />
-          </MegaMenu>
+          <Disclosure menuKey="resources" label="Resources" isActive={isResourcesActive} open={openMenu === "resources"} onToggle={() => toggleMenu("resources")} onClose={closeMenu} panelId={panelId("resources")}>
+            <ResourcesPanel close={closeMenu} />
+          </Disclosure>
 
-          <MegaMenu label="Resources" isActive={isResourcesActive}>
-            <ResourcesPanel close={() => {}} />
-          </MegaMenu>
-
-          <Link
-            href="/blog"
-            className={`px-2.5 py-1.5 text-sm font-medium transition-colors hover:text-ink rounded ${
-              isBlogActive ? "text-brand" : "text-muted"
-            }`}
+          <Disclosure
+            menuKey="lawyers"
+            label="For Lawyers"
+            isActive={isLawyersActive}
+            open={openMenu === "lawyers"}
+            onToggle={() => toggleMenu("lawyers")}
+            onClose={closeMenu}
+            panelId={panelId("lawyers")}
+            align="end"
+            panelClassName="py-3"
           >
-            Blog
-          </Link>
-
-          <Link
-            href="/for-lawyers"
-            className={`px-2.5 py-1.5 text-sm font-semibold transition-colors rounded ${
-              pathname === "/for-lawyers" ? "text-brand" : "text-brand hover:text-brand-hover"
-            }`}
-          >
-            For Lawyers
-          </Link>
-
-          <Link
-            href="/contact"
-            className={`px-2.5 py-1.5 text-sm font-medium transition-colors hover:text-ink rounded ${
-              pathname === "/contact" ? "text-brand" : "text-muted"
-            }`}
-          >
-            Contact
-          </Link>
+            <LawyersPanel close={closeMenu} pathname={p} />
+          </Disclosure>
         </nav>
 
         {/* Desktop right */}
-        <div className="hidden xl:flex items-center gap-3">
-          <SiteSearch variant="bar" />
+        <div className="hidden xl:flex items-center gap-2 shrink-0 ml-auto">
+          <SiteSearch variant="icon" />
           <ThemeToggle />
           <NavAuthSlot variant="desktop" pathname={pathname} />
           <Link
             href="/upload"
-            className="inline-flex items-center gap-1.5 bg-accent text-accent-fg text-sm font-semibold px-4 py-2.5 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 bg-accent text-accent-fg text-sm font-semibold px-3.5 h-9 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ml-1"
           >
             Check My Lease
           </Link>
         </div>
 
-        {/* Mobile controls */}
-        <div className="xl:hidden flex items-center gap-1">
+        {/* Compact controls (< 1280px): 1024–1279px also shows Log in + Check My Lease beside the menu button */}
+        <div className="xl:hidden flex items-center gap-1 sm:gap-2 shrink-0">
           <SiteSearch variant="icon" />
           <ThemeToggle />
+          <div className="hidden lg:flex items-center gap-3 ml-1">
+            <NavAuthSlot variant="desktop" pathname={pathname} />
+            <Link
+              href="/upload"
+              className="inline-flex items-center whitespace-nowrap shrink-0 bg-accent text-accent-fg text-sm font-semibold px-3.5 h-9 rounded-lg hover:opacity-90 transition-opacity shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            >
+              Check My Lease
+            </Link>
+          </div>
           <button
-          type="button"
-          className="p-2 text-muted hover:text-ink rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
-          onClick={() => setMobileOpen((v) => !v)}
-          aria-label={mobileOpen ? "Close menu" : "Open menu"}
-          aria-expanded={mobileOpen}
-          aria-controls="mobile-menu"
-        >
-          {mobileOpen ? <X className="w-5 h-5" aria-hidden="true" /> : <Menu className="w-5 h-5" aria-hidden="true" />}
+            ref={mobileBtnRef}
+            type="button"
+            className="p-2 text-muted hover:text-ink rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+            onClick={() => setMobileOpen((v) => !v)}
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-menu"
+          >
+            {mobileOpen ? <X className="w-5 h-5" aria-hidden="true" /> : <Menu className="w-5 h-5" aria-hidden="true" />}
           </button>
         </div>
       </div>
@@ -859,9 +823,43 @@ export default function Navbar() {
               Blog
             </Link>
 
-            <Link href="/for-lawyers" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-semibold text-brand hover:bg-brand-soft">
-              For Lawyers
-            </Link>
+            <div>
+              <button
+                type="button"
+                onClick={() => toggle("lawyers")}
+                aria-expanded={expanded === "lawyers"}
+                className={`w-full flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-medium hover:bg-slate-50 ${
+                  isLawyersActive ? "text-ink" : "text-slate-700"
+                }`}
+              >
+                For Lawyers
+                <ChevronDown
+                  className={`w-4 h-4 text-slate-400 transition-transform duration-150 ${expanded === "lawyers" ? "rotate-180" : ""}`}
+                  aria-hidden="true"
+                />
+              </button>
+              {expanded === "lawyers" && (
+                <div className="ml-3 pl-3 border-l-2 border-slate-100 mt-1 mb-2 flex flex-col gap-0.5">
+                  {NAV_LAWYERS.map((l) => {
+                    const active = p === l.href || p.startsWith(l.href + "/");
+                    return (
+                      <Link
+                        key={l.href}
+                        href={l.href}
+                        onClick={closeMobile}
+                        aria-current={active ? "page" : undefined}
+                        className={`flex flex-col justify-center min-h-11 py-2 px-2 rounded-md hover:bg-slate-50 ${
+                          active ? "bg-slate-50" : ""
+                        }`}
+                      >
+                        <span className={`text-sm font-medium ${active ? "text-accent" : "text-ink"}`}>{l.label}</span>
+                        <span className="text-xs text-subtle">{l.desc}</span>
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
 
             <Link href="/partners" onClick={closeMobile} className="py-2.5 px-3 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">
               Partners

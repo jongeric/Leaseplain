@@ -101,7 +101,7 @@ export default function AnalysisContent({
     if (cached) {
       try {
         const parsed = JSON.parse(cached);
-        setRuleBasedFallback(parsed.ruleBasedFallback ?? false);
+        setRuleBasedFallback(Boolean(parsed.ruleBasedFallback));
         setAnalysis({ id, createdAt: new Date().toISOString(), ...parsed });
         setLoading(false);
         return;
@@ -110,16 +110,18 @@ export default function AnalysisContent({
 
     // Fall back to fetching from D1 via API
     fetch(`/api/analysis/${id}`)
-      .then((r) => r.ok ? r.json() : null)
+      .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
-        if (data) setAnalysis(data);
+        if (data) {
+          setRuleBasedFallback(Boolean(data.ruleBasedFallback));
+          setAnalysis(data);
+        }
       })
       .finally(() => setLoading(false));
   }, [id]);
 
   // Analytics: fire lease_analysis_completed once, when the result first
-  // renders after a fresh upload (the upload page leaves a pending marker; it
-  // is consumed here, so revisits/reloads and StrictMode re-runs don't re-fire).
+  // renders after a fresh upload.
   useEffect(() => {
     if (analysis) consumePendingAnalysisCompleted(id);
   }, [analysis, id]);
@@ -198,38 +200,40 @@ export default function AnalysisContent({
       </section>
 
       {/* 2. Key Financial Terms */}
-      <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
-        <div className="flex items-center gap-2 mb-4">
-          <div className="w-8 h-8 rounded-lg bg-green-50 flex items-center justify-center">
-            <DollarSign className="w-4 h-4 text-green-600" />
+      {(isTeaser || analysis.financialTerms.length > 0) && (
+        <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+          <div className="flex items-center gap-2 mb-4">
+            <div className="w-8 h-8 rounded-lg bg-green-50 flex items-center justify-center">
+              <DollarSign className="w-4 h-4 text-green-600" />
+            </div>
+            <h2 className="font-bold text-slate-900">Key Financial Terms</h2>
           </div>
-          <h2 className="font-bold text-slate-900">Key Financial Terms</h2>
-        </div>
-        {isTeaser ? (
-          <LockedSection>
+          {isTeaser ? (
+            <LockedSection>
+              <div className="flex flex-col gap-2">
+                {analysis.financialTerms.slice(0, 4).map((term, i) => (
+                  <div key={`${term.label}-${i}`} className="flex justify-between py-2.5 border-b border-slate-50 last:border-0">
+                    <span className="text-sm font-medium text-slate-600">{term.label}</span>
+                    <span className="text-sm font-semibold text-slate-900">{term.value}</span>
+                  </div>
+                ))}
+              </div>
+            </LockedSection>
+          ) : (
             <div className="flex flex-col gap-2">
-              {analysis.financialTerms.slice(0, 4).map((term) => (
-                <div key={term.label} className="flex justify-between py-2.5 border-b border-slate-50 last:border-0">
-                  <span className="text-sm font-medium text-slate-600">{term.label}</span>
-                  <span className="text-sm font-semibold text-slate-900">{term.value}</span>
+              {analysis.financialTerms.map((term, i) => (
+                <div key={`${term.label}-${i}`} className="flex flex-col sm:flex-row sm:items-start justify-between gap-1 py-2.5 border-b border-slate-50 last:border-0">
+                  <span className="text-sm font-medium text-slate-600 sm:w-48 flex-shrink-0">{term.label}</span>
+                  <div className="flex-1">
+                    <span className="text-sm font-semibold text-slate-900">{term.value}</span>
+                    {term.note && <p className="text-xs text-slate-400 mt-0.5">{term.note}</p>}
+                  </div>
                 </div>
               ))}
             </div>
-          </LockedSection>
-        ) : (
-          <div className="flex flex-col gap-2">
-            {analysis.financialTerms.map((term) => (
-              <div key={term.label} className="flex flex-col sm:flex-row sm:items-start justify-between gap-1 py-2.5 border-b border-slate-50 last:border-0">
-                <span className="text-sm font-medium text-slate-600 sm:w-48 flex-shrink-0">{term.label}</span>
-                <div className="flex-1">
-                  <span className="text-sm font-semibold text-slate-900">{term.value}</span>
-                  {term.note && <p className="text-xs text-slate-400 mt-0.5">{term.note}</p>}
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-      </section>
+          )}
+        </section>
+      )}
 
       {/* 3. Red Flags */}
       <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
@@ -248,8 +252,8 @@ export default function AnalysisContent({
           </div>
         ) : (
           <div className="flex flex-col gap-3">
-            {analysis.redFlags.map((flag) => (
-              <div key={flag.title} className={`rounded-xl border p-4 ${severityColors[flag.severity]}`}>
+            {analysis.redFlags.map((flag, i) => (
+              <div key={`${flag.title}-${i}`} className={`rounded-xl border p-4 ${severityColors[flag.severity]}`}>
                 <div className="flex items-center justify-between mb-1.5">
                   <span className="font-semibold text-sm">{flag.title}</span>
                   <span className={`text-xs font-bold px-2 py-0.5 rounded-full ${severityBadge[flag.severity]}`}>
@@ -263,89 +267,95 @@ export default function AnalysisContent({
         )}
       </section>
 
-      {/* 4. Unclear Clauses */}
-      <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
-        <div className="flex items-center gap-2 mb-4">
-          <div className="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center">
-            <HelpCircle className="w-4 h-4 text-amber-500" />
+      {/* 4. Unclear Clauses — hidden when empty */}
+      {(isTeaser || analysis.unclearClauses.length > 0) && (
+        <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+          <div className="flex items-center gap-2 mb-4">
+            <div className="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center">
+              <HelpCircle className="w-4 h-4 text-amber-500" />
+            </div>
+            <h2 className="font-bold text-slate-900">Unclear or Missing Clauses</h2>
           </div>
-          <h2 className="font-bold text-slate-900">Unclear or Missing Clauses</h2>
-        </div>
-        {isTeaser ? (
-          <PaywallOverlay count={analysis.unclearClauses.length} noun="unclear clause" />
-        ) : (
-          <div className="flex flex-col gap-3">
-            {analysis.unclearClauses.map((clause) => (
-              <div key={clause.title} className="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <p className="font-semibold text-amber-900 text-sm mb-1">{clause.title}</p>
-                <p className="text-sm text-amber-800 leading-relaxed">{clause.description}</p>
-              </div>
-            ))}
-          </div>
-        )}
-      </section>
+          {isTeaser ? (
+            <PaywallOverlay count={analysis.unclearClauses.length} noun="unclear clause" />
+          ) : (
+            <div className="flex flex-col gap-3">
+              {analysis.unclearClauses.map((clause, i) => (
+                <div key={`${clause.title}-${i}`} className="bg-amber-50 border border-amber-100 rounded-xl p-4">
+                  <p className="font-semibold text-amber-900 text-sm mb-1">{clause.title}</p>
+                  <p className="text-sm text-amber-800 leading-relaxed">{clause.description}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
 
-      {/* 5. Questions to Ask */}
-      <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
-        <div className="flex items-center gap-2 mb-4">
-          <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center">
-            <Lightbulb className="w-4 h-4 text-blue-500" />
+      {/* 5. Questions to Ask — hidden when empty */}
+      {(isTeaser || analysis.questionsToAsk.length > 0) && (
+        <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+          <div className="flex items-center gap-2 mb-4">
+            <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center">
+              <Lightbulb className="w-4 h-4 text-blue-500" />
+            </div>
+            <h2 className="font-bold text-slate-900">Questions to Ask Before Signing</h2>
           </div>
-          <h2 className="font-bold text-slate-900">Questions to Ask Before Signing</h2>
-        </div>
-        {isTeaser ? (
-          <LockedSection>
+          {isTeaser ? (
+            <LockedSection>
+              <ul className="flex flex-col gap-2">
+                {analysis.questionsToAsk.slice(0, 3).map((q, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
+                    <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-700 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
+                    {q}
+                  </li>
+                ))}
+              </ul>
+            </LockedSection>
+          ) : (
             <ul className="flex flex-col gap-2">
-              {analysis.questionsToAsk.slice(0, 3).map((q, i) => (
+              {analysis.questionsToAsk.map((q, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
                   <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-700 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
                   {q}
                 </li>
               ))}
             </ul>
-          </LockedSection>
-        ) : (
-          <ul className="flex flex-col gap-2">
-            {analysis.questionsToAsk.map((q, i) => (
-              <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
-                <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-700 text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
-                {q}
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+          )}
+        </section>
+      )}
 
-      {/* 6. Negotiation Suggestions */}
-      <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
-        <div className="flex items-center gap-2 mb-4">
-          <div className="w-8 h-8 rounded-lg bg-purple-50 flex items-center justify-center">
-            <ShieldCheck className="w-4 h-4 text-purple-500" />
+      {/* 6. Negotiation Suggestions — hidden when empty */}
+      {(isTeaser || analysis.negotiationSuggestions.length > 0) && (
+        <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
+          <div className="flex items-center gap-2 mb-4">
+            <div className="w-8 h-8 rounded-lg bg-purple-50 flex items-center justify-center">
+              <ShieldCheck className="w-4 h-4 text-purple-500" />
+            </div>
+            <h2 className="font-bold text-slate-900">Tenant-Friendly Negotiation Suggestions</h2>
           </div>
-          <h2 className="font-bold text-slate-900">Tenant-Friendly Negotiation Suggestions</h2>
-        </div>
-        {isTeaser ? (
-          <LockedSection>
+          {isTeaser ? (
+            <LockedSection>
+              <ul className="flex flex-col gap-2.5">
+                {analysis.negotiationSuggestions.slice(0, 3).map((s, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
+                    <CheckCircle className="w-4 h-4 text-purple-400 flex-shrink-0 mt-0.5" />
+                    {s}
+                  </li>
+                ))}
+              </ul>
+            </LockedSection>
+          ) : (
             <ul className="flex flex-col gap-2.5">
-              {analysis.negotiationSuggestions.slice(0, 3).map((s, i) => (
+              {analysis.negotiationSuggestions.map((s, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
                   <CheckCircle className="w-4 h-4 text-purple-400 flex-shrink-0 mt-0.5" />
                   {s}
                 </li>
               ))}
             </ul>
-          </LockedSection>
-        ) : (
-          <ul className="flex flex-col gap-2.5">
-            {analysis.negotiationSuggestions.map((s, i) => (
-              <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
-                <CheckCircle className="w-4 h-4 text-purple-400 flex-shrink-0 mt-0.5" />
-                {s}
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+          )}
+        </section>
+      )}
     </div>
   );
 }

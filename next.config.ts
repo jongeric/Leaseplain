@@ -50,10 +50,26 @@ const nextConfig: NextConfig = {
       { source: "/resources/lease-basics", destination: "/resources#lease-basics", statusCode: 301 },
       { source: "/resources/tenant-guides", destination: "/resources#tenant-guides", statusCode: 301 },
       { source: "/tenant-guides", destination: "/resources#tenant-guides", statusCode: 301 },
+      // Convenience route for users navigating directly to /signup
+      { source: "/signup", destination: "/login?mode=signup", permanent: false },
     ];
   },
   // Required for Cloudflare Pages deployment via OpenNext
   async headers() {
+    const noStorePrivate = [
+      {
+        key: "Cache-Control",
+        value: "private, no-store, no-cache, must-revalidate",
+      },
+      {
+        key: "Pragma",
+        value: "no-cache",
+      },
+      {
+        key: "X-Robots-Tag",
+        value: "noindex, nofollow",
+      },
+    ];
     return [
       {
         source: "/(.*)",
@@ -68,6 +84,11 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Never cache auth/API endpoints or private user pages in browser or CDN caches
+      { source: "/api/:path*", headers: noStorePrivate },
+      { source: "/dashboard", headers: noStorePrivate },
+      { source: "/dashboard/:path*", headers: noStorePrivate },
+      { source: "/analysis/:path*", headers: noStorePrivate },
     ];
   },
 };

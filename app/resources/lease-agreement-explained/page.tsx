@@ -121,7 +121,7 @@ export default function LeaseAgreementExplainedPage() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -170,7 +170,6 @@ export default function LeaseAgreementExplainedPage() {
                   </div>
                 </div>
               ))}
-            </div>
 
               <div className="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">
                 <p className="font-semibold text-slate-900 mb-1">Which guide do you need?</p>This page explains what each common lease clause means. For a step-by-step method to check a lease before signing, see <Link href="/resources/how-to-read-a-lease" className="text-blue-600 hover:underline">how to read a lease</Link>. In Ontario, most leases must use the government form: see the <Link href="/resources/ontario-standard-lease-guide" className="text-blue-600 hover:underline">Ontario standard lease guide</Link>.
@@ -179,7 +178,7 @@ export default function LeaseAgreementExplainedPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
-
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

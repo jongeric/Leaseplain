@@ -107,7 +107,7 @@ export default function LandlordEntryNoticeCanadaPage() {
         <Navbar />
         <ReadingProgress />
 
-        <main>
+        <main id="main-content">
           <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
             <div className="max-w-4xl mx-auto">
               <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -146,7 +146,7 @@ export default function LandlordEntryNoticeCanadaPage() {
 
           <section className="py-14 px-4">
             <div className="max-w-5xl mx-auto grid lg:grid-cols-3 gap-10">
-              <div className="lg:col-span-2 space-y-10">
+              <div className="lg:col-span-2 min-w-0 space-y-10">
                 <KeyTakeaways items={[
                   "A landlord can enter with <strong>valid written notice</strong> (Ontario: 24 hours under RTA s.27), during permitted hours — even if you're out.",
                   "You can <strong>refuse entry if proper notice wasn't given</strong>, but you can't unreasonably refuse valid notice.",
@@ -191,7 +191,7 @@ export default function LandlordEntryNoticeCanadaPage() {
                     and remedies differ by province.
                     The table below summarizes the key rules.
                   </p>
-                  <div className="rounded-xl border border-slate-200 overflow-hidden">
+                  <div className="rounded-xl border border-slate-200 overflow-x-auto">
                     <table className="w-full text-sm">
                       <thead className="bg-slate-50 text-slate-600 text-xs font-semibold uppercase tracking-wide">
                         <tr>

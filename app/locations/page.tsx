@@ -154,7 +154,7 @@ export default function LocationsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\u003c") }} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -298,7 +298,6 @@ export default function LocationsPage() {
                 </div>
               </div>
 
-            </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -310,7 +309,7 @@ export default function LocationsPage() {
                   { q: "Why does location matter for lease analysis?", a: "Provincial and state laws override lease clauses. A clause that is perfectly legal in one jurisdiction may be void in another. Knowing your location allows LeasePlain's AI to flag violations of your specific local rules." }
                 ]} />
               </div>
-
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

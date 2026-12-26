@@ -11,6 +11,8 @@ import {
   FileText, Plus, Clock, AlertTriangle, CheckCircle,
 } from "lucide-react";
 
+export const dynamic = "force-dynamic";
+
 export default async function DashboardPage() {
   const session = await getServerSession(await headers());
 
@@ -28,7 +30,7 @@ export default async function DashboardPage() {
     <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-4xl mx-auto">
           {/* Header */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">

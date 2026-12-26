@@ -87,7 +87,7 @@ export default function SecurityDepositPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "\u003c") }} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -188,7 +188,6 @@ export default function SecurityDepositPage() {
                   ))}
                 </ul>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -203,6 +202,7 @@ export default function SecurityDepositPage() {
                   { q: "What counts as normal wear and tear?", a: "Normal wear and tear includes minor scuffs on walls, small nail holes from pictures, carpet worn from normal use, and faded paint. Landlords cannot deduct for these — only for damage caused by negligence, misuse, or accidents." }
                 ]} />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

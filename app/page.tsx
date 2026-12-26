@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "How long does it take to get my analysis?",
-    a: "Most leases are fully analyzed in under 30 seconds. Longer documents may take slightly more time, but you will typically have your report in under a minute.",
+    a: "Most leases are fully analyzed in 30–60 seconds. Longer documents may take slightly more time, but you will typically have your report in under a minute.",
   },
   {
     q: "What is a security deposit clause?",
@@ -218,6 +218,7 @@ export default function HomePage() {
 
       <div className="flex flex-col min-h-full">
         <Navbar />
+        <main id="main-content" className="flex-1">
 
         {/* ── HERO ─────────────────────────────────────────────────────────── */}
         <section className="relative overflow-hidden text-brand-fg" style={{ background: "linear-gradient(155deg, var(--brand), var(--brand-hover))" }}>
@@ -228,7 +229,7 @@ export default function HomePage() {
             <div className="text-center lg:text-left">
               <div className="inline-flex items-center gap-2 bg-white/10 text-accent text-xs font-semibold px-3.5 py-1.5 rounded-full mb-6 border border-white/15">
                 <Zap className="w-3.5 h-3.5" />
-                Lease risk analysis — results in under 30 seconds
+                Lease risk analysis — results in under a minute
               </div>
 
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.05] text-balance">
@@ -298,7 +299,7 @@ export default function HomePage() {
           <div className="max-w-5xl mx-auto flex flex-wrap justify-center gap-x-10 gap-y-4">
             {[
               { icon: ShieldCheck, label: "Encrypted upload — your lease is never sold" },
-              { icon: Clock, label: "Analysis in under 30 seconds" },
+              { icon: Clock, label: "Analysis in 30–60 seconds" },
               { icon: Eye, label: "Plain English, zero legal jargon" },
               { icon: MapPin, label: "Checked against province- and state-specific rules" },
             ].map((item) => (
@@ -432,7 +433,7 @@ export default function HomePage() {
           <div className="max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-ink text-center mb-3">How It Works</h2>
             <p className="text-muted text-center mb-14 max-w-xl mx-auto">
-              Three steps between you and a lease you actually understand. Takes less than 30 seconds.
+              Three steps between you and a lease you actually understand. Ready in under a minute.
             </p>
             <Reveal>
               <div className="relative grid md:grid-cols-3 gap-10">
@@ -627,7 +628,7 @@ export default function HomePage() {
         {/* ── MID-PAGE CTA ─────────────────────────────────────────────────── */}
         <section className="py-14 px-4 bg-indigo-600">
           <div className="max-w-2xl mx-auto text-center">
-            <p className="text-indigo-200 text-sm mb-2">Takes less than 30 seconds</p>
+            <p className="text-indigo-200 text-sm mb-2">Results in under a minute</p>
             <h2 className="text-2xl font-bold text-white mb-4">
               Don&apos;t sign until you understand every line.
             </h2>
@@ -1072,7 +1073,7 @@ export default function HomePage() {
         {/* ── FINAL CTA ────────────────────────────────────────────────────── */}
         <section className="py-24 px-4 bg-gradient-to-br from-indigo-600 to-indigo-800">
           <div className="max-w-2xl mx-auto text-center">
-            <p className="text-indigo-300 text-sm font-medium mb-3">Takes less than 30 seconds · 100% free</p>
+            <p className="text-indigo-300 text-sm font-medium mb-3">Results in under a minute · 100% free</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
               Don&apos;t Sign Until You Know What&apos;s Hiding in the Fine Print
             </h2>
@@ -1093,6 +1094,7 @@ export default function HomePage() {
           </div>
         </section>
 
+        </main>
         <Footer />
       </div>
     </>

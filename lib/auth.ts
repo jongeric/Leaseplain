@@ -16,7 +16,7 @@ const memDb = {
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export function createAuth(d1?: any, overrides?: { secret?: string }) {
+export function createAuth(d1?: any, overrides?: { secret?: string; baseURL?: string }) {
   // Resolve secret at call time — Cloudflare secrets are NOT in process.env at
   // module load time; they must be passed in from the request handler context.
   const secret =
@@ -25,13 +25,23 @@ export function createAuth(d1?: any, overrides?: { secret?: string }) {
     "dev-secret-change-in-production";
 
   const baseURL =
+    overrides?.baseURL ??
     process.env.BETTER_AUTH_URL ??
     process.env.NEXT_PUBLIC_APP_URL ??
     "http://localhost:3000";
 
+  const trustedOrigins = Array.from(
+    new Set([
+      baseURL,
+      "https://leaseplain.com",
+      "https://www.leaseplain.com",
+    ])
+  );
+
   const config = {
     secret,
     baseURL,
+    trustedOrigins,
     emailAndPassword: {
       enabled: true,
       requireEmailVerification: false,
@@ -75,6 +85,7 @@ export async function getServerSession(headers: Headers) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let d1: any = undefined;
   let secret: string | undefined;
+  let baseURL: string | undefined;
   try {
     const ctx = await getCloudflareContext({ async: true });
     const env = ctx.env as Record<string, unknown>;
@@ -82,8 +93,13 @@ export async function getServerSession(headers: Headers) {
     if (typeof env.BETTER_AUTH_SECRET === "string" && env.BETTER_AUTH_SECRET.length > 0) {
       secret = env.BETTER_AUTH_SECRET;
     }
+    if (typeof env.BETTER_AUTH_URL === "string" && env.BETTER_AUTH_URL.length > 0) {
+      baseURL = env.BETTER_AUTH_URL;
+    } else if (typeof env.NEXT_PUBLIC_APP_URL === "string" && env.NEXT_PUBLIC_APP_URL.length > 0) {
+      baseURL = env.NEXT_PUBLIC_APP_URL;
+    }
     if (d1) await ensureTables(d1);
   } catch { /* local dev — no CF context */ }
 
-  return createAuth(d1, { secret }).api.getSession({ headers });
+  return createAuth(d1, { secret, baseURL }).api.getSession({ headers });
 }

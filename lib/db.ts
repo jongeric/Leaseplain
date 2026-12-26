@@ -26,11 +26,23 @@ async function getDB(): Promise<D1Database | null> {
   return (process.env as Record<string, unknown>).DB ?? null;
 }
 
+function sanitizePublicAnalysis(raw: Record<string, unknown>): LeaseAnalysis {
+  // Strip private / internal fields that may exist on older stored rows.
+  const rest = { ...raw };
+  delete rest.rawText;
+  delete rest.userId;
+  delete rest.pdfKey;
+  return rest as unknown as LeaseAnalysis;
+}
+
 export async function saveAnalysis(
   analysis: Omit<LeaseAnalysis, "id"> & { id: string; userId?: string; rawText?: string; pdfKey?: string }
 ): Promise<void> {
   const db = await getDB();
   if (!db) return; // no-op in local dev
+
+  const { userId, rawText, pdfKey: _pdfKey, ...publicAnalysis } = analysis;
+  void _pdfKey;
 
   await db
     .prepare(
@@ -39,10 +51,10 @@ export async function saveAnalysis(
     )
     .bind(
       analysis.id,
-      analysis.userId ?? null,
+      userId ?? null,
       analysis.filename ?? null,
-      analysis.rawText ?? null,
-      JSON.stringify(analysis),
+      rawText ?? null,
+      JSON.stringify(publicAnalysis),
       analysis.createdAt
     )
     .run();
@@ -52,14 +64,13 @@ export async function getAnalysisById(id: string): Promise<LeaseAnalysis | null>
   const db = await getDB();
   if (!db) return null;
 
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const row = await db
     .prepare("SELECT result_json FROM analyses WHERE id = ?")
     .bind(id)
     .first() as { result_json: string } | null;
 
   if (!row) return null;
-  return JSON.parse(row.result_json) as LeaseAnalysis;
+  return sanitizePublicAnalysis(JSON.parse(row.result_json) as Record<string, unknown>);
 }
 
 export async function countAnalysesThisMonth(userId: string): Promise<number> {
@@ -91,5 +102,7 @@ export async function listAnalysesByUser(userId: string): Promise<LeaseAnalysis[
     .bind(userId)
     .all() as { results: { result_json: string }[] };
 
-  return results.map((r: { result_json: string }) => JSON.parse(r.result_json) as LeaseAnalysis);
+  return results.map((r: { result_json: string }) =>
+    sanitizePublicAnalysis(JSON.parse(r.result_json) as Record<string, unknown>)
+  );
 }

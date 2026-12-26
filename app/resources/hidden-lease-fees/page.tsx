@@ -50,7 +50,7 @@ export default function HiddenLeaseFeesPage() {
       />
       <div className="flex flex-col min-h-full">
       <Navbar />
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -209,7 +209,6 @@ export default function HiddenLeaseFeesPage() {
                   ))}
                 </ol>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -223,6 +222,7 @@ export default function HiddenLeaseFeesPage() {
                   { q: "What should I do if a landlord tries to charge an illegal fee?", a: "Refuse to pay, document the request, and file a complaint with your provincial tenancy tribunal. You may be entitled to a refund plus compensation. Paying under protest does not waive your right to dispute the charge later." }
                 ]} />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

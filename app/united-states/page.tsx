@@ -132,7 +132,7 @@ export default function UnitedStatesPage() {
       ]} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -298,6 +298,18 @@ export default function UnitedStatesPage() {
                   Upload a lease from any state and LeasePlain explains each clause in plain English and
                   flags terms worth questioning. Pair the results with your state guide above to see which
                   rules apply where you rent. LeasePlain provides general information, not legal advice.
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-6">
+                <h2 className="font-semibold text-slate-900 mb-2">U.S. tenant-rights attorneys and legal aid</h2>
+                <p className="text-sm text-slate-700 leading-relaxed">
+                  Are you a tenant-rights attorney, legal aid organization, or tenant advocacy group in the
+                  United States?{" "}
+                  <Link href="/for-attorneys" className="font-semibold text-blue-600 hover:underline">
+                    Apply for a free verified listing
+                  </Link>{" "}
+                  so renters researching their rights can find you.
                 </p>
               </div>
 

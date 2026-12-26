@@ -64,7 +64,7 @@ export default function DepositCalculatorClient({ children }: { children?: React
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -84,8 +84,8 @@ export default function DepositCalculatorClient({ children }: { children?: React
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
-                <select
+                <label htmlFor="deposit-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
+                <select id="deposit-field-1"
                   value={province}
                   onChange={(e) => { setProvince(e.target.value); setResult(null); }}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-300"
@@ -106,20 +106,20 @@ export default function DepositCalculatorClient({ children }: { children?: React
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Deposit Paid</label>
+                  <label htmlFor="deposit-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Deposit Paid</label>
                   <div className="relative">
                     <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                    <input type="number" value={deposit}
+                    <input id="deposit-field-2" type="number" value={deposit}
                       onChange={(e) => { setDeposit(e.target.value); setResult(null); }}
                       placeholder="2,400"
                       className="w-full border border-slate-200 rounded-xl pl-8 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-300" />
                   </div>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Landlord&apos;s Claimed Deductions</label>
+                  <label htmlFor="deposit-field-3" className="block text-sm font-medium text-slate-700 mb-1.5">Landlord&apos;s Claimed Deductions</label>
                   <div className="relative">
                     <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                    <input type="number" value={landlordClaims}
+                    <input id="deposit-field-3" type="number" value={landlordClaims}
                       onChange={(e) => { setLandlordClaims(e.target.value); setResult(null); }}
                       placeholder="0"
                       className="w-full border border-slate-200 rounded-xl pl-8 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-300" />
@@ -129,14 +129,14 @@ export default function DepositCalculatorClient({ children }: { children?: React
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Move-In Date</label>
-                  <input type="date" value={moveInDate}
+                  <label htmlFor="deposit-field-4" className="block text-sm font-medium text-slate-700 mb-1.5">Move-In Date</label>
+                  <input id="deposit-field-4" type="date" value={moveInDate}
                     onChange={(e) => { setMoveInDate(e.target.value); setResult(null); }}
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-300" />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Move-Out Date</label>
-                  <input type="date" value={moveOutDate}
+                  <label htmlFor="deposit-field-5" className="block text-sm font-medium text-slate-700 mb-1.5">Move-Out Date</label>
+                  <input id="deposit-field-5" type="date" value={moveOutDate}
                     onChange={(e) => { setMoveOutDate(e.target.value); setResult(null); }}
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-300" />
                 </div>
@@ -149,7 +149,7 @@ export default function DepositCalculatorClient({ children }: { children?: React
             </div>
 
             {result && (
-              <div className="mt-6 space-y-3">
+              <div aria-live="polite" className="mt-6 space-y-3">
                 <div className="bg-green-50 border border-green-200 rounded-xl p-4">
                   <div className="flex items-center gap-3">
                     <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0" />

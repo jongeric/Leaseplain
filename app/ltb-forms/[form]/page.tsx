@@ -103,7 +103,7 @@ export default async function LTBFormPage({
       />
       <div className="flex flex-col min-h-full">
         <Navbar />
-        <main>
+        <main id="main-content">
           <section className="bg-surface-2 border-b border-line py-14 px-4">
             <div className="max-w-3xl mx-auto">
               <BreadcrumbNav

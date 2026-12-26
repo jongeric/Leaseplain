@@ -210,7 +210,7 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -230,8 +230,8 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
-                <select
+                <label htmlFor="lease-break-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
+                <select id="lease-break-field-1"
                   value={province}
                   onChange={(e) => { setProvince(e.target.value); reset(); }}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-300"
@@ -252,10 +252,10 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Monthly Rent</label>
+                  <label htmlFor="lease-break-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Monthly Rent</label>
                   <div className="relative">
                     <span className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm">$</span>
-                    <input
+                    <input id="lease-break-field-2"
                       type="number"
                       value={monthlyRent}
                       onChange={(e) => { setMonthlyRent(e.target.value); reset(); }}
@@ -265,8 +265,8 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
                   </div>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-slate-700 mb-1.5">Months Remaining</label>
-                  <input
+                  <label htmlFor="lease-break-field-3" className="block text-sm font-medium text-slate-700 mb-1.5">Months Remaining</label>
+                  <input id="lease-break-field-3"
                     type="number"
                     value={monthsRemaining}
                     onChange={(e) => { setMonthsRemaining(e.target.value); reset(); }}
@@ -287,7 +287,7 @@ export default function LeaseBreakClient({ children }: { children?: React.ReactN
             </div>
 
             {result && (
-              <div className="mt-6 space-y-4">
+              <div aria-live="polite" className="mt-6 space-y-4">
                 {/* Cost exposure cards */}
                 <div className="grid grid-cols-2 gap-3">
                   <div className="bg-red-50 border border-red-200 rounded-xl p-4">

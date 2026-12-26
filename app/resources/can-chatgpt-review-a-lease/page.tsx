@@ -188,7 +188,7 @@ export default function CanChatGPTReviewALeasePage() {
       <div className="flex flex-col min-h-full">
         <Navbar />
 
-        <main>
+        <main id="main-content">
           {/* Hero */}
           <div className="bg-gradient-to-br from-slate-900 to-indigo-950 text-white py-16 px-4">
             <div className="max-w-4xl mx-auto">
@@ -212,7 +212,7 @@ export default function CanChatGPTReviewALeasePage() {
           <div className="max-w-5xl mx-auto px-4 py-12">
             <div className="grid lg:grid-cols-3 gap-10">
               {/* Main Content */}
-              <div className="lg:col-span-2 space-y-8">
+              <div className="lg:col-span-2 min-w-0 space-y-8">
 
                 {/* Verdict */}
                 <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">

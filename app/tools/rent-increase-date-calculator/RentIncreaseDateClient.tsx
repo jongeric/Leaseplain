@@ -50,7 +50,7 @@ export default function RentIncreaseDateClient({ children }: { children?: React.
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-2xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -71,14 +71,14 @@ export default function RentIncreaseDateClient({ children }: { children?: React.
           <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 mb-6">
             <div className="flex flex-col gap-4">
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Move-in date, or date of your last rent increase</label>
-                <input type="date" value={lastDate}
+                <label htmlFor="rent-date-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">Move-in date, or date of your last rent increase</label>
+                <input id="rent-date-field-1" type="date" value={lastDate}
                   onChange={(e) => { setLastDate(e.target.value); setResult(null); }}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
               </div>
               <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
-                <select value={province}
+                <label htmlFor="rent-date-field-2" className="block text-sm font-medium text-slate-700 mb-1.5">Province</label>
+                <select id="rent-date-field-2" value={province}
                   onChange={(e) => { setProvince(e.target.value); setResult(null); }}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
                   <option value="">Select province…</option>
@@ -92,7 +92,7 @@ export default function RentIncreaseDateClient({ children }: { children?: React.
             </div>
 
             {result && (
-              <div className="mt-6 space-y-3">
+              <div aria-live="polite" className="mt-6 space-y-3">
                 <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-4">
                   <div className="flex items-start gap-3">
                     <CheckCircle className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" />

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { BookOpen, CheckCircle, ChevronRight, Upload, Clock } from "lucide-react";
+import { BookOpen, CheckCircle, ChevronRight, Upload, Clock, Home, User, FileText, Scale, PenLine } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
 const checklist = [
   {
     category: "The Rental Unit",
-    icon: "🏠",
+    icon: Home,
     items: [
       "Visit the unit in person — never sign a lease for a unit you haven't seen.",
       "Test all appliances, faucets, toilets, and light switches.",
@@ -35,7 +35,7 @@ const checklist = [
   },
   {
     category: "The Landlord",
-    icon: "👤",
+    icon: User,
     items: [
       "Search the landlord's name and property address online for complaints or reviews.",
       "Ask about average utility costs for the unit — get this in writing.",
@@ -47,7 +47,7 @@ const checklist = [
   },
   {
     category: "The Lease Terms",
-    icon: "📄",
+    icon: FileText,
     items: [
       "Read the entire lease — not just the sections the landlord highlights.",
       "Confirm rent amount, due date, and payment method match what was agreed.",
@@ -61,7 +61,7 @@ const checklist = [
   },
   {
     category: "Your Rights",
-    icon: "⚖️",
+    icon: Scale,
     items: [
       "Understand that in Ontario, you cannot waive your rights under the RTA — problematic clauses are void.",
       "Confirm there is no illegal damage deposit or pet deposit (prohibited in Ontario).",
@@ -73,7 +73,7 @@ const checklist = [
   },
   {
     category: "Before You Sign",
-    icon: "✍️",
+    icon: PenLine,
     items: [
       "Never sign under pressure — take the time you need to read everything.",
       "Ask about anything you don't understand. Get answers in writing.",
@@ -133,7 +133,7 @@ export default function CheckBeforeSigningPage() {
       <div className="flex flex-col min-h-full">
       <Navbar />
 
-      <main>
+      <main id="main-content">
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-blue-700 mb-4">
@@ -167,7 +167,7 @@ export default function CheckBeforeSigningPage() {
               {checklist.map((section) => (
                 <div key={section.category}>
                   <h2 className="text-xl font-bold text-slate-900 mb-5 flex items-center gap-2">
-                    <span aria-hidden="true">{section.icon}</span>
+                    <section.icon className="w-5 h-5 text-brand shrink-0" aria-hidden="true" />
                     {section.category}
                   </h2>
                   <ul className="flex flex-col gap-3">
@@ -190,7 +190,6 @@ export default function CheckBeforeSigningPage() {
                   serious red flag about how they will treat you as a tenant.
                 </p>
               </div>
-            </div>
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -202,7 +201,7 @@ export default function CheckBeforeSigningPage() {
                   { q: "Can I ask a landlord to remove or change a lease clause?", a: "Yes. Any clause in a lease can be proposed for removal or modification before signing. If the landlord refuses, you must decide whether to accept the term (checking if it's even enforceable) or walk away." }
                 ]} />
               </div>
-
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

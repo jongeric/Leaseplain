@@ -17,7 +17,7 @@
   --card: #fffdf9;           /* cards */
   --ink: #2a3542;            /* soft deep slate — never pure black */
   --muted: #5e6775;          /* secondary text */
-  --subtle: #8b93a0;         /* tertiary text */
+  --subtle: #606977;         /* tertiary text */
   --line: #ebe2d3;           /* warm hairline borders */
   --line-2: #f1eade;         /* subtle borders */
 
@@ -40,7 +40,7 @@
   --card: #232d3a;
   --ink: #e9e6de;            /* soft warm off-white */
   --muted: #aab2bf;
-  --subtle: #7d8798;
+  --subtle: #9ca5b4;
   --line: #313d4d;
   --line-2: #27313f;
 

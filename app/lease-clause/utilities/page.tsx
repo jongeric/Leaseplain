@@ -93,7 +93,7 @@ export default function UtilitiesClausePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "\u003c") }} />
       <Navbar />
 
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="bg-slate-50 border-b border-slate-100 py-16 px-4">
           <div className="max-w-4xl mx-auto">
@@ -207,7 +207,6 @@ export default function UtilitiesClausePage() {
                   ))}
                 </div>
               </div>
-            </div>
 
             {/* Sidebar */}
 
@@ -223,6 +222,7 @@ export default function UtilitiesClausePage() {
                   { q: "What are submetered utilities?", a: "Some newer buildings use submetering, where each unit has its own meter and tenants pay only for their actual consumption. Submetered arrangements must be disclosed before signing the lease and are subject to specific provincial regulations." }
                 ]} />
               </div>
+            </div>
 
             <aside className="flex flex-col gap-5">
               <div className="bg-blue-600 rounded-2xl p-6 text-white">

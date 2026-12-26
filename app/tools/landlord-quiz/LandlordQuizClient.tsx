@@ -330,7 +330,7 @@ export default function LandlordQuizClient({ children }: { children?: React.Reac
   return (
     <div className="flex flex-col min-h-full">
       <Navbar />
-      <main className="flex-1 py-12 px-4 bg-slate-50">
+      <main id="main-content" className="flex-1 py-12 px-4 bg-slate-50">
         <div className="max-w-3xl mx-auto">
           <BreadcrumbNav
             className="mb-6 justify-center"
@@ -389,10 +389,10 @@ export default function LandlordQuizClient({ children }: { children?: React.Reac
                 </h2>
 
                 {/* Province selector */}
-                <label className="block text-sm font-medium text-slate-700 mb-1.5">
+                <label htmlFor="quiz-field-1" className="block text-sm font-medium text-slate-700 mb-1.5">
                   Select your province
                 </label>
-                <select
+                <select id="quiz-field-1"
                   value={province}
                   onChange={(e) => setProvince(e.target.value)}
                   className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300"
@@ -408,7 +408,7 @@ export default function LandlordQuizClient({ children }: { children?: React.Reac
               {result && (() => {
                 const cfg = VERDICT_CONFIG[result.verdict];
                 return (
-                  <div className={`rounded-2xl border ${cfg.border} ${cfg.bg} p-6 mb-4`}>
+                  <div aria-live="polite" className={`rounded-2xl border ${cfg.border} ${cfg.bg} p-6 mb-4`}>
                     <div className="flex items-center gap-3 mb-3">
                       {cfg.icon}
                       <span className={`text-3xl font-extrabold ${cfg.textColor}`}>

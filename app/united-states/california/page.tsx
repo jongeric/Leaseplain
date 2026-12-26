@@ -112,6 +112,11 @@ export default function CaliforniaPage() {
               { label: "Antioch tenant rights", href: "/united-states/california/antioch" },
               { label: "Glendale tenant rights", href: "/united-states/california/glendale" },
               { label: "San Rafael tenant rights", href: "/united-states/california/san-rafael" },
+              { label: "Baldwin Park tenant rights", href: "/united-states/california/baldwin-park" },
+              { label: "Bell Gardens tenant rights", href: "/united-states/california/bell-gardens" },
+              { label: "Bakersfield tenant rights", href: "/united-states/california/bakersfield" },
+              { label: "Anaheim tenant rights", href: "/united-states/california/anaheim" },
+              { label: "Riverside tenant rights", href: "/united-states/california/riverside" },
             ]} />
           </div>
         </section>

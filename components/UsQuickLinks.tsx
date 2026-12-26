@@ -72,6 +72,16 @@ export const US_CITY_GUIDES = [
   { label: "Aurora", href: "/united-states/illinois/aurora" },
   { label: "Corpus Christi", href: "/united-states/texas/corpus-christi" },
   { label: "Hialeah", href: "/united-states/florida/hialeah" },
+  { label: "Baldwin Park", href: "/united-states/california/baldwin-park" },
+  { label: "Bell Gardens", href: "/united-states/california/bell-gardens" },
+  { label: "Bakersfield", href: "/united-states/california/bakersfield" },
+  { label: "Anaheim", href: "/united-states/california/anaheim" },
+  { label: "Riverside", href: "/united-states/california/riverside" },
+  { label: "Beacon", href: "/united-states/new-york/beacon" },
+  { label: "Newburgh", href: "/united-states/new-york/newburgh" },
+  { label: "Everett", href: "/united-states/washington/everett" },
+  { label: "Bellingham", href: "/united-states/washington/bellingham" },
+  { label: "Tallahassee", href: "/united-states/florida/tallahassee" },
 ];
 
 interface LinkItem {

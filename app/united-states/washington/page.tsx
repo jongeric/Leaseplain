@@ -91,6 +91,8 @@ export default function WashingtonPage() {
                 { label: "Spokane tenant rights", href: "/united-states/washington/spokane" },
                 { label: "Bellevue tenant rights", href: "/united-states/washington/bellevue" },
                 { label: "Vancouver tenant rights", href: "/united-states/washington/vancouver" },
+                { label: "Everett tenant rights", href: "/united-states/washington/everett" },
+                { label: "Bellingham tenant rights", href: "/united-states/washington/bellingham" },
               ]} />
             </div>
           </section>

@@ -39,6 +39,8 @@ const cities = [
   { name: "Ithaca", href: "/united-states/new-york/ithaca", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
   { name: "New Rochelle", href: "/united-states/new-york/new-rochelle", desc: "ETPA rent stabilization plus Good Cause Eviction (adopted 2025)" },
   { name: "Poughkeepsie", href: "/united-states/new-york/poughkeepsie", desc: "City and town opted into Good Cause Eviction; statewide HSTPA rules" },
+  { name: "Beacon", href: "/united-states/new-york/beacon", desc: "Opted into Good Cause Eviction; statewide HSTPA deposit and notice rules" },
+  { name: "Newburgh", href: "/united-states/new-york/newburgh", desc: "Opted into Good Cause Eviction in 2024; statewide HSTPA rules" },
 ];
 
 const faqItems = [
@@ -105,6 +107,8 @@ export default function NewYorkPage() {
               { label: "Ithaca tenant rights", href: "/united-states/new-york/ithaca" },
               { label: "New Rochelle tenant rights", href: "/united-states/new-york/new-rochelle" },
               { label: "Poughkeepsie tenant rights", href: "/united-states/new-york/poughkeepsie" },
+              { label: "Beacon tenant rights", href: "/united-states/new-york/beacon" },
+              { label: "Newburgh tenant rights", href: "/united-states/new-york/newburgh" },
             ]} />
           </div>
         </section>

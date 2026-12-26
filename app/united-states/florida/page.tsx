@@ -95,6 +95,7 @@ export default function FloridaPage() {
                 { label: "Fort Lauderdale tenant rights", href: "/united-states/florida/fort-lauderdale" },
                 { label: "St. Petersburg tenant rights", href: "/united-states/florida/st-petersburg" },
                 { label: "Hialeah tenant rights", href: "/united-states/florida/hialeah" },
+                { label: "Tallahassee tenant rights", href: "/united-states/florida/tallahassee" },
               ]} />
             </div>
           </section>

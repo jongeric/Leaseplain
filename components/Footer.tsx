@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FOOTER_SOCIAL_PROFILES } from "@/lib/brand";
 
 // Kept deliberately short (about 50 links including the logo). The Navbar
 // already links every province, major city, lease clause and tool, so the
@@ -134,6 +135,26 @@ export default function Footer() {
               </div>
             ))}
           </div>
+        </nav>
+
+        {/* Official social profiles */}
+        <nav aria-label="LeasePlain on social media" className="mb-8">
+          <h3 className="text-xs font-bold text-white uppercase tracking-wider mb-4">Follow LeasePlain</h3>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2.5">
+            {FOOTER_SOCIAL_PROFILES.map((p) => (
+              <li key={p.url}>
+                <a
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`LeasePlain on ${p.label} (opens in a new tab)`}
+                  className="text-sm text-slate-300 hover:text-white transition-colors leading-snug"
+                >
+                  {p.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </nav>
 
         {/* Bottom bar */}

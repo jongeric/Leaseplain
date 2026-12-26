@@ -7,6 +7,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -48,7 +49,7 @@ export default function UnitedStatesTenantRightsPage() {
         description="Comprehensive guide to US tenant rights by state — federal protections, California AB 1482, New York rent stabilization, Florida landlord-tenant law, and where to file complaints."
         url="https://leaseplain.com/tenant-rights/united-states"
         datePublished="2026-05-06"
-        dateModified="2026-05-29"
+        dateModified="2026-12-26"
         keywords={["US tenant rights by state", "American renter rights", "tenant protection United States", "California tenant rights", "New York tenant rights", "Florida tenant rights"]}
       />
       <BreadcrumbSchema items={[
@@ -691,6 +692,9 @@ export default function UnitedStatesTenantRightsPage() {
             </div>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

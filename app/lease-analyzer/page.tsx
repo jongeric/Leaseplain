@@ -28,7 +28,7 @@ export const dynamic = "force-static";
  */
 
 const DESCRIPTION =
-  "Free AI lease review for tenants in Canada and the U.S. Paste or upload your lease and get a plain-English report of red flags, fees and questions to ask, usually in under a minute.";
+  "Free AI lease review and analysis for renters in Canada and the U.S. Upload or paste your lease for a plain-English report of red flags, fees, and questions.";
 
 const schema = {
   "@context": "https://schema.org",
@@ -37,6 +37,8 @@ const schema = {
   applicationCategory: "LegalApplication",
   operatingSystem: "Web",
   url: "https://leaseplain.com/lease-analyzer",
+  image: "https://leaseplain.com/opengraph-image.png",
+  isAccessibleForFree: true,
   description: DESCRIPTION,
   offers: { "@type": "Offer", price: "0", priceCurrency: "CAD" },
   provider: { "@type": "Organization", name: "LeasePlain", url: "https://leaseplain.com" },
@@ -51,7 +53,7 @@ const schema = {
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: "Free AI Lease Review: Check Your Lease in 60 Seconds",
+  title: "AI Lease Review & Analysis Free in 60 Seconds | LeasePlain",
   description: DESCRIPTION,
   keywords: [
     "ai lease review", "ai lease analysis", "ai lease analyzer", "free lease review",
@@ -153,12 +155,13 @@ export default function LeaseAnalyzerPage() {
                 AI lease analyzer
               </div>
               <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-5 leading-tight">
-                Free AI Lease Review for Tenants (Canada &amp; U.S.)
+                Free AI Lease Review &amp; Analysis (Canada &amp; U.S.)
               </h1>
               <p className="speakable-summary text-lg text-slate-600 mb-6 leading-relaxed">
-                Paste your lease or upload the PDF and LeasePlain&apos;s AI reads every clause, then
-                gives you a plain-English report: what you&apos;re agreeing to, what it will cost,
-                which clauses look risky and what to ask your landlord before you sign.
+                Paste your lease or upload the PDF for an instant AI lease review and analysis.
+                LeasePlain reads every clause and gives you a plain-English report: what you&apos;re
+                agreeing to, what it will cost, which clauses look risky, and what to ask your landlord
+                before you sign.
               </p>
               <ul className="flex flex-col gap-2.5 mb-6">
                 {[

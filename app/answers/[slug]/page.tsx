@@ -8,11 +8,21 @@ import ReviewedByline from "@/components/ReviewedByline";
 import { ChevronRight } from "lucide-react";
 import { ANSWERS, getAnswer } from "@/lib/answers";
 import { US_ANSWERS } from "@/lib/usAnswers";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, metaDescription } from "@/lib/seo";
 import ContextCta, { type ContextCtaVariant } from "@/components/ContextCta";
 import { glossaryState, linkGlossary } from "@/components/GlossaryText";
 
 export const dynamic = "force-static";
+
+const MONTHS: Record<string, string> = {
+  January: "01", February: "02", March: "03", April: "04", May: "05", June: "06",
+  July: "07", August: "08", September: "09", October: "10", November: "11", December: "12",
+};
+function monthYearToIso(label: string): string {
+  const m = label.match(/^(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})$/);
+  return m ? `${m[2]}-${MONTHS[m[1]]}-01` : "2026-08-01";
+}
+
 
 export async function generateStaticParams() {
   return ANSWERS.map((a) => ({ slug: a.slug }));
@@ -28,7 +38,7 @@ export async function generateMetadata({
   if (!a) return { title: "Question Not Found | LeasePlain" };
   return buildMetadata({
     title: a.seoTitle ?? `${a.question} | LeasePlain`,
-    description: a.shortAnswer,
+    description: metaDescription(a.shortAnswer, 155),
     path: `/answers/${a.slug}`,
     type: "article",
     image: { url: "https://leaseplain.com/og/answers.png", width: 1200, height: 630 },
@@ -66,6 +76,14 @@ export default async function AnswerPage({
   const a = getAnswer(slug);
   if (!a) notFound();
 
+  const reviewedLabel = a.checked ?? "August 2026";
+  const reviewedIso = monthYearToIso(reviewedLabel);
+  const editorialAuthor = {
+    "@type": "Organization",
+    name: "LeasePlain Editorial Team",
+    url: "https://leaseplain.com/about",
+  };
+
   // QAPage schema — the format Google and AI answers use for direct Q&A.
   const qaSchema = {
     "@context": "https://schema.org",
@@ -74,10 +92,16 @@ export default async function AnswerPage({
       "@type": "Question",
       name: a.question,
       text: a.question,
+      datePublished: reviewedIso,
+      dateModified: reviewedIso,
+      author: editorialAuthor,
       answerCount: 1,
       acceptedAnswer: {
         "@type": "Answer",
         text: a.shortAnswer,
+        dateCreated: reviewedIso,
+        dateModified: reviewedIso,
+        author: editorialAuthor,
         url: `https://leaseplain.com/answers/${a.slug}`,
       },
     },
@@ -88,7 +112,12 @@ export default async function AnswerPage({
 
   const gl = glossaryState(3);
 
-  const others = ANSWERS.filter((o) => o.category === a.category && o.slug !== a.slug).slice(0, 4);
+  const sameCat = ANSWERS.filter((o) => o.category === a.category);
+  const catIdx = sameCat.findIndex((o) => o.slug === a.slug);
+  const others = Array.from(
+    { length: Math.min(4, Math.max(0, sameCat.length - 1)) },
+    (_, offset) => sameCat[(catIdx + offset + 1) % sameCat.length]
+  );
 
   return (
     <>
@@ -132,7 +161,7 @@ export default async function AnswerPage({
               <ContextCta variant={ctaFirst} province={ctaProvince} ctaId="answers_after_answer" className="mb-8" />
 
               <div className="mb-8">
-                <ReviewedByline jurisdiction={US_ANSWERS.some((u) => u.slug === a.slug) ? "state and local landlord-tenant law" : "provincial and territorial residential tenancy law"} updated={a.checked ?? "August 2026"} />
+                <ReviewedByline jurisdiction={US_ANSWERS.some((u) => u.slug === a.slug) ? "state and local landlord-tenant law" : "provincial and territorial residential tenancy law"} updated={reviewedLabel} />
               </div>
 
               <div className="space-y-4 mb-10">

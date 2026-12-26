@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -90,7 +91,7 @@ export default function LandlordLeaseChecklistPage() {
         description="A complete checklist for landlords creating or reviewing a residential lease — clauses, disclosures, and legal requirements you can't afford to miss in Canada."
         url="https://leaseplain.com/resources/landlord-lease-checklist"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["landlord lease checklist", "residential lease requirements Canada", "lease drafting checklist", "what to include in a lease", "landlord legal requirements"]}
       />
       <BreadcrumbSchema items={[
@@ -196,6 +197,9 @@ export default function LandlordLeaseChecklistPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

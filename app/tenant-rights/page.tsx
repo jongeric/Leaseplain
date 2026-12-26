@@ -7,6 +7,7 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { ShieldCheck, ChevronRight, MapPin, BookOpen } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -217,6 +218,9 @@ export default function TenantRightsIndexPage() {
             </div>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

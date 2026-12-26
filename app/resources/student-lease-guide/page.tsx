@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -25,7 +26,7 @@ export default function StudentLeaseGuidePage() {
         description="How leases work for students in Ontario — roommates, joint tenancy, subletting over summer, student housing, and lease red flags to watch for."
         url="https://leaseplain.com/resources/student-lease-guide"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["student lease guide", "renting near campus Ontario", "student tenant rights", "joint tenancy students", "subletting over summer"]}
       />
       <BreadcrumbSchema items={[
@@ -288,6 +289,9 @@ export default function StudentLeaseGuidePage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

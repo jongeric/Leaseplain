@@ -25,9 +25,29 @@ const included = [
   "Printable checklists and every guide",
 ];
 
+const pricingSoftwareSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "LeasePlain",
+  applicationCategory: "BusinessApplication",
+  operatingSystem: "Web",
+  url: "https://leaseplain.com/pricing",
+  image: "https://leaseplain.com/opengraph-image.png",
+  isAccessibleForFree: true,
+  description:
+    "Free AI-powered lease analysis, tenant rights calculators, and letter generators for renters in Canada and the United States.",
+  publisher: {
+    "@id": "https://leaseplain.com/#organization",
+  },
+};
+
 export default function PricingPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingSoftwareSchema).replace(/</g, "\\u003c") }}
+      />
       <div className="flex flex-col min-h-full">
         <Navbar />
         <main id="main-content">

@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -96,7 +97,7 @@ export default function LeaseAgreementExplainedPage() {
         description="A plain-English explanation of every standard section in a residential lease agreement — what each clause means, and what to watch for."
         url="https://leaseplain.com/resources/lease-agreement-explained"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["lease agreement explained", "lease sections decoded", "residential lease clauses", "lease terms plain English", "understanding a lease"]}
       />
       <BreadcrumbSchema items={[
@@ -217,6 +218,9 @@ export default function LeaseAgreementExplainedPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

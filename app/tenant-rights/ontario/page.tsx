@@ -9,12 +9,13 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Tenant Rights in Ontario: Complete Guide | LeasePlain",
-  description: "A plain-English guide to tenant rights in Ontario under the Residential Tenancies Act. Covers rent, maintenance, eviction, entry, deposits, and more.",
+  title: "Ontario Tenant Rights: Residential Tenancies Act Guide",
+  description: "Plain-English guide to Ontario tenant rights under the Residential Tenancies Act, 2006: rent caps, repairs, N12 evictions, entry rules, and LTB disputes.",
   path: "/tenant-rights/ontario",
   ogDescription: "Plain-English guide to Ontario tenant rights under the RTA — rent, eviction, deposits, maintenance, and illegal landlord actions.",
   keywords: ["tenant rights Ontario", "Ontario RTA", "residential tenancies act", "Ontario landlord tenant rights", "LTB Ontario"],
@@ -65,7 +66,7 @@ export default function OntarioTenantRightsPage() {
         description="A plain-English guide to tenant rights in Ontario under the Residential Tenancies Act. Covers rent, maintenance, eviction, entry, deposits, and more."
         url="https://leaseplain.com/tenant-rights/ontario"
         datePublished="2026-05-06"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["tenant rights Ontario", "Ontario RTA", "residential tenancies act Ontario", "LTB Ontario", "eviction rights Ontario"]}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -98,12 +99,14 @@ export default function OntarioTenantRightsPage() {
               Ontario Tenant Rights
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              Tenant Rights in Ontario: A Complete Plain-English Guide
+              Ontario Tenant Rights: Guide to the Residential Tenancies Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
               Ontario tenants are protected by the <em>Residential Tenancies Act, 2006</em> (RTA),
-              one of the strongest tenant protection frameworks in Canada. Here's what you're
-              entitled to — and what your landlord cannot legally do.
+              one of the strongest tenant protection frameworks in Canada. Here&apos;s what you&apos;re
+              entitled to — and what your landlord cannot legally do. Looking for key numbers,
+              calculators, and local city guides? Visit our{" "}
+              <Link href="/canada/ontario" className="text-blue-600 hover:underline">Renting in Ontario hub</Link>.
             </p>
           </div>
         </section>
@@ -245,6 +248,20 @@ export default function OntarioTenantRightsPage() {
           </div>
         </section>
         <ReviewedBy path="/tenant-rights/ontario" />
+              <section className="max-w-4xl mx-auto px-4 pb-8">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+            <h2 className="text-base font-bold text-slate-900 mb-3">More Ontario Tenant Questions & Guides</h2>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+              <li><Link href="/blog/rooming-house-tenant-rights-ontario" className="text-blue-600 hover:underline">Rooming House Tenant Rights in Ontario</Link></li>
+              <li><Link href="/blog/no-written-lease-tenant-rights-ontario" className="text-blue-600 hover:underline">Ontario Tenant Rights Without a Written Lease</Link></li>
+              <li><Link href="/answers/what-is-the-rent-increase-guideline-for-2027-ontario" className="text-blue-600 hover:underline">What Is Ontario's 2027 Rent Increase Guideline?</Link></li>
+              <li><Link href="/answers/can-my-landlord-increase-rent-on-a-new-building-ontario" className="text-blue-600 hover:underline">Can a Landlord Raise Rent on a New Ontario Building?</Link></li>
+            </ul>
+          </div>
+        </section>
+        <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

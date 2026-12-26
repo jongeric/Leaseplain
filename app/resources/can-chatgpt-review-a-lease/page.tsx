@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import CTASection from "@/components/CTASection";
 import { CheckCircle, XCircle, AlertTriangle, ChevronRight, Upload } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -168,7 +169,7 @@ export default function CanChatGPTReviewALeasePage() {
         description="ChatGPT can explain lease language, but it doesn't know Canadian provincial law. Here's what it can and can't do — and what to use instead."
         url="https://leaseplain.com/resources/can-chatgpt-review-a-lease"
         datePublished="2026-05-19"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["can chatgpt review a lease", "chatgpt lease review Canada", "AI lease review Ontario", "chatgpt vs leaseplain", "chatgpt Canadian tenancy law"]}
       />
       <script
@@ -427,7 +428,10 @@ export default function CanChatGPTReviewALeasePage() {
               </aside>
             </div>
           </div>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
+      </main>
 
         <CTASection
           heading="See the difference — upload your lease"

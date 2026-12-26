@@ -6,6 +6,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://leaseplain.com/login" },
+  robots: { index: false, follow: true },
 };
 
 export default function LoginPage() {

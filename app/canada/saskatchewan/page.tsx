@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -60,7 +61,7 @@ export default function SaskatchewanPage() {
         description="Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan."
         url="https://leaseplain.com/canada/saskatchewan"
         datePublished="2026-05-06"
-        dateModified="2026-05-28"
+        dateModified="2026-12-26"
         keywords={["Saskatchewan tenant rights", "Residential Tenancies Act Saskatchewan", "ORT Saskatchewan", "Saskatchewan lease", "Saskatchewan security deposit"]}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "\u003c") }} />
@@ -257,6 +258,9 @@ export default function SaskatchewanPage() {
           </div>
         </section>
         <TenantHelpCities province="SK" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian provincial and territorial residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -25,7 +26,7 @@ export default function QuestionsBeforeSigningPage() {
         description="The questions every renter should ask before signing a lease in Ontario — about the unit, lease terms, the landlord, and fees."
         url="https://leaseplain.com/resources/questions-before-signing"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["questions to ask before signing a lease", "lease signing checklist", "what to ask landlord", "renter questions Ontario", "before you sign a lease"]}
       />
       <BreadcrumbSchema items={[
@@ -234,6 +235,9 @@ export default function QuestionsBeforeSigningPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

@@ -8,12 +8,13 @@ import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, XCircle, AlertTriangle } from "lucide-react";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "LeasePlain vs ChatGPT for Lease Review | Which AI Tool Is Better?",
-  description: "LeasePlain vs ChatGPT for lease review: a fixed lease report with severity-rated red flags vs an open-ended chat. What each does well, what LeasePlain does with your lease, and when to use which.",
+  title: "LeasePlain vs ChatGPT for Lease Review: Key Differences",
+  description: "LeasePlain vs ChatGPT for lease review: structured red-flag reports vs open-ended chat. Compare accuracy, privacy, and when to use each tool.",
   keywords: [
     "leaseplain vs chatgpt",
     "AI lease review tool comparison",
@@ -118,7 +119,7 @@ export default function LeasePlainVsChatGPTPage() {
         description="LeasePlain vs ChatGPT for lease review: a fixed lease report with severity-rated red flags vs an open-ended chat. What each does well, what LeasePlain does with your lease, and when to use which."
         url="https://leaseplain.com/resources/leaseplain-vs-chatgpt"
         datePublished="2026-05-07"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["leaseplain vs chatgpt", "AI lease review tool comparison", "best AI for lease review", "chatgpt lease analysis", "ai lease analyzer"]}
       />
       <script
@@ -300,7 +301,7 @@ export default function LeasePlainVsChatGPTPage() {
               Neither LeasePlain nor ChatGPT provides legal advice. Both are AI tools with
               limitations. For disputes, complex negotiations, or high-value leases, always consult
               a licensed lawyer or paralegal. See our{" "}
-              <Link href="/legal-disclaimer" className="underline">
+              <Link href="/disclaimer" className="underline">
                 Legal Disclaimer
               </Link>
               .
@@ -331,7 +332,7 @@ export default function LeasePlainVsChatGPTPage() {
                 Should you pay a lawyer to review your lease?
               </Link>
               <span className="text-slate-300">·</span>
-              <Link href="/how-leaseplain-works" className="text-indigo-600 hover:underline">
+              <Link href="/how-it-works" className="text-indigo-600 hover:underline">
                 How LeasePlain works
               </Link>
               <span className="text-slate-300">·</span>
@@ -344,6 +345,9 @@ export default function LeasePlainVsChatGPTPage() {
               </Link>
             </div>
           </div>
+        </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
         </div>
       </main>
 

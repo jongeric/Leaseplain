@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ province:
   if (!code) return { title: "Province Not Found | LeasePlain" };
   const p = PROVINCE_META[code];
   return buildMetadata({
-    title: `Tenant Legal Help in ${p.name}: Free Clinics, Advocates & Lawyers | LeasePlain`,
+    title: `Tenant Legal Help in ${p.name}: Clinics & Lawyers`,
     description: `How to get tenant legal help in ${p.name}: the free and low-cost options, where tenancy disputes are filed (${p.tribunal}), and the cities we cover.`,
     path: `/tenant-legal-help/${province}`,
     image: { url: "https://leaseplain.com/og/tenant-lawyer.png", width: 1200, height: 630 },

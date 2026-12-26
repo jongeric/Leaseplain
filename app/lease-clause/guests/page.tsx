@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 const speakableSchema = {
@@ -68,7 +69,7 @@ export default function GuestsClausePage() {
         description="What does a guest clause in a lease mean? Learn the difference between guests and occupants in Ontario, whether guest restrictions are enforceable, and what red flags to avoid."
         url="https://leaseplain.com/lease-clause/guests"
         datePublished="2026-05-06"
-        dateModified="2026-06-16"
+        dateModified="2026-12-26"
         keywords={["guest clause lease", "how long can guests stay rental", "guest vs occupant Ontario", "tenant guest rights Canada", "overnight guest lease rules"]}
       />
       <script
@@ -262,6 +263,9 @@ export default function GuestsClausePage() {
           </div>
         </section>
         <ReviewedBy path="/lease-clause/guests" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

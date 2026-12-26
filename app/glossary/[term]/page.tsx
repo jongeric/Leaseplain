@@ -11,6 +11,7 @@ import { buildMetadata, metaDescription } from "@/lib/seo";
 import { GLOSSARY_DATA, GLOSSARY_MENTIONS } from "@/lib/glossary";
 import { BLOG_POSTS } from "@/lib/blogPosts";
 import { ANSWERS } from "@/lib/answers";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -213,10 +214,13 @@ export default async function GlossaryTermPage({
             clauses={entry.relatedClauses}
             rights={relatedGuides}
             resources={[
-              { label: "How LeasePlain Works", href: "/how-leaseplain-works" },
+              { label: "How LeasePlain Works", href: "/how-it-works" },
               { label: "Lease Red Flags to Watch For", href: "/resources/lease-red-flags" },
             ]}
           />
+        </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy terminology" />
         </div>
       </main>
 

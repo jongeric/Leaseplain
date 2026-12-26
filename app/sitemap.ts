@@ -12,7 +12,6 @@ const LAST_MODIFIED: Record<string, string> = {
   "/how-it-works": "2026-05-19T19:31:53+00:00",
   "/pricing": "2026-05-19T19:31:53+00:00",
   "/example-report": "2026-05-25T18:55:52+00:00",
-  "/login": "2026-05-19T19:31:53+00:00",
   "/tools": "2026-06-07T03:28:25+00:00",
   "/widgets": "2026-07-15T00:00:00+00:00",
   "/partners": "2026-07-15T00:00:00+00:00",
@@ -551,7 +550,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url("/how-it-works",        0.9, "monthly"),
     url("/pricing",             0.8, "monthly"),
     url("/example-report",      0.7, "monthly"),
-    url("/login",               0.5, "monthly"),
 
     // ── Free Tools ────────────────────────────────────────────────────────────
     url("/tools",                                    0.9, "monthly"),

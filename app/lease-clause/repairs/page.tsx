@@ -9,6 +9,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -83,7 +84,7 @@ export default function RepairsClausePage() {
         description="Who is responsible for repairs in a rental unit in Ontario? Learn what the RTA says about your landlord's duty to repair and what red flags to watch for in repair clauses."
         url="https://leaseplain.com/lease-clause/repairs"
         datePublished="2026-05-06"
-        dateModified="2026-06-16"
+        dateModified="2026-12-26"
         keywords={["repairs clause lease Ontario", "landlord duty to repair Canada", "tenant repair rights RTA", "who pays repairs rental", "T6 application LTB repairs"]}
       />
       <script
@@ -294,6 +295,9 @@ export default function RepairsClausePage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

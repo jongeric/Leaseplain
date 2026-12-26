@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -282,6 +283,20 @@ export default function CanadaPage() {
             </aside>
           </div>
         </section>
+              <section className="max-w-4xl mx-auto px-4 pb-8">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+            <h2 className="text-base font-bold text-slate-900 mb-3">Popular Canada-Wide Guides & Quick Answers</h2>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+              <li><Link href="/blog/snow-removal-responsibility-canada" className="text-blue-600 hover:underline">Snow Removal Responsibility for Tenants & Landlords</Link></li>
+              <li><Link href="/blog/holiday-guests-how-long-can-visitors-stay-canada" className="text-blue-600 hover:underline">Guest Rules: How Long Can Visitors Stay in Canada?</Link></li>
+              <li><Link href="/answers/can-a-landlord-ask-for-my-sin-canada" className="text-blue-600 hover:underline">Can a Landlord Ask for Your SIN in Canada?</Link></li>
+              <li><Link href="/answers/can-a-landlord-run-a-credit-check-without-permission-canada" className="text-blue-600 hover:underline">Can a Landlord Run a Credit Check Without Permission?</Link></li>
+            </ul>
+          </div>
+        </section>
+        <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian provincial and territorial residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

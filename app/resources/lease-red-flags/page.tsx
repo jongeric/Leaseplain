@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import EmailCapture from "@/components/EmailCapture";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -141,7 +142,7 @@ export default function LeaseRedFlagsPage() {
         description="The most common lease red flags in residential leases — what each means, whether it's enforceable, and what to do if you see it."
         url="https://leaseplain.com/resources/lease-red-flags"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["lease red flags", "bad lease clauses", "lease warning signs", "tenant lease risks"]}
       />
       <BreadcrumbSchema items={[
@@ -291,6 +292,9 @@ export default function LeaseRedFlagsPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <EmailCapture />

@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -60,7 +61,7 @@ export default function SecurityDepositPage() {
         description="Understand what a security deposit clause means, how much your landlord can legally charge, and when you're entitled to get it back — with interest."
         url="https://leaseplain.com/lease-clause/security-deposit"
         datePublished="2026-05-06"
-        dateModified="2026-06-16"
+        dateModified="2026-12-26"
         keywords={["security deposit clause", "rental deposit rules Ontario", "last month rent Ontario", "deposit return Canada", "damage deposit illegal Ontario"]}
       />
       <script
@@ -254,6 +255,9 @@ export default function SecurityDepositPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

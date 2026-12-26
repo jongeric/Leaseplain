@@ -28,7 +28,7 @@ export async function generateMetadata({
   if (!f) return { title: "Form Not Found | LeasePlain" };
   // Keep the <title> short (form names run up to ~85 chars); the full form
   // name is the page's H1.
-  const title = `LTB Form ${f.code} (Ontario): What It Means & What to Do | LeasePlain`;
+  const title = `LTB Form ${f.code} (Ontario): Meaning & Next Steps`;
   const description = `${f.purpose} A plain-English guide to the Ontario LTB ${f.code} form — what it means and what to do.`;
   return buildMetadata({
     title,

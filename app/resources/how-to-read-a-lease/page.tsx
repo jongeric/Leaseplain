@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -127,7 +128,7 @@ export default function HowToReadALeasePage() {
         description="Learn how to read a residential lease agreement. A step-by-step guide covering each section, what to look for, and the questions to ask before signing."
         url="https://leaseplain.com/resources/how-to-read-a-lease"
         datePublished="2026-05-06"
-        dateModified="2026-12-14"
+        dateModified="2026-12-26"
         keywords={["how to read a lease", "lease agreement guide", "understanding lease clauses", "lease review steps", "residential lease explained"]}
       />
       <BreadcrumbSchema items={[
@@ -273,6 +274,9 @@ export default function HowToReadALeasePage() {
           </div>
         </section>
         <ReviewedBy path="/resources/how-to-read-a-lease" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

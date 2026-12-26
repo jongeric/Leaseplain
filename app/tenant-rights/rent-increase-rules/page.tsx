@@ -8,12 +8,13 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Rent Increase Rules in Canada & the US – Province-by-Province Guide | LeasePlain",
-  description: "Complete guide to rent increase rules across Canada and key US states. Ontario, BC, Alberta, Quebec, Manitoba, and more — guidelines, notice periods, dispute processes, and tenant rights.",
+  title: "Rent Increase Rules by Province & State (2026 Guide)",
+  description: "Compare 2026 rent increase caps, notice periods, and dispute rules across Ontario, BC, Alberta, Quebec, other Canadian provinces, and major U.S. states.",
   path: "/tenant-rights/rent-increase-rules",
   keywords: [
     "Ontario rent increase rules",
@@ -163,7 +164,7 @@ export default function RentIncreaseRulesPage() {
         description="Complete guide to rent increase rules across Canada and key US states. Ontario, BC, Alberta, Quebec, Manitoba, and more — guidelines, notice periods, dispute processes, and tenant rights."
         url="https://leaseplain.com/tenant-rights/rent-increase-rules"
         datePublished="2026-05-06"
-        dateModified="2026-10-16"
+        dateModified="2026-12-26"
         keywords={[
           "Ontario rent increase rules",
           "rent increase guideline Ontario 2026",
@@ -661,6 +662,9 @@ export default function RentIncreaseRulesPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

@@ -80,8 +80,10 @@ export function buildMetadata({
       : typeof image === "string"
         ? { url: image, width: 1200, height: 630 }
         : image;
-  const socialTitle = ogTitle ?? title;
-  const socialDescription = ogDescription ?? description;
+  const cleanTitle = metaTitle(title, 60);
+  const cleanDescription = metaDescription(description, 158);
+  const socialTitle = ogTitle ?? cleanTitle;
+  const socialDescription = ogDescription ?? cleanDescription;
 
   const common = {
     title: socialTitle,
@@ -93,8 +95,8 @@ export function buildMetadata({
 
   return {
     ...rest,
-    title,
-    description,
+    title: cleanTitle,
+    description: cleanDescription,
     alternates: { ...alternates, canonical: url },
     openGraph:
       type === "article"
@@ -115,6 +117,37 @@ export function buildMetadata({
  * characters; if the first sentence is already longer, cuts at a word boundary
  * and adds an ellipsis. Short text is returned unchanged.
  */
+/**
+ * Shortens overly long <title> strings to stay within SERP display limits
+ * (default 60 chars). Drops a trailing "| LeasePlain" suffix first, then trims
+ * secondary pipe segments or cuts at a clean word boundary. Short titles are
+ * returned unchanged.
+ */
+export function metaTitle(raw: string, max = 60): string {
+  let t = raw.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  t = t.replace(/\s*[|–—-]\s*LeasePlain$/i, "").trim();
+  if (t.length <= max) return t;
+  // Drop trailing pipe segment (e.g. "... | Statute Details") if primary segment is descriptive
+  while (t.length > max && t.includes(" | ")) {
+    const idx = t.lastIndexOf(" | ");
+    const candidate = t.slice(0, idx).trim();
+    if (candidate.length >= 24) {
+      t = candidate;
+    } else {
+      break;
+    }
+  }
+  if (t.length <= max) return t;
+  // Cut at word boundary without dangling prepositions/conjunctions
+  let cut = t.slice(0, max);
+  const lastSpace = cut.lastIndexOf(" ");
+  if (lastSpace > 24) cut = cut.slice(0, lastSpace);
+  cut = cut.replace(/[\s,;:—–|&(-]+$/, "");
+  cut = cut.replace(/\s+(?:and|or|for|to|in|of|on|the|a|an|with|by|&)$/i, "");
+  return cut.trim();
+}
+
 export function metaDescription(text: string, max = 160): string {
   const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;

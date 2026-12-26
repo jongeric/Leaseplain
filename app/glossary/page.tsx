@@ -9,6 +9,7 @@ import GlossarySearch from "@/components/GlossarySearch";
 import { BookOpen, AlertTriangle, CheckCircle, TrendingDown } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
 import { GLOSSARY_DATA } from "@/lib/glossary";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -327,6 +328,9 @@ export default function GlossaryPage() {
             <h2 className="text-xl font-bold text-slate-900 mb-6">Common Questions</h2>
             <FAQAccordion items={faqs} />
           </section>
+        </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy terminology" />
         </div>
       </main>
 

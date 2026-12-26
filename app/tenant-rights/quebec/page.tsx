@@ -9,11 +9,12 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quebec Tenant Rights 2026: Rent Increases, TAL, No Deposits | LeasePlain",
-  description: "Quebec landlords can't demand a security deposit, and the TAL settles rent increase and lease disputes. Your Civil Code rights on renewals and repairs.",
+  title: "Quebec Tenant Rights: Civil Code, TAL & Bail Guide",
+  description: "Your rights as a Quebec tenant under the Civil Code of Québec: banned security deposits, refusing rent increases, lease assignment, and TAL hearings.",
   path: "/tenant-rights/quebec",
   keywords: ["Quebec tenant rights", "TAL tribunal logement", "Quebec bail lease", "Quebec rent increase", "renter rights Quebec Canada", "Civil Code Quebec lease", "security deposit Quebec prohibited"],
 });
@@ -84,7 +85,7 @@ export default function QuebecTenantRightsPage() {
         description="A complete guide to tenant rights in Quebec — the Civil Code framework, TAL tribunal, mandatory bail form, rent increase process, the security deposit ban, and eviction rules."
         url="https://leaseplain.com/tenant-rights/quebec"
         datePublished="2026-05-06"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["Quebec tenant rights", "TAL tribunal logement", "Quebec bail lease", "Quebec rent increase", "renter rights Quebec Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -129,14 +130,16 @@ export default function QuebecTenantRightsPage() {
               Quebec Tenant Rights
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              Quebec Tenant Rights: Civil Code, TAL, Rent Increases, and Deposits
+              Quebec Tenant Rights: Guide to the Civil Code &amp; TAL
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
               Quebec has the most distinctive tenancy framework in Canada — governed by the{" "}
               <em>Civil Code of Quebec</em> (arts. 1851–2000), not a separate Residential Tenancies
               Act. Security deposits are banned. Mandatory lease forms are required. Tenants have a
               formal right to refuse rent increases. Disputes go to the{" "}
-              <em>Tribunal administratif du logement</em> (TAL).
+              <em>Tribunal administratif du logement</em> (TAL). Looking for Quebec key numbers,
+              calculators, and Montreal or Quebec City guides? Visit our{" "}
+              <Link href="/canada/quebec" className="text-blue-600 hover:underline">Renting in Quebec hub</Link>.
             </p>
           </div>
         </section>
@@ -610,6 +613,9 @@ export default function QuebecTenantRightsPage() {
           </div>
         </section>
         <ReviewedBy path="/tenant-rights/quebec" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

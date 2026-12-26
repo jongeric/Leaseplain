@@ -9,6 +9,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -96,7 +97,7 @@ export default function TorontoTenantRightsPage() {
         description="Tenant rights guide for Toronto renters. Ontario RTA applies city-wide, plus Toronto-specific protections: RentSafeTO, stricter heat rules, rooming houses, and condo rentals."
         url="https://leaseplain.com/tenant-rights/toronto"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["tenant rights Toronto", "Toronto housing help", "Toronto tenant legal clinic", "RentSafeTO", "renting in Toronto", "Ontario RTA Toronto"]}
       />
       <BreadcrumbSchema items={[
@@ -476,6 +477,9 @@ export default function TorontoTenantRightsPage() {
           </div>
         </section>
         <ReviewedBy path="/tenant-rights/toronto" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

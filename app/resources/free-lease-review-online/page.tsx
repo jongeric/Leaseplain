@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import CTASection from "@/components/CTASection";
 import { CheckCircle, XCircle, ChevronRight, Upload, AlertTriangle } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -153,7 +154,7 @@ export default function FreeLeaseReviewOnlinePage() {
         description="Compare your options for getting a lease reviewed for free online — AI tools, legal clinics, tenant helplines, and what each can and can't do."
         url="https://leaseplain.com/resources/free-lease-review-online"
         datePublished="2026-05-19"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["free lease review online", "lease review free Canada", "tenant legal clinic", "AI lease review", "provincial tenant helpline"]}
       />
       <script
@@ -297,7 +298,7 @@ export default function FreeLeaseReviewOnlinePage() {
                     None of the free options listed here constitute legal advice. For disputes,
                     eviction proceedings, or complex lease negotiations, always consult a licensed
                     lawyer or paralegal. See our{" "}
-                    <Link href="/legal-disclaimer" className="underline">
+                    <Link href="/disclaimer" className="underline">
                       Legal Disclaimer
                     </Link>
                     .
@@ -393,7 +394,10 @@ export default function FreeLeaseReviewOnlinePage() {
               </aside>
             </div>
           </div>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
+      </main>
 
         <CTASection
           heading="Get your lease reviewed in 60 seconds — free"

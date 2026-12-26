@@ -9,11 +9,12 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Tenant Rights 2026: Rent, Deposits & Eviction | LeasePlain",
-  description: "Understand your rights as an Alberta renter. Alberta has no rent control — learn how the Residential Tenancies Act, RTDRS process, and security deposit rules protect you.",
+  title: "Renting in Alberta: Key Numbers, Calculators & City Guides",
+  description: "Alberta renting hub: no rent cap, 1-month deposit limit, 10-day return rule, RTDRS fees, calculators, and Calgary & Edmonton rental guides.",
   path: "/canada/alberta",
   image: "/canada/alberta/opengraph-image.png",
 });
@@ -86,16 +87,17 @@ export default function AlbertaPage() {
             </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
-              Alberta Tenant Rights
+              Renting in Alberta
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              Alberta Tenant Rights: Lease Help Under the Residential Tenancies Act
+              Renting in Alberta: Key Numbers, Calculators &amp; City Guides
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Alberta is one of the few Canadian provinces with no province-wide rent control. While
-              this gives landlords more flexibility to raise rents, Alberta tenants still have
-              meaningful protections around deposits, notice periods, and dispute resolution through
-              the RTDRS.
+              Renting in Alberta at a glance: no province-wide rent cap, a 1-month security deposit
+              limit with a 10-day return rule, RTDRS filing details, calculators, and city guides for
+              Calgary and Edmonton. For a full statutory walk-through of the <em>Residential Tenancies Act</em>,
+              read our{" "}
+              <Link href="/tenant-rights/alberta" className="text-blue-600 hover:underline">Alberta tenant rights guide</Link>.
             </p>
           </div>
         </section>
@@ -278,6 +280,20 @@ export default function AlbertaPage() {
           </div>
         </section>
         <TenantHelpCities province="AB" />
+              <section className="max-w-4xl mx-auto px-4 pb-8">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+            <h2 className="text-base font-bold text-slate-900 mb-3">Related Alberta Quick Answers</h2>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+              <li><Link href="/answers/how-much-notice-for-a-rent-increase-in-alberta" className="text-blue-600 hover:underline">How Much Notice for a Rent Increase in Alberta?</Link></li>
+              <li><Link href="/answers/how-much-deposit-can-a-landlord-charge-in-alberta" className="text-blue-600 hover:underline">Alberta Security Deposit Limit</Link></li>
+              <li><Link href="/blog/alberta-notice-to-end-tenancy" className="text-blue-600 hover:underline">Alberta Notice to End Tenancy Rules</Link></li>
+              <li><Link href="/tenant-rights/alberta" className="text-blue-600 hover:underline">Full Alberta Residential Tenancies Act Guide</Link></li>
+            </ul>
+          </div>
+        </section>
+        <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian provincial and territorial residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

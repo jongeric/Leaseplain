@@ -7,6 +7,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["illegal-lease-clauses-canada", "Illegal Lease Clauses in Canada: What Landlords Can't Enforce"],
+  ["breaking-a-lease-early-us-tenant-rights", "Breaking a Lease Early in the U.S.: Legal Reasons & Costs", "United States"],
+  ["when-to-hire-a-tenant-lawyer-canada", "When Do You Need a Tenant Lawyer or Paralegal in Canada?"],
+  ["when-to-hire-a-tenant-rights-attorney-us", "When to Hire a Tenant Rights Attorney in the U.S.", "United States"],
   ["can-you-be-evicted-in-winter-canada", "Can You Be Evicted in Winter in Canada?"],
   ["snow-removal-responsibility-canada", "Snow Removal: Is It the Landlord's or Tenant's Job?"],
   ["no-heat-tenant-rights-by-us-state", "No Heat in Your Apartment? Tenant Rights by U.S. State", "United States"],

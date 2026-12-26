@@ -181,6 +181,38 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/illegal-lease-clauses-canada": [
+    S.ON_RTA,
+    S.ON_LEASE,
+    S.BC_RTA,
+    S.AB_RTA,
+    S.QC_CCQ,
+    S.QC_TAL,
+  ],
+  "/blog/breaking-a-lease-early-us-tenant-rights": [
+    { label: "U.S. DOJ: Ending Residential Leases Early Under the SCRA (50 U.S.C. § 3955)", href: "https://www.justice.gov/servicemembers/know-your-rights-ending-residential-leases-early-servicemember" },
+    { label: "California Civil Code § 1946.7 & § 1951.2 (California Legislative Information)", href: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1951.2." },
+    { label: "New York Real Property Law § 227-e (NYS Senate)", href: "https://www.nysenate.gov/legislation/laws/RPP/227-E" },
+    { label: "Illinois 735 ILCS 5/9-213.1: Duty of Landlord to Mitigate Damages", href: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=073500050K9-213.1" },
+    { label: "Washington RCW 59.18.310 & 59.18.575 (Washington State Legislature)", href: "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18.575" },
+    { label: "Florida Statutes § 83.595: Choice of Remedies Upon Breach or Early Termination", href: "https://m.flsenate.gov/Statutes/83.595" },
+  ],
+  "/blog/when-to-hire-a-tenant-lawyer-canada": [
+    S.ON_RTA,
+    { label: "Ontario O. Reg. 626/00: Small Claims Court Jurisdiction ($50,000 limit effective Oct 1, 2025)", href: "https://www.ontario.ca/laws/regulation/000626" },
+    S.ON_LTB,
+    { label: "Gov. of BC: Tenancy Dispute Resolution ($35,000 monetary limit)", href: "https://www2.gov.bc.ca/gov/content?id=BE25164B6CAC4E79BA43C550DCF0F9BD" },
+    { label: "Alberta.ca: RTDRS Overview ($100,000 claim limit)", href: "https://www.alberta.ca/rtdrs-overview" },
+    { label: "TAL Quebec: Who May Represent a Person at a Hearing", href: "https://www.tal.gouv.qc.ca/en/Who-may-represent-a-person-at-a-hearing" },
+  ],
+  "/blog/when-to-hire-a-tenant-rights-attorney-us": [
+    { label: "New York Real Property Law § 234: Reciprocal Right to Recover Attorneys' Fees", href: "https://www.nysenate.gov/legislation/laws/RPP/234" },
+    { label: "California Civil Code § 1942.4 (Habitability Remedies & Attorney's Fees)", href: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.4." },
+    { label: "Texas State Law Library: Security Deposit Refunds (Tex. Prop. Code § 92.109)", href: "https://guides.sll.texas.gov/landlord-tenant-law/security-deposit-refunds" },
+    { label: "Florida Statutes § 83.48: Attorney Fees", href: "https://flhouse.gov/Statutes/2024/0083.48/" },
+    { label: "Washington RCW 59.18.280: Security Deposit Return & Remedies", href: "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18.280" },
+    { label: "Federal Fair Housing Act, 42 U.S.C. § 3613 (U.S. Code)", href: "https://www.law.cornell.edu/uscode/text/42/3613" },
+  ],
 };
 
 export function getPageSources(pathOrUrl: string): Source[] | undefined {

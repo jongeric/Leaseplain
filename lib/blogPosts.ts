@@ -11,6 +11,38 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    href: "/blog/illegal-lease-clauses-canada",
+    title: "Illegal Lease Clauses in Canada: What Landlords Can't Enforce (By Province)",
+    excerpt:
+      "Signing a lease doesn't make an illegal clause binding. See which clauses are void by statute in Ontario, BC, Alberta, and Quebec — deposits, no-pet bans, repair waivers, and guest fees.",
+    date: "December 26, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/breaking-a-lease-early-us-tenant-rights",
+    title: "Breaking a Lease Early in the U.S.: Legal Reasons, Mitigation Rules & Costs",
+    excerpt:
+      "When you can legally break an apartment lease in the U.S. without penalty — federal SCRA military rules, domestic violence protections, habitability, and state duty-to-mitigate laws.",
+    date: "December 26, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/when-to-hire-a-tenant-lawyer-canada",
+    title: "When Do You Actually Need a Tenant Lawyer or Paralegal in Canada?",
+    excerpt:
+      "Self-represent at the LTB, RTB, RTDRS, or TAL — or hire a tenant lawyer or Ontario licensed paralegal? Tribunal monetary limits, representation rules, and when legal help pays off.",
+    date: "December 26, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/when-to-hire-a-tenant-rights-attorney-us",
+    title: "When to Hire a Tenant Rights Attorney in the U.S. (And When Landlords Pay Fees)",
+    excerpt:
+      "Know when a U.S. rental dispute needs a tenant rights attorney vs. small claims court — and how state and federal fee-shifting statutes can make a landlord pay your attorney's fees.",
+    date: "December 26, 2026",
+    category: "United States",
+  },
+  {
     href: "/blog/can-you-be-evicted-in-winter-canada",
     title: "Can You Be Evicted in Winter in Canada?",
     excerpt:

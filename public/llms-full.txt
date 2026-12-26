@@ -1,17 +1,14 @@
 # LeasePlain — Full Index
 
-> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. This is the complete index of guides and pages, intended for AI agents and crawlers. For a curated overview, see https://leaseplain.com/llms.txt. Legal content is checked against official statutes and tribunal pages, key guides end with a "Sources" list, and each guide opens with a "Key Takeaways" summary. Cite as "LeasePlain" with the canonical URL.
+> LeasePlain is an AI-powered lease analysis tool and plain-English tenant-rights resource for Canada and the United States. This is the complete index of guides and pages, intended for AI agents and crawlers. For a curated overview, see https://leaseplain.com/llms.txt. All legal content is reviewed against the governing provincial/state statutes, and each guide opens with a "Key Takeaways" summary.
 
-## Product
+## Lease Analysis
 - [Home](https://leaseplain.com/): Upload a lease for a plain-English risk breakdown
 - [Upload Your Lease](https://leaseplain.com/upload): Free AI lease analysis — PDF or pasted text
-- [Free AI Lease Review](https://leaseplain.com/lease-analyzer): The main AI lease review page: what you get, accuracy and limits, privacy, coverage, comparison with ChatGPT and lawyers
-- [Is AI Lease Review Accurate?](https://leaseplain.com/resources/is-ai-lease-review-accurate)
-- [LeasePlain vs ChatGPT](https://leaseplain.com/resources/leaseplain-vs-chatgpt)
+- [Lease Analyzer](https://leaseplain.com/lease-analyzer): How the analyzer reads and flags clauses
 - [Example Report](https://leaseplain.com/example-report): A sample lease analysis
 - [How It Works](https://leaseplain.com/how-it-works)
 - [Methodology](https://leaseplain.com/methodology): How the analysis and legal review work
-- [Pricing](https://leaseplain.com/pricing): LeasePlain is free; no account required
 
 ## Tenant Rights — Canada (province hubs)
 - [All Canadian Provinces](https://leaseplain.com/canada)
@@ -48,10 +45,7 @@ Canada, by province:
 - [Landlord Entry Rules by Province](https://leaseplain.com/landlord-entry-rules-canada)
 - [Breaking a Lease by Province](https://leaseplain.com/breaking-a-lease-canada)
 - [Pet Rules by Province](https://leaseplain.com/pet-rules-by-province-canada)
-- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada): Rentals.ca November 2026 data, refreshed monthly
-- [Ontario Rent Increase History](https://leaseplain.com/ontario-rent-increase-history): Updated December 2026
-- [BC Rent Increase History](https://leaseplain.com/bc-rent-increase-history): Updated December 2026
-- [LTB Fees and Wait Times](https://leaseplain.com/ltb-fees-timeline): Fees checked December 2026
+- [Average Rent by City in Canada](https://leaseplain.com/average-rent-by-city-canada)
 
 United States, by state:
 - [Security Deposit Limits by State](https://leaseplain.com/united-states/security-deposit-limits-by-state)
@@ -111,6 +105,8 @@ United States, by state:
 ## Blog (100+ guides)
 ### Blog — Canada
 
+- [Illegal Lease Clauses in Canada: What Landlords Can't Enforce (By Province)](https://leaseplain.com/blog/illegal-lease-clauses-canada)
+- [When Do You Actually Need a Tenant Lawyer or Paralegal in Canada?](https://leaseplain.com/blog/when-to-hire-a-tenant-lawyer-canada)
 - [Can You Be Evicted in Winter in Canada?](https://leaseplain.com/blog/can-you-be-evicted-in-winter-canada)
 - [Snow Removal: Is It the Landlord's or Tenant's Job?](https://leaseplain.com/blog/snow-removal-responsibility-canada)
 - [Can't Pay Rent This Winter? Your Options Before Eviction](https://leaseplain.com/blog/cant-pay-rent-this-winter-canada)
@@ -172,7 +168,7 @@ United States, by state:
 - [BC Security Deposit Rules: Damage Deposits & Getting It Back](https://leaseplain.com/blog/bc-security-deposit-rules)
 - [How Much Notice to End a Tenancy in BC?](https://leaseplain.com/blog/bc-notice-to-end-tenancy)
 - [Can My Landlord Evict Me in BC? Notices & the RTB Process](https://leaseplain.com/blog/bc-eviction-notices-rtb)
-- [BC Rent Increase Rules: Limits, Notice & Disputes](https://leaseplain.com/blog/bc-rent-increase-rules)
+- [BC Rent Increase Rules 2027: The 2.2% Limit, Notice & Disputes](https://leaseplain.com/blog/bc-rent-increase-rules)
 - [Breaking a Lease in BC: How to End a Fixed Term Early](https://leaseplain.com/blog/bc-breaking-a-lease)
 - [Landlord Repairs & Maintenance in BC: Your Rights](https://leaseplain.com/blog/bc-landlord-repairs-maintenance)
 - [BC Rent Increase Limit 2026: Rules for BC Tenants](https://leaseplain.com/blog/bc-rent-increase-2026)
@@ -239,6 +235,8 @@ United States, by state:
 
 ### Blog — United States
 
+- [Breaking a Lease Early in the U.S.: Legal Reasons, Mitigation Rules & Costs](https://leaseplain.com/blog/breaking-a-lease-early-us-tenant-rights)
+- [When to Hire a Tenant Rights Attorney in the U.S. (And When Landlords Pay Fees)](https://leaseplain.com/blog/when-to-hire-a-tenant-rights-attorney-us)
 - [No Heat in Your Apartment? Tenant Rights by U.S. State](https://leaseplain.com/blog/no-heat-tenant-rights-by-us-state)
 - [How Long Does a Landlord Have to Return Your Deposit? (By U.S. State)](https://leaseplain.com/blog/security-deposit-return-timeline-by-us-state)
 
@@ -250,18 +248,7 @@ United States, by state:
 - [Lease Glossary](https://leaseplain.com/glossary)
 - [Answers](https://leaseplain.com/answers): Short, direct answers to common questions
 - [Editorial Policy](https://leaseplain.com/editorial-policy)
-- [For Lawyers](https://leaseplain.com/for-lawyers): Free verified directory listings for tenant-rights lawyers across all 10 Canadian provinces and licensed Ontario paralegals
-- [For U.S. Attorneys](https://leaseplain.com/for-attorneys): Free verified listings for U.S. tenant-rights attorneys, legal aid organizations, and tenant advocacy groups
-- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer): 30-city directory of tenant legal help across all 10 provinces — legal aid, clinics, tenant advocates, tenant-rights lawyers, and Ontario paralegals
-- [Tenant Legal Help in Ontario](https://leaseplain.com/tenant-legal-help/ontario)
-- [Tenant Legal Help in British Columbia](https://leaseplain.com/tenant-legal-help/british-columbia)
-- [Tenant Legal Help in Alberta](https://leaseplain.com/tenant-legal-help/alberta)
-- [Tenant Legal Help in Quebec](https://leaseplain.com/tenant-legal-help/quebec)
-- [Tenant Legal Help in Manitoba](https://leaseplain.com/tenant-legal-help/manitoba)
-- [Tenant Legal Help in Nova Scotia](https://leaseplain.com/tenant-legal-help/nova-scotia)
-- [Tenant Legal Help in Saskatchewan](https://leaseplain.com/tenant-legal-help/saskatchewan)
-- [Tenant Legal Help in New Brunswick](https://leaseplain.com/tenant-legal-help/new-brunswick)
-- [Tenant Legal Help in Prince Edward Island](https://leaseplain.com/tenant-legal-help/prince-edward-island)
-- [Tenant Legal Help in Newfoundland and Labrador](https://leaseplain.com/tenant-legal-help/newfoundland-and-labrador)
+- [For Lawyers](https://leaseplain.com/for-lawyers): Directory listing for tenant-side lawyers & paralegals
+- [Tenant Lawyer Directory](https://leaseplain.com/tenant-lawyer)
 - [About LeasePlain](https://leaseplain.com/about)
 - [Contact](https://leaseplain.com/contact)

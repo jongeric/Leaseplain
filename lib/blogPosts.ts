@@ -11,6 +11,38 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    href: "/blog/frozen-pipes-rental-who-pays-canada",
+    title: "Frozen or Burst Pipes in a Rental: Who Pays in Canada?",
+    excerpt:
+      "No water or a burst pipe this winter? Who pays for repairs and damage in Ontario, BC, Alberta, and Quebec, what to do right away, and when a tenant can be charged.",
+    date: "December 27, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/move-in-inspection-report-canada",
+    title: "Move-In Inspection Reports in Canada: How to Protect Your Deposit",
+    excerpt:
+      "Moving into a rental? How move-in condition inspection reports work in BC, Alberta, Manitoba, and New Brunswick, and what a missing report means for your deposit.",
+    date: "December 27, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/massachusetts-security-deposit-move-in-costs",
+    title: "Massachusetts Security Deposit & Move-In Costs: What a Landlord Can Charge",
+    excerpt:
+      "What a Massachusetts landlord can collect before move-in, the one-month security deposit cap, receipts, interest, the statement of condition, broker fees, and the 30-day return rule.",
+    date: "December 27, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/oregon-rent-increase-cap-2027",
+    title: "Oregon Rent Increase Cap 2027: The 10% Limit, Notice & Exemptions",
+    excerpt:
+      "Oregon's maximum rent increase for 2027 is 10%, up from 9.5% in 2026. The 90-day notice rule, first-year ban, 15-year exemption, and remedies under ORS 90.323.",
+    date: "December 27, 2026",
+    category: "United States",
+  },
+  {
     href: "/blog/illegal-lease-clauses-canada",
     title: "Illegal Lease Clauses in Canada: What Landlords Can't Enforce (By Province)",
     excerpt:

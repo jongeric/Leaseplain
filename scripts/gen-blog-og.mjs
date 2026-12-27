@@ -7,6 +7,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["frozen-pipes-rental-who-pays-canada", "Frozen or Burst Pipes in a Rental: Who Pays?"],
+  ["move-in-inspection-report-canada", "Move-In Inspection Reports: Protect Your Deposit"],
+  ["massachusetts-security-deposit-move-in-costs", "Massachusetts Security Deposit & Move-In Costs", "United States"],
+  ["oregon-rent-increase-cap-2027", "Oregon Rent Increase Cap 2027: The 10% Limit", "United States"],
   ["illegal-lease-clauses-canada", "Illegal Lease Clauses in Canada: What Landlords Can't Enforce"],
   ["breaking-a-lease-early-us-tenant-rights", "Breaking a Lease Early in the U.S.: Legal Reasons & Costs", "United States"],
   ["when-to-hire-a-tenant-lawyer-canada", "When Do You Need a Tenant Lawyer or Paralegal in Canada?"],

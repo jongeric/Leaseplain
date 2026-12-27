@@ -181,6 +181,30 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/frozen-pipes-rental-who-pays-canada": [
+    S.ON_RTA,
+    { label: "Gov. of BC: Repairs and maintenance (emergency repairs, water damage)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/during-a-tenancy/repairs-maintenance" },
+    { label: "Alberta.ca: Landlords and tenants – rights and responsibilities", href: "https://www.alberta.ca/rights-and-responsibilities" },
+    { label: "TAL Quebec: Rights and obligations of the lessee", href: "https://www.tal.gouv.qc.ca/en/being-a-lessee/rights-and-obligations-of-the-lessee" },
+  ],
+  "/blog/move-in-inspection-report-canada": [
+    { label: "Gov. of BC: Move-in condition inspection", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/move-in-condition-inspection" },
+    { label: "Gov. of BC: Moving out of rental units (condition inspections)", href: "https://www2.gov.bc.ca/gov/content?id=18471BE8DCDE4A64B7560C7A3FFAB306" },
+    S.AB_DURING,
+    { label: "Alberta.ca: Inspection Reports (PDF)", href: "https://www.alberta.ca/system/files/custom_downloaded_images/sa-inspection-reports.pdf" },
+    { label: "Manitoba RTB Guidebook: Rental Unit Condition Report", href: "https://www.gov.mb.ca/cca/rtb/ot/gbook/s2tenagree_conditionreport8.html" },
+    { label: "GNB: Inspections (Accommodation Inspection Report)", href: "https://www.gnb.ca/en/topic/family-home-community/renting/inspections.html" },
+  ],
+  "/blog/massachusetts-security-deposit-move-in-costs": [
+    { label: "Mass.gov: Security deposits and last month's rent", href: "https://www.mass.gov/info-details/security-deposits-and-last-months-rent" },
+    { label: "Massachusetts General Laws c. 186, § 15B: Security deposits", href: "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section15B" },
+    { label: "Mass.gov: FAQ about residential rental broker's fees", href: "https://www.mass.gov/info-details/frequently-asked-questions-about-residential-rental-brokers-fees" },
+  ],
+  "/blog/oregon-rent-increase-cap-2027": [
+    { label: "Oregon DAS: Rent Stabilization (2027 maximum rent increase 10%)", href: "https://www.oregon.gov/das/oea/pages/rent-stabilization.aspx" },
+    { label: "Oregon DAS newsroom: DAS publishes annual maximum rent increase for 2027", href: "https://apps.oregon.gov/oregon-newsroom/OR/DAS/Posts/Post/das-publishes-annual-maximum-rent-increase-2027" },
+    { label: "Oregon Revised Statutes Chapter 90 (ORS 90.323, 90.324)", href: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html" },
+  ],
   "/blog/illegal-lease-clauses-canada": [
     S.ON_RTA,
     S.ON_LEASE,

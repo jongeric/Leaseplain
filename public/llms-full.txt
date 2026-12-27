@@ -1,6 +1,6 @@
 # LeasePlain — Complete Index
 
-> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 500 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
+> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 504 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
 
 ## Lease Analysis & Product (14)
 - [Free AI Lease Review & Tenant Rights Guide](https://leaseplain.com/)
@@ -417,7 +417,7 @@
 - [Upload Your Lease for AI Review: How It Works](https://leaseplain.com/resources/upload-lease-for-review)
 - [What Is a Lease Agreement? Definition, Key Terms & Rules](https://leaseplain.com/resources/what-is-a-lease-agreement)
 
-## Blog Guides (103)
+## Blog Guides (107)
 - [Tenant Rights Blog | Canadian Rental Law Updates](https://leaseplain.com/blog)
 - [Above-Guideline Rent Increases (AGI) in Ontario](https://leaseplain.com/blog/above-guideline-rent-increase-ontario)
 - [Breaking a Lease in Alberta: Penalties, Costs & Legal](https://leaseplain.com/blog/alberta-breaking-a-lease)
@@ -441,6 +441,7 @@
 - [Cash for Keys in Ontario: Should You Take the Deal?](https://leaseplain.com/blog/cash-for-keys-ontario)
 - [Rental Guarantor vs Co-signer on a Lease: Difference](https://leaseplain.com/blog/cosigner-guarantor-lease-rights-canada)
 - [First Apartment Checklist: 25 Things to Do Before and After](https://leaseplain.com/blog/first-apartment-checklist-canada)
+- [Frozen or Burst Pipes in a Rental: Who Pays in Canada?](https://leaseplain.com/blog/frozen-pipes-rental-who-pays-canada)
 - [Holiday Guests: How Long Can Visitors Stay?](https://leaseplain.com/blog/holiday-guests-how-long-can-visitors-stay-canada)
 - [How to Spot and Avoid Rental Scams in Canada (2026)](https://leaseplain.com/blog/how-to-avoid-rental-scams-canada)
 - [How to Dispute a Rent Increase in Ontario](https://leaseplain.com/blog/how-to-dispute-a-rent-increase-ontario)
@@ -460,8 +461,10 @@
 - [Manitoba Notice to End Tenancy: How Much Notice? (2026)](https://leaseplain.com/blog/manitoba-notice-to-end-tenancy)
 - [Manitoba Rent Increase Rules: The Guideline & Your Rights](https://leaseplain.com/blog/manitoba-rent-increase-rules)
 - [Manitoba Security Deposit Rules: Half a Month & Getting It](https://leaseplain.com/blog/manitoba-security-deposit-rules)
+- [Massachusetts Security Deposit & Move-In Costs: Tenant Rules](https://leaseplain.com/blog/massachusetts-security-deposit-move-in-costs)
 - [Month-to-Month vs Fixed-Term Lease in Canada: Key](https://leaseplain.com/blog/month-to-month-vs-fixed-term-lease)
 - [Mould in a Rental in Ontario: Whose Problem Is It?](https://leaseplain.com/blog/mould-in-a-rental-ontario)
+- [Move-In Inspection Reports in Canada: Protect Your Deposit](https://leaseplain.com/blog/move-in-inspection-report-canada)
 - [Tenant Move Out Checklist Ontario: Notice, Last Month's](https://leaseplain.com/blog/moving-out-ontario-checklist)
 - [N12 Eviction Ontario 2026: Your Rights When a Landlord](https://leaseplain.com/blog/n12-eviction-ontario)
 - [Can My Landlord Evict Me to Move In a Family Member? (By](https://leaseplain.com/blog/n12-own-use-eviction-family-member-canada)
@@ -486,6 +489,7 @@
 - [Ontario Rent Increase Guideline 2027: 1.9% Explained](https://leaseplain.com/blog/ontario-rent-increase-2027-guideline)
 - [Ontario Rent Increase Guideline 2026: What Tenants Need](https://leaseplain.com/blog/ontario-rent-increase-guideline-2026)
 - [Ontario Standard Lease Explained: What Every Section](https://leaseplain.com/blog/ontario-standard-lease-explained)
+- [Oregon Rent Increase Cap 2027: 10% Limit, Notice](https://leaseplain.com/blog/oregon-rent-increase-cap-2027)
 - [The PEI Eviction Process: Notices & Your Rights](https://leaseplain.com/blog/pei-eviction-process)
 - [How Much Notice to End a Tenancy in PEI?](https://leaseplain.com/blog/pei-notice-to-end-tenancy)
 - [PEI Rent Increase Rules: The IRAC Allowable Increase](https://leaseplain.com/blog/pei-rent-increase-rules)

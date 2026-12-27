@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Hayward rent go up in 2026?",
-    a: "If your unit is covered by Hayward's Residential Rent Stabilization Ordinance, the landlord may raise the rent by no more than a flat 5% per 12-month period. Unlike most Bay Area cities, Hayward's cap is a fixed percentage, not a CPI figure. Even using banked increases and capital-improvement pass-throughs, the total cannot exceed 10% in a single year. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in Hayward?",
+    a: "Hayward's Residential Rent Stabilization Ordinance caps covered increases at a flat 5% a year. Banked increases can raise the ceiling, but never above 10% in a year.",
   },
   {
-    q: "Why is Hayward's cap different from other Bay Area cities?",
-    a: "Most Bay Area rent-control cities tie their annual increase to a share of the Consumer Price Index, so the number changes each year. Hayward instead sets a fixed 5% cap on the current rent. The 10% ceiling with banking and pass-throughs is similar to Oakland and East Palo Alto, but the base 5% figure does not move with inflation.",
+    q: "Is Hayward's cap tied to CPI?",
+    a: "No. Hayward uses a flat 5% cap, not a CPI figure.",
   },
   {
-    q: "Is my unit rent-stabilized in Hayward?",
-    a: "Hayward's ordinance generally covers most older multi-unit rentals. Single-family homes, condos, and newer construction are usually outside the local cap, but AB 1482 and Hayward's just-cause eviction rules still apply to most of them. Because coverage depends on the building's age and type, confirm your unit's status with the City of Hayward Rent Stabilization Program.",
+    q: "Who can help Hayward tenants?",
+    a: "The City of Hayward Rent Stabilization Program, ECHO Housing, Centro Legal de la Raza, Bay Area Legal Aid, and the Eviction Defense Center.",
   },
   {
-    q: "Can I be evicted without a reason in Hayward?",
-    a: "Not from a covered unit. The RRSO requires just cause to evict and lists the allowed grounds. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and relocation assistance. Self-help evictions — lockouts or utility shutoffs — are illegal, and only a court can carry out an eviction.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only once per 12-month period, and the annual increase is capped at a flat 5%.",
-                      "Even with banked increases and capital-improvement pass-throughs, the total cannot exceed 10% in a single year.",
-                      "Just cause is required to evict a tenant from a covered unit, and the RRSO lists the allowed grounds.",
-                      "No-fault evictions (owner move-in, withdrawal, substantial repairs) require proper notice and relocation assistance.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the city over unlawful increases and decreased housing services.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Hayward's Residential Rent Stabilization Ordinance caps covered increases at a flat 5% a year.",
+  "The cap is a flat percentage, not a CPI adjustment.",
+  "Banked increases can raise the ceiling, but never above 10% in a year.",
+  "Just-cause eviction protection applies to covered units.",
+  "The City of Hayward Rent Stabilization Program administers the ordinance.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the flat 5% cap on a covered unit.",
-                      "A total increase above 10% in one year, even counting banked increases and pass-throughs.",
-                      "More than one rent increase in a 12-month period.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "A Hayward increase above the flat 5% cap on a covered unit, unless a banked increase applies.",
+  "A banked increase that pushes the total above 10% in a year.",
+  "An eviction without just cause.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function HaywardPage() {
                 Hayward Tenant Rights: Rent Stabilization &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Hayward's Residential Rent Stabilization Ordinance caps rent increases on covered units at a flat 5% a year — not a CPI figure — with just-cause eviction protection. Banked increases can raise the ceiling, but never above 10% in a year.
+                Hayward's Residential Rent Stabilization Ordinance caps covered increases at a flat 5% a year, not a CPI figure. Banked increases can raise the ceiling, but never above 10% in a year.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/hayward" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function HaywardPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Hayward's <strong>Residential Rent Stabilization Ordinance (RRSO)</strong> caps annual increases on covered units at a flat <strong>5%</strong>.",
-                  "Unlike most Bay Area cities, the cap is a <strong>fixed 5%</strong>, not a CPI-based figure.",
-                  "With banked increases, the total <strong>cannot exceed 10%</strong> in any single year.",
-                  "<strong>Just cause</strong> is required to evict a tenant from a covered unit.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Hayward caps covered increases at a <strong>flat 5% a year</strong>.",
+                  "The Hayward cap is <strong>not a CPI figure</strong>.",
+                  "Banked increases can raise the ceiling, but never above <strong>10%</strong> in a year.",
+                  "Just-cause eviction protection applies.",
+                  "The City of Hayward Rent Stabilization Program is the local office.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_hayward_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Residential Rent Stabilization Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Hayward's <strong>Residential Rent Stabilization Ordinance (RRSO)</strong>, in Hayward Municipal Code Chapter 12, caps annual rent increases on covered units at a flat <strong>5%</strong>. Hayward is unusual among Bay Area cities: its allowable increase is a fixed percentage of the current rent rather than a figure tied to the Consumer Price Index. A landlord may take only one increase per 12-month period, with proper written notice.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Unused increases can be banked and carried forward, and capital-improvement pass-throughs are allowed, but the <strong>combined total cannot exceed 10%</strong> of the tenant's current rent in any single year. Newer construction and units exempt under the state Costa-Hawkins Act fall instead under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Hayward's just-cause eviction rules still protect most covered tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Hayward's Flat 5% Rent Cap</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Hayward's Residential Rent Stabilization Ordinance caps rent increases on covered units at a flat 5% a year. Unlike many Bay Area cities, that cap is not a CPI figure.</p>
+                  <p className="text-slate-700 leading-relaxed">Banked increases can raise the ceiling, but never above 10% in a year. Just-cause eviction protection also applies. The City of Hayward Rent Stabilization Program, ECHO Housing, and Centro Legal de la Raza can help.</p>
                 </div>
 
                 <div>
@@ -186,6 +183,22 @@ export default function HaywardPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Hayward-Specific Notes: Flat Cap and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Hayward's Residential Rent Stabilization Ordinance caps covered increases at a flat 5% a year, not a CPI figure. Banked increases can raise the ceiling, but never above 10% in a year, and just-cause eviction protection applies.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Hayward Rent Stabilization Program</strong> is the local office.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>ECHO Housing</strong>, <strong>Centro Legal de la Raza</strong>, and <strong>Bay Area Legal Aid</strong> help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="hayward" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_hayward_before_faq" />
                 <div>

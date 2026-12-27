@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in St. Petersburg?",
-    a: "No. Florida law preempts local rent control, so no St. Petersburg or Pinellas County ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. A recent state law also preempted several local tenant protections, so the statewide Chapter 83 rules govern.",
+    a: "No. Florida preempts local rent control, so St. Petersburg and Pinellas County cannot cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. A recent state law also preempted several local tenant protections, so statewide Chapter 83 rules govern.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and missing that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
+    q: "How long does my St. Petersburg landlord have to return my deposit?",
+    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, written notice of the claim must be sent within 30 days, and missing that deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
   },
   {
     q: "What happened to the Pinellas Tenants Bill of Rights?",
-    a: "A recent Florida state law preempted several local tenant protections, including the Pinellas County Tenants Bill of Rights, which is no longer in effect. That means St. Petersburg renters should rely on the statewide Chapter 83 rules — deposits, notice periods, and the ban on self-help eviction — rather than the former local ordinance. Legal aid providers can explain what still applies.",
+    a: "A recent Florida state law preempted several local tenant protections, including the Pinellas County Tenants Bill of Rights, which is no longer in effect. St. Petersburg renters should rely on statewide Chapter 83 rules on deposits, notice periods, and the ban on self-help eviction.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, a seven-day notice to cure generally applies. Only a court can carry out an eviction — the landlord cannot remove you or your belongings themselves.",
+    q: "Is there eviction help in St. Petersburg?",
+    a: "Yes. The City of St. Petersburg runs an eviction diversion program that reaches out to tenants after an eviction is filed to explain the process and available aid. The Community Law Program is connected to the Pinellas Eviction Diversion Program, and Gulfcoast Legal Services and Bay Area Legal Services offer free legal help to eligible tenants.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "The tenant has 15 days after a proper claim to object in writing before deductions are taken.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
-                      "Self-help eviction is prohibited — no lock changes, utility shutoffs, or removal of belongings to force a move-out (83.67).",
-                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+  "St. Petersburg landlords who make no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
+  "Keeping part of the deposit requires written notice of the claim within 30 days; failing to send it forfeits the right to impose a claim.",
+  "After a proper claim, the tenant has 15 days to object in writing before deductions are taken.",
+  "Nonpayment of rent requires a three-day written notice, excluding weekends and legal holidays, before an eviction can be filed (83.56(3)).",
+  "Material lease violations other than nonpayment generally require a seven-day notice to cure (83.56(2)).",
+  "The landlord must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
+  "Self-help eviction is prohibited, including lock changes, utility shutoffs, or removal of belongings (83.67).",
+  "For repairs, reasonable notice of at least 12 hours is required, and entry must be at reasonable times (83.53).",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
-                      "An eviction threat for unpaid rent with no proper three-day notice.",
-                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
-                      "Reliance on the former Pinellas Tenants Bill of Rights, which a new state law has preempted.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
+  "A deposit kept with no written notice of claim within 30 days, which forfeits the right to deduct.",
+  "Lease terms waiving Chapter 83 rights or the landlord's 83.51 maintenance duties, which are unenforceable.",
+  "An eviction threat for unpaid rent with no proper three-day notice.",
+  "Lock changes or utility shutoffs to force you out, illegal self-help eviction under 83.67.",
+  "Deductions for ordinary wear and tear, which are not proper deposit charges.",
+  "Relying on the former Pinellas County Tenants Bill of Rights, which a state law preempted.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function StPetersburgPage() {
                 St. Petersburg Tenant Rights: Deposits, Notice &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but Chapter 83 gives St. Petersburg renters clear rules on security deposits, notice periods, and the eviction process. A new state law has also preempted some local renter protections, so the statewide rules are what govern.
+                St. Petersburg renters in Pinellas County rely on Florida Statutes Chapter 83 for deposit, notice, and eviction rules. A recent state law preempted several local tenant protections, including the former Pinellas County Tenants Bill of Rights, and the city runs an eviction diversion program.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/st-petersburg" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function StPetersburgPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
+                  "St. Petersburg has <strong>no rent control</strong>; Florida preempts it, and Chapter 83 governs deposits, notices, and eviction.",
+                  "A recent state law <strong>preempted</strong> several local protections, including the former Pinellas County Tenants Bill of Rights.",
                   "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
-                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
-                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
-                  "A new state law has <strong>preempted</strong> local tenant protections like the former Pinellas Tenants Bill of Rights.",
+                  "Keeping any deposit requires written notice within <strong>30 days</strong>, or the landlord <strong>forfeits</strong> the right to deduct.",
+                  "The <strong>City of St. Petersburg eviction diversion</strong> program reaches out to tenants after an eviction is filed.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_st_petersburg_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    St. Petersburg renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> (not counting weekends or legal holidays) is required under <strong>§ 83.56(3)</strong>. Note that a recent Florida state law has <strong>preempted</strong> several local tenant protections, including the former Pinellas County Tenants Bill of Rights, so the statewide Chapter 83 rules are what govern in St. Petersburg.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">St. Petersburg Renters After Local Protections Were Preempted</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">St. Petersburg renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the size of a rent increase, but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord intends to keep part of the deposit, written notice of the claim must be sent within <strong>30 days</strong>, and missing that window means the landlord <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> excluding weekends and legal holidays is required under <strong>§ 83.56(3)</strong>. A recent Florida state law has <strong>preempted</strong> several local tenant protections, including the former Pinellas County Tenants Bill of Rights, so the statewide Chapter 83 rules are what govern in St. Petersburg.</p>
                 </div>
 
                 <div>
@@ -157,9 +154,9 @@ export default function StPetersburgPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — and Local Protections Preempted</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">St. Petersburg: Rely on Statewide Chapter 83 Rules</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Florida preempts local rent control, so nothing caps a St. Petersburg rent increase, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. A recent state law has also preempted several local tenant protections, including the former Pinellas County Tenants Bill of Rights — so don't rely on it. The statewide Chapter 83 rules are what govern: the deposit timeline, the three-day nonpayment notice, and the ban on self-help eviction. Leave a written forwarding address and keep proof of when you sent it.
+                    Florida preempts local rent control, so nothing caps a St. Petersburg rent increase. A recent state law also preempted several local tenant protections, including the former Pinellas County Tenants Bill of Rights, so don't rely on it. The statewide Chapter 83 rules govern: the deposit timeline, the three-day nonpayment notice, and the ban on self-help eviction. Leave a written forwarding address and keep proof of when you sent it.
                   </p>
                 </div>
 
@@ -186,6 +183,22 @@ export default function StPetersburgPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">St. Petersburg-Specific Notes: Eviction Diversion and Pinellas Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of St. Petersburg eviction diversion</strong> program reaches out to tenants after an eviction is filed to explain the process and available aid. If you receive eviction papers, watch for that outreach and respond to the court deadline regardless.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Gulfcoast Legal Services</strong> offers free legal help for income-eligible Pinellas County tenants on housing matters, and the <strong>Community Law Program</strong> provides free civil legal services in Pinellas County and is connected to the Pinellas Eviction Diversion Program. <strong>Bay Area Legal Services</strong> serves the Tampa Bay area, including St. Petersburg.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The <strong>Pinellas County Office of Human Rights</strong> handles housing-discrimination and retaliation complaints. Because the former local Tenants Bill of Rights was preempted, ask these providers which statewide rules apply to your situation.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="st-petersburg" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_st_petersburg_before_faq" />
                 <div>

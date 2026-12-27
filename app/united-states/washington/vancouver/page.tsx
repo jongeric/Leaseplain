@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Vancouver rent go up in 2026?",
-    a: "Washington's HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026. Rent cannot be raised during the first 12 months of a tenancy, and any increase requires 90 days' written notice. Vancouver also has local notice and fee rules that supplement the state cap. If an increase exceeds the cap, you can end the tenancy with 20 days' notice.",
+    q: "Does Vancouver, Washington have local renter rules?",
+    a: "Yes. Besides the statewide HB 1217 cap and just-cause law, the City of Vancouver has adopted local fee and notice rules. Confirm whether the rental is inside city limits or in unincorporated Clark County.",
   },
   {
-    q: "Does Vancouver have local renter protections?",
-    a: "Yes. On top of the statewide HB 1217 cap and just-cause law, the City of Vancouver has adopted local renter protections in recent years, including limits on certain fees and added notice requirements tied to larger rent increases. Because local rent control itself is preempted statewide, these rules supplement the state cap. They can also differ inside the city versus unincorporated Clark County, so confirm which apply at your address.",
+    q: "Where are Vancouver eviction cases filed?",
+    a: "Clark County District Court.",
   },
   {
-    q: "Does my landlord need a reason to end my tenancy?",
-    a: "Generally yes. Washington's just-cause law (RCW 59.18.650) requires a landlord to have a recognized reason to end most tenancies or decline to renew, including month-to-month tenancies — though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. A termination with no stated reason is a red flag.",
+    q: "How much notice is required for a rent increase?",
+    a: "Statewide, any rent increase requires 90 days' written notice, and no increase is allowed during the first 12 months. Check the city's local notice rules as well.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Washington requires the landlord to return the deposit within the statutory period after you move out (RCW 59.18.280), with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. Keep dated photos of the unit at move-in and move-out to support a deposit dispute.",
+    q: "What is the 2026 rent cap in Vancouver?",
+    a: "Washington's HB 1217 limits most annual increases to the lesser of 7% plus CPI or 10%, about 9.683% for 2026.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026.",
-                      "Rent cannot be increased during the first 12 months of a tenancy, and any increase requires 90 days' written notice.",
-                      "Washington requires just cause to end most tenancies (RCW 59.18.650), including month-to-month tenancies.",
-                      "Vancouver has adopted local renter protections, including limits on certain fees and added notice rules.",
-                      "Local rules can differ inside Vancouver city limits versus unincorporated Clark County — confirm which apply at your address.",
-                      "Security deposits must be returned within the statutory period (RCW 59.18.280) with an itemized statement of deductions.",
-                      "Only a court can evict a tenant through an unlawful detainer action; self-help lockouts are illegal.",
-                      "If an increase exceeds the statewide cap, the tenant may end the tenancy with 20 days' written notice.",
+  "Vancouver, Washington renters are covered by the statewide HB 1217 rent cap and just-cause law.",
+  "The city has also adopted local fee and notice rules.",
+  "Local rules can differ inside Vancouver city limits versus unincorporated Clark County.",
+  "HB 1217 limits most annual increases to about 9.683% for 2026.",
+  "No increase is allowed during the first 12 months, and any increase requires 90 days' written notice.",
+  "Just cause is required to end most tenancies under RCW 59.18.650.",
+  "The City of Vancouver publishes housing and renter-protection information.",
+  "Vancouver eviction cases are filed in Clark County District Court.",
 ];
 
 const redFlags = [
-                      "A rent increase above the HB 1217 cap (about 9.683% for 2026) where the cap applies.",
-                      "A rent increase in the first 12 months of the tenancy, or with less than 90 days' notice.",
-                      "A termination or non-renewal with no stated reason, where just cause is required.",
-                      "Fees that exceed Vancouver's local limits, or missing the city's added notice requirements.",
-                      "A deposit kept past the statutory deadline with no itemized statement.",
-                      "A lockout or utility shutoff to force you out — illegal self-help eviction.",
+  "A Vancouver increase above the HB 1217 cap.",
+  "A local fee that exceeds the limits the City of Vancouver has adopted.",
+  "An increase with less than 90 days' written notice.",
+  "Assuming city rules apply to a rental in unincorporated Clark County, or the reverse.",
+  "A termination with no stated reason where just cause is required.",
+  "A lockout instead of a court case in Clark County District Court.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function VancouverPage() {
                 Vancouver WA Tenant Rights: Rent Cap, Just Cause &amp; Local Rules
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Vancouver renters are protected by Washington's statewide rent cap and just-cause law, plus some local renter protections the city has adopted. The statewide cap is preempted from local change, but Vancouver layers on its own notice and fee rules.
+                Vancouver, Washington renters are protected by the statewide HB 1217 rent cap and just-cause law, plus local fee and notice rules the city has adopted. Local rules can differ inside Vancouver city limits versus unincorporated Clark County, and eviction cases are filed in Clark County District Court.
               </p>
               <UsCityQuickLinks state="Washington" stateHref="/united-states/washington" currentHref="/united-states/washington/vancouver" />
               <div className="mt-8">
@@ -186,6 +187,22 @@ export default function VancouverPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Vancouver-Specific Notes: City Limits and Clark County Court</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Vancouver is in <strong>Clark County</strong>, and eviction (unlawful detainer) cases are filed in <strong>Clark County District Court</strong>.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Vancouver</strong> publishes housing and renter-protection information, including local fee limits and notice rules. Because local rules can differ inside Vancouver city limits versus unincorporated Clark County, confirm which rules apply at your address.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The Northwest Justice Project CLEAR hotline and the Tenants Union of Washington State can help Vancouver-area tenants with rent cap, notice, and eviction questions.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="washington" citySlug="vancouver" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_washington_vancouver_before_faq" />
                 <div>

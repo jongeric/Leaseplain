@@ -31,9 +31,9 @@ const protections = [
 ];
 
 const cities = [
-  { name: "Atlanta", desc: "Largest Georgia rental market; state law and the Safe at Home Act apply" },
-  { name: "Savannah", desc: "Growing coastal market under Georgia state law" },
-  { name: "Augusta", desc: "Standard Georgia landlord-tenant rules apply" },
+  { name: "Atlanta", href: "/united-states/georgia/atlanta", desc: "Largest Georgia rental market; state law and the Safe at Home Act apply." },
+  { name: "Savannah", href: "/united-states/georgia/savannah", desc: "Growing coastal market under Georgia state law; Chatham County Magistrate Court hears evictions." },
+  { name: "Augusta", href: "/united-states/georgia/augusta", desc: "Standard Georgia landlord-tenant rules apply; Richmond County Civil and Magistrate Court hears evictions." },
 ];
 
 const faqItems = [
@@ -132,12 +132,23 @@ export default function GeorgiaPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-5">Georgia Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Georgia's landlord-tenant law and the 2024 Safe at Home Act apply statewide. These city guides cover local courts and legal aid:</p>
                   <div className="grid sm:grid-cols-2 gap-4">
                     {cities.map((c) => (
-                      <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
-                        <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
-                        <p className="text-sm text-slate-600">{c.desc}</p>
-                      </div>
+                      c.href ? (
+                        <Link key={c.name} href={c.href} className="block bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group">
+                          <div className="flex items-start justify-between mb-2">
+                            <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{c.name} tenant rights</h3>
+                            <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
+                          </div>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </Link>
+                      ) : (
+                        <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
+                          <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </div>
+                      )
                     ))}
                   </div>
                 </div>

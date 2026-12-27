@@ -31,10 +31,14 @@ const protections = [
 ];
 
 const cities = [
-  { name: "Miami", href: "/united-states/florida/miami", desc: "Largest Florida rental market; Chapter 83 applies, no local rent control" },
-  { name: "Tampa", href: "/united-states/florida/tampa", desc: "Gulf-coast market under Florida state law" },
-  { name: "Orlando", href: "/united-states/florida/orlando", desc: "High-growth rental market; standard Florida rules apply" },
-  { name: "Jacksonville", href: "/united-states/florida/jacksonville", desc: "Northeast Florida's largest city; Chapter 83 deposit and eviction rules" },
+  { name: "Miami", href: "/united-states/florida/miami", desc: "Large condo rental market under Chapter 83; no local rent control." },
+  { name: "Tampa", href: "/united-states/florida/tampa", desc: "Hillsborough County market under Chapter 83 deposit deadlines and eviction notice rules." },
+  { name: "Orlando", href: "/united-states/florida/orlando", desc: "High-growth Central Florida market; standard Chapter 83 rules apply." },
+  { name: "Jacksonville", href: "/united-states/florida/jacksonville", desc: "Northeast Florida's largest city; Chapter 83 deposit and eviction rules, Duval County courts." },
+  { name: "St. Petersburg", href: "/united-states/florida/st-petersburg", desc: "Pinellas County renters under Chapter 83; the city runs an eviction diversion program." },
+  { name: "Fort Lauderdale", href: "/united-states/florida/fort-lauderdale", desc: "Broward County renters under Chapter 83; no local rent control." },
+  { name: "Hialeah", href: "/united-states/florida/hialeah", desc: "Miami-Dade renters under Chapter 83 deposit deadlines and the ban on lockouts." },
+  { name: "Tallahassee", href: "/united-states/florida/tallahassee", desc: "Leon County and a large student rental market under Chapter 83." },
 ];
 
 const faqItems = [
@@ -142,6 +146,7 @@ export default function FloridaPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-5">Florida Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Florida law preempts local rent control, so Chapter 83 applies statewide, but the legal-aid providers, clerks of court, and city programs differ by city. Open the guide for your city:</p>
                   <div className="grid sm:grid-cols-2 gap-4">
                     {cities.map((c) => (
                       c.href ? (

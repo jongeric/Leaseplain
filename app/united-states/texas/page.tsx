@@ -31,9 +31,15 @@ const protections = [
 ];
 
 const cities = [
-  { name: "Houston", desc: "Largest Texas rental market; no local rent control (state preemption)" },
-  { name: "Dallas", desc: "Dallas–Fort Worth metro; standard Property Code protections apply" },
-  { name: "Austin", desc: "High-rent market; tenant-focused city programs, state law controls" },
+  { name: "Houston", href: "/united-states/texas/houston", desc: "Largest Texas rental market; no local rent control (state preemption)." },
+  { name: "Dallas", href: "/united-states/texas/dallas", desc: "Dallas–Fort Worth metro; standard Property Code protections apply." },
+  { name: "Austin", href: "/united-states/texas/austin", desc: "High-rent market; tenant-focused city programs, state law controls." },
+  { name: "San Antonio", href: "/united-states/texas/san-antonio", desc: "Property Code rules plus a city Notice of Tenants' Rights and Right to Counsel in eviction cases." },
+  { name: "Fort Worth", href: "/united-states/texas/fort-worth", desc: "Tarrant County Justice of the Peace courts hear evictions; city code compliance handles housing complaints." },
+  { name: "Arlington", href: "/united-states/texas/arlington", desc: "Tarrant County market under Property Code Chapter 92; Arlington Code Compliance handles housing-code complaints." },
+  { name: "Plano", href: "/united-states/texas/plano", desc: "Collin County market under Property Code Chapter 92; Collin County JP courts hear evictions." },
+  { name: "El Paso", href: "/united-states/texas/el-paso", desc: "West Texas market served by Texas RioGrande Legal Aid; El Paso County JP courts hear evictions." },
+  { name: "Corpus Christi", href: "/united-states/texas/corpus-christi", desc: "Coastal Bend market under Chapter 92; Nueces County JP courts hear evictions." },
 ];
 
 const faqItems = [
@@ -141,12 +147,23 @@ export default function TexasPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-5">Texas Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Texas Property Code Chapter 92 applies statewide and cities cannot enact rent control, but eviction courts, code compliance offices, and legal aid differ by city. Open the guide for your city:</p>
                   <div className="grid sm:grid-cols-2 gap-4">
                     {cities.map((c) => (
-                      <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
-                        <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
-                        <p className="text-sm text-slate-600">{c.desc}</p>
-                      </div>
+                      c.href ? (
+                        <Link key={c.name} href={c.href} className="block bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group">
+                          <div className="flex items-start justify-between mb-2">
+                            <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{c.name} tenant rights</h3>
+                            <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
+                          </div>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </Link>
+                      ) : (
+                        <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
+                          <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </div>
+                      )
                     ))}
                   </div>
                 </div>

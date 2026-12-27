@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -186,6 +187,9 @@ export default function SanAntonioPage() {
                     ))}
                   </ul>
                 </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="san-antonio" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_san_antonio_before_faq" />
                 <div>

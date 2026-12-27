@@ -181,6 +181,11 @@ export default function OntarioTenantRightsPage() {
                 </ul>
               </div>
 
+              <div data-striking-links className="mb-8">
+                <p className="text-slate-700 leading-relaxed">
+                  Related Ontario guides: <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">landlord selling house Ontario tenant rights</Link>, <Link href="/letters/notice-to-end-tenancy-letter" className="text-blue-600 hover:underline">landlord notice to end tenancy Ontario letter</Link>, and <Link href="/blog/tenant-maintenance-duties-ontario" className="text-blue-600 hover:underline">tenant maintenance duties in Ontario</Link>.
+                </p>
+              </div>
               <ContextCta variant="lawyer" ctaId="tenant_rights_ontario_lawyer_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>

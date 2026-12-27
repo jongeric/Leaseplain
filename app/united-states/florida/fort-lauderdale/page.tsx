@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Fort Lauderdale?",
-    a: "No. Florida law preempts local rent control, so no Fort Lauderdale or Broward County ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and eviction.",
+    a: "No. Florida does not let cities or counties cap rent, so Fort Lauderdale and Broward County have no rent control. At the end of a lease term, a landlord may raise the rent or choose not to renew if proper notice is given. Chapter 83 of the Florida Statutes, covering deposits, notices, maintenance, and eviction, plus the lease itself, protects renters.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and missing that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
+    q: "When must a Fort Lauderdale landlord return my deposit?",
+    a: "Within 15 days after the tenancy ends if the landlord makes no claim. A landlord that intends to keep part of the deposit must send written notice of the claim within 30 days; missing that deadline forfeits the right to impose any claim (Florida Statutes 83.49). After a proper claim, the tenant has 15 days to object in writing.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, a seven-day notice to cure generally applies. Only a court can carry out an eviction — the landlord cannot remove you or your belongings themselves.",
+    q: "How much notice is required before eviction for unpaid rent in Fort Lauderdale?",
+    a: "Before filing eviction for nonpayment, Florida requires a three-day written notice, and weekends and legal holidays do not count toward those three days (Florida Statutes 83.56(3)). Other material lease violations generally call for a seven-day notice to cure. Eviction can only be carried out by a court.",
   },
   {
-    q: "Can my landlord lock me out in Fort Lauderdale?",
-    a: "No. Self-help eviction is prohibited by Florida Statutes 83.67 — a landlord cannot change the locks, shut off utilities, or remove your belongings to force you out, even if you owe rent. The landlord must go through the courts. If a landlord locks you out, you may be entitled to damages, and Legal Aid Service of Broward County can help.",
+    q: "Can my Fort Lauderdale landlord lock me out?",
+    a: "No. Under Florida Statutes 83.67, self-help eviction is prohibited, so a landlord cannot change locks, shut off utilities, or remove belongings to force a tenant out, even when rent is owed. The landlord must go through the courts. A tenant who is locked out may be entitled to damages, and Legal Aid Service of Broward County can help.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "The tenant has 15 days after a proper claim to object in writing before deductions are taken.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
-                      "Self-help eviction is prohibited — no lock changes, utility shutoffs, or removal of belongings to force a move-out (83.67).",
-                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+  "Deposit refund with no claim: due within 15 days after the tenancy ends (Florida Statutes 83.49).",
+  "Deposit claim deadline: written notice within 30 days, or the landlord loses the right to impose a claim.",
+  "Tenant objection window: 15 days after a proper claim, in writing, before deductions are taken.",
+  "Unpaid rent: a three-day written notice, excluding weekends and legal holidays, must come before an eviction filing (83.56(3)).",
+  "Other material lease violations: generally a seven-day notice to cure (83.56(2)).",
+  "Maintenance: landlords must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
+  "Lockouts: changing locks, shutting off utilities, or removing belongings to force a move-out is prohibited self-help (83.67).",
+  "Entry: reasonable notice of at least 12 hours, and entry only at reasonable times, for repairs (83.53).",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
-                      "An eviction threat for unpaid rent with no proper three-day notice.",
-                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
-                      "A demand to leave immediately with no statutory notice period.",
+  "Deposit kept, but no written claim notice arrived within 30 days: the landlord forfeits the right to deduct.",
+  "Clauses waiving Chapter 83 rights or the landlord's 83.51 maintenance duties, which cannot be enforced.",
+  "Threats of eviction for unpaid rent without the proper three-day notice.",
+  "Locks changed or utilities shut off to push you out: illegal self-help under 83.67.",
+  "Wear-and-tear charges taken from the deposit, which are not proper deductions.",
+  "Being told to leave immediately, with no statutory notice period.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function FortLauderdalePage() {
                 Fort Lauderdale Tenant Rights: Deposits, Notice &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but Chapter 83 gives Fort Lauderdale renters clear rules on security deposits, notice periods, and the eviction process. The deposit deadlines are the part most worth knowing.
+                Fort Lauderdale renters in Broward County are protected by Florida Statutes Chapter 83, even though Florida does not allow local rent control. The deposit deadlines matter most: 15 days to return a deposit when no claim is made, and 30 days for the landlord to send written notice of any claim.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/fort-lauderdale" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function FortLauderdalePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
-                  "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
-                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
-                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
-                  "Self-help eviction — lockouts, utility shutoffs — is <strong>illegal</strong> under § 83.67.",
+                  "Fort Lauderdale has <strong>no rent control</strong>, because Florida preempts it; Chapter 83 governs deposits, notices, and eviction.",
+                  "When the landlord makes <strong>no claim</strong>, your deposit must come back within <strong>15 days</strong>.",
+                  "A landlord who wants to keep any of the deposit must send written notice within <strong>30 days</strong> or <strong>forfeit</strong> the right to deduct.",
+                  "Eviction for unpaid rent requires a <strong>3-day notice</strong>, excluding weekends and holidays.",
+                  "Fort Lauderdale eviction cases are filed with the <strong>Broward County Clerk of Courts</strong>, and lockouts are illegal under § 83.67.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_fort_lauderdale_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Fort Lauderdale renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> (not counting weekends or legal holidays) is required under <strong>§ 83.56(3)</strong>; other material violations generally require a seven-day notice to cure. Self-help eviction is barred by § 83.67, and Broward County has active legal-aid organizations that help tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Chapter 83 Rules for Fort Lauderdale Renters</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Fort Lauderdale landlords cannot be limited by a local rent cap, because Florida preempts local rent control. Renters are instead protected by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act, which sets firm deadlines for deposits and notices. If the landlord plans to make no claim on your deposit, <strong>§ 83.49</strong> requires it to be returned within <strong>15 days</strong> after the tenancy ends.</p>
+                  <p className="text-slate-700 leading-relaxed">A landlord who wants to keep part of the deposit must send written notice of the claim within <strong>30 days</strong>, and missing that window means the landlord <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, <strong>§ 83.56(3)</strong> requires a <strong>three-day notice</strong> that excludes weekends and legal holidays, while other material violations generally require seven days to cure. Lockouts and utility shutoffs are barred by § 83.67. Fort Lauderdale eviction cases are filed through the <strong>Broward County Clerk of Courts</strong>.</p>
                 </div>
 
                 <div>
@@ -157,9 +154,9 @@ export default function FortLauderdalePage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But Watch the Deposit Clock</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Fort Lauderdale: Track the 30-Day Deposit Notice</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Florida preempts local rent control, so nothing caps a Fort Lauderdale rent increase, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. The provision that most often helps tenants is the deposit timeline: to keep any of your deposit, the landlord must send written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct anything. Leave a written forwarding address and keep proof of the date you sent it.
+                    No Fort Lauderdale ordinance can cap a rent increase, since Florida preempts local rent control, and at the end of a lease the landlord may raise the rent or decline to renew with proper notice. The rule that most often helps tenants is the deposit timeline: a landlord who wants to keep any of the deposit must send written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct. Give a written forwarding address and keep proof of when you sent it.
                   </p>
                 </div>
 
@@ -186,6 +183,22 @@ export default function FortLauderdalePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Fort Lauderdale-Specific Notes: Broward Courts and Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Fort Lauderdale is in <strong>Broward County</strong>, so eviction cases are filed with the <strong>Broward County Clerk of Courts</strong>, which provides information and forms for responding to an eviction. If you are served, read the summons carefully and note the deadline to respond.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The city's <strong>Community Enhancement and Compliance</strong> division enforces city ordinances. Starting November 30, 2026, residents can report vacation rental complaints 24 hours a day, seven days a week by calling the City's Customer Support Center at 954-828-8000.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Free help is available from the <strong>Legal Aid Service of Broward County</strong>, which assists Broward tenants served with court documents, and <strong>Coast to Coast Legal Aid of South Florida</strong>, which helps low-income Broward residents with housing and eviction matters. The Broward County Lawyer Referral Service can refer you to a local attorney.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="fort-lauderdale" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_fort_lauderdale_before_faq" />
                 <div>

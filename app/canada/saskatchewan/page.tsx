@@ -206,7 +206,14 @@ export default function SaskatchewanPage() {
 
 
               <div>
-                <ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Saskatchewan Deposits and Rent Increases</h2>
+                <p className="text-slate-700 leading-relaxed">
+                  Read <Link href="/blog/saskatchewan-security-deposit-rules" className="text-blue-600 hover:underline">Saskatchewan security deposit rules</Link> and <Link href="/blog/saskatchewan-rent-increase-rules" className="text-blue-600 hover:underline">Saskatchewan rent increase rules</Link> before you agree to a deposit or an increase.
+                </p>
+              </div>
+
+<ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
                   { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must give written notice well in advance: for periodic tenancies, 12 months (6 months if the landlord is a member of an approved landlord association), and a fixed-term increase must be set out in the lease or agreed in writing." },

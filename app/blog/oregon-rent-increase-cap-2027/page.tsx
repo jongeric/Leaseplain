@@ -17,9 +17,9 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Oregon Rent Increase Cap 2027: 10% Limit, Notice & Exemptions | LeasePlain",
+  title: "Oregon Rent Increase Cap 2027: 10% Limit | LeasePlain",
   description:
-    "Oregon's maximum rent increase for 2027 is 10%, up from 9.5% in 2026. Learn the 90-day notice rule, the first-year ban on increases, the 15-year exemption, and what to do if an increase is too high.",
+    "Oregon's 2027 rent increase cap is 10%, up from 9.5% in 2026. See the 90-day notice rule, the first-year ban, and the 15-year exemption.",
   path: "/blog/oregon-rent-increase-cap-2027",
   ogDescription:
     "Oregon's 2027 maximum rent increase is 10%. The 90-day notice rule, first-year restriction, exemptions, and remedies under ORS 90.323.",
@@ -65,7 +65,7 @@ export default function Page() {
       <ArticleSchema
         headline={"Oregon Rent Increase Cap 2027: The 10% Limit, Notice & Exemptions"}
         description={
-          "Oregon's maximum rent increase for 2027 is 10%, up from 9.5% in 2026. Learn the 90-day notice rule, the first-year ban on increases, the 15-year exemption, and what to do if an increase is too high."
+          "Oregon's 2027 rent increase cap is 10%, up from 9.5% in 2026. See the 90-day notice rule, the first-year ban, and the 15-year exemption."
         }
         url="https://leaseplain.com/blog/oregon-rent-increase-cap-2027"
         datePublished="2026-12-27"

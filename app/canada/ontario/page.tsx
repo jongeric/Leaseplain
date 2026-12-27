@@ -234,7 +234,20 @@ export default function OntarioPage() {
 
 
               <div>
-                <ContextCta variant="lawyer" ctaId="canada_ontario_lawyer_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Ontario Questions Renters Search For</h2>
+                <p className="text-slate-700 leading-relaxed mb-3">
+                  If you need to leave early, start with <Link href="/tenant-rights/breaking-a-lease" className="text-blue-600 hover:underline">breaking a lease in Ontario</Link>, including whether you can back out of a lease after signing. If the owner is selling, see <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">tenant rights when a landlord sells the property</Link>.
+                </p>
+                <p className="text-slate-700 leading-relaxed mb-3">
+                  For a move-out letter, use the <Link href="/letters/notice-to-end-tenancy-letter" className="text-blue-600 hover:underline">60 day notice to landlord template</Link>. For deposit interest, use the <Link href="/tools/deposit-interest-calculator" className="text-blue-600 hover:underline">rent deposit interest calculator Ontario</Link>.
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  Also see <Link href="/blog/tenant-maintenance-duties-ontario" className="text-blue-600 hover:underline">tenant maintenance and cleaning responsibilities in Ontario</Link>, <Link href="/blog/illegal-basement-apartment-ontario" className="text-blue-600 hover:underline">illegal basement apartment rules in Ontario</Link>, <Link href="/blog/quiet-enjoyment-noise-complaints-canada" className="text-blue-600 hover:underline">quiet enjoyment and noise complaints</Link>, and <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">the difference between a co-signer and a guarantor</Link>.
+                </p>
+              </div>
+
+<ContextCta variant="lawyer" ctaId="canada_ontario_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

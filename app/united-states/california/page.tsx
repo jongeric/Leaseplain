@@ -30,7 +30,36 @@ const californiaProtections = [
 ];
 
 const cities = [
-  { name: "Los Angeles", href: "/united-states/california/los-angeles", desc: "LA RSO, LAHD, rent stabilization for pre-1978 buildings" },
+  { name: "Los Angeles", href: "/united-states/california/los-angeles", desc: "LA Rent Stabilization Ordinance, LAHD enforcement, and rent stabilization for most buildings with a certificate of occupancy before October 1978." },
+  { name: "San Francisco", href: "/united-states/california/san-francisco", desc: "SF Rent Ordinance rent control and just cause for most older buildings, administered by the SF Rent Board." },
+  { name: "San Diego", href: "/united-states/california/san-diego", desc: "Tenant Protection Ordinance: just cause from day one and relocation pay for no-fault moves, on top of AB 1482." },
+  { name: "San Jose", href: "/united-states/california/san-jose", desc: "Apartment Rent Ordinance 5% cap on older apartments plus the Tenant Protection Ordinance's just-cause rules." },
+  { name: "Oakland", href: "/united-states/california/oakland", desc: "Rent Adjustment Program: increases limited to the annual CPI adjustment, with just cause and relocation payments." },
+  { name: "Sacramento", href: "/united-states/california/sacramento", desc: "Tenant Protection and Relief Act caps increases and requires just cause; newer units may fall under AB 1482 instead." },
+  { name: "Fresno", href: "/united-states/california/fresno", desc: "No local rent cap, so AB 1482 applies; the city's Eviction Protection Program can appoint a free attorney." },
+  { name: "Long Beach", href: "/united-states/california/long-beach", desc: "No local rent cap, but a city just-cause ordinance adds relocation payments for no-fault moves." },
+  { name: "Bakersfield", href: "/united-states/california/bakersfield", desc: "No local rent ordinance; statewide AB 1482, the one-month deposit cap, and Kern County legal aid." },
+  { name: "Anaheim", href: "/united-states/california/anaheim", desc: "No local rent ordinance; AB 1482 rent cap and just cause, with Orange County legal aid." },
+  { name: "Riverside", href: "/united-states/california/riverside", desc: "No local rent ordinance; AB 1482 and statewide deposit rules, with Inland Empire legal aid." },
+  { name: "Santa Ana", href: "/united-states/california/santa-ana", desc: "Rent Stabilization and Just Cause Eviction Ordinance: lower of 3% or 80% of CPI, plus a rental registry." },
+  { name: "Glendale", href: "/united-states/california/glendale", desc: "No local rent cap, but the Rental Rights Program adds just cause, a right to lease, and relocation when an increase tops 7%." },
+  { name: "Pasadena", href: "/united-states/california/pasadena", desc: "Voter-approved Measure H: rent control, a registry, and just cause run by an elected Rental Housing Board." },
+  { name: "Berkeley", href: "/united-states/california/berkeley", desc: "Elected Rent Stabilization Board, annual general adjustments, just cause, registration, and deposit interest." },
+  { name: "Santa Monica", href: "/united-states/california/santa-monica", desc: "Rent Control Charter Amendment: Maximum Allowable Rent, capped yearly increases, and registration." },
+  { name: "West Hollywood", href: "/united-states/california/west-hollywood", desc: "Rent Stabilization Ordinance run by the Rent Stabilization Commission, with registration and relocation protections." },
+  { name: "Inglewood", href: "/united-states/california/inglewood", desc: "Housing Protection Ordinance: tiered rent caps by building size, annual registration, and just cause." },
+  { name: "Culver City", href: "/united-states/california/culver-city", desc: "Permanent Rent Stabilization Ordinance with a CPI formula (2% floor, 5% ceiling), its own registry, and relocation rules." },
+  { name: "Beverly Hills", href: "/united-states/california/beverly-hills", desc: "Rent Stabilization Ordinance Chapters 5 and 6, each with its own cap, and one increase per year." },
+  { name: "Baldwin Park", href: "/united-states/california/baldwin-park", desc: "Rent Stabilization Ordinance: lower of 5% or CPI, with just cause and relocation decided by a hearing officer." },
+  { name: "Bell Gardens", href: "/united-states/california/bell-gardens", desc: "Rent Stabilization Ordinance: lower of 50% of CPI or 4%, with registration and just-cause eviction." },
+  { name: "Alameda", href: "/united-states/california/alameda", desc: "Rent ordinance with a yearly Annual General Adjustment tied to CPI (1% to 5% band) and just cause for every eviction." },
+  { name: "Hayward", href: "/united-states/california/hayward", desc: "Residential Rent Stabilization Ordinance: flat 5% yearly cap, with banking never above 10% in a year, and just cause." },
+  { name: "Richmond", href: "/united-states/california/richmond", desc: "Fair Rent, Just Cause for Eviction ordinance run by an elected Rent Board." },
+  { name: "Concord", href: "/united-states/california/concord", desc: "Residential Tenant Protection Program: flat 5% yearly cap, just cause, no-fault relocation, and a rent registry." },
+  { name: "Antioch", href: "/united-states/california/antioch", desc: "Rent Stabilization Ordinance: lower of 3% or 60% of CPI, with just-cause eviction protection." },
+  { name: "Mountain View", href: "/united-states/california/mountain-view", desc: "Voter-approved CSFRA rent control run by the Rental Housing Committee, with registration and just cause." },
+  { name: "East Palo Alto", href: "/united-states/california/east-palo-alto", desc: "Elected Rent Stabilization Board, a low yearly adjustment with a 10% ceiling, and just cause." },
+  { name: "San Rafael", href: "/united-states/california/san-rafael", desc: "No local rent cap, but city just-cause protection and Marin County mediation for increases above 5%." },
 ];
 
 const faqItems = [
@@ -178,6 +207,7 @@ export default function CaliforniaPage() {
 
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-5">California Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Local rules vary widely across California. Some cities have their own rent control or just-cause ordinances that go beyond AB 1482, while others rely on statewide law. Open the guide for your city:</p>
                 <div className="grid sm:grid-cols-2 gap-4">
                   {cities.map((c) => (
                     <Link

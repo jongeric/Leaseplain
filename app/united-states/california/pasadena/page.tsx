@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Pasadena rent go up in 2026?",
-    a: "If your unit is covered by Measure H, the landlord may raise the rent only by the Annual General Adjustment, set at 75% of the change in the local CPI — about 2.5% for October 1, 2026 through September 30, 2027 (confirm the exact figure with the Rental Housing Board). Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "What is Pasadena Measure H?",
+    a: "Measure H is Pasadena's voter-approved rent-control law. It gives covered units rent control, a registry, and just-cause eviction, run by an elected Rental Housing Board.",
   },
   {
-    q: "What is Measure H?",
-    a: "Measure H is Pasadena's voter-approved Fair and Equitable Housing Charter Amendment. It created an elected Rental Housing Board, caps annual rent increases on covered units, requires covered units to be registered, and requires just cause to evict. A December 2025 court decision struck some provisions, but the core rent cap, registry, and just-cause protections remain in place.",
+    q: "How much can rent go up in Pasadena?",
+    a: "On covered units, increases are limited to a yearly Annual General Adjustment tied to local inflation.",
   },
   {
-    q: "Is my unit covered by Measure H?",
-    a: "Measure H generally covers multi-unit residential property built on or before February 1, 1995. Single-family homes and newer buildings are usually outside the rent cap, but AB 1482 and Measure H's just-cause rules still apply to most of them. The Pasadena Rental Housing Board or Rent Stabilization Department can confirm your unit's status.",
+    q: "Who can help Pasadena tenants?",
+    a: "The Pasadena Rental Housing Board, Housing Rights Center, LAFLA, and the Pasadena Tenants Union.",
   },
   {
-    q: "Can I be evicted without a reason in Pasadena?",
-    a: "Not from a covered unit. Measure H requires just cause to evict and lists the allowed grounds. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and, where applicable, relocation assistance. An eviction notice stating no just cause on a covered unit is defective.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only by the Annual General Adjustment — about 2.5% for 2026–27, set at 75% of local CPI — with proper written notice.",
-                      "Covered units must be registered with the Rental Housing Board.",
-                      "Just cause is required to evict a tenant from a covered unit, and Measure H lists the allowed grounds.",
-                      "Landlords can petition the Board for an individual rent adjustment if the AGA does not allow a fair return.",
-                      "No-fault evictions (owner move-in, withdrawal, demolition) require proper notice and, where applicable, relocation assistance.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the Rental Housing Board over unlawful increases and decreased housing services.",
+  "Measure H gives covered Pasadena units rent control.",
+  "An elected Rental Housing Board administers the rules.",
+  "Covered rentals are subject to a registry.",
+  "Just-cause eviction applies to covered units.",
+  "Increases are limited to a yearly Annual General Adjustment tied to local inflation.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AGA (about 2.5% for 2026–27) on a covered unit, with no Board authorization.",
-                      "A rent increase on a covered unit the landlord has not registered.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A no-fault eviction missing required notice or, where applicable, relocation assistance.",
-                      "A claimed AB 1482 exemption on a newer unit with no written exemption notice.",
+  "A Pasadena increase above the Annual General Adjustment on a covered Measure H unit.",
+  "A covered rental missing from the registry.",
+  "An eviction without just cause.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function PasadenaPage() {
                 Pasadena Tenant Rights: Measure H Rent Control &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Pasadena's voter-approved Measure H gives covered units rent control, a registry, and just-cause eviction, run by an elected Rental Housing Board. Increases are limited to a yearly Annual General Adjustment tied to local inflation.
+                Pasadena's voter-approved Measure H gives covered units rent control, a registry, and just-cause eviction, run by an elected Rental Housing Board.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/pasadena" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function PasadenaPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>Measure H</strong> (the Fair and Equitable Housing Charter Amendment) caps increases on covered units and created an elected <strong>Rental Housing Board</strong>.",
-                  "The annual cap is <strong>75% of the local CPI</strong>; the 2026–27 Annual General Adjustment is about <strong>2.5%</strong>, effective October 1, 2026.",
-                  "Covered units must be <strong>registered</strong>, and <strong>just cause</strong> is required to evict.",
-                  "Landlords can petition the Board for an <strong>individual rent adjustment</strong> if the AGA does not allow a fair return.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Pasadena's <strong>Measure H</strong> was approved by voters.",
+                  "An elected <strong>Rental Housing Board</strong> runs the program.",
+                  "Covered units have a registry and just-cause eviction.",
+                  "Increases follow a yearly Annual General Adjustment tied to local inflation.",
+                  "The Pasadena Tenants Union is a local organizing resource.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_pasadena_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Measure H &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Pasadena's <strong>Measure H</strong>, the voter-approved Fair and Equitable Housing Charter Amendment, created an elected <strong>Rental Housing Board</strong> and caps rent increases on covered units at <strong>75% of the change in the local Consumer Price Index</strong> (Los Angeles–Long Beach–Anaheim region). For <strong>October 1, 2026 through September 30, 2027 the Annual General Adjustment is about 2.5%</strong> (confirm the exact figure with the Board). Measure H generally covers multi-unit residential property built on or before February 1, 1995.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Covered units must be <strong>registered</strong>, and <strong>just cause</strong> is required to evict. If the AGA does not allow a fair return, a landlord can petition the Board for an individual rent adjustment. A December 2025 court decision struck down some provisions of Measure H, but the core rent cap, the registry, and the just-cause rules remain in place. Single-family homes, condos, and newer buildings fall instead under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Pasadena's just-cause rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Pasadena Measure H and the Rental Housing Board</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Pasadena voters approved Measure H, which gives covered units rent control, a registry, and just-cause eviction. An elected Rental Housing Board runs the program.</p>
+                  <p className="text-slate-700 leading-relaxed">Increases on covered units are limited to a yearly Annual General Adjustment tied to local inflation. The Pasadena Tenants Union, Housing Rights Center, and LAFLA can help renters.</p>
                 </div>
 
                 <div>
@@ -186,6 +183,22 @@ export default function PasadenaPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Pasadena-Specific Notes: Measure H and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Pasadena's voter-approved Measure H gives covered units rent control, a registry, and just-cause eviction. An elected Rental Housing Board runs the program.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>Pasadena Rental Housing Board / Rent Stabilization Department</strong> is the local office.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Housing Rights Center</strong>, <strong>LAFLA</strong>, and the <strong>Pasadena Tenants Union</strong> help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="pasadena" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_pasadena_before_faq" />
                 <div>

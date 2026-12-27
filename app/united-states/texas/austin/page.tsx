@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -186,6 +187,22 @@ export default function AustinPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Austin-Specific Notes: Code Complaints and Tenant Counseling</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Austin Code Department</strong> administers the relocation ordinance and takes code and habitability complaints about rental housing. If your building is headed for demolition or major redevelopment, ask the city how the Tenant Notification and Relocation Assistance Ordinance applies to your address.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>Austin Tenants Council</strong>, a Texas RioGrande Legal Aid project, offers counseling on deposits, repairs, and evictions, plus fair-housing help. <strong>Texas RioGrande Legal Aid</strong> provides free representation for income-eligible Austin-area tenants, and <strong>BASTA</strong> helps renters form tenant associations.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Austin cannot cap rent, so the local protections that matter most are the relocation ordinance and code enforcement. Document the condition of the unit and keep written records of notices from the landlord.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="austin" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_austin_before_faq" />
                 <div>

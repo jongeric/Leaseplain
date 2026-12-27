@@ -236,7 +236,14 @@ export default function CanadaPage() {
 
 
               <div>
-                <ContextCta variant="lease-check" ctaId="canada_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Rent Costs and Applications</h2>
+                <p className="text-slate-700 leading-relaxed">
+                  For how much rent is in Canada, see <Link href="/average-rent-by-city-canada" className="text-blue-600 hover:underline">average rent in Canada by city</Link>, including average rent for a one-bedroom. Before you apply, read <Link href="/blog/rental-application-what-landlords-can-ask-canada" className="text-blue-600 hover:underline">what landlords can ask on a rental application</Link>, and <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">rental guarantor and co-signer rights</Link>.
+                </p>
+              </div>
+
+<ContextCta variant="lease-check" ctaId="canada_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

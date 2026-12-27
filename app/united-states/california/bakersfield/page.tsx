@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Bakersfield?",
-    a: "There is no local rent-control ordinance in Bakersfield, but California's statewide AB 1482 applies to most units. It caps annual increases at 5% plus regional CPI, never above 10%, allows only one increase per 12-month period, and requires just cause to end a tenancy after 12 months. Many newer buildings and individually owned single-family homes are exempt if the landlord gave the required exemption notice.",
+    a: "No. Bakersfield has no local rent-control ordinance. California AB 1482 still caps most covered increases at 5% plus regional CPI, never above 10%, and generally requires just cause after 12 months.",
   },
   {
-    q: "Does my landlord need a reason to evict me?",
-    a: "After you have lived in the unit 12 months, yes — AB 1482 requires just cause. At-fault reasons (non-payment, breach) and no-fault reasons (owner move-in, substantial remodel, withdrawal from the market) are recognized, and no-fault terminations require a relocation payment of one month's rent. A termination with no stated cause on a covered unit is a red flag.",
+    q: "Where can Bakersfield tenants get legal help?",
+    a: "Greater Bakersfield Legal Assistance (GBLA) and California Rural Legal Assistance (CRLA) help income-eligible Kern County tenants. Kern County Superior Court Self-Help has forms for responding to an eviction.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in Bakersfield.",
+    q: "How much can a Bakersfield landlord charge for a deposit?",
+    a: "Most deposits are capped at one month's rent under Civil Code 1950.5. The landlord must return the deposit within 21 days with an itemized statement.",
   },
   {
-    q: "Can I get free legal help in Bakersfield?",
-    a: "Yes. Greater Bakersfield Legal Assistance (GBLA) and California Rural Legal Assistance (CRLA) provide free civil legal aid for income-eligible Kern County tenants, including eviction defense and AB 1482 disputes. Contact them as early as possible after receiving an eviction notice, and the Kern County Superior Court Self-Help center has forms for responding.",
+    q: "Does AB 1482 cover newer Bakersfield rentals?",
+    a: "AB 1482 generally covers rentals at least 15 years old. Many newer units and individually owned single-family homes are exempt, but only if the landlord gave the required written exemption notice.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps most annual increases at 5% plus regional CPI, never above 10%, with one increase per 12-month period.",
-                      "Just cause is required to end a tenancy after the tenant has lived in the unit 12 months.",
-                      "No-fault terminations (owner move-in, substantial remodel, withdrawal) require proper notice and relocation assistance of one month's rent.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
-                      "The landlord must maintain the unit under the implied warranty of habitability.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Because Bakersfield has no local rent cap, AB 1482 is the main statewide limit: 5% plus regional CPI, never above 10%, on covered units.",
+  "A covered Bakersfield landlord may raise rent only once in a 12-month period.",
+  "After 12 months, ending most covered tenancies requires a just cause.",
+  "No-fault grounds such as owner move-in, substantial remodel, or withdrawal require notice and relocation assistance equal to one month's rent.",
+  "Most security deposits cannot exceed one month's rent under Civil Code 1950.5, and must be returned within 21 days with an itemized statement.",
+  "A landlord generally must give at least 24 hours' written notice before entering.",
+  "A claimed exemption from AB 1482 generally fails if the required written exemption notice was never given.",
+  "The implied warranty of habitability requires the landlord to maintain the unit. Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AB 1482 cap (5% + CPI, max 10%) where the unit is covered.",
-                      "A termination with no stated cause after 12 months, where just cause is required.",
-                      "A no-fault termination missing the required relocation payment of one month's rent.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "A Bakersfield increase above the statewide AB 1482 cap on a covered rental.",
+  "A termination after 12 months with no stated just cause.",
+  "A no-fault notice that does not include one month's rent in relocation assistance.",
+  "An exemption claimed without the written notice AB 1482 requires.",
+  "A deposit above one month's rent, or a deduction for ordinary wear and tear.",
+  "A lockout or utility shutoff used instead of a court eviction.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function BakersfieldPage() {
                 Bakersfield Tenant Rights: AB 1482, Just Cause &amp; Deposits
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Bakersfield has no local rent ordinance, so California's statewide AB 1482 caps most rent increases and requires just cause after 12 months. The statewide deposit and entry rules give renters firm protections.
+                Bakersfield has no local rent ordinance. Kern County renters are covered mainly by California AB 1482, and Greater Bakersfield Legal Assistance is a local source of help.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/bakersfield" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function BakersfieldPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent ordinance</strong> — California's <strong>AB 1482</strong> caps most increases at <strong>5% + CPI, up to 10%</strong>.",
-                  "<strong>Just cause</strong> is required to end most tenancies after 12 months.",
-                  "AB 1482 covers most rentals at least <strong>15 years old</strong>; many newer units and single-family homes are exempt.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide (AB 12), returnable in 21 days.",
-                  "No-fault terminations require <strong>relocation assistance</strong> of one month's rent.",
+                  "Bakersfield has <strong>no city rent-control ordinance</strong>.",
+                  "Statewide <strong>AB 1482</strong> caps most covered increases at 5% + CPI, up to 10%.",
+                  "<strong>Greater Bakersfield Legal Assistance (GBLA)</strong> and California Rural Legal Assistance serve Kern County tenants.",
+                  "Kern County Superior Court Self-Help has eviction response forms.",
+                  "Deposits are generally capped at <strong>one month's rent</strong> and returned within 21 days.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_bakersfield_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482 in Bakersfield</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Bakersfield has no local rent-control ordinance, so the statewide <strong>AB 1482 Tenant Protection Act</strong> is the main limit on rent increases: most covered units are capped at <strong>5% plus regional CPI, never above 10%</strong> (confirm the current figure, which runs roughly 8–9% depending on the CPI release), with only one increase per 12-month period. AB 1482 covers most rentals at least 15 years old; many newer buildings and individually owned single-family homes are exempt, provided the landlord gives the required written exemption notice.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    AB 1482 also requires <strong>just cause</strong> to end a tenancy after 12 months. No-fault terminations (owner move-in, substantial remodel, withdrawal from the market) require proper notice and a <strong>relocation payment of one month's rent</strong>. California's statewide deposit and entry rules apply on top: deposits are capped at one month's rent and must be returned within 21 days with an itemized statement.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bakersfield and Kern County: No City Rent Cap</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Bakersfield has no local rent-control ordinance. For most older rentals, California's AB 1482 limits annual increases to 5% plus regional CPI, never above 10%, and allows only one increase in a 12-month period. Many newer buildings and individually owned single-family homes are exempt if the landlord gave the required written notice.</p>
+                  <p className="text-slate-700 leading-relaxed">Just cause is generally required to end a covered Bakersfield tenancy after 12 months. No-fault endings require notice and relocation assistance of one month's rent. Kern County Superior Court Self-Help is the local court resource for unlawful-detainer responses.</p>
                 </div>
 
                 <div>
@@ -186,6 +183,22 @@ export default function BakersfieldPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bakersfield-Specific Notes: Courts and Local Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Bakersfield has no local rent ordinance, so the statewide AB 1482 rules are the main limit on increases and no-cause terminations.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Greater Bakersfield Legal Assistance (GBLA)</strong> and <strong>California Rural Legal Assistance (CRLA)</strong> provide help to income-eligible tenants. <strong>Kern County Superior Court Self-Help</strong> has guidance and forms for unlawful-detainer cases.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Fair housing and tenant counseling resources in Kern County can also help with discrimination complaints.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="bakersfield" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_bakersfield_before_faq" />
                 <div>

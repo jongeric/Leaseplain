@@ -230,7 +230,17 @@ export default function AlbertaPage() {
 
 
               <div>
-                <ContextCta variant="lawyer" ctaId="canada_alberta_lawyer_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Alberta Notice and Lease Questions</h2>
+                <p className="text-slate-700 leading-relaxed mb-3">
+                  For a <Link href="/blog/alberta-notice-to-end-tenancy" className="text-blue-600 hover:underline">notice to vacate in Alberta</Link>, see how much notice a landlord has to give a tenant to move out, and how much notice a tenant must give.
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  If you need to leave before the term ends, read <Link href="/blog/alberta-breaking-a-lease" className="text-blue-600 hover:underline">the penalty for breaking a lease in Alberta</Link>. If the property is being sold, see <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">tenant rights when a landlord sells property in Alberta</Link>.
+                </p>
+              </div>
+
+<ContextCta variant="lawyer" ctaId="canada_alberta_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

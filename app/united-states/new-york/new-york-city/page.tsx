@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -215,6 +216,9 @@ export default function NewYorkCityPage() {
                   ))}
                 </ul>
               </div>
+
+              <UsCityNearbyLinks stateSlug="new-york" citySlug="new-york-city" />
+
 
               <ContextCta variant="lease-check" ctaId="united_states_new_york_new_york_city_before_faq" />
               <div>

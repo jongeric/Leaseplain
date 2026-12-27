@@ -31,9 +31,9 @@ const protections = [
 ];
 
 const cities = [
-  { name: "Chicago", desc: "Covered by the RLTO — among the strongest tenant protections in the US" },
-  { name: "Aurora", desc: "Second-largest Illinois city; state law (not the RLTO) applies" },
-  { name: "Naperville", desc: "Suburban rental market governed by Illinois state statutes" },
+  { name: "Chicago", href: "/united-states/illinois/chicago", desc: "Covered by the RLTO — among the strongest tenant protections in the US." },
+  { name: "Aurora", href: "/united-states/illinois/aurora", desc: "Second-largest Illinois city; state law (not the RLTO) applies." },
+  { name: "Naperville", desc: "Suburban rental market governed by Illinois state statutes." },
 ];
 
 const faqItems = [
@@ -133,12 +133,23 @@ export default function IllinoisPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-5">Illinois Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Chicago's RLTO does not apply outside the city, so suburban renters rely on Illinois state law. Compare the city guides:</p>
                   <div className="grid sm:grid-cols-2 gap-4">
                     {cities.map((c) => (
-                      <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
-                        <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
-                        <p className="text-sm text-slate-600">{c.desc}</p>
-                      </div>
+                      c.href ? (
+                        <Link key={c.name} href={c.href} className="block bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group">
+                          <div className="flex items-start justify-between mb-2">
+                            <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{c.name} tenant rights</h3>
+                            <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
+                          </div>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </Link>
+                      ) : (
+                        <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
+                          <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </div>
+                      )
                     ))}
                   </div>
                 </div>

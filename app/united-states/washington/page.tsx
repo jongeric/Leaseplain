@@ -31,9 +31,13 @@ const protections = [
 ];
 
 const cities = [
-  { name: "Seattle", desc: "Strong local protections — 180-day rent-increase notice, 1-month deposit cap" },
-  { name: "Tacoma", desc: "Tenant-protection ordinance layered on state law" },
-  { name: "Spokane", desc: "State law applies; growing rental market" },
+  { name: "Seattle", href: "/united-states/washington/seattle", desc: "Strong local protections — 180-day rent-increase notice, 1-month deposit cap." },
+  { name: "Tacoma", href: "/united-states/washington/tacoma", desc: "Tenant-protection ordinance layered on state law." },
+  { name: "Spokane", href: "/united-states/washington/spokane", desc: "State law applies; growing rental market." },
+  { name: "Bellevue", href: "/united-states/washington/bellevue", desc: "Eastside market under Washington's statewide rent cap and just-cause law." },
+  { name: "Everett", href: "/united-states/washington/everett", desc: "Snohomish County market under the statewide HB 1217 rent cap and just cause." },
+  { name: "Vancouver", href: "/united-states/washington/vancouver", desc: "Statewide HB 1217 cap plus local notice and fee rules adopted by the city." },
+  { name: "Bellingham", href: "/united-states/washington/bellingham", desc: "Statewide rent cap plus 120-day increase notice and relocation help for increases of 8% or more." },
 ];
 
 const faqItems = [
@@ -137,12 +141,23 @@ export default function WashingtonPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-5">Washington Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Washington's statewide rent cap and just-cause law apply everywhere, and some cities add longer notice or relocation rules. Open the guide for your city:</p>
                   <div className="grid sm:grid-cols-2 gap-4">
                     {cities.map((c) => (
-                      <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
-                        <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
-                        <p className="text-sm text-slate-600">{c.desc}</p>
-                      </div>
+                      c.href ? (
+                        <Link key={c.name} href={c.href} className="block bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group">
+                          <div className="flex items-start justify-between mb-2">
+                            <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{c.name} tenant rights</h3>
+                            <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
+                          </div>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </Link>
+                      ) : (
+                        <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
+                          <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </div>
+                      )
                     ))}
                   </div>
                 </div>

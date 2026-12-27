@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in El Paso?",
-    a: "No. Texas law preempts local rent control, so no El Paso ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Texas Property Code Chapter 92, which governs deposits, repairs, lockouts, retaliation, and the eviction process.",
+    q: "Does El Paso have a rent cap?",
+    a: "No. Texas law preempts local rent control, so El Paso cannot cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. The lease and Texas Property Code Chapter 92 provide the renter's protections.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Within 30 days after you surrender the unit and give a forwarding address, under Texas Property Code 92.103. If the landlord keeps any part of the deposit, they must provide an itemized list of deductions for amounts you owe. A landlord who retains the deposit in bad faith is liable for $100 plus three times the wrongfully withheld amount, plus your attorney's fees (92.109).",
+    q: "When must an El Paso landlord return my security deposit?",
+    a: "Within 30 days after you surrender the unit and give a forwarding address, under Texas Property Code 92.103, with an itemized list of deductions. Bad-faith retention makes the landlord liable for $100 plus three times the wrongfully withheld amount, plus attorney's fees (92.109).",
   },
   {
-    q: "What did SB 38 change about evictions?",
-    a: "Senate Bill 38, effective January 1, 2026, changed the Texas eviction process, including the timeline for a tenant to respond after being served — the window is short, often only a few days. Because the rules changed, if you receive a notice to vacate or eviction papers in El Paso, don't wait: contact Texas RioGrande Legal Aid immediately and check the current response deadline on TexasLawHelp.org.",
+    q: "Is landlord-tenant mediation available in El Paso?",
+    a: "Yes, through the Rio Grande Council of Governments, which offers landlord-tenant mediation for El Paso-area disputes. It works only if the landlord agrees to mediate, and it does not pause court deadlines, so still respond to any eviction papers on time.",
   },
   {
-    q: "My landlord won't make repairs — what can I do?",
-    a: "Give written notice and a reasonable chance to repair conditions that materially affect your health or safety (Texas Property Code 92.056). If the landlord fails to act after you follow the steps, you may be able to terminate the lease, have the repair made and deduct the cost, or sue for damages and a rent reduction. Retaliation for requesting repairs is prohibited, and TRLA can help.",
+    q: "What can I do if my El Paso landlord won't make repairs?",
+    a: "Give written notice and a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). If the landlord fails to act after you follow the steps, you may be able to terminate the lease, repair and deduct, or sue for damages and a rent reduction. Texas RioGrande Legal Aid's El Paso office helps income-eligible tenants.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Security deposits must be refunded within 30 days of move-out, with an itemized list of deductions if any rent was owed (Property Code 92.103–92.104).",
-                      "A landlord who retains a deposit in bad faith is liable for $100 plus three times the wrongfully withheld amount, plus attorney's fees (Property Code 92.109).",
-                      "Landlords must make a diligent effort to repair conditions that materially affect health or safety after proper written notice (Property Code 92.056).",
-                      "A tenant who follows the repair-and-remedy steps may be able to terminate, repair and deduct, or sue, depending on the circumstances.",
-                      "Before an eviction suit, the landlord must deliver a written notice to vacate — at least three days unless the lease provides otherwise (Property Code 24.005).",
-                      "SB 38 (effective January 1, 2026) changed the eviction process and response timeline — a tenant generally has only a few days after service to file a written response, so act fast.",
-                      "Lockouts and utility interruptions as self-help eviction are restricted (Property Code 92.008 and 92.0081).",
-                      "Retaliation against a tenant for requesting repairs or reporting code violations is prohibited (Property Code 92.331).",
+  "El Paso landlords must refund security deposits within 30 days after move-out and itemize deductions for rent owed (Property Code 92.103–92.104).",
+  "A landlord who keeps deposit funds in bad faith is liable for $100 plus three times the wrongfully withheld portion, plus attorney's fees (Property Code 92.109).",
+  "Once proper written notice is given, the landlord must make a diligent effort to repair conditions materially affecting health or safety (Property Code 92.056).",
+  "A tenant who follows the repair-and-remedy steps may, depending on the circumstances, terminate, repair and deduct, or sue.",
+  "Before an eviction suit, a written notice to vacate of at least three days is required unless the lease provides otherwise (Property Code 24.005).",
+  "SB 38, effective January 1, 2026, changed eviction procedure and shortened the tenant's response window, so respond quickly if served.",
+  "Self-help lockouts and utility interruptions are restricted by Property Code 92.008 and 92.0081.",
+  "Retaliation against a tenant for requesting repairs or exercising a legal right is prohibited (Property Code 92.331).",
 ];
 
 const redFlags = [
-                      "A lease that waives the landlord's duty to repair or your Property Code 92.056 remedies — generally unenforceable.",
-                      "A deposit kept past 30 days with no itemized statement of deductions.",
-                      "A \"non-refundable deposit\" — a security deposit is refundable in Texas; a fee labeled to dodge that can still be a deposit.",
-                      "Lease language letting the landlord change the locks or cut off utilities — restricted by Property Code 92.008/92.0081.",
-                      "Deductions for ordinary wear and tear, which the Property Code does not allow.",
-                      "Ignoring an eviction notice — under SB 38 the response window is short, so delay can cost you the case.",
+  "Lease clauses waiving the landlord's repair duty or your Property Code 92.056 remedies, which are generally unenforceable.",
+  "More than 30 days after move-out with the deposit unreturned and no itemized deduction statement.",
+  "A \"non-refundable deposit\": in Texas, security deposits are refundable even when labeled otherwise.",
+  "Terms allowing the landlord to change locks or cut utilities, restricted by Property Code 92.008 and 92.0081.",
+  "Deposit deductions for ordinary wear and tear, which the Property Code does not permit.",
+  "Putting off a response to eviction papers, because the SB 38 response window is short.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function ElPasoPage() {
                 El Paso Tenant Rights: Deposits, Repairs &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Texas has no rent control, but the Property Code gives El Paso renters firm protections on deposits, repairs, and the eviction process — and a 2026 state law, SB 38, changed the eviction timeline. Texas RioGrande Legal Aid serves the area.
+                El Paso renters look to Texas Property Code Chapter 92 for deposit, repair, and eviction rights, since Texas does not let cities cap rent. Eviction cases are heard in the El Paso County Justice of the Peace courts, and local mediation through the Rio Grande Council of Governments is an option when both sides agree.
               </p>
               <UsCityQuickLinks state="Texas" stateHref="/united-states/texas" currentHref="/united-states/texas/el-paso" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function ElPasoPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Texas — Property Code Ch. 92 governs deposits, repairs, and eviction.",
-                  "Deposits must be refunded within <strong>30 days</strong> of move-out, with an itemized list of deductions.",
-                  "Bad-faith withholding exposes a landlord to <strong>$100 + 3× the wrongfully withheld amount + attorney's fees</strong>.",
-                  "A 2026 state law, <strong>SB 38</strong>, changed the eviction process — act fast if you're served.",
-                  "<strong>Texas RioGrande Legal Aid (TRLA)</strong> provides free eviction help in El Paso.",
+                  "El Paso cannot cap rent because <strong>Texas preempts local rent control</strong>; Chapter 92 governs deposits, repairs, and eviction.",
+                  "The security deposit must be refunded within <strong>30 days</strong> of move-out, with an itemized list of deductions.",
+                  "Bad-faith withholding can cost the landlord <strong>$100 plus three times</strong> the wrongfully withheld amount, plus attorney's fees.",
+                  "The <strong>Rio Grande Council of Governments</strong> offers landlord-tenant mediation when the landlord agrees to participate.",
+                  "Eviction cases are heard in the <strong>El Paso County Justice of the Peace</strong> courts, under the shorter SB 38 timeline.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_texas_el_paso_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Texas Property Code Chapter 92 in El Paso</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    El Paso renters are governed by <strong>Texas Property Code Chapter 92</strong>. There is no rent control in Texas, so nothing caps the amount of an increase — but Chapter 92 sets hard rules on deposits, repairs, and eviction. A landlord must refund your security deposit within <strong>30 days</strong> of move-out, with an itemized list of deductions for amounts you owe, and a landlord who keeps a deposit in <strong>bad faith</strong> is liable for <strong>$100 plus three times the wrongfully withheld amount, plus attorney's fees</strong> (Property Code 92.109).
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Chapter 92 also requires landlords to make a diligent effort to repair conditions that materially affect health or safety after proper written notice (92.056), restricts lockouts and utility shutoffs, and bars retaliation. A 2026 state law, <strong>Senate Bill 38</strong> (effective January 1, 2026), changed the eviction process — including the timeline for responding — so if you're served with eviction papers, act quickly and get help right away. <strong>Texas RioGrande Legal Aid</strong> provides free eviction counseling and representation in El Paso.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">How Texas Property Code Chapter 92 Protects El Paso Tenants</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">El Paso has no local rent cap, because Texas law bars cities from adopting rent control. The statewide rules in <strong>Texas Property Code Chapter 92</strong> still protect El Paso tenants on security deposits, repairs, lockouts, utility shutoffs, and retaliation.</p>
+                  <p className="text-slate-700 leading-relaxed">Landlords must refund the deposit within <strong>30 days</strong> of move-out and itemize deductions. If deposit money is kept in <strong>bad faith</strong>, the landlord owes <strong>$100 plus three times the amount wrongfully withheld, plus your attorney's fees</strong> (Property Code 92.109). After proper written notice of a health or safety condition, the landlord must make a diligent effort to repair it (92.056). Eviction suits are heard in the <strong>El Paso County Justice of the Peace courts</strong>, and <strong>Senate Bill 38</strong>, effective January 1, 2026, shortened the time tenants have to respond.</p>
                 </div>
 
                 <div>
@@ -157,9 +154,9 @@ export default function ElPasoPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — and a New Eviction Law in 2026</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">El Paso Disputes: Mediation Is an Option</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Texas preempts local rent control, so nothing caps the amount of an El Paso rent increase, and a landlord can raise the rent or decline to renew at the end of a term with proper notice. Your protection is the lease and Property Code Chapter 92. Note that SB 38 (effective January 1, 2026) sped up parts of the eviction process — the window to respond after being served is short — so if you receive eviction papers or a notice to vacate, contact Texas RioGrande Legal Aid immediately rather than waiting.
+                    Because Texas preempts local rent control, El Paso cannot limit rent increases. For disagreements about deposits, repairs, or move-out charges, the Rio Grande Council of Governments offers landlord-tenant mediation, but only if the landlord agrees to take part. Keep written records of every request and notice, and contact Texas RioGrande Legal Aid's El Paso office immediately if you are served with eviction papers.
                   </p>
                 </div>
 
@@ -186,6 +183,22 @@ export default function ElPasoPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">El Paso-Specific Notes: Mediation, Courts, and Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Eviction (forcible detainer) cases for El Paso rentals are filed and heard in the <strong>El Paso County Justice of the Peace Courts</strong>. Check the hearing date on the citation as soon as you are served, because SB 38 shortened the response window.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    El Paso has a local mediation option: the <strong>Rio Grande Council of Governments</strong> offers landlord-tenant mediation for area disputes, though it works only if the landlord agrees to mediate. Mediation can help resolve deposit or repair disagreements without a court fight.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Texas RioGrande Legal Aid</strong> provides free eviction counseling, representation, and prevention for low-income El Paso renters from its El Paso office at 1331 Texas Avenue. The City of El Paso's Community & Human Development department offers housing resources and rental-assistance referrals.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="el-paso" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_el_paso_before_faq" />
                 <div>

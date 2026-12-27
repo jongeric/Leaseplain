@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Hialeah?",
-    a: "No. Florida law preempts local rent control, so no Hialeah or Miami-Dade ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and eviction.",
+    a: "No. Because Florida preempts local rent control, neither Hialeah nor Miami-Dade County can cap rent increases. Once a lease term ends, the landlord can raise the rent or decline to renew with proper notice. Renters are protected by the lease and by Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and eviction.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and missing that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
+    q: "How long does my Hialeah landlord have to return my deposit?",
+    a: "The deposit must be returned within 15 days after the tenancy ends if the landlord makes no claim. If the landlord intends to keep part of it, written notice of the claim is due within 30 days, and missing that deadline forfeits the right to impose any claim (Florida Statutes 83.49). The tenant then has 15 days to object in writing.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, a seven-day notice to cure generally applies. Only a court can carry out an eviction — the landlord cannot remove you or your belongings themselves.",
+    q: "How much notice before eviction for unpaid rent in Hialeah?",
+    a: "For nonpayment, Florida requires a three-day written notice before eviction can be filed, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). A seven-day notice to cure generally applies to other material lease violations. Only a court can carry out an eviction.",
   },
   {
     q: "Can my landlord lock me out in Hialeah?",
-    a: "No. Self-help eviction is prohibited by Florida Statutes 83.67 — a landlord cannot change the locks, shut off utilities, or remove your belongings to force you out, even if you owe rent. The landlord must go through the courts. If a landlord locks you out, you may be entitled to damages, and Legal Services of Greater Miami can help.",
+    a: "No. Florida Statutes 83.67 prohibits self-help eviction, so a landlord cannot change the locks, shut off utilities, or remove belongings to force a tenant out, even if rent is owed. A locked-out tenant may be entitled to damages, and Legal Services of Greater Miami can help.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "The tenant has 15 days after a proper claim to object in writing before deductions are taken.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
-                      "Self-help eviction is prohibited — no lock changes, utility shutoffs, or removal of belongings to force a move-out (83.67).",
-                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+  "When a Hialeah landlord makes no claim on the deposit, the refund is due within 15 days after the tenancy ends (Florida Statutes 83.49).",
+  "A landlord that wants to keep part of the deposit must send written notice of the claim within 30 days; otherwise it forfeits the right to impose a claim.",
+  "After a proper claim, Hialeah tenants have 15 days to object in writing before deductions are taken.",
+  "Before an eviction for unpaid rent can be filed, the landlord must give a three-day written notice that excludes weekends and legal holidays (83.56(3)).",
+  "For material lease violations other than nonpayment, a seven-day notice to cure generally applies (83.56(2)).",
+  "The landlord must meet health and safety codes and keep up the structure, plumbing, and common areas (83.51).",
+  "Self-help eviction, such as lock changes, utility shutoffs, or removing belongings, is prohibited (83.67).",
+  "Entry for repairs requires reasonable notice of at least 12 hours and must happen at reasonable times (83.53).",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
-                      "An eviction threat for unpaid rent with no proper three-day notice.",
-                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
-                      "A demand to leave immediately with no statutory notice period.",
+  "A deposit kept with no written notice of claim within 30 days, which means the landlord forfeits the right to deduct.",
+  "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties, which is unenforceable.",
+  "An eviction threat for unpaid rent with no proper three-day notice.",
+  "Lock changes or utility shutoffs to force you out, which are illegal self-help eviction under 83.67.",
+  "Deductions for ordinary wear and tear, which are not proper deposit charges.",
+  "A demand to leave immediately with no statutory notice period.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function HialeahPage() {
                 Hialeah Tenant Rights: Deposits, Notice &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but Chapter 83 gives Hialeah renters clear rules on security deposits, notice periods, and the eviction process. The deposit deadlines are the part most worth knowing.
+                Hialeah renters in Miami-Dade County rely on Florida Statutes Chapter 83 for deposit, notice, and eviction rules, because Florida preempts local rent control. Watch the deposit deadlines closely: 15 days for a return when no claim is made, and 30 days for the landlord's written claim.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/hialeah" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function HialeahPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
-                  "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
-                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
-                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
-                  "Self-help eviction — lockouts, utility shutoffs — is <strong>illegal</strong> under § 83.67.",
+                  "Hialeah cannot impose rent control, since <strong>Florida preempts</strong> it; Chapter 83 sets deposit, notice, and eviction rules.",
+                  "A deposit with <strong>no claim</strong> against it must be returned within <strong>15 days</strong>.",
+                  "To keep any deposit, the landlord has <strong>30 days</strong> to send written notice, or it <strong>forfeits</strong> the right to deduct.",
+                  "Unpaid rent requires a <strong>3-day notice</strong> before eviction, excluding weekends and holidays.",
+                  "Hialeah eviction cases are filed with the <strong>Miami-Dade Clerk of Courts</strong>; lockouts are illegal under § 83.67.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_hialeah_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Hialeah renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> (not counting weekends or legal holidays) is required under <strong>§ 83.56(3)</strong>; other material violations generally require a seven-day notice to cure. Self-help eviction is barred by § 83.67, and Miami-Dade County has active legal-aid organizations that help tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Hialeah Renters and Florida's Residential Landlord and Tenant Act</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Hialeah has no local rent control because Florida law preempts it, so rent increases are governed by the lease. The statewide <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act, still gives Hialeah renters firm deposit and notice rules. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on the deposit must return it within <strong>15 days</strong> of the end of the tenancy.</p>
+                  <p className="text-slate-700 leading-relaxed">When the landlord intends to keep part of the deposit, written notice of the claim must be sent within <strong>30 days</strong>, and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. Tenants then have 15 days to object. Unpaid rent requires a <strong>three-day notice</strong> that excludes weekends and legal holidays under <strong>§ 83.56(3)</strong>, and other material violations generally require seven days to cure. § 83.67 bars self-help eviction. Hialeah eviction cases are filed with the <strong>Miami-Dade Clerk of Courts</strong>.</p>
                 </div>
 
                 <div>
@@ -157,7 +154,7 @@ export default function HialeahPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But Watch the Deposit Clock</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Hialeah Deposit Deadlines: What to Watch</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
                     Florida preempts local rent control, so nothing caps a Hialeah rent increase, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. The provision that most often helps tenants is the deposit timeline: to keep any of your deposit, the landlord must send written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct anything. Leave a written forwarding address and keep proof of the date you sent it.
                   </p>
@@ -186,6 +183,22 @@ export default function HialeahPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Hialeah-Specific Notes: Miami-Dade Courts and Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Hialeah is in <strong>Miami-Dade County</strong>, so eviction cases are filed with the <strong>Miami-Dade Clerk of Courts</strong>, which provides information and forms for responding to an eviction. Check the summons for your response deadline as soon as you are served.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Legal Services of Greater Miami</strong> offers free civil legal help for low-income Hialeah and Miami-Dade tenants facing eviction and housing problems, and <strong>Dade Legal Aid / Put Something Back</strong> provides free legal services for Miami-Dade residents, including landlord-tenant matters.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The Miami-Dade County Lawyer Referral Service can refer tenants to local attorneys for urgent landlord-tenant matters. Keep copies of your lease, deposit receipts, and any notices, since Chapter 83 deadlines often decide deposit disputes.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="hialeah" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_hialeah_before_faq" />
                 <div>

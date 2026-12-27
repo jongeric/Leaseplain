@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Does Good Cause Eviction protect me in Buffalo?",
-    a: "Not currently. New York's Good Cause Eviction law applies automatically in New York City, but elsewhere a city must opt in by local law. As of 2026 Buffalo has not opted in — a tenant coalition is pushing the Common Council to adopt it. Until then, your protections are New York's statewide HSTPA rules: the deposit cap, deposit-return deadline, capped late fees, the 14-day rent demand, and the warranty of habitability.",
+    q: "Has Buffalo adopted Good Cause Eviction?",
+    a: "No. As of 2026 Buffalo has not opted into Good Cause Eviction, although a tenant coalition has pushed the Common Council to adopt it. Statewide HSTPA rules still apply.",
   },
   {
-    q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108 (part of the 2019 HSTPA). The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and a landlord who misses that deadline can forfeit the right to keep any of it.",
+    q: "How much can my landlord charge for a security deposit in Buffalo?",
+    a: "No more than one month's rent under General Obligations Law 7-108. The deposit must be returned within 14 days of move-out with an itemized statement.",
   },
   {
-    q: "What's the most my landlord can charge in late fees?",
-    a: "The lesser of $50 or 5% of your monthly rent, and only after a 5-day grace period, under RPL 238-a. A landlord cannot charge a late fee for rent received within the first five days after it is due, and daily or accumulating late fees are not permitted.",
+    q: "Does Buffalo require rental registration?",
+    a: "Buffalo and Erie County require rental registration and maintain a lead-paint registry for rental properties.",
   },
   {
-    q: "How much notice before an eviction in Buffalo?",
-    a: "For nonpayment of rent, the landlord must serve a 14-day written rent demand before filing an eviction case — the 2019 HSTPA raised this from 3 days. Only a court can order an eviction; a landlord cannot lock you out or shut off utilities. If you're served, contact the Legal Aid Bureau of Buffalo as early as possible.",
+    q: "Can a Buffalo landlord lock me out?",
+    a: "No. Only a court can order an eviction. A lockout or utility shutoff without a court order is illegal self-help.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Security deposits are capped at one month's rent statewide (General Obligations Law 7-108), including any advance rent.",
-                      "The landlord must return the deposit within 14 days of move-out with an itemized statement of deductions; missing the deadline can forfeit the right to withhold.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, and only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand before a case can be filed (up from 3 days pre-2019).",
-                      "Only a court can evict a tenant; self-help lockouts and utility shutoffs are illegal (RPAPL 768).",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
-                      "Buffalo requires rental properties to be registered, and Erie County maintains a lead-paint registry affecting rental units.",
-                      "Good Cause Eviction is not yet adopted in Buffalo; if the city opts in, covered tenants would gain renewal rights and a presumptive limit on 'unreasonable' rent increases.",
+  "Buffalo has not adopted Good Cause Eviction locally, so statewide HSTPA rules are the main tenant protection.",
+  "A Buffalo security deposit cannot exceed one month's rent under General Obligations Law 7-108.",
+  "The landlord must return the deposit within 14 days of move-out with an itemized statement. Missing that deadline can forfeit the right to keep any of it.",
+  "Late fees cannot exceed the lesser of $50 or 5% of monthly rent, and only after a 5-day grace period (RPL 238-a).",
+  "For nonpayment, the landlord must serve a 14-day written rent demand before filing an eviction.",
+  "Only a court can order an eviction in Buffalo. A landlord cannot lock a tenant out or shut off utilities.",
+  "Buffalo and Erie County require rental registration and maintain a lead-paint registry for rental properties.",
+  "As of 2026, a tenant coalition has been pushing the Common Council to adopt Good Cause, but it has not been adopted locally.",
 ];
 
 const redFlags = [
-                      "A security deposit above one month's rent (including any extra advance rent), which exceeds the statewide cap.",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or charged before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand.",
-                      "Lease language allowing the landlord to change the locks or shut off utilities — illegal self-help eviction.",
-                      "A lease that waives the warranty of habitability, which cannot be waived.",
+  "A Buffalo deposit demand above one month's rent.",
+  "A deposit not returned within 14 days of move-out, or returned without an itemized statement.",
+  "A late fee above the lesser of $50 or 5% of rent, or charged before five days have passed.",
+  "A nonpayment eviction started without a 14-day written rent demand.",
+  "A lockout or utility shutoff used to force a move-out without a court order.",
+  "A rental that is not registered, or a lead-paint issue the landlord will not address through the local registry process.",
 ];
 
 const resources = [
@@ -139,9 +140,7 @@ export default function BuffaloPage() {
                   <p className="text-slate-700 leading-relaxed mb-4">
                     Buffalo renters are protected by New York's statewide <strong>Housing Stability and Tenant Protection Act of 2019 (HSTPA)</strong>. It caps security deposits at <strong>one month's rent</strong> (General Obligations Law 7-108) and requires the landlord to return the deposit within <strong>14 days</strong> of move-out with an itemized statement — a landlord who misses the deadline can forfeit the right to keep any of it. Late fees are capped at the <strong>lesser of $50 or 5%</strong> of the monthly rent, chargeable only after a 5-day grace period (RPL 238-a).
                   </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    For nonpayment, the landlord must serve a <strong>14-day written rent demand</strong> before filing an eviction. New York's <strong>Good Cause Eviction</strong> law applies automatically in New York City but is a <strong>local option</strong> elsewhere — and as of 2026 <strong>Buffalo has not opted in</strong>, though a tenant coalition is pushing the Common Council to adopt it. Buffalo and Erie County also require rental registration and maintain a lead-paint registry for rental properties.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed">Buffalo has not opted into Good Cause Eviction, so a Buffalo renewal dispute is not decided under that local law. Statewide HSTPA rules still cap deposits and late fees, and Buffalo and Erie County also run rental registration and a lead-paint registry.</p>
                 </div>
 
                 <div>
@@ -186,6 +185,22 @@ export default function BuffaloPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Buffalo-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Buffalo has not adopted Good Cause Eviction locally, so statewide HSTPA rules are the main protection. Only a court can order an eviction; a landlord cannot lock you out or shut off utilities.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>Erie County / City of Buffalo Rental Registry</strong> administers rental registration and the lead-paint registry.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Free civil legal help for income-eligible tenants is available from the <strong>Legal Aid Bureau of Buffalo</strong>. The <strong>Center for Elder Law &amp; Justice</strong> and the <strong>Western New York Law Center</strong> also help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="buffalo" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_buffalo_before_faq" />
                 <div>

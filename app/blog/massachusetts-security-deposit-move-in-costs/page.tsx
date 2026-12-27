@@ -17,9 +17,9 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Massachusetts Security Deposit & Move-In Costs: Tenant Rules | LeasePlain",
+  title: "Massachusetts Security Deposit & Move-In Costs | LeasePlain",
   description:
-    "Renting in Massachusetts? What a landlord can collect before move-in, the security deposit cap, receipts, interest, the statement of condition, broker fees, and the 30-day return rule.",
+    "Massachusetts move-in costs: what a landlord can collect, the deposit cap, receipts, interest, broker fees, and the 30-day return rule.",
   path: "/blog/massachusetts-security-deposit-move-in-costs",
   ogDescription:
     "Massachusetts move-in costs explained: first and last month's rent, the one-month security deposit cap, receipts, interest, statement of condition, and broker fees.",
@@ -65,7 +65,7 @@ export default function Page() {
       <ArticleSchema
         headline={"Massachusetts Security Deposit & Move-In Costs: What a Landlord Can Charge"}
         description={
-          "Renting in Massachusetts? What a landlord can collect before move-in, the security deposit cap, receipts, interest, the statement of condition, broker fees, and the 30-day return rule."
+          "Massachusetts move-in costs: what a landlord can collect, the deposit cap, receipts, interest, broker fees, and the 30-day return rule."
         }
         url="https://leaseplain.com/blog/massachusetts-security-deposit-move-in-costs"
         datePublished="2026-12-27"

@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Does Good Cause Eviction protect me in Ithaca?",
-    a: "Ithaca opted into Good Cause Eviction in 2024, so many tenants are covered. For a covered unit, the landlord generally needs a recognized good cause to refuse renewal or evict, and a rent increase above the local standard (the lesser of 10% or local CPI plus 5%) is presumptively unreasonable. But there are exemptions — including landlords who own no more than one unit statewide and units renting above 345% of fair market rent — so check whether your unit qualifies with New York HCR.",
+    a: "Ithaca opted into Good Cause Eviction in 2024 and set the portfolio-size threshold at one unit. If your unit is covered, the landlord generally needs a recognized good cause to refuse renewal or evict.",
   },
   {
     q: "How much can my rent go up in Ithaca?",
-    a: "There is no hard cap, but under Good Cause a rent increase above the local reasonableness standard — the lesser of 10% or local CPI plus 5% — is presumptively unreasonable, and a landlord who wants to charge more has to justify it if challenged. This applies only to units covered by Good Cause; confirm the current CPI-based threshold with New York HCR.",
+    a: "There is no hard cap. On a covered Good Cause unit, an increase above the lesser of 10% or local CPI plus 5% is presumptively unreasonable.",
   },
   {
     q: "I'm a student — does Good Cause apply to me?",
-    a: "Good Cause protections turn on the unit and the landlord, not on whether you're a student. If your unit is covered (and not within an exemption like the one-unit landlord rule or the 345%-of-fair-market-rent threshold), you generally have renewal rights and can challenge an unreasonable increase. A separate lease to each roommate or a landlord's exemption claim can complicate things, so check with LawNY or the Ithaca Tenants Union.",
+    a: "It can, if the unit is covered and not exempt. The Ithaca Tenants Union and New York HCR can help you check coverage, including in shared student housing.",
   },
   {
-    q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108. The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and missing that deadline can forfeit the right to keep any of it.",
+    q: "Where are Ithaca eviction cases heard?",
+    a: "Ithaca City Court hears Ithaca eviction cases. For nonpayment, the landlord must serve a 14-day written rent demand before filing.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "As an opted-in city, Ithaca's Good Cause Eviction law gives covered tenants the right to lease renewal absent a recognized good cause.",
-                      "A rent increase above the local Good Cause standard (the lesser of 10% or local CPI plus 5%) is presumptively unreasonable and can be challenged.",
-                      "Good Cause exempts units renting above 345% of fair market rent and landlords who own no more than one unit statewide.",
-                      "Security deposits are capped at one month's rent statewide (GOL 7-108), returnable within 14 days with an itemized statement.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand before a case can be filed.",
-                      "Only a court can evict a tenant; self-help lockouts and utility shutoffs are illegal (RPAPL 768).",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
+  "Ithaca's Common Council opted into Good Cause Eviction in 2024, so covered tenants can expect renewal unless a recognized good cause exists.",
+  "On a covered Ithaca unit, an increase above the lesser of 10% or local CPI plus 5% is presumptively unreasonable.",
+  "Ithaca set the small-landlord portfolio threshold at one unit, which narrows the common-ownership exemption.",
+  "Student and non-student renters alike use the statewide one-month deposit cap (GOL 7-108).",
+  "Ithaca landlords must return the deposit within 14 days after move-out, with an itemized statement of deductions.",
+  "A late fee cannot exceed the lesser of $50 or 5% of monthly rent and cannot be charged before the 5-day grace period ends.",
+  "Nonpayment eviction in Ithaca starts with a written 14-day rent demand.",
+  "Ithaca City Court hears city eviction cases. Self-help lockouts and utility shutoffs are illegal (RPAPL 768).",
 ];
 
 const redFlags = [
-                      "A non-renewal or eviction with no recognized good cause on a covered unit.",
-                      "A rent increase above the local Good Cause standard (the lesser of 10% or CPI + 5%) with no justification.",
-                      "A security deposit above one month's rent (including extra advance rent).",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand, or a self-help lockout.",
+  "A lease non-renewal in Ithaca with no recognized good cause, on a unit covered by the 2024 opt-in.",
+  "A rent increase above the lesser of 10% or CPI plus 5% on a covered Ithaca apartment.",
+  "A deposit larger than one month's rent, common in shared student housing if several months are demanded up front.",
+  "A deposit withheld past 14 days after move-out without an itemized statement.",
+  "A late fee above the lesser of $50 or 5%, or charged before five days have passed.",
+  "A demand to leave that skips the 14-day rent demand, or a lockout without a court order.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function IthacaPage() {
                 Ithaca Tenant Rights: Good Cause Eviction, Deposits &amp; Notice
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Ithaca opted into New York's Good Cause Eviction law in 2024, so covered tenants get renewal rights and a check on unreasonable rent increases — important in a college town with a tight rental market — on top of statewide HSTPA protections.
+                Ithaca's Common Council opted into Good Cause Eviction in 2024 and set the portfolio-size threshold at one unit. That local choice matters for students and other renters in a tight college-town market.
               </p>
               <UsCityQuickLinks state="New York" stateHref="/united-states/new-york" currentHref="/united-states/new-york/ithaca" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function IthacaPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Ithaca <strong>opted into Good Cause Eviction</strong> in 2024, giving covered tenants renewal rights and a limit on 'unreasonable' increases.",
-                  "A rent increase above the local standard (the lesser of <strong>10% or CPI + 5%</strong>) is presumptively unreasonable.",
-                  "Good Cause exempts units renting above <strong>345% of fair market rent</strong> and landlords who own <strong>no more than one unit</strong> statewide.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide, returnable within <strong>14 days</strong> with an itemized statement.",
-                  "Late fees are capped at the <strong>lesser of $50 or 5%</strong> of rent, and nonpayment eviction needs a <strong>14-day demand</strong>.",
+                  "Ithaca's Common Council <strong>opted into Good Cause Eviction in 2024</strong> and set the portfolio-size threshold at one unit.",
+                  "Covered tenants have renewal rights, and increases above the lesser of <strong>10% or CPI + 5%</strong> are presumed unreasonable.",
+                  "Good Cause matters in Ithaca's <strong>student-driven rental market</strong>.",
+                  "Deposits are capped at <strong>one month's rent</strong> and returned within <strong>14 days</strong>.",
+                  "Ithaca eviction cases are heard in <strong>Ithaca City Court</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_ithaca_after_takeaways" />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Good Cause Eviction &amp; New York's HSTPA</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    The Ithaca Common Council <strong>opted into New York's Good Cause Eviction law</strong> in 2024, closing the common-ownership loophole by setting the portfolio-size threshold at one unit. For covered units, a landlord generally must have a recognized good cause to refuse to renew a lease or evict, and a rent increase above the local standard — the <strong>lesser of 10% or local CPI plus 5%</strong> — is presumptively unreasonable and can be challenged. Ithaca's version exempts units renting above <strong>345% of fair market rent</strong> and landlords who own <strong>no more than one unit anywhere in New York State</strong>.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Good Cause matters in Ithaca's tight, student-driven rental market, where renewal rights and a check on steep increases give tenants real leverage. It sits on top of New York's statewide <strong>Housing Stability and Tenant Protection Act (HSTPA)</strong>: deposits are capped at <strong>one month's rent</strong> and returned within <strong>14 days</strong> with an itemized statement; late fees are capped at the <strong>lesser of $50 or 5%</strong> after a 5-day grace period; and nonpayment eviction requires a <strong>14-day rent demand</strong>.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">The Ithaca Common Council opted into Good Cause Eviction in 2024 and closed the common-ownership loophole by setting the portfolio-size threshold at one unit. Covered renters generally cannot be refused a renewal unless the landlord has a recognized good cause. An increase above the lesser of 10% or local CPI plus 5% is presumptively unreasonable on a covered unit.</p>
+                  <p className="text-slate-700 leading-relaxed">Ithaca's rental market is shaped by the academic calendar, so renewal timing matters. The Common Council's 2024 Good Cause opt-in, including a one-unit portfolio threshold, is the local rule to check before you assume a landlord can simply decline to renew.</p>
                 </div>
 
                 <div>
@@ -157,9 +154,9 @@ export default function IthacaPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">Am I Covered by Good Cause in Ithaca?</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Does Good Cause cover an Ithaca rental?</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Ithaca opted into Good Cause Eviction, but the law has exemptions. It generally does not cover tenants of a landlord who owns no more than one rental unit statewide, units renting above 345% of the local fair market rent, owner-occupied small buildings, or newly built units for a set period. If you're covered, your landlord generally needs a recognized good cause to decline renewal, and a rent increase above the local standard (the lesser of 10% or local CPI plus 5%) is presumptively unreasonable. New York's HCR publishes the opt-in details and current thresholds.
+                    Ithaca's 2024 opt-in does not cover every apartment. A landlord who owns no more than one rental unit statewide, a unit renting above the local fair-market-rent threshold, an owner-occupied small building, or a newly built unit for a set period may be exempt. Ithaca set its portfolio threshold at one unit. If the apartment is covered, renewal generally requires a recognized good cause. New York HCR publishes opt-in details and current thresholds.
                   </p>
                 </div>
 
@@ -186,6 +183,22 @@ export default function IthacaPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Ithaca-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The Ithaca Common Council opted into Good Cause Eviction in 2024 and set the portfolio-size threshold at one unit. That local choice matters in a college town where many leases turn over on the academic calendar.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Eviction cases for Ithaca renters are heard in <strong>Ithaca City Court</strong>. <strong>Legal Assistance of Western New York (LawNY)</strong> provides free civil legal help to income-eligible tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The <strong>Ithaca Tenants Union</strong> offers organizing and know-your-rights support, including Good Cause questions from students and other renters.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="ithaca" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_ithaca_before_faq" />
                 <div>

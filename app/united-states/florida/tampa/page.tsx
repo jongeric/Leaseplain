@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in Tampa?",
-    a: "No. Florida law preempts local rent control, so no Tampa or Hillsborough County ordinance can cap rent increases. At the end of a lease term a landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and eviction.",
+    q: "Does Tampa have rent control?",
+    a: "No. Florida bars local rent control. Chapter 83 sets deposit deadlines, notice periods, and eviction rules.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and a landlord who misses that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
+    q: "What are Tampa's deposit deadlines?",
+    a: "15 days to return the deposit if the landlord makes no claim, and 30 days for written notice if the landlord intends to keep part of it.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, the landlord generally must give a seven-day notice to cure. Only a court can carry out an eviction — a landlord cannot remove you themselves.",
+    q: "Where are Tampa eviction cases filed?",
+    a: "With the Hillsborough County Clerk of Court. Bay Area Legal Services and Gulfcoast Legal Services help low-income tenants.",
   },
   {
-    q: "Can my landlord enter my Tampa apartment without notice?",
-    a: "Generally no. Under Florida Statutes 83.53, the landlord must give reasonable notice — at least 12 hours — and may enter only at reasonable times for repairs, and the tenant cannot unreasonably refuse entry. Entry without notice, except in a genuine emergency, is improper, and repeated unlawful entry can be a basis for the tenant to act.",
+    q: "How much notice is required for nonpayment in Tampa?",
+    a: "Generally a three-day written notice, excluding weekends and legal holidays.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "The tenant has 15 days after a proper claim to object in writing before deductions are made.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must comply with health and safety codes and keep the structure, plumbing, and common areas in good repair (83.51).",
-                      "Self-help eviction is prohibited — no utility shutoffs, lock changes, or removal of belongings to force a move-out (83.67).",
-                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+  "Tampa renters in Hillsborough County follow Florida Statutes Chapter 83.",
+  "Florida bars local rent control, so Tampa has no city rent cap.",
+  "Deposit timing matters: 15 days to return a deposit when no claim is made.",
+  "A landlord who intends to keep part of the deposit must send written notice within 30 days.",
+  "The tenant then has 15 days to object in writing to a proper claim.",
+  "Nonpayment generally requires a three-day written notice excluding weekends and legal holidays.",
+  "Other material lease violations generally require a seven-day notice to cure.",
+  "Tampa eviction cases are filed with the Hillsborough County Clerk of Court. Bay Area Legal Services helps low-income tenants.",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
-                      "An eviction threat for unpaid rent with no proper three-day notice.",
-                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
-                      "A demand to leave immediately with no statutory notice period.",
+  "A Tampa deposit not returned within 15 days when no claim is made.",
+  "A claim notice sent after the 30-day deadline.",
+  "A deduction taken before the tenant's 15-day objection window ends.",
+  "A nonpayment notice shorter than three days, or one that counts weekends and holidays.",
+  "A cure notice for a material lease violation shorter than seven days.",
+  "A lockout instead of a court eviction filed with the Hillsborough County Clerk.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function TampaPage() {
                 Tampa Tenant Rights: Deposits, Notice &amp; the Eviction Process
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but Chapter 83 — the Residential Landlord and Tenant Act — gives Tampa renters firm rules on security deposits, notice periods, and eviction. The deposit deadlines are the part most worth knowing.
+                Tampa renters in Hillsborough County are covered by Florida Statutes Chapter 83, the Residential Landlord and Tenant Act, which sets deposit deadlines, notice periods, and eviction rules. Florida bars local rent control, so the 15-day and 30-day deposit deadlines are the key protections to know.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/tampa" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function TampaPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
+                  "Tampa has <strong>no rent control</strong>; Florida preempts it, and Chapter 83 governs deposits, notices, and eviction.",
                   "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
                   "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
-                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
-                  "A material lease violation other than nonpayment usually requires a <strong>7-day notice</strong> to cure.",
+                  "A landlord must give at least <strong>12 hours'</strong> notice before entering for repairs.",
+                  "Tampa eviction cases are filed with the <strong>Hillsborough County Clerk of Court</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_tampa_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Tampa renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing limits the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, if the landlord intends to make no claim on your deposit, it must be returned within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that deadline <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, the landlord must serve a <strong>three-day notice</strong> (not counting weekends or legal holidays) under <strong>§ 83.56(3)</strong>; for other material violations, a seven-day notice to cure generally applies.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Tampa Tenant Rights Under Florida Chapter 83</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Tampa cannot adopt rent control because Florida preempts it, so rent increases depend on the lease. <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act, gives Tampa renters firm rules on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> after the tenancy ends.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord intends to keep part of the deposit, written notice of the claim must be sent within <strong>30 days</strong>, and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, <strong>§ 83.56(3)</strong> requires a <strong>three-day notice</strong> excluding weekends and legal holidays, while other material violations generally require seven days to cure. § 83.67 bars self-help eviction, and § 83.53 requires reasonable notice, at least 12 hours, before entry for repairs. Tampa eviction cases are filed with the <strong>Hillsborough County Clerk of Court</strong>.</p>
                 </div>
 
                 <div>
@@ -157,9 +154,9 @@ export default function TampaPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But the Deposit Clock Is Real</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Tampa: Entry Notice and the Deposit Clock</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Florida preempts local rent control, so there is no cap on a Tampa rent increase, and at lease-end the landlord can raise the rent or decline to renew with proper notice. The provision that most often helps tenants is the deposit timeline: to keep any of your deposit, the landlord must mail written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct. Always leave a written forwarding address and keep proof of when you sent it.
+                    Florida preempts local rent control, so nothing caps a Tampa rent increase, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. Two rules often help tenants: the landlord must give reasonable notice, at least 12 hours, before entering for repairs, and must send written notice of any deposit claim within 30 days of move-out or forfeit the right to deduct. Leave a written forwarding address and keep proof of the date you sent it.
                   </p>
                 </div>
 
@@ -186,6 +183,22 @@ export default function TampaPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Tampa-Specific Notes: Hillsborough Courts and Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Tampa is in <strong>Hillsborough County</strong>, and eviction cases are filed with the <strong>Hillsborough County Clerk of Court</strong>, which provides information and forms for responding to an eviction.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Bay Area Legal Services</strong> offers free civil legal help for low-income tenants in Hillsborough, Pasco, Pinellas, Manatee, and Sarasota counties, including eviction and deposit cases. <strong>Gulfcoast Legal Services</strong> provides free legal aid for low-income residents of the Tampa Bay region on housing and other civil matters.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    If your Tampa rental has unresolved health or safety problems, put repair requests to the landlord in writing and keep copies. Chapter 83 requires landlords to comply with health and safety codes and maintain the structure, plumbing, and common areas.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="tampa" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_tampa_before_faq" />
                 <div>

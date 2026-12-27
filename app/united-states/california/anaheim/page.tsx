@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Anaheim?",
-    a: "There is no local rent-control ordinance in Anaheim, but California's statewide AB 1482 applies to most units. It caps annual increases at 5% plus regional CPI, never above 10%, allows only one increase per 12-month period, and requires just cause to end a tenancy after 12 months. Many newer buildings and individually owned single-family homes are exempt if the landlord gave the required exemption notice.",
+    a: "Anaheim has no local rent-control ordinance. California's AB 1482 still caps most covered increases at 5% plus regional CPI, never above 10%, and generally requires just cause after 12 months.",
   },
   {
-    q: "Does my landlord need a reason to evict me?",
-    a: "After you have lived in the unit 12 months, yes — AB 1482 requires just cause. At-fault reasons (non-payment, breach) and no-fault reasons (owner move-in, substantial remodel, withdrawal from the market) are recognized, and no-fault terminations require a relocation payment of one month's rent. A termination with no stated cause on a covered unit is a red flag.",
+    q: "Who can help with an Anaheim eviction?",
+    a: "Legal Aid Society of Orange County and the Public Law Center provide free civil legal help to income-eligible tenants. The Fair Housing Council of Orange County offers counseling, and Orange County Superior Court Self-Help has response forms.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in Anaheim.",
+    q: "How much can an Anaheim landlord charge for a deposit?",
+    a: "Most deposits are capped at one month's rent under Civil Code 1950.5, as amended by AB 12. The deposit is due back within 21 days with an itemized statement.",
   },
   {
-    q: "Can I get free legal help in Anaheim?",
-    a: "Yes. The Legal Aid Society of Orange County and the Public Law Center provide free civil legal aid for income-eligible Orange County tenants, including eviction defense and AB 1482 disputes. Contact them as early as possible after receiving an eviction notice, and the Orange County Superior Court Self-Help center has forms for responding.",
+    q: "Does Anaheim require relocation assistance?",
+    a: "On a covered no-fault termination under AB 1482, the landlord generally must provide relocation assistance of one month's rent, along with proper notice.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps most annual increases at 5% plus regional CPI, never above 10%, with one increase per 12-month period.",
-                      "Just cause is required to end a tenancy after the tenant has lived in the unit 12 months.",
-                      "No-fault terminations (owner move-in, substantial remodel, withdrawal) require proper notice and relocation assistance of one month's rent.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
-                      "The landlord must maintain the unit under the implied warranty of habitability.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Anaheim relies on AB 1482 rather than a city rent board. Covered annual increases are limited to 5% plus regional CPI, never above 10%.",
+  "Only one increase is allowed in any 12-month period on a covered Anaheim unit.",
+  "Just cause is generally required to end the tenancy after the renter has lived there 12 months.",
+  "Owner move-in, substantial remodel, and withdrawal from the market are no-fault grounds that require notice and one month's rent in relocation assistance.",
+  "Since July 2024, Civil Code 1950.5 (AB 12) caps most security deposits at one month's rent, due back within 21 days with an itemized statement.",
+  "Entry for repairs, inspections, or showings generally requires at least 24 hours' written notice (Civil Code 1954).",
+  "If a landlord claims an AB 1482 exemption but never gave the written exemption notice, the cap and just-cause rules generally still apply.",
+  "Lockouts and utility shutoffs are illegal self-help. The landlord must keep the unit habitable.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AB 1482 cap (5% + CPI, max 10%) where the unit is covered.",
-                      "A termination with no stated cause after 12 months, where just cause is required.",
-                      "A no-fault termination missing the required relocation payment of one month's rent.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "An Anaheim rent increase above the AB 1482 ceiling on a covered unit.",
+  "A notice ending the tenancy after 12 months that states no just cause.",
+  "A no-fault move-out demand with no relocation payment of one month's rent.",
+  "An exemption claim with no written exemption notice in the lease file.",
+  "A deposit larger than one month's rent, or deductions for ordinary wear.",
+  "A threat to change the locks or shut off utilities instead of going to court.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function AnaheimPage() {
                 Anaheim Tenant Rights: AB 1482, Just Cause &amp; Deposits
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Anaheim has no local rent ordinance, so California's statewide AB 1482 caps most rent increases and requires just cause after 12 months. The statewide deposit and entry rules give renters firm protections.
+                Anaheim has no local rent-control ordinance. Orange County renters rely on California's AB 1482 cap and just-cause rules, plus the statewide one-month deposit limit.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/anaheim" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function AnaheimPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent ordinance</strong> — California's <strong>AB 1482</strong> caps most increases at <strong>5% + CPI, up to 10%</strong>.",
-                  "<strong>Just cause</strong> is required to end most tenancies after 12 months.",
-                  "AB 1482 covers most rentals at least <strong>15 years old</strong>; many newer units and single-family homes are exempt.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide (AB 12), returnable in 21 days.",
-                  "No-fault terminations require <strong>relocation assistance</strong> of one month's rent.",
+                  "Anaheim has <strong>no local rent-control ordinance</strong>; statewide AB 1482 is the main cap.",
+                  "Covered increases are limited to <strong>5% + regional CPI, never above 10%</strong>, once per 12 months.",
+                  "Just cause is generally required after <strong>12 months</strong> of occupancy.",
+                  "Legal Aid Society of Orange County and the Public Law Center help income-eligible tenants.",
+                  "Orange County Superior Court Self-Help provides unlawful-detainer forms.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_anaheim_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482 in Anaheim</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Anaheim has no local rent-control ordinance, so the statewide <strong>AB 1482 Tenant Protection Act</strong> is the main limit on rent increases: most covered units are capped at <strong>5% plus regional CPI, never above 10%</strong> (confirm the current figure, which runs roughly 8–9% depending on the CPI release), with only one increase per 12-month period. AB 1482 covers most rentals at least 15 years old; many newer buildings and individually owned single-family homes are exempt, provided the landlord gives the required written exemption notice.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    AB 1482 also requires <strong>just cause</strong> to end a tenancy after 12 months. No-fault terminations (owner move-in, substantial remodel, withdrawal from the market) require proper notice and a <strong>relocation payment of one month's rent</strong>. California's statewide deposit and entry rules apply on top: deposits are capped at one month's rent and must be returned within 21 days with an itemized statement.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Anaheim Renters and Statewide AB 1482</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Anaheim has not adopted a city rent-control ordinance, so the statewide Tenant Protection Act (AB 1482) is the main limit on increases. Most covered units are capped at 5% plus regional CPI, never above 10%, and a landlord may raise the rent only once in a 12-month period. Confirm the current CPI-based figure, which has been running roughly 8–9%.</p>
+                  <p className="text-slate-700 leading-relaxed">After 12 months, AB 1482 generally requires just cause to end an Anaheim tenancy. A no-fault termination, such as an owner move-in, substantial remodel, or withdrawal from the rental market, needs proper notice and relocation assistance of one month's rent. Orange County Superior Court Self-Help has forms for responding to an unlawful detainer.</p>
                 </div>
 
                 <div>
@@ -186,6 +183,22 @@ export default function AnaheimPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Anaheim-Specific Notes: Courts and Local Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Anaheim has no local rent ordinance, so renters look to statewide AB 1482 rather than a city rent program. That is different from some nearby Orange County and Los Angeles County cities that adopted their own caps.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Orange County Superior Court Self-Help</strong> provides guidance and forms for responding to an unlawful detainer. The <strong>Legal Aid Society of Orange County</strong> and the <strong>Public Law Center</strong> help income-eligible tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The <strong>Fair Housing Council of Orange County</strong> offers fair-housing counseling and discrimination complaint help.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="anaheim" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_anaheim_before_faq" />
                 <div>

@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Long Beach?",
-    a: "There is no local rent-control cap in Long Beach, but California's statewide AB 1482 applies to most units. It caps annual increases at 5% plus regional CPI, never above 10% (about 8.7% for 2026), and allows only one increase per 12-month period. Long Beach adds its own just-cause ordinance with local relocation requirements.",
+    a: "Long Beach has no local rent cap, so AB 1482 limits increases. The city's just-cause ordinance adds relocation payments for no-fault moves that go beyond state law.",
   },
   {
-    q: "Do I get relocation money if I'm evicted for no fault?",
-    a: "Often yes. Under Long Beach Municipal Code Chapter 8.99, a no-fault termination (such as owner move-in, withdrawal from the market, or substantial remodel) generally requires the landlord to pay relocation assistance equal to the greater of $4,500 or two months of your rent at the time the notice is served, within 15 calendar days of serving the notice.",
+    q: "Does Long Beach require relocation for a no-fault move?",
+    a: "The city's just-cause ordinance adds relocation payments for no-fault moves that go beyond state law.",
   },
   {
-    q: "Does my landlord need a reason to evict me?",
-    a: "After you have lived in the unit 12 months, yes — AB 1482 and the city's ordinance require just cause. At-fault reasons (non-payment, breach) and no-fault reasons (owner move-in, market withdrawal, substantial remodel) are both recognized, but no-fault terminations trigger the relocation payment. A termination with no stated cause on a covered unit is a red flag.",
+    q: "Who can help Long Beach tenants?",
+    a: "Legal Aid Foundation of Los Angeles, Long Beach Development Services — Housing, Housing Long Beach, and the Fair Housing Foundation.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in Long Beach on top of AB 1482 and the city's just-cause ordinance.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps annual increases at 5% plus regional CPI, never above 10% (about 8.7% for 2026), and allows only one increase per 12-month period.",
-                      "Just cause is required to end a tenancy after the tenant has lived in the unit 12 months (24 months in some shared-household cases).",
-                      "For no-fault terminations, Long Beach's Chapter 8.99 generally requires relocation assistance of the greater of $4,500 or two months' rent, paid within 15 days of the notice.",
-                      "No-fault grounds include owner or relative move-in, withdrawal from the rental market, and substantial remodel, each with notice requirements.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Long Beach has no local rent cap, so AB 1482 limits most covered increases.",
+  "The city's just-cause ordinance adds local protection against no-cause eviction.",
+  "Relocation payments for no-fault moves can go beyond state law.",
+  "Long Beach Development Services — Housing is a city contact.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Just cause under state law generally applies after 12 months on a covered AB 1482 unit.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AB 1482 cap (about 8.7% for 2026) where the unit is covered.",
-                      "A no-fault termination with no relocation payment, or one below the greater of $4,500 or two months' rent.",
-                      "Relocation assistance not paid within 15 days of the notice being served.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "A Long Beach increase above the AB 1482 cap on a covered unit.",
+  "An eviction without just cause where the city ordinance requires it.",
+  "A no-fault move that omits relocation required by the city ordinance.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function LongBeachPage() {
                 Long Beach Tenant Rights: AB 1482, Just Cause &amp; Relocation
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Long Beach has no local rent cap, so California's statewide AB 1482 limits increases. But the city's own just-cause ordinance adds relocation payments for no-fault moves that go beyond state law.
+                Long Beach has no local rent cap, so AB 1482 limits increases. The city's own just-cause ordinance adds relocation payments for no-fault moves that go beyond state law.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/long-beach" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function LongBeachPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent cap</strong> — California's <strong>AB 1482</strong> limits increases to <strong>5% + CPI, up to 10%</strong> (about 8.7% for 2026).",
-                  "<strong>Just cause</strong> is required to end most tenancies after 12 months.",
-                  "Long Beach's just-cause ordinance (<strong>LBMC Chapter 8.99</strong>) adds local relocation rules.",
-                  "No-fault relocation is generally the <strong>greater of $4,500 or two months' rent</strong>, paid within <strong>15 days</strong> of the notice.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide (AB 12).",
+                  "Long Beach has <strong>no local rent cap</strong>; AB 1482 limits increases.",
+                  "The city's <strong>just-cause ordinance</strong> adds local eviction protection.",
+                  "Relocation payments for no-fault moves can go <strong>beyond state law</strong>.",
+                  "Housing Long Beach is a local tenant resource.",
+                  "Long Beach Development Services — Housing is a city contact.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_long_beach_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482 &amp; Long Beach's Just-Cause Ordinance</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Long Beach does not have a local rent-control cap, so the statewide <strong>AB 1482 Tenant Protection Act</strong> sets the limit: annual increases are capped at <strong>5% plus regional CPI, never above 10%</strong> (about 8.7% for 2026), and just cause is required to end a tenancy after 12 months. AB 1482 covers most rentals at least 15 years old; many newer buildings and single-family homes are exempt, though owners must give the required written exemption notice.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    On top of state law, Long Beach has its own <strong>just-cause ordinance (Long Beach Municipal Code Chapter 8.99)</strong>. For a no-fault termination, the landlord generally owes relocation assistance equal to the <strong>greater of $4,500 or two months of the tenant's rent</strong> at the time the notice is served, paid within <strong>15 calendar days</strong> of serving the notice. (A separate code-enforcement relocation chapter can apply when the city orders a unit vacated for habitability reasons.)
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Long Beach Just-Cause Ordinance</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Long Beach has no local rent cap, so California's statewide AB 1482 limits increases. The city does have its own just-cause ordinance.</p>
+                  <p className="text-slate-700 leading-relaxed">That ordinance adds relocation payments for no-fault moves that go beyond state law. Long Beach Development Services — Housing, Housing Long Beach, LAFLA, and the Fair Housing Foundation can help.</p>
                 </div>
 
                 <div>
@@ -186,6 +183,22 @@ export default function LongBeachPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Long Beach-Specific Notes: Just Cause and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Long Beach has no local rent cap, so AB 1482 limits increases. The city's own just-cause ordinance adds relocation payments for no-fault moves that go beyond state law.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Long Beach Development Services — Housing</strong> and <strong>Housing Long Beach</strong> are local resources.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>LAFLA</strong> and the <strong>Fair Housing Foundation</strong> also help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="long-beach" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_long_beach_before_faq" />
                 <div>

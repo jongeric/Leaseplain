@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Yonkers rent go up in 2026?",
-    a: "If your apartment is ETPA rent-stabilized, increases are set by the Westchester County Rent Guidelines Board. For leases beginning on or after October 1, 2026, the approved increases are 3.5% for a one-year lease and 4.5% for a two-year lease. If your unit is not stabilized, there is no hard cap, but statewide HSTPA notice and deposit rules still apply.",
+    q: "How much can stabilized rent go up in Yonkers?",
+    a: "The Westchester County Rent Guidelines Board, not New York City's board, sets Yonkers ETPA increases. For leases beginning on or after October 1, 2026, the approved increases are 3.5% for one-year leases and 4.5% for two-year leases.",
   },
   {
-    q: "Is my Yonkers apartment rent-stabilized?",
-    a: "ETPA rent stabilization generally covers buildings in Yonkers with six or more units built between February 1, 1947 and 1974. Newer or smaller buildings are usually not stabilized. If your unit is stabilized, your increases are set by the Westchester County Rent Guidelines Board and you have lease-renewal rights. New York HCR can confirm your unit's status.",
+    q: "Is my Yonkers apartment rent stabilized?",
+    a: "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974. Newer or smaller buildings are usually not stabilized. New York HCR can confirm a unit's status.",
   },
   {
-    q: "Can my landlord refuse to renew my lease?",
-    a: "Not if your apartment is ETPA rent-stabilized. Stabilized tenants have the right to a lease renewal, and a landlord generally cannot refuse to renew without legal cause. Even if your unit is not stabilized, New York's eviction rules require proper notice, and nonpayment cases need a 14-day rent demand first.",
+    q: "What is the Yonkers security deposit limit?",
+    a: "One month's rent, including advance rent, under General Obligations Law 7-108, whether or not the apartment is stabilized. Return is due within 14 days of move-out with an itemized statement.",
   },
   {
-    q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108. The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and missing that deadline can forfeit the right to keep any of it. This applies to Yonkers tenants whether or not the unit is stabilized.",
+    q: "Where are Yonkers eviction cases heard?",
+    a: "Yonkers City Court hears Yonkers eviction cases. Legal Services of the Hudson Valley and Westchester Residential Opportunities can help tenants understand a notice.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "ETPA rent-stabilized units may be raised only by the increases the Westchester County Rent Guidelines Board sets each year.",
-                      "For leases starting on or after October 1, 2026, the increases are 3.5% for one-year leases and 4.5% for two-year leases.",
-                      "Rent-stabilized tenants have the right to lease renewals; a landlord generally cannot refuse to renew without legal cause.",
-                      "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974.",
-                      "Security deposits are capped at one month's rent statewide (GOL 7-108), returnable within 14 days with an itemized statement.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand; only a court can evict, and self-help lockouts are illegal.",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
+  "Yonkers has opted into the Emergency Tenant Protection Act, so many older apartments are rent-stabilized.",
+  "On a stabilized Yonkers unit, the increase is limited to the guideline set by the Westchester County Rent Guidelines Board.",
+  "For leases beginning on or after October 1, 2026, those guidelines are 3.5% for a one-year lease and 4.5% for a two-year lease.",
+  "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974.",
+  "Stabilized tenants generally have renewal rights, and New York HCR can confirm whether a unit is stabilized.",
+  "Whether or not the unit is stabilized, the deposit cannot exceed one month's rent and is due back within 14 days with an itemized statement.",
+  "Late fees cannot exceed the lesser of $50 or 5% of monthly rent after a 5-day grace period.",
+  "Yonkers City Court hears Yonkers eviction cases. A nonpayment case requires a 14-day written rent demand.",
 ];
 
 const redFlags = [
-                      "A rent increase on a stabilized unit above the Westchester board's guideline (3.5% one-year / 4.5% two-year for leases from October 1, 2026).",
-                      "A refusal to renew a rent-stabilized lease with no legal cause.",
-                      "A security deposit above one month's rent (including extra advance rent).",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand, or a self-help lockout.",
+  "A stabilized Yonkers increase above the Westchester County Rent Guidelines Board figure: 3.5% for a one-year lease or 4.5% for a two-year lease starting on or after October 1, 2026.",
+  "A Yonkers landlord refusing to renew a rent-stabilized lease without a legal cause.",
+  "More than one month's rent collected as a deposit, including advance rent.",
+  "Deposit not returned within 14 days after move-out, and no itemized deduction list.",
+  "A late fee larger than $50 or 5% of monthly rent, or charged inside the five-day grace period.",
+  "A nonpayment threat that skips the 14-day written rent demand, or locks changed without a court order.",
 ];
 
 const resources = [
@@ -139,9 +140,7 @@ export default function YonkersPage() {
                   <p className="text-slate-700 leading-relaxed mb-4">
                     Yonkers has opted into New York's <strong>Emergency Tenant Protection Act (ETPA)</strong>, so many older apartments in the city are rent-stabilized. Increases for stabilized units are set each year by the <strong>Westchester County Rent Guidelines Board</strong>, not New York City's board. For leases beginning on or after <strong>October 1, 2026</strong>, the approved increases are <strong>3.5% for one-year leases and 4.5% for two-year leases</strong>. ETPA generally covers buildings with <strong>six or more units built between February 1, 1947 and 1974</strong>.
                   </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Rent-stabilized tenants have the right to <strong>lease renewals</strong> and to the limited increases the board sets — a landlord generally cannot refuse to renew without legal cause. These protections sit on top of New York's statewide <strong>Housing Stability and Tenant Protection Act (HSTPA)</strong>: deposits are capped at <strong>one month's rent</strong> and returned within <strong>14 days</strong> with an itemized statement; late fees are capped at the <strong>lesser of $50 or 5%</strong> after a 5-day grace period; and nonpayment eviction requires a <strong>14-day rent demand</strong>.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed">Yonkers uses ETPA rent stabilization rather than relying only on Good Cause. If your building is covered, the Westchester County Rent Guidelines Board, not a Good Cause reasonableness standard, sets the yearly increase.</p>
                 </div>
 
                 <div>
@@ -186,6 +185,22 @@ export default function YonkersPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Yonkers-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Yonkers has opted into ETPA, so many older apartments are rent-stabilized. The Westchester County Rent Guidelines Board sets the yearly ETPA increase for those units.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Eviction cases for Yonkers renters are heard in <strong>Yonkers City Court</strong>. <strong>Legal Services of the Hudson Valley</strong> provides free civil legal help to income-eligible tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Westchester Residential Opportunities (WRO)</strong> offers fair-housing and tenant counseling for Westchester County renters, including Yonkers.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="yonkers" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_yonkers_before_faq" />
                 <div>

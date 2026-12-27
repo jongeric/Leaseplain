@@ -17,9 +17,9 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Frozen or Burst Pipes in a Rental: Who Pays in Canada? | LeasePlain",
+  title: "Frozen Pipes in a Rental: Who Pays in Canada? | LeasePlain",
   description:
-    "No water, a frozen pipe, or a burst pipe in your rental this winter? Who pays for repairs and damage in Ontario, BC, Alberta, and Quebec, what to do right away, and when a tenant can be charged.",
+    "Frozen or burst pipes in a rental? Who pays for repairs and damage in Ontario, BC, Alberta, and Quebec, and what to do right away.",
   path: "/blog/frozen-pipes-rental-who-pays-canada",
   ogDescription:
     "Frozen or burst pipes in a Canadian rental: who is responsible for repairs, what to do in the first hour, and when a tenant can be held responsible for the damage.",
@@ -65,7 +65,7 @@ export default function Page() {
       <ArticleSchema
         headline={"Frozen or Burst Pipes in a Rental: Who Pays in Canada?"}
         description={
-          "No water, a frozen pipe, or a burst pipe in your rental this winter? Who pays for repairs and damage in Ontario, BC, Alberta, and Quebec, what to do right away, and when a tenant can be charged."
+          "Frozen or burst pipes in a rental? Who pays for repairs and damage in Ontario, BC, Alberta, and Quebec, and what to do right away."
         }
         url="https://leaseplain.com/blog/frozen-pipes-rental-who-pays-canada"
         datePublished="2026-12-27"

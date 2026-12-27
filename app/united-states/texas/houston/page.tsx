@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -186,6 +187,22 @@ export default function HoustonPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Houston-Specific Notes: 311 Complaints and Local Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Houston renters can report habitability and code violations in rental housing through <strong>Houston 311 / Department of Neighborhoods</strong>, which sends complaints to the city for inspection and enforcement. Keep copies of your written repair requests to the landlord as well.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Free civil legal help for income-eligible Houston-area tenants, including eviction defense, deposits, and repairs, is available from <strong>Lone Star Legal Aid</strong>. <strong>Houston Volunteer Lawyers</strong> offers pro bono representation and clinics, and <strong>BakerRipley</strong> administers rental and utility assistance and connects tenants to local services.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Houston has no rent control and no local rent ordinance, so check renewal increases against your budget early and ask for any agreed repairs or concessions to be written into the lease.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="houston" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_houston_before_faq" />
                 <div>

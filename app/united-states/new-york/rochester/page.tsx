@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Does Good Cause Eviction protect me in Rochester?",
-    a: "Rochester opted into New York's Good Cause Eviction law, so many tenants are covered. For a covered unit, the landlord generally needs a recognized good cause to refuse renewal or evict, and a rent increase above the local standard (about 8.15% for 2026) is presumptively unreasonable. But there are exemptions — including landlords who own no more than one unit statewide and units renting above 245% of fair market rent — so check whether your unit qualifies.",
+    a: "Rochester opted into Good Cause Eviction. On a covered unit, the landlord generally needs a recognized good cause to refuse renewal or evict. Some owners and higher-rent units are exempt, including units above 245% of fair market rent under Rochester's version.",
   },
   {
     q: "How much can my rent go up in Rochester?",
-    a: "There is no hard cap, but under Good Cause a rent increase above the local reasonableness standard — reported at about 8.15% for 2026 in opted-in upstate cities — is presumptively unreasonable, and a landlord who wants to charge more has to justify it if challenged. This applies only to units covered by Good Cause; confirm the current threshold with New York HCR.",
+    a: "Rochester does not set a hard rent ceiling. Under Good Cause, an increase above the local standard, reported at roughly 8.15% for 2026, is presumptively unreasonable on a covered unit. Confirm the current figure with New York HCR.",
   },
   {
     q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108. The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and missing that deadline can forfeit the right to keep any of it.",
+    a: "The statewide cap is one month's rent, including advance rent (General Obligations Law 7-108). The landlord must return it within 14 days of move-out with an itemized statement.",
   },
   {
-    q: "How much notice before an eviction in Rochester?",
-    a: "For nonpayment of rent, the landlord must serve a 14-day written rent demand before filing an eviction case. Only a court can order an eviction, and self-help lockouts or utility shutoffs are illegal. If you're covered by Good Cause, the landlord also needs a recognized reason to refuse to renew your lease. Contact the Legal Aid Society of Rochester or LawNY if you're served.",
+    q: "Where are Rochester eviction cases heard?",
+    a: "Rochester Housing Court hears Rochester eviction cases. A nonpayment case requires a 14-day written rent demand first. The Legal Aid Society of Rochester and LawNY may be able to help.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "As an opted-in city, Rochester's Good Cause Eviction law gives covered tenants the right to lease renewal absent a recognized good cause.",
-                      "A rent increase above the local Good Cause standard (about 8.15% for 2026) is presumptively unreasonable and can be challenged in court.",
-                      "Good Cause has carve-outs — including owners of no more than one unit statewide and units renting above 245% of fair market rent.",
-                      "Security deposits are capped at one month's rent statewide (GOL 7-108), returnable within 14 days with an itemized statement.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand before a case can be filed.",
-                      "Only a court can evict a tenant; self-help lockouts and utility shutoffs are illegal (RPAPL 768).",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
+  "Rochester opted into Good Cause Eviction, which gives covered tenants a right to renew unless the landlord has a recognized good cause.",
+  "The local standard reported for Rochester in 2026 is roughly 8.15%. An increase above that figure on a covered unit is presumptively unreasonable.",
+  "Rochester's version exempts an owner of no more than one rental unit statewide, and units renting above 245% of fair market rent.",
+  "Rochester deposits follow the statewide one-month cap in General Obligations Law 7-108.",
+  "The deposit, plus an itemized statement, is due back within 14 days of move-out.",
+  "Late charges in Rochester cannot exceed the lesser of $50 or 5% of monthly rent, and only after five days (RPL 238-a).",
+  "A Rochester nonpayment case cannot be filed until the landlord serves a written 14-day rent demand.",
+  "Rochester Housing Court hears these cases. Changing the locks or cutting utilities to force a move-out is illegal self-help (RPAPL 768).",
 ];
 
 const redFlags = [
-                      "A non-renewal or eviction with no recognized good cause on a covered unit.",
-                      "A rent increase above the local Good Cause standard (about 8.15% for 2026) with no justification.",
-                      "A security deposit above one month's rent (including extra advance rent).",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand, or a self-help lockout.",
+  "A Rochester landlord refusing renewal of a covered unit without naming a recognized good cause.",
+  "An increase on a covered Rochester apartment above the roughly 8.15% standard reported for 2026.",
+  "A deposit request above one month's rent.",
+  "No deposit refund and no itemized statement 14 days after move-out.",
+  "A late fee charged inside the five-day grace period, or larger than $50 or 5% of rent.",
+  "A nonpayment filing, or a lockout, without the required 14-day written demand and a court order.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function RochesterPage() {
                 Rochester Tenant Rights: Good Cause, Deposits &amp; Notice
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Rochester is one of the New York cities that opted into the state's Good Cause Eviction law, so covered tenants get renewal rights and a check on unreasonable rent increases — on top of New York's statewide HSTPA protections.
+                Rochester opted into Good Cause Eviction. The local reasonableness standard reported for 2026 is roughly 8.15%, and Rochester's high-rent exemption is set at 245% of fair market rent.
               </p>
               <UsCityQuickLinks state="New York" stateHref="/united-states/new-york" currentHref="/united-states/new-york/rochester" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function RochesterPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Rochester <strong>opted into Good Cause Eviction</strong>, giving covered tenants renewal rights and a limit on 'unreasonable' increases.",
-                  "A rent increase above roughly <strong>8.15%</strong> (the local Good Cause standard) is presumptively unreasonable.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide, returnable within <strong>14 days</strong> with an itemized statement.",
-                  "Late fees are capped at the <strong>lesser of $50 or 5%</strong> of rent, after a 5-day grace period.",
-                  "Nonpayment eviction requires a <strong>14-day written rent demand</strong> first.",
+                  "Rochester <strong>opted into Good Cause Eviction</strong>, so covered tenants have renewal rights and a check on unreasonable increases.",
+                  "The local reasonableness standard was reported at roughly <strong>8.15%</strong> for 2026.",
+                  "Rochester's version exempts owners of no more than one rental unit statewide and units above <strong>245% of fair market rent</strong>.",
+                  "Deposits are capped at <strong>one month's rent</strong> statewide and returned within <strong>14 days</strong>.",
+                  "Rochester eviction cases are heard in <strong>Rochester Housing Court</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_rochester_after_takeaways" />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Good Cause Eviction &amp; New York's HSTPA</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Rochester is one of the New York municipalities that <strong>opted into the state's Good Cause Eviction law</strong>. For covered units, a landlord generally must have a recognized good cause to refuse to renew a lease or evict, and a rent increase above the local standard — roughly <strong>8.15%</strong> as reported for 2026 — is presumptively unreasonable and can be challenged. Rochester's version exempts owners of no more than one rental unit statewide and units above <strong>245% of fair market rent</strong>, among other carve-outs.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Good Cause sits on top of New York's statewide <strong>Housing Stability and Tenant Protection Act (HSTPA)</strong>: security deposits are capped at <strong>one month's rent</strong> and must be returned within <strong>14 days</strong> with an itemized statement; late fees are capped at the <strong>lesser of $50 or 5%</strong> of the monthly rent after a 5-day grace period; and nonpayment eviction requires a <strong>14-day written rent demand</strong>. Only a court can evict — self-help lockouts are illegal.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">Rochester opted into Good Cause Eviction. On a covered unit, a landlord generally needs a recognized good cause to refuse renewal or to evict. The local standard reported for 2026 is roughly 8.15%, and an increase above that figure is presumptively unreasonable. Rochester's version exempts owners of no more than one rental unit statewide and units above 245% of fair market rent.</p>
+                  <p className="text-slate-700 leading-relaxed">Rochester renters should separate two questions: whether Good Cause covers the apartment, and which statewide deposit and notice rules apply anyway. The 2026 local reasonableness figure reported for Rochester is about 8.15%, which is not the same number used in every other opted-in city.</p>
                 </div>
 
                 <div>
@@ -157,9 +154,9 @@ export default function RochesterPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">Am I Covered by Good Cause in Rochester?</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Is a Rochester apartment covered by Good Cause?</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Rochester opted into Good Cause Eviction, but the law has exemptions. It generally does not cover tenants of a landlord who owns no more than one rental unit statewide, units renting above 245% of the local fair market rent, owner-occupied small buildings, or newly built units for a set period. If you're covered, your landlord generally needs a recognized good cause to decline renewal, and a rent increase above the local standard (about 8.15% for 2026) is presumptively unreasonable. New York's HCR publishes the opt-in details and current thresholds.
+                    Rochester's opt-in has exemptions. Owners of no more than one rental unit statewide are generally outside the law, and Rochester's version exempts units above 245% of fair market rent. Owner-occupied small buildings and newly built units for a set period can also be exempt. If the unit is covered, renewal generally needs a recognized good cause. Confirm current thresholds with New York HCR.
                   </p>
                 </div>
 
@@ -186,6 +183,22 @@ export default function RochesterPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Rochester-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Rochester is one of the upstate cities that opted into Good Cause Eviction. The local reasonableness standard reported for 2026 is roughly 8.15%, and Rochester's exemption for high-rent units is set at 245% of fair market rent.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Eviction cases for Rochester renters are heard in <strong>Rochester Housing Court</strong>. The <strong>Legal Aid Society of Rochester</strong> provides free civil legal help to income-eligible tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Legal Assistance of Western New York (LawNY)</strong> also serves tenants across the Rochester region, including Good Cause questions and eviction defense.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="rochester" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_rochester_before_faq" />
                 <div>

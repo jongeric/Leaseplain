@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
 import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -22,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Fresno?",
-    a: "There is no local rent-control cap in Fresno, but California's statewide AB 1482 applies to most units. It caps annual increases at 5% plus regional CPI, never above 10%, allows only one increase per 12-month period, and requires just cause to end a tenancy after 12 months. Many newer buildings and individually owned single-family homes are exempt if the landlord gave the required exemption notice.",
+    a: "Fresno has no local rent-control cap. California AB 1482 caps most covered increases at 5% plus regional CPI, never above 10%, and generally requires just cause after 12 months.",
   },
   {
-    q: "Can I get a free lawyer if I'm being evicted?",
-    a: "Possibly. The City of Fresno Eviction Protection Program screens cases and can appoint a free attorney for city residents facing an unlawful eviction, and it is generally open regardless of income or immigration status. Central California Legal Services also provides free eviction defense for income-eligible Fresno County tenants. Contact them as early as possible after receiving an eviction notice.",
+    q: "What is the Fresno Eviction Protection Program?",
+    a: "The City of Fresno Eviction Protection Program can appoint a free attorney for city residents facing an unlawful eviction. Central California Legal Services also helps income-eligible tenants.",
   },
   {
-    q: "Does my landlord need a reason to evict me?",
-    a: "After you have lived in the unit 12 months, yes — AB 1482 requires just cause. At-fault reasons (non-payment, breach) and no-fault reasons (owner move-in, substantial remodel, withdrawal from the market) are recognized, and no-fault terminations require a relocation payment of one month's rent. A termination with no stated cause on a covered unit is a red flag.",
+    q: "How much can a Fresno landlord charge for a deposit?",
+    a: "Most deposits are capped at one month's rent under Civil Code 1950.5 and must be returned within 21 days with an itemized statement.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in Fresno on top of AB 1482.",
+    q: "Where are Fresno eviction cases handled?",
+    a: "California Courts Self-Help has forms for responding to an unlawful detainer. Contact the Eviction Protection Program or Central California Legal Services as early as possible after receiving a notice.",
   },
 ];
 
@@ -50,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps annual increases at 5% plus regional CPI, never above 10%, with only one increase per 12-month period.",
-                      "Just cause is required to end a tenancy after the tenant has lived in the unit 12 months.",
-                      "No-fault terminations (owner move-in, substantial remodel, withdrawal from the market) require proper notice and relocation assistance of one month's rent.",
-                      "The City of Fresno Eviction Protection Program can appoint a free attorney for city residents facing an unlawful eviction.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Fresno has no local rent-control cap, so AB 1482 limits most covered annual increases to 5% plus regional CPI, never above 10%.",
+  "Only one increase is allowed in a 12-month period on a covered unit.",
+  "Just cause is generally required to end a tenancy after 12 months.",
+  "No-fault terminations require proper notice and relocation assistance of one month's rent.",
+  "The City of Fresno Eviction Protection Program can appoint a free attorney for city residents facing an unlawful eviction.",
+  "Most security deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
+  "Landlords generally must give at least 24 hours' written notice before entering.",
+  "Retaliation and self-help lockouts or utility shutoffs are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AB 1482 cap (5% + CPI, max 10%) where the unit is covered.",
-                      "A termination with no stated cause after 12 months, where just cause is required.",
-                      "A no-fault termination missing the required relocation payment of one month's rent.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "A Fresno increase above the AB 1482 cap on a covered unit.",
+  "A termination after 12 months with no stated just cause.",
+  "A no-fault termination missing relocation assistance of one month's rent.",
+  "An exemption claimed without the required written notice.",
+  "A deposit above one month's rent, or deductions for ordinary wear.",
+  "A lockout or utility shutoff instead of a court case. Ask about the city's Eviction Protection Program if you receive an unlawful-detainer notice.",
 ];
 
 const resources = [
@@ -109,7 +110,7 @@ export default function FresnoPage() {
                 Fresno Tenant Rights: AB 1482 &amp; Eviction Protection
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Fresno has no local rent-control cap, so California's statewide AB 1482 limits increases and requires just cause for most tenancies. The city also runs an Eviction Protection Program that can appoint a free attorney for renters facing an unlawful eviction.
+                Fresno has no local rent-control cap, so AB 1482 is the main limit on increases. The city also runs an Eviction Protection Program that can appoint a free attorney for residents facing an unlawful eviction.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/fresno" />
               <div className="mt-8">
@@ -126,22 +127,18 @@ export default function FresnoPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent cap</strong> — California's <strong>AB 1482</strong> limits increases to <strong>5% + CPI, up to 10%</strong>.",
-                  "<strong>Just cause</strong> is required to end most tenancies after 12 months.",
-                  "AB 1482 covers most rentals at least <strong>15 years old</strong>; many newer units and single-family homes are exempt.",
-                  "Fresno runs an <strong>Eviction Protection Program</strong> that can appoint a free attorney for city residents.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide (AB 12), returnable in 21 days.",
+                  "Fresno has <strong>no local rent-control cap</strong>; AB 1482 is the main increase limit.",
+                  "The <strong>City of Fresno Eviction Protection Program</strong> can appoint a free attorney for city residents facing an unlawful eviction.",
+                  "Just cause is generally required after 12 months on a covered tenancy.",
+                  "Central California Legal Services helps income-eligible tenants.",
+                  "Deposits are generally capped at one month's rent and returned within 21 days.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_fresno_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482 &amp; Fresno's Eviction Protection Program</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Fresno does not have a local rent-control cap, so the statewide <strong>AB 1482 Tenant Protection Act</strong> is the main limit on rent increases. It caps annual increases at <strong>5% plus regional CPI, never above 10%</strong>, allows only one increase per 12-month period, and requires <strong>just cause</strong> to end a tenancy after 12 months. AB 1482 covers most rentals at least 15 years old; many newer buildings and individually owned single-family homes are exempt, provided the landlord gives the required written exemption notice.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    For renters facing an unlawful eviction, the <strong>City of Fresno Eviction Protection Program</strong> can screen cases and appoint a free attorney, and it is generally open regardless of income or immigration status. No-fault terminations under AB 1482 (owner move-in, substantial remodel, withdrawal from the market) require proper notice and a relocation payment of one month's rent. California's statewide deposit and entry rules apply on top.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Fresno: Statewide Cap Plus a City Eviction Program</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Fresno does not have a local rent-control cap. California's AB 1482 limits annual increases on most covered units to 5% plus regional CPI, never above 10%, and allows only one increase per 12-month period.</p>
+                  <p className="text-slate-700 leading-relaxed">What sets Fresno apart is the City of Fresno Eviction Protection Program, which can appoint a free attorney for city residents facing an unlawful eviction. Central California Legal Services is another local source of help. Just cause is generally required after 12 months on a covered tenancy.</p>
                 </div>
 
                 <div>
@@ -186,6 +183,22 @@ export default function FresnoPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Fresno-Specific Notes: Eviction Program and Local Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Fresno has no local rent-control cap, so AB 1482 is the main limit on increases. The city does run an Eviction Protection Program that can appoint a free attorney for city residents facing an unlawful eviction.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Central California Legal Services (CCLS)</strong> provides free civil legal help to income-eligible tenants. The Fresno County Bar Association Lawyer Referral service can refer tenants to local attorneys.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    California Courts Self-Help has guidance and forms for responding to an unlawful detainer.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="fresno" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_fresno_before_faq" />
                 <div>

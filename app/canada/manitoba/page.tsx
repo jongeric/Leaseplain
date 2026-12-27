@@ -207,7 +207,14 @@ export default function ManitobaPage() {
 
 
               <div>
-                <ContextCta variant="lawyer" ctaId="canada_manitoba_lawyer_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Manitoba Eviction and Tenant Rights</h2>
+                <p className="text-slate-700 leading-relaxed">
+                  For the steps after a notice, see the <Link href="/blog/manitoba-eviction-process" className="text-blue-600 hover:underline">Manitoba eviction process</Link>. This hub covers renters rights in Manitoba and how the Manitoba RTB handles disputes.
+                </p>
+              </div>
+
+<ContextCta variant="lawyer" ctaId="canada_manitoba_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>

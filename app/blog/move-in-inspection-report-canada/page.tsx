@@ -17,9 +17,9 @@ import ContextCta from "@/components/ContextCta";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Move-In Inspection Reports in Canada: Protect Your Deposit | LeasePlain",
+  title: "Move-In Inspection Reports in Canada | LeasePlain",
   description:
-    "Moving into a rental in January? How move-in condition inspection reports work in BC, Alberta, Manitoba, and New Brunswick, what happens to your deposit if one isn't done, and a move-in checklist.",
+    "How move-in inspection reports work in BC, Alberta, Manitoba, and New Brunswick, and what happens to your deposit if one is not done.",
   path: "/blog/move-in-inspection-report-canada",
   ogDescription:
     "Move-in condition inspection reports in Canada: BC and Alberta rules, deposit consequences, and a room-by-room checklist for your first day in a new rental.",
@@ -65,7 +65,7 @@ export default function Page() {
       <ArticleSchema
         headline={"Move-In Inspection Reports in Canada: How to Protect Your Deposit"}
         description={
-          "Moving into a rental in January? How move-in condition inspection reports work in BC, Alberta, Manitoba, and New Brunswick, what happens to your deposit if one isn't done, and a move-in checklist."
+          "How move-in inspection reports work in BC, Alberta, Manitoba, and New Brunswick, and what happens to your deposit if one is not done."
         }
         url="https://leaseplain.com/blog/move-in-inspection-report-canada"
         datePublished="2026-12-27"

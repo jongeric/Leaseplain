@@ -1,6 +1,6 @@
 # LeasePlain — Complete Index
 
-> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 504 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
+> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 514 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
 
 ## Lease Analysis & Product (14)
 - [Free AI Lease Review & Tenant Rights Guide](https://leaseplain.com/)
@@ -53,7 +53,7 @@
 - [Lease Help by Location: Canada & United States](https://leaseplain.com/locations)
 - [Renting in Canada: Complete Guide for New Renters](https://leaseplain.com/renting-in-canada)
 
-## Tenant Rights — United States (States & Cities) (85)
+## Tenant Rights — United States (States & Cities) (95)
 - [U.S. Tenant Rights by State (2026): Deposits, Rent, Eviction](https://leaseplain.com/united-states)
 - [California Tenant Rights 2026: Rent Caps, Deposits](https://leaseplain.com/united-states/california)
 - [Alameda CA Tenant Rights & Lease Review](https://leaseplain.com/united-states/california/alameda)
@@ -116,6 +116,16 @@
 - [Poughkeepsie Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-york/poughkeepsie)
 - [Rochester Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-york/rochester)
 - [Yonkers Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-york/yonkers)
+- [Oregon Tenant Rights (2026): SB 608 Rent Cap & Just Cause](https://leaseplain.com/united-states/oregon)
+- [Beaverton OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/beaverton)
+- [Bend OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/bend)
+- [Corvallis OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/corvallis)
+- [Eugene OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/eugene)
+- [Gresham OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/gresham)
+- [Hillsboro OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/hillsboro)
+- [Medford OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/medford)
+- [Portland OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/portland)
+- [Salem OR Tenant Rights & Lease Review](https://leaseplain.com/united-states/oregon/salem)
 - [Pennsylvania Tenant Rights 2026: Deposits, Eviction & Notice](https://leaseplain.com/united-states/pennsylvania)
 - [Philadelphia Tenant Rights & Lease Review](https://leaseplain.com/united-states/pennsylvania/philadelphia)
 - [Pittsburgh Tenant Rights & Lease Review](https://leaseplain.com/united-states/pennsylvania/pittsburgh)

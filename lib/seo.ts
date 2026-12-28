@@ -151,7 +151,7 @@ export function metaTitle(raw: string, max = 60): string {
 export function metaDescription(text: string, max = 160): string {
   const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
-  const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? [];
+  const sentences = t.match(/(?:[^.!?]|\.(?=\d))+[.!?]+(?=\s|$)/g) ?? [];
   let out = "";
   for (const s of sentences) {
     const next = (out + s).trim();

@@ -11,6 +11,38 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    href: "/blog/smoke-carbon-monoxide-alarms-ontario-rentals",
+    title: "Smoke and Carbon Monoxide Alarms in Ontario Rentals: Who's Responsible?",
+    excerpt:
+      "Winter CO and fire safety in an Ontario rental: where smoke and carbon monoxide alarms are required, what landlords must install, test, and replace, tenant duties, and what to do if an alarm is missing.",
+    date: "December 28, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/bc-rental-locks-keys-rules",
+    title: "Locks and Keys in a BC Rental: Rekeying, Key Fees, Changing Locks & Lockouts",
+    excerpt:
+      "Moving into a BC rental? Free rekeying for new tenants, when key and fob fees are allowed, broken locks as emergency repairs, the rules on changing locks, and illegal lockouts.",
+    date: "December 28, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/washington-rent-increase-cap-2027",
+    title: "Washington Rent Increase Cap 2027: The 10% Limit, Notice & Exemptions",
+    excerpt:
+      "Washington's maximum rent increase for 2027 is 10%, up from 9.683% in 2026. The first-year ban, 90-day notice and required form, exemptions, and remedies under RCW 59.18.700.",
+    date: "December 28, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/california-security-deposit-rules",
+    title: "California Security Deposit Rules: The One-Month Cap, Photos & 21-Day Return",
+    excerpt:
+      "How much a California landlord can collect as a security deposit, the small-landlord exception, move-in and move-out photos, the pre-move-out inspection, allowed deductions, and the 21-day return deadline.",
+    date: "December 28, 2026",
+    category: "United States",
+  },
+  {
     href: "/blog/frozen-pipes-rental-who-pays-canada",
     title: "Frozen or Burst Pipes in a Rental: Who Pays in Canada?",
     excerpt:

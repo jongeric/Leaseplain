@@ -82,6 +82,15 @@ export const US_CITY_GUIDES = [
   { label: "Everett", href: "/united-states/washington/everett" },
   { label: "Bellingham", href: "/united-states/washington/bellingham" },
   { label: "Tallahassee", href: "/united-states/florida/tallahassee" },
+  { label: "Portland", href: "/united-states/oregon/portland" },
+  { label: "Eugene", href: "/united-states/oregon/eugene" },
+  { label: "Salem", href: "/united-states/oregon/salem" },
+  { label: "Gresham", href: "/united-states/oregon/gresham" },
+  { label: "Hillsboro", href: "/united-states/oregon/hillsboro" },
+  { label: "Beaverton", href: "/united-states/oregon/beaverton" },
+  { label: "Bend", href: "/united-states/oregon/bend" },
+  { label: "Medford", href: "/united-states/oregon/medford" },
+  { label: "Corvallis", href: "/united-states/oregon/corvallis" },
 ];
 
 interface LinkItem {

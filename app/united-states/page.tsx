@@ -77,6 +77,12 @@ const usStates: {
     law: "Landlord and Tenant Act of 1951",
     summary: "Deposit capped at two months' rent in year one and one month after; no rent control.",
   },
+  {
+    name: "Oregon",
+    href: "/united-states/oregon",
+    law: "ORS Chapter 90 + SB 608 rent cap",
+    summary: "First-in-the-nation statewide rent cap (9.5% for 2026), just-cause eviction, and 31-day deposit return; Portland adds relocation assistance.",
+  },
 ];
 
 const usCities = [

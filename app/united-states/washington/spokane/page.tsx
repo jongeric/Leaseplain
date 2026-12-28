@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Spokane rent go up in 2026?",
-    a: "Washington's HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026. Rent cannot be raised during the first 12 months of a tenancy, and any increase requires 90 days' written notice. If an increase exceeds the cap, you can end the tenancy penalty-free with 20 days' notice. Local rent control is preempted, so Spokane cannot set a different cap.",
+    q: "Can Spokane set its own rent cap?",
+    a: "No. Spokane cannot set its own rent cap. The statewide HB 1217 cap and just-cause law apply, along with local source-of-income protections and notice rules.",
   },
   {
-    q: "Does my landlord need a reason to end my tenancy?",
-    a: "Generally yes. Washington's just-cause law (RCW 59.18.650) requires a landlord to have a recognized reason to end most tenancies or decline to renew, including month-to-month tenancies — though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. A termination with no stated reason is a red flag.",
+    q: "How much notice does a Spokane rent increase need?",
+    a: "Any rent increase requires 90 days' written notice, and no increase is allowed during the first 12 months.",
   },
   {
-    q: "Can my landlord refuse my housing voucher in Spokane?",
-    a: "No. Spokane prohibits discrimination based on source of income, which includes housing-choice (Section 8) vouchers and other subsidies. A landlord cannot refuse to rent to you, or treat you differently, solely because you would pay part of the rent with a voucher. If this happens, the Northwest Justice Project or the Tenants Union can help.",
+    q: "Where are Spokane eviction cases filed?",
+    a: "Spokane County District Court hears unlawful detainer cases. SNAP offers local housing counseling and tenant support.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Washington requires the landlord to return the deposit within the statutory period after you move out (RCW 59.18.280), along with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. Keep dated photos of the unit's condition at move-in and move-out to support a deposit dispute.",
+    q: "Does Spokane protect tenants based on source of income?",
+    a: "Spokane has local source-of-income protections, and statewide law also bars refusing a housing voucher.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026.",
-                      "Rent cannot be increased during the first 12 months of a tenancy.",
-                      "Any rent increase requires 90 days' written notice.",
-                      "If an increase exceeds the cap, the tenant may end the tenancy penalty-free with 20 days' written notice.",
-                      "Washington requires just cause to end most tenancies (RCW 59.18.650), including month-to-month tenancies.",
-                      "Spokane prohibits discrimination based on source of income, including housing vouchers.",
-                      "Security deposits must be returned within the statutory period (RCW 59.18.280) with an itemized statement of deductions.",
-                      "Only a court can evict a tenant through an unlawful detainer action; self-help lockouts are illegal.",
+  "Spokane cannot set its own rent cap, so the statewide HB 1217 limit applies.",
+  "HB 1217 limits most annual increases to the lesser of 7% plus CPI or 10%, about 9.683% for 2026.",
+  "Rent cannot be increased during the first 12 months of a Spokane tenancy.",
+  "Any rent increase requires 90 days' written notice.",
+  "Spokane also has local source-of-income protections and notice rules.",
+  "Just cause is required to end most tenancies under RCW 59.18.650.",
+  "Deposits must be returned within the statutory period with an itemized statement (RCW 59.18.280).",
+  "Spokane eviction cases are filed in Spokane County District Court.",
 ];
 
 const redFlags = [
-                      "A rent increase above the HB 1217 cap (about 9.683% for 2026) where the cap applies.",
-                      "A rent increase in the first 12 months of the tenancy, or with less than 90 days' notice.",
-                      "A termination or non-renewal with no stated reason, where just cause is required.",
-                      "A refusal to accept a housing voucher — prohibited source-of-income discrimination in Spokane.",
-                      "A deposit kept past the statutory deadline with no itemized statement.",
-                      "A lockout or utility shutoff to force you out — illegal self-help eviction.",
+  "A Spokane increase above the statewide HB 1217 cap.",
+  "A rent increase in the first 12 months.",
+  "Less than 90 days' written notice of an increase.",
+  "A refusal tied to source of income, which Spokane's local protections address.",
+  "A termination with no stated reason where just cause is required.",
+  "A deposit kept past the statutory deadline with no itemized statement.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function SpokanePage() {
                 Spokane Tenant Rights: Rent Cap, Just Cause &amp; Notice
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Spokane renters are protected by Washington's statewide rent cap and just-cause law, plus local notice and anti-discrimination rules. There's no local rent control (the state preempts it), but the statewide protections are strong.
+                Spokane cannot set its own rent cap. Statewide HB 1217 and just cause apply, along with local source-of-income protections, and cases are filed in Spokane County District Court.
               </p>
               <UsCityQuickLinks state="Washington" stateHref="/united-states/washington" currentHref="/united-states/washington/spokane" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function SpokanePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Washington's <strong>HB 1217</strong> caps most annual rent increases at <strong>7% + CPI, up to 10%</strong> (about <strong>9.683% for 2026</strong>).",
-                  "Rent cannot be raised in the <strong>first 12 months</strong> of a tenancy, and increases require <strong>90 days'</strong> written notice.",
-                  "Washington requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650).",
-                  "Spokane adds <strong>source-of-income protection</strong> (vouchers) and local notice rules.",
-                  "If an increase exceeds the cap, a tenant may end the lease penalty-free with <strong>20 days'</strong> notice.",
+                  "Spokane <strong>cannot set its own rent cap</strong>.",
+                  "Statewide HB 1217 is about <strong>9.683%</strong> for 2026.",
+                  "Spokane has local <strong>source-of-income protections</strong>.",
+                  "SNAP offers housing counseling and tenant support.",
+                  "Cases are filed in <strong>Spokane County District Court</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_washington_spokane_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Washington's HB 1217 &amp; Just-Cause Law</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Spokane renters are covered by Washington's statewide <strong>HB 1217</strong> rent cap, which limits most annual rent increases to the lesser of <strong>7% plus CPI or 10%</strong> — about <strong>9.683% for 2026</strong>. Rent cannot be increased during the first 12 months of a tenancy, and any increase requires <strong>90 days' written notice</strong>. If an increase exceeds the cap, the tenant may end the tenancy penalty-free with 20 days' notice. Local rent control is preempted statewide, so Spokane itself cannot set a different cap.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Washington also requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650) — a landlord generally cannot terminate or decline to renew without a recognized reason, though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. Spokane adds local protections, including <strong>source-of-income</strong> anti-discrimination (a landlord can't refuse housing vouchers) and longer local notice requirements. Security deposits must be returned within the statutory period with an itemized statement (RCW 59.18.280).
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Spokane Renters: State Cap Plus Local Protections</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Spokane cannot set its own rent cap. The statewide HB 1217 limit, about 9.683% for 2026, is the increase rule, and Spokane also has local source-of-income protections and notice rules.</p>
+                  <p className="text-slate-700 leading-relaxed">SNAP, Spokane Neighborhood Action Partners, offers housing counseling, rental assistance, and tenant support. Eviction cases are filed in Spokane County District Court.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function SpokanePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Spokane-Specific Notes: Local Protections and County Court</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Spokane is in <strong>Spokane County</strong>, and eviction (unlawful detainer) cases are filed in <strong>Spokane County District Court</strong>, which provides information on responding.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>SNAP (Spokane Neighborhood Action Partners)</strong> offers local housing counseling, rental assistance, and tenant support in Spokane. The Northwest Justice Project CLEAR hotline and the Tenants Union of Washington State also help tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Spokane's local source-of-income protection means a landlord cannot refuse a housing voucher. Keep written notices of rent increases and check them against the statewide cap and notice rules.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="washington" citySlug="spokane" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_washington_spokane_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function SpokanePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -74,7 +75,7 @@ export default function PetsClausePage() {
         description="Ontario law makes 'no pets' clauses void. Learn what landlords can and cannot require around pets in a lease, and what red flags to watch for in pet clauses."
         url="https://leaseplain.com/lease-clause/pets"
         datePublished="2026-05-06"
-        dateModified="2026-06-16"
+        dateModified="2026-12-26"
         keywords={["pet clause lease Ontario", "no pets clause void RTA", "landlord refuse pets Canada", "pet deposit illegal Ontario", "tenant pet rights Ontario"]}
       />
       <script
@@ -274,6 +275,9 @@ export default function PetsClausePage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

@@ -55,6 +55,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-california",
+    seoTitle: "California Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in California?",
     category: "Eviction",
     shortAnswer:
@@ -117,6 +118,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-new-york",
+    seoTitle: "New York Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in New York?",
     category: "Eviction",
     shortAnswer:
@@ -179,6 +181,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-texas",
+    seoTitle: "Texas Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in Texas?",
     category: "Eviction",
     shortAnswer:
@@ -241,6 +244,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-florida",
+    seoTitle: "Florida Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in Florida?",
     category: "Eviction",
     shortAnswer:
@@ -288,6 +292,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-illinois",
+    seoTitle: "Illinois Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in Illinois?",
     category: "Eviction",
     shortAnswer:
@@ -365,6 +370,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-washington",
+    seoTitle: "Washington Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in Washington?",
     category: "Eviction",
     shortAnswer:
@@ -427,6 +433,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-georgia",
+    seoTitle: "Georgia Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in Georgia?",
     category: "Eviction",
     shortAnswer:
@@ -474,6 +481,7 @@ export const US_ANSWERS: AnswerDef[] = [
   },
   {
     slug: "how-much-notice-to-evict-in-pennsylvania",
+    seoTitle: "Pennsylvania Eviction Notice Periods: Landlord Rules",
     question: "How much notice does a landlord have to give to evict in Pennsylvania?",
     category: "Eviction",
     shortAnswer:

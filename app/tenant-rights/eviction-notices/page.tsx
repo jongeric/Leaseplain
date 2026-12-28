@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -300,7 +301,7 @@ export default function EvictionNoticesPage() {
         description="Learn about N4, N5, N12, and other eviction notices in Ontario. A notice alone does NOT evict you — understand your rights, the LTB process, and illegal eviction tactics."
         url="https://leaseplain.com/tenant-rights/eviction-notices"
         datePublished="2026-05-06"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["eviction notices Ontario", "N4 notice Ontario", "N12 notice Ontario", "LTB eviction process", "tenant eviction rights Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -679,7 +680,10 @@ export default function EvictionNoticesPage() {
             </div>
           </section>
           <ReviewedBy path="/tenant-rights/eviction-notices" />
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
+      </main>
 
         <Footer />
       </div>

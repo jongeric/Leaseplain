@@ -14,6 +14,7 @@ import { provinceHelpPath } from "@/lib/provinceHelp";
 import { buildMetadata } from "@/lib/seo";
 import { CITY_LOCAL, CITY_RULES, TRIBUNAL_INFO, PROVINCE_HUB } from "@/lib/lawyerCities";
 import { MapPin, ExternalLink } from "lucide-react";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -37,9 +38,9 @@ export async function generateMetadata({
   if (!c) return { title: "City Not Found | LeasePlain" };
   const p = PROVINCE_META[c.province];
   const title = c.province === "ON"
-    ? `Tenant Lawyers & Paralegals in ${c.name} (Landlord and Tenant) | LeasePlain`
-    : `Tenant Lawyers in ${c.name}, ${p.name} (Landlord and Tenant) | LeasePlain`;
-  const description = `Looking for a tenant lawyer in ${c.name}, ${p.name}? Free legal clinics, advocates and landlord and tenant lawyers for rent increase, eviction and repair disputes at the ${p.tribunal}.` + (c.province === "ON" ? " Licensed paralegals too." : "");
+    ? `${c.name} Tenant Lawyers & Paralegals (${p.name})`
+    : `${c.name} Tenant Lawyers & Free Clinics (${p.name})`;
+  const description = `Free legal clinics, advocates, and tenant lawyers in ${c.name}, ${p.name} for rent, eviction, and repair disputes at the ${p.tribunal}.`;
   return buildMetadata({
     title,
     description,
@@ -295,7 +296,10 @@ export default async function TenantLawyerCityPage({
               <GetListedForm defaultCity={c.name} defaultProvince={p.name} lawSociety={p.lawSociety} />
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. tenant legal-aid and referral resources" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

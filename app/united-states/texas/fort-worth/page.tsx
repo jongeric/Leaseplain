@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Fort Worth?",
-    a: "No. Texas law preempts local rent control, so no Fort Worth ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Texas Property Code Chapter 92, which governs deposits, repairs, lockouts, retaliation, and the eviction process.",
+    a: "No. State law prevents Texas cities, Fort Worth included, from adopting rent control, so increases have no percentage limit. When a lease term ends, the landlord may propose a higher rent or decide not to renew, as long as proper notice is given. Chapter 92 of the Texas Property Code and the lease itself are what protect Fort Worth renters.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Within 30 days after you surrender the unit and give a forwarding address, under Texas Property Code 92.103. If the landlord keeps any part of the deposit, they must provide an itemized list of deductions for amounts you owe. A landlord who retains the deposit in bad faith is liable for $100 plus three times the wrongfully withheld amount, plus your attorney's fees (92.109).",
+    q: "How long does a Fort Worth landlord have to return my deposit?",
+    a: "The refund is due within 30 days after the tenant surrenders the unit and gives a forwarding address (Texas Property Code 92.103). Any amount withheld has to be itemized. A landlord who holds back deposit money in bad faith owes $100 plus three times the wrongfully withheld amount, plus attorney's fees (92.109).",
   },
   {
-    q: "My landlord won't make repairs — what are my options?",
-    a: "Give written notice of the problem and a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). If the landlord fails to act after you follow the steps, you may be able to terminate the lease, have the repair made and deduct the cost, or sue for damages and a rent reduction. Keep copies of all notices, and contact Legal Aid of NorthWest Texas if you need help.",
+    q: "Does Fort Worth require rental properties to be registered?",
+    a: "Fort Worth mandates annual registration for multi-family rentals, while registration for single-family homes and duplexes is mostly voluntary. Registration is separate from your rights under Property Code Chapter 92, which apply regardless.",
   },
   {
-    q: "How much notice before an eviction in Fort Worth?",
-    a: "Before filing an eviction suit, a landlord must give a written notice to vacate — at least three days unless your lease specifies a different period (Texas Property Code 24.005). The case is then filed in a Tarrant County Justice of the Peace court. You have the right to appear and contest it, and legal aid may be able to represent you.",
+    q: "What can I do if my Fort Worth landlord won't make repairs?",
+    a: "Put the request in writing and give a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). Housing-code complaints can also go to Fort Worth Neighborhood Services / Code Compliance. If the landlord still doesn't act after you follow the required steps, options may include terminating the lease, repairing and deducting, or suing for damages and a rent reduction.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Security deposits must be refunded within 30 days of move-out, with an itemized list of deductions if any rent was owed (Property Code 92.103–92.104).",
-                      "Bad-faith retention of a deposit makes a landlord liable for $100 plus three times the wrongfully withheld portion, plus attorney's fees (Property Code 92.109).",
-                      "Landlords must make a diligent effort to repair conditions that materially affect the health or safety of an ordinary tenant after proper written notice (Property Code 92.056).",
-                      "A tenant who follows the repair-and-remedy steps may be able to terminate the lease, repair and deduct, or sue, depending on the circumstances.",
-                      "Before an eviction suit, the landlord must deliver a written notice to vacate — at least three days unless the lease provides otherwise (Property Code 24.005).",
-                      "Lockouts and utility interruptions as self-help eviction are restricted (Property Code 92.008 and 92.0081).",
-                      "Retaliation against a tenant for requesting repairs or exercising a legal right is prohibited (Property Code 92.331).",
-                      "A landlord must provide smoke detectors and cannot require the tenant to disconnect them (Property Code 92.251 et seq.).",
+  "Fort Worth landlords have 30 days after move-out to refund the security deposit, with an itemized list of deductions if any rent was owed (Property Code 92.103–92.104).",
+  "Bad-faith retention of deposit money exposes the landlord to $100 plus three times the wrongfully withheld portion, plus attorney's fees (Property Code 92.109).",
+  "After proper written notice, landlords must make a diligent effort to repair conditions materially affecting health or safety (Property Code 92.056).",
+  "Tenants who follow the repair-and-remedy steps may be able to terminate, repair and deduct, or sue, depending on the circumstances.",
+  "A written notice to vacate, at least three days unless the lease says otherwise, must come before an eviction suit (Property Code 24.005).",
+  "SB 38 (effective January 1, 2026) changed eviction procedure and shortened the response window for tenants, so act fast after being served.",
+  "Lockouts and utility interruptions used to force a move-out are restricted (Property Code 92.008 and 92.0081).",
+  "Landlords cannot retaliate against tenants for requesting repairs or exercising legal rights (Property Code 92.331).",
 ];
 
 const redFlags = [
-                      "A lease that waives the landlord's duty to repair or your Property Code 92.056 remedies — generally unenforceable.",
-                      "A deposit kept past 30 days with no itemized statement of deductions.",
-                      "A \"non-refundable deposit\" — a security deposit is refundable in Texas, and a fee labeled to dodge that can still be a deposit.",
-                      "Lease language letting the landlord change the locks or cut off utilities to force you out — restricted by Property Code 92.008/92.0081.",
-                      "Deductions for ordinary wear and tear, which the Property Code does not allow.",
-                      "A demand that you give up the right to request repairs or report code violations.",
+  "Lease language waiving the landlord's repair duty or your Property Code 92.056 remedies, which is generally unenforceable.",
+  "A deposit not returned within 30 days and no itemized statement of deductions.",
+  "A \"non-refundable deposit\" label: security deposits are refundable in Texas regardless of the label.",
+  "Terms letting the landlord change locks or cut off utilities, restricted by Property Code 92.008/92.0081.",
+  "Deductions from the deposit for ordinary wear and tear, which the Property Code does not allow.",
+  "Ignoring an eviction notice: the SB 38 response window is short, so delay can cost you the case.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function FortWorthPage() {
                 Fort Worth Tenant Rights: Deposits, Repairs &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Texas has no rent control, but the Property Code gives Fort Worth renters firm protections on security deposits, repairs, and the eviction process. Knowing the deadlines — and the penalties for breaking them — is your best leverage.
+                Fort Worth renters get deposit, repair, and eviction protections from Texas Property Code Chapter 92, even though Texas bars local rent control. Fort Worth requires annual registration for multi-family rentals, and eviction cases are heard in the Tarrant County Justice of the Peace courts.
               </p>
               <UsCityQuickLinks state="Texas" stateHref="/united-states/texas" currentHref="/united-states/texas/fort-worth" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function FortWorthPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Texas — Property Code Ch. 92 governs deposits, repairs, and eviction instead.",
-                  "Deposits must be refunded within <strong>30 days</strong> of move-out, with an itemized list if deductions are made.",
-                  "Bad-faith withholding exposes a landlord to <strong>$100 + 3× the wrongfully withheld amount + attorney's fees</strong>.",
-                  "Landlords must make a <strong>diligent effort to repair</strong> conditions affecting health and safety after written notice.",
-                  "An eviction requires a written <strong>notice to vacate</strong> (at least 3 days unless the lease says otherwise) before suit.",
+                  "Fort Worth has <strong>no rent control</strong>, because Texas law preempts it; Chapter 92 of the Property Code governs deposits, repairs, and eviction.",
+                  "Security deposits are refundable within <strong>30 days</strong> of move-out, with an itemized list of deductions.",
+                  "A landlord who withholds a deposit in bad faith owes <strong>$100 plus three times</strong> the wrongfully withheld amount, plus attorney's fees.",
+                  "Fort Worth <strong>mandates annual registration for multi-family rentals</strong>, while registration for single-family homes and duplexes is mostly voluntary.",
+                  "Fort Worth Neighborhood Services / Code Compliance handles housing-code complaints, and Tarrant County JP courts hear evictions.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_texas_fort_worth_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Texas Property Code Chapter 92 in Fort Worth</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Fort Worth renters are governed by <strong>Texas Property Code Chapter 92</strong>, the statewide landlord-tenant law. There is no rent control in Texas, so nothing caps the amount of an increase — but Chapter 92 sets hard rules elsewhere. A landlord must refund your security deposit within <strong>30 days</strong> of move-out, and may keep part of it only with an itemized list of deductions for amounts you actually owe.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    A landlord who retains a deposit in <strong>bad faith</strong> is liable for <strong>$100 plus three times the amount wrongfully withheld, plus your attorney's fees</strong> (Property Code 92.109). Chapter 92 also requires landlords to make a diligent effort to repair conditions that materially affect health or safety after proper written notice (92.056), restricts lockouts and utility shutoffs, and bars retaliation. Before filing an eviction, a landlord must give a written notice to vacate under Property Code 24.005.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Fort Worth Tenant Rights Under the Texas Property Code</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Fort Worth landlords are not limited by any local rent cap, since Texas prohibits cities from enacting rent control. Tenants are still protected by <strong>Texas Property Code Chapter 92</strong>, which covers the security deposit refund, the landlord's repair duty, restrictions on lockouts and utility shutoffs, and retaliation.</p>
+                  <p className="text-slate-700 leading-relaxed">After move-out, the landlord has <strong>30 days</strong> to refund the deposit and must itemize any deductions. A <strong>bad-faith</strong> withholding makes the landlord liable for <strong>$100 plus three times the amount wrongfully withheld, plus your attorney's fees</strong> (Property Code 92.109). Repair duties arise after proper written notice of a condition affecting health or safety (92.056). Eviction (forcible detainer) cases for Fort Worth properties are heard in the <strong>Tarrant County Justice of the Peace courts</strong>, and the 2026 law <strong>Senate Bill 38</strong> shortened the tenant's response window.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function FortWorthPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — Know Your Deadlines</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Fort Worth Rent Increases and Your Records</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Because Texas preempts local rent control, nothing limits the size of a Fort Worth rent increase, and a landlord can raise the rent or decline to renew at the end of a term with proper notice. Your protection is the lease and Property Code Chapter 92. The single most useful habit is documentation: put every repair request and every notice in writing, keep dated copies, and photograph the unit at move-in and move-out so a deposit dispute comes down to your evidence against theirs.
+                    Texas preempts local rent control, so Fort Worth cannot cap rent increases, and a landlord may raise the rent or decline to renew at the end of a term with proper notice. Your protection is the lease and Property Code Chapter 92. Keep written repair requests, dated copies of notices, and move-in and move-out photos. Because SB 38 shortened the eviction response window, contact Legal Aid of NorthWest Texas immediately if you are served.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function FortWorthPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Fort Worth-Specific Notes: Rental Registration and Code Compliance</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Fort Worth's Code Compliance department runs a <strong>rental property</strong> program: the city <strong>mandates annual registration for multi-family rentals</strong>, while registration for single-family homes and duplexes is mostly voluntary. If you rent an apartment in a multi-family complex, it is reasonable to ask the landlord or manager whether the property is registered with the city.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Fort Worth Neighborhood Services / Code Compliance</strong> handles housing-code complaints and enforcement against substandard conditions in the city. A code inspection can support a repair dispute, but the Property Code repair-and-remedy steps still depend on giving the landlord proper written notice.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Eviction (forcible detainer) cases are heard in the <strong>Tarrant County Justice of the Peace Courts</strong>. <strong>Legal Aid of NorthWest Texas</strong> offers free civil legal help to income-eligible Tarrant County tenants, and North Texas fair-housing agencies investigate discrimination complaints.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="fort-worth" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_fort_worth_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function FortWorthPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -41,25 +41,6 @@ export default function OrganizationSchema() {
         "@id": "https://leaseplain.com/#organization",
       },
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      name: "LeasePlain",
-      applicationCategory: "BusinessApplication",
-      operatingSystem: "Web",
-      url: "https://leaseplain.com",
-      description:
-        "Upload your residential lease and receive a plain-English analysis highlighting key clauses, financial terms, red flags, and tenant rights considerations.",
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "CAD",
-        description: "Free lease analysis",
-      },
-      publisher: {
-        "@id": "https://leaseplain.com/#organization",
-      },
-    },
   ];
 
   return (

@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my West Hollywood rent go up in 2026?",
-    a: "If your unit is covered by the Rent Stabilization Ordinance, the landlord may raise the rent only by the Annual General Adjustment, set at 75% of the change in the local CPI — reported at about 2.75% for September 1, 2026 through August 31, 2027 (confirm the exact figure with the city's Rent Stabilization Division). Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in West Hollywood?",
+    a: "Covered units have a yearly Annual General Adjustment tied to local inflation, under the system run by the Rent Stabilization Commission.",
   },
   {
-    q: "Is my unit rent-stabilized in West Hollywood?",
-    a: "West Hollywood's ordinance generally covers most multi-unit buildings built before July 1979. Newer construction and single-family homes exempt under the state Costa-Hawkins Act are usually outside the local cap, but AB 1482 and the city's just-cause rules still apply to most of them. The Rent Stabilization Division can confirm your unit's status.",
+    q: "Does West Hollywood require registration?",
+    a: "Yes. Mandatory registration applies to covered units.",
   },
   {
-    q: "Do I get relocation money if I'm evicted for no fault?",
-    a: "Often yes. West Hollywood's ordinance provides significant relocation protections for no-fault evictions, such as an owner move-in, withdrawal of the unit, or demolition. The amount and conditions are set by the ordinance and depend on the circumstances, so check with the Rent Stabilization Division when you receive a no-fault notice.",
+    q: "Who can help West Hollywood tenants?",
+    a: "The West Hollywood Rent Stabilization Division, the Rent Stabilization Commission, LAFLA, and Housing Rights Center.",
   },
   {
-    q: "Can I be evicted without a reason in West Hollywood?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict and lists the allowed grounds. No-fault evictions require proper notice and relocation payments. Self-help evictions — lockouts or utility shutoffs — are illegal, and only a court can carry out an eviction. An eviction notice stating no just cause on a covered unit is defective.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only once a year by the Annual General Adjustment, set at 75% of local CPI (about 2.75% for 2026–27), with proper written notice.",
-                      "Covered units must be registered with the Rent Stabilization Division.",
-                      "Just cause is required to evict a covered tenant, and the ordinance lists the allowed grounds.",
-                      "No-fault evictions (owner move-in, withdrawal, demolition) require proper notice and significant relocation payments.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the Rent Stabilization Commission over unlawful increases and decreased housing services.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "West Hollywood's Rent Stabilization Commission oversees the local system.",
+  "Covered units have a yearly Annual General Adjustment tied to local inflation.",
+  "Registration is mandatory for covered units.",
+  "Just-cause protections apply.",
+  "Relocation protections apply in covered no-fault situations.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AGA (about 2.75% for 2026–27) on a covered unit.",
-                      "A rent increase on a covered unit the landlord has not registered.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A no-fault eviction missing the required notice or relocation payment.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "A West Hollywood increase above the Annual General Adjustment on a covered unit.",
+  "A covered unit that is not registered.",
+  "An eviction without just cause.",
+  "A no-fault termination missing required relocation protections.",
+  "A deposit above one month's rent.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function WestHollywoodPage() {
                 West Hollywood Tenant Rights: Rent Stabilization &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                West Hollywood has one of California's strongest and oldest rent-stabilization systems, run by a Rent Stabilization Commission. Covered units have a yearly Annual General Adjustment tied to local inflation, mandatory registration, and strong just-cause and relocation protections.
+                West Hollywood's rent stabilization is run by a Rent Stabilization Commission. Covered units have a yearly Annual General Adjustment, mandatory registration, and just-cause and relocation protections.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/west-hollywood" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function WestHollywoodPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "West Hollywood's <strong>Rent Stabilization Ordinance</strong> caps increases on covered units through a yearly <strong>Annual General Adjustment (AGA)</strong>.",
-                  "The AGA is set at <strong>75% of the local CPI</strong>; the 2026–27 figure is reported at about <strong>2.75%</strong>, effective September 1, 2026 (confirm with the city).",
-                  "Covered units must be <strong>registered</strong>, and <strong>just cause</strong> is required to evict.",
-                  "No-fault evictions trigger strong <strong>relocation</strong> protections under the ordinance.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "A <strong>Rent Stabilization Commission</strong> runs West Hollywood's system.",
+                  "Covered increases follow a yearly Annual General Adjustment tied to local inflation.",
+                  "Registration is <strong>mandatory</strong> for covered units.",
+                  "Just-cause and relocation protections apply.",
+                  "The Rent Stabilization Division is the local office.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_west_hollywood_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Rent Stabilization Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    West Hollywood's <strong>Rent Stabilization Ordinance</strong>, enforced by a Rent Stabilization Commission, is one of California's oldest and strongest. Covered units — generally most multi-unit buildings built before July 1979 — can be raised only once a year by the <strong>Annual General Adjustment (AGA)</strong>, set at <strong>75% of the change in the local Consumer Price Index</strong>. The Commission sets the AGA on or before June 30 each year; the figure for <strong>September 1, 2026 is reported at about 2.75%</strong> (confirm the exact number with the city's Rent Stabilization Division).
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Covered units must be <strong>registered</strong>, and the city has strong <strong>just-cause eviction</strong> rules with significant <strong>relocation</strong> protections for no-fault moves. Newer construction and units exempt under the state Costa-Hawkins Act fall instead under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while West Hollywood's just-cause rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">West Hollywood Rent Stabilization Commission</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">West Hollywood has a long-standing rent-stabilization system run by a Rent Stabilization Commission. Covered units have a yearly Annual General Adjustment tied to local inflation.</p>
+                  <p className="text-slate-700 leading-relaxed">Mandatory registration, just-cause protections, and relocation protections are part of the local system. The West Hollywood Rent Stabilization Division, LAFLA, and Housing Rights Center can help.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function WestHollywoodPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">West Hollywood-Specific Notes: Rent Stabilization and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    West Hollywood's Rent Stabilization Commission runs the local system. Covered units have a yearly Annual General Adjustment, mandatory registration, and just-cause and relocation protections.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>West Hollywood Rent Stabilization Division</strong> is the local office.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>LAFLA</strong> and <strong>Housing Rights Center</strong> help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="west-hollywood" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_west_hollywood_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function WestHollywoodPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

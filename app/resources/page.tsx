@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -303,6 +304,9 @@ export default function ResourcesPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={resourcesFaqItems} />
               </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

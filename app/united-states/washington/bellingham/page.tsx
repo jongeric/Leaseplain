@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -186,6 +188,22 @@ export default function BellinghamPage() {
                   </ul>
                 </div>
 
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bellingham-Specific Notes: Registration, Mediation, and Local Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Bellingham</strong> publishes information on its 120-day notice rule, BMC 6.14 relocation assistance, and its rental registration program. Bellingham also runs a rental registration and inspection program.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>LAW Advocates</strong> offers free civil legal help for low-income Bellingham and Whatcom County tenants facing eviction and housing problems, and the <strong>Whatcom Dispute Resolution Center</strong> offers landlord-tenant mediation.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    If you receive a large rent increase, check whether the notice includes the rationale and relocation-assistance information required when the increase is 8% or more over a rolling 12-month period, and note the 45-day window to request assistance.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="washington" citySlug="bellingham" />
+
+
                 <ContextCta variant="lease-check" ctaId="united_states_washington_bellingham_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -243,7 +261,10 @@ export default function BellinghamPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

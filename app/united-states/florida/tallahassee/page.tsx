@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in Tallahassee?",
-    a: "No. Florida law preempts local rent control, so no Tallahassee or Leon County ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and eviction.",
+    q: "Does Tallahassee have rent control?",
+    a: "No. Florida does not allow local rent control. Chapter 83 sets deposit, notice, and eviction rules.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and missing that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing.",
+    q: "Where can Tallahassee students get lease help?",
+    a: "Enrolled students can get free landlord-tenant advice from FSU / FAMU Student Legal Services. Legal Services of North Florida also helps low-income tenants.",
   },
   {
-    q: "I'm a student near FSU or FAMU — what should I watch for?",
-    a: "The same Chapter 83 rules protect you, but student rentals often turn on the deposit timeline and joint-and-several liability in shared leases. Keep dated move-in and move-out photos, give a written forwarding address, and remember the landlord must send any deposit claim within 30 days or forfeit it. FSU and FAMU Student Legal Services offer free landlord-tenant advice to enrolled students.",
+    q: "Where are Tallahassee eviction cases filed?",
+    a: "With the Leon County Clerk of Courts.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, a seven-day notice to cure generally applies. Only a court can carry out an eviction — the landlord cannot remove you or your belongings themselves.",
+    q: "What are the deposit deadlines in Tallahassee?",
+    a: "15 days to return the deposit if no claim is made, and 30 days for the landlord to send written notice of a claim.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "The tenant has 15 days after a proper claim to object in writing before deductions are taken.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
-                      "Self-help eviction is prohibited — no lock changes, utility shutoffs, or removal of belongings to force a move-out (83.67).",
-                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+  "Tallahassee renters, including many students near FSU and FAMU, are protected by Florida Statutes Chapter 83.",
+  "Florida does not allow local rent control.",
+  "The deposit deadlines are 15 days to return a deposit when no claim is made, and 30 days to send a claim notice.",
+  "A tenant has 15 days to object in writing after a proper claim.",
+  "Nonpayment generally requires a three-day written notice excluding weekends and legal holidays.",
+  "Other material lease violations generally require a seven-day notice to cure.",
+  "Landlords must comply with health and safety codes and maintain the structure, plumbing, and common areas.",
+  "Tallahassee eviction cases are filed with the Leon County Clerk of Courts. Enrolled students can use FSU / FAMU Student Legal Services.",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
-                      "An eviction threat for unpaid rent with no proper three-day notice.",
-                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
-                      "A demand to leave immediately with no statutory notice period.",
+  "A Tallahassee deposit not returned within 15 days when no claim is made.",
+  "A claim notice sent after 30 days.",
+  "A nonpayment notice shorter than three days.",
+  "A lease-violation notice that does not give seven days to cure.",
+  "Unrepaired problems with the structure, plumbing, or common areas.",
+  "An eviction filed without the required notice, especially if a student misses the Leon County response deadline.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function TallahasseePage() {
                 Tallahassee Tenant Rights: Deposits, Notice &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but Chapter 83 gives Tallahassee renters clear rules on security deposits, notice periods, and the eviction process. The deposit deadlines are the part most worth knowing.
+                Tallahassee renters, including many students near FSU and FAMU, are protected by Florida Statutes Chapter 83 on deposits, notices, and eviction. Florida does not allow local rent control, so the deposit deadlines, 15 days to return and 30 days to claim, are especially important.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/tallahassee" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function TallahasseePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
-                  "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
-                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
-                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
-                  "Self-help eviction — lockouts, utility shutoffs — is <strong>illegal</strong> under § 83.67.",
+                  "Tallahassee has <strong>no rent control</strong>, because Florida preempts it; Chapter 83 governs deposits, notices, and eviction.",
+                  "A deposit with <strong>no claim</strong> must be returned within <strong>15 days</strong>.",
+                  "The landlord must send written notice of any deposit claim within <strong>30 days</strong> or <strong>forfeit</strong> the right to deduct.",
+                  "Student rentals often turn on the deposit timeline and <strong>joint-and-several liability</strong> in shared leases.",
+                  "Tallahassee eviction cases are filed with the <strong>Leon County Clerk of Courts</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_tallahassee_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Tallahassee renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> (not counting weekends or legal holidays) is required under <strong>§ 83.56(3)</strong>; other material violations generally require a seven-day notice to cure. Self-help eviction is barred by § 83.67, and this college town has active legal-aid organizations that help tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Tallahassee Renters, Students, and Chapter 83</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Tallahassee has no local rent control, since Florida preempts it. Renters, including the many students who rent near Florida State University and Florida A&M University, are protected by <strong>Florida Statutes Chapter 83</strong>. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on the deposit must return it within <strong>15 days</strong> after the tenancy ends.</p>
+                  <p className="text-slate-700 leading-relaxed">A landlord intending to keep part of the deposit must send written notice of the claim within <strong>30 days</strong>, and missing that window means the landlord <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. Unpaid rent requires a <strong>three-day notice</strong> excluding weekends and legal holidays (<strong>§ 83.56(3)</strong>), and other material violations generally require seven days to cure. § 83.67 bars self-help eviction. Tallahassee eviction cases are filed with the <strong>Leon County Clerk of Courts</strong>.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function TallahasseePage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But Watch the Deposit Clock</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Tallahassee Students: Document Move-In and Move-Out</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Florida preempts local rent control, so nothing caps a Tallahassee rent increase, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. The provision that most often helps tenants — especially students near FSU, FAMU, and TCC — is the deposit timeline: to keep any of your deposit, the landlord must send written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct anything. Leave a written forwarding address and keep proof of the date you sent it.
+                    Florida preempts local rent control, so nothing caps a Tallahassee rent increase. In shared student leases, roommates may be jointly responsible, so read who is liable for rent and damage before signing. Keep dated move-in and move-out photos, leave a written forwarding address, and remember the landlord must send any deposit claim within 30 days or forfeit it.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function TallahasseePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Tallahassee-Specific Notes: Leon County Courts and Student Legal Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Tallahassee is the county seat of <strong>Leon County</strong>, and eviction cases are filed with the <strong>Leon County Clerk of Courts</strong>, which provides information and forms for responding to an eviction.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Enrolled students can get free landlord-tenant advice from <strong>FSU / FAMU Student Legal Services</strong>. <strong>Legal Services of North Florida</strong> offers free civil legal help for low-income Tallahassee and Leon County tenants facing eviction and housing problems, and the <strong>Legal Aid Foundation of the Tallahassee Bar Association</strong> assists income-eligible residents with landlord-tenant matters.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Because many Tallahassee rentals turn over each academic year, photograph the unit at move-in and move-out and keep a copy of your written forwarding address, which helps if a deposit dispute arises.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="tallahassee" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_tallahassee_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function TallahasseePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

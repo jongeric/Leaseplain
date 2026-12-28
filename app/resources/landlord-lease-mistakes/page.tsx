@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -68,7 +69,7 @@ export default function LandlordLeaseMistakesPage() {
         description="The most frequent lease drafting errors that create legal exposure for Canadian landlords — and what to do instead. Avoid these mistakes before your next tenancy."
         url="https://leaseplain.com/resources/landlord-lease-mistakes"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["landlord lease mistakes", "lease drafting errors Canada", "illegal lease clauses landlord", "landlord mistakes Ontario", "lease compliance landlord"]}
       />
       <BreadcrumbSchema items={[
@@ -167,6 +168,9 @@ export default function LandlordLeaseMistakesPage() {
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

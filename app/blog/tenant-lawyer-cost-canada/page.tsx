@@ -219,10 +219,10 @@ export default function TenantLawyerCostPage() {
                   <h3 className="font-semibold text-slate-900 mb-3 text-sm">Related Articles</h3>
                   <ul className="flex flex-col gap-2">
                     {[
-                      { label: "How to Fight an Illegal Eviction", href: "/blog/how-to-fight-an-illegal-eviction-ontario" },
-                      { label: "Bad-Faith N12 & T5 Compensation", href: "/blog/bad-faith-n12-t5-compensation-ontario" },
+                      { label: "When Do You Need a Tenant Lawyer or Paralegal?", href: "/blog/when-to-hire-a-tenant-lawyer-canada" },
+                      { label: "Find a Tenant Lawyer in Canada", href: "/tenant-lawyer" },
+                      { label: "How Long Does the LTB Take in 2026?", href: "/blog/ltb-wait-times-2026" },
                       { label: "LTB Fees & Wait Times", href: "/ltb-fees-timeline" },
-                      { label: "Rent Bank & Arrears Help", href: "/blog/rent-bank-arrears-help-ontario" },
                     ].map((l) => (
                       <li key={l.href}>
                         <Link href={l.href} className="text-sm text-blue-600 hover:underline flex items-center gap-1">

@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Glendale?",
-    a: "No. Glendale has not adopted local rent control, so California's statewide AB 1482 sets the main cap — most covered units are limited to 5% plus regional CPI, never above 10%. Glendale's Rental Rights Program adds local just-cause eviction, a right to lease, and relocation rules on top, including a relocation payment when a rent increase tops 7%.",
+    a: "Glendale has no local rent cap, so AB 1482 limits increases. The Rental Rights Program adds just-cause eviction, a right to lease, and relocation payments when a rent increase tops 7%.",
   },
   {
-    q: "What is Glendale's 7% relocation trigger?",
-    a: "Under Glendale's Rental Rights Program, if a landlord raises the rent above 7% on a covered unit (a parcel with three or more units), the tenant can treat the increase as a rent-based termination and claim relocation assistance instead of paying it. You generally must request relocation within 14 days for a month-to-month tenancy or 30 days for a one-year lease, so respond quickly.",
+    q: "When does Glendale require relocation for a rent increase?",
+    a: "The city's Rental Rights Program provides relocation payments when a rent increase tops 7%.",
   },
   {
-    q: "Does the Rental Rights Program cover my unit?",
-    a: "The local program generally applies to parcels with three or more rental units. Single-family homes, duplexes, townhomes, condos, and ADUs are generally exempt from the local program, though California's AB 1482 may still cap their increases and require just cause. Confirm your unit's status with the city's Housing Division.",
+    q: "Who can help Glendale tenants?",
+    a: "The City of Glendale Housing Division / Rental Rights Program, the Glendale Tenant / Rental Rights help line, LAFLA, and Housing Rights Center.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in Glendale on top of AB 1482 and the local program.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps most annual increases at 5% plus regional CPI, never above 10%, with one increase per 12-month period.",
-                      "Glendale's Rental Rights Program (Municipal Code 9.30) adds just-cause eviction protection for parcels with three or more units.",
-                      "A rent increase above 7% can be treated as a rent-based termination that entitles the tenant to relocation assistance.",
-                      "Tenants must request relocation within 14 days (month-to-month) or 30 days (one-year lease) of the notice.",
-                      "The program also provides a right-to-lease offer and protection against intentional disrepair.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
+  "Glendale has no local rent cap, so AB 1482 limits most covered increases.",
+  "The city's Rental Rights Program adds just-cause eviction protection.",
+  "Glendale's program includes a right to lease.",
+  "Relocation payments can apply when a rent increase tops 7%.",
+  "The City of Glendale Housing Division runs the Rental Rights Program.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An AB 1482 increase above 5% plus CPI (never above 10%) where the unit is covered.",
-                      "A rent increase above 7% on a covered parcel with no offer of relocation assistance.",
-                      "A refusal to offer a one-year lease where the Rental Rights Program requires it.",
-                      "A just-cause eviction notice with no stated recognized reason on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
+  "A Glendale increase above the AB 1482 cap on a covered unit.",
+  "A rent increase above 7% with no relocation payment where the Rental Rights Program requires one.",
+  "An eviction without just cause where the local program requires it.",
+  "A refusal that ignores the local right to lease.",
+  "A deposit above one month's rent.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function GlendalePage() {
                 Glendale Tenant Rights: AB 1482, Just Cause &amp; Relocation
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Glendale has no local rent cap, so California's AB 1482 limits increases. But the city's Rental Rights Program adds just-cause eviction, a right to lease, and relocation payments when a rent increase tops 7%.
+                Glendale has no local rent cap, so AB 1482 limits increases. The city's Rental Rights Program adds just-cause eviction, a right to lease, and relocation payments when a rent increase tops 7%.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/glendale" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function GlendalePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent cap</strong> — California's <strong>AB 1482</strong> limits most increases to <strong>5% + CPI, up to 10%</strong>.",
-                  "Glendale's <strong>Rental Rights Program</strong> (Municipal Code 9.30) adds just cause, a right to lease, and relocation rules.",
-                  "A rent increase above <strong>7%</strong> can entitle the tenant to <strong>relocation assistance</strong> (a rent-based termination trigger).",
-                  "The local program applies to parcels with <strong>three or more</strong> rental units.",
-                  "Tenants must request relocation within <strong>14 days</strong> (month-to-month) or <strong>30 days</strong> (lease) of the notice.",
+                  "Glendale has <strong>no local rent cap</strong>; AB 1482 limits increases.",
+                  "The <strong>Rental Rights Program</strong> adds just-cause eviction.",
+                  "Glendale tenants have a <strong>right to lease</strong>.",
+                  "Relocation payments can apply when a rent increase tops <strong>7%</strong>.",
+                  "The Glendale Tenant / Rental Rights help line is a local contact.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_glendale_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482 &amp; Glendale's Rental Rights Program</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Glendale has not adopted local rent control, so the statewide <strong>AB 1482 Tenant Protection Act</strong> is the main limit on rent increases: most covered units are capped at <strong>5% plus regional CPI, never above 10%</strong>, with just cause required after 12 months. On top of that, Glendale's <strong>Rental Rights Program</strong> (Glendale Municipal Code Chapter 9.30) adds local just-cause eviction, a right to a one-year lease offer, and relocation rules. The local program applies to parcels with <strong>three or more rental units</strong>.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Glendale's signature protection is its <strong>7% relocation trigger</strong>: when a landlord raises the rent above 7%, the tenant can treat it as a rent-based termination and claim <strong>relocation assistance</strong> instead of paying the increase. Tenants generally must request relocation within <strong>14 days</strong> for a month-to-month tenancy or <strong>30 days</strong> for a one-year lease. Single-family homes, duplexes, townhomes, condos, and ADUs are generally exempt from the local program, though AB 1482 may still apply.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Glendale Rental Rights Program</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Glendale has no local rent cap, so California's AB 1482 is the main limit on increases. The city's Rental Rights Program still adds local protections.</p>
+                  <p className="text-slate-700 leading-relaxed">Those local protections include just-cause eviction, a right to lease, and relocation payments when a rent increase tops 7%. The City of Glendale Housing Division and the Rental Rights help line are local contacts.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function GlendalePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Glendale-Specific Notes: Rental Rights Program</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Glendale has no local rent cap, so AB 1482 limits increases. The city's Rental Rights Program adds just-cause eviction, a right to lease, and relocation payments when a rent increase tops 7%.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Glendale Housing Division / Rental Rights Program</strong> and the <strong>Glendale Tenant / Rental Rights help line</strong> are local contacts.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>LAFLA</strong> and <strong>Housing Rights Center</strong> also help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="glendale" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_glendale_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function GlendalePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

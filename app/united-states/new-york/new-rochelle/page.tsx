@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my New Rochelle rent go up in 2026?",
-    a: "If your apartment is ETPA rent-stabilized, increases are set by the Westchester County Rent Guidelines Board — for leases beginning on or after October 1, 2026, that is 3.5% for a one-year lease and 4.5% for a two-year lease. If your unit is covered by Good Cause instead, there is no hard cap, but a rent increase above the local reasonableness standard is presumptively unreasonable and can be challenged.",
+    q: "Does New Rochelle have rent stabilization or Good Cause?",
+    a: "Both. New Rochelle has ETPA rent stabilization for many older buildings, and it adopted Good Cause Eviction in October 2025. Which rule limits an increase depends on whether the unit is stabilized, covered by Good Cause, or exempt.",
   },
   {
-    q: "Is my New Rochelle apartment rent-stabilized?",
-    a: "ETPA rent stabilization generally covers buildings with six or more units built between February 1, 1947 and 1974. Newer or smaller buildings are usually not stabilized, but they may be covered by Good Cause Eviction, which New Rochelle adopted in October 2025, and nearly all tenants have statewide HSTPA protections. New York HCR can confirm your unit's status.",
-  },
-  {
-    q: "What did New Rochelle's Good Cause adoption do?",
-    a: "In October 2025 New Rochelle opted into New York's Good Cause Eviction law. For covered units that aren't ETPA-stabilized, the landlord generally needs a recognized good cause to refuse renewal or evict, and a rent increase above the local reasonableness standard is presumptively unreasonable and can be challenged in eviction court. Exemptions apply, so check your unit's status with HCR.",
+    q: "How much can my rent go up in New Rochelle in 2026?",
+    a: "On an ETPA-stabilized unit, the Westchester County Rent Guidelines Board sets the increase: 3.5% for a one-year lease and 4.5% for a two-year lease beginning on or after October 1, 2026.",
   },
   {
     q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108. The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and missing that deadline can forfeit the right to keep any of it. This applies to New Rochelle tenants whether or not the unit is stabilized.",
+    a: "No more than one month's rent under General Obligations Law 7-108, returned within 14 days of move-out with an itemized statement.",
+  },
+  {
+    q: "Where are New Rochelle eviction cases heard?",
+    a: "New Rochelle City Court hears New Rochelle eviction cases. Legal Services of the Hudson Valley can help income-eligible tenants.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "ETPA rent-stabilized units may be raised only by the increases the Westchester County Rent Guidelines Board sets each year.",
-                      "For leases starting on or after October 1, 2026, the increases are 3.5% for one-year leases and 4.5% for two-year leases.",
-                      "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974; stabilized tenants have renewal rights.",
-                      "New Rochelle adopted Good Cause Eviction in October 2025, giving other covered tenants renewal rights and a check on unreasonable increases.",
-                      "Security deposits are capped at one month's rent statewide (GOL 7-108), returnable within 14 days with an itemized statement.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand; only a court can evict, and self-help lockouts are illegal.",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
+  "New Rochelle has ETPA rent stabilization for many older buildings, and it adopted Good Cause Eviction in October 2025.",
+  "On a stabilized New Rochelle unit, increases follow the Westchester County Rent Guidelines Board: 3.5% for a one-year lease and 4.5% for a two-year lease beginning on or after October 1, 2026.",
+  "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974.",
+  "Good Cause can cover some units that are not rent-stabilized, giving those tenants renewal rights unless a recognized good cause exists.",
+  "The statewide deposit cap is one month's rent, with return due within 14 days and an itemized statement.",
+  "Late fees are limited to the lesser of $50 or 5% of monthly rent after a 5-day grace period.",
+  "A nonpayment eviction requires a 14-day written rent demand before filing.",
+  "New Rochelle City Court hears New Rochelle eviction cases. Self-help lockouts are illegal.",
 ];
 
 const redFlags = [
-                      "A rent increase on a stabilized unit above the Westchester board's guideline (3.5% one-year / 4.5% two-year for leases from October 1, 2026).",
-                      "A refusal to renew a rent-stabilized lease, or a Good Cause-covered lease, with no legal cause.",
-                      "A security deposit above one month's rent (including extra advance rent).",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand, or a self-help lockout.",
+  "A stabilized New Rochelle increase above the Westchester guideline of 3.5% for one year or 4.5% for two years, for leases from October 1, 2026.",
+  "A non-renewal on a unit covered by New Rochelle's October 2025 Good Cause adoption, with no recognized good cause.",
+  "A deposit demand above one month's rent.",
+  "Deposit money kept more than 14 days after move-out without an itemized statement.",
+  "A late fee above the lesser of $50 or 5%, or charged inside the 5-day grace period.",
+  "An eviction threat that skips the 14-day rent demand, or a lock change without a court order.",
 ];
 
 const resources = [
@@ -138,9 +140,7 @@ export default function NewRochellePage() {
                   <p className="text-slate-700 leading-relaxed mb-4">
                     New Rochelle gives renters two overlapping layers of protection. Many older apartments are <strong>ETPA rent-stabilized</strong>: increases are set each year by the <strong>Westchester County Rent Guidelines Board</strong>, and for leases beginning on or after <strong>October 1, 2026</strong> the approved increases are <strong>3.5% for one-year leases and 4.5% for two-year leases</strong>. ETPA generally covers buildings with <strong>six or more units built between February 1, 1947 and 1974</strong>, and stabilized tenants have renewal rights.
                   </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    For units that aren't stabilized, New Rochelle <strong>adopted Good Cause Eviction in October 2025</strong>: covered tenants generally get lease renewals and can challenge an unreasonable rent increase. Both layers sit on top of New York's statewide <strong>Housing Stability and Tenant Protection Act (HSTPA)</strong>: deposits are capped at <strong>one month's rent</strong> and returned within <strong>14 days</strong> with an itemized statement; late fees are capped at the <strong>lesser of $50 or 5%</strong> after a 5-day grace period; and nonpayment eviction requires a <strong>14-day rent demand</strong>.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed">New Rochelle is unusual in Westchester because it combines ETPA rent stabilization with Good Cause Eviction, which the city adopted in October 2025. A stabilized unit follows the county guideline; a covered unstabilized unit looks to Good Cause instead.</p>
                 </div>
 
                 <div>
@@ -185,6 +185,22 @@ export default function NewRochellePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">New Rochelle-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    New Rochelle combines ETPA rent stabilization with Good Cause Eviction, adopted in October 2025. Ask which regime covers your building before you compare a rent increase to either rule.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Eviction cases for New Rochelle renters are heard in <strong>New Rochelle City Court</strong>. <strong>Legal Services of the Hudson Valley</strong> provides free civil legal help to income-eligible tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The Westchester County Rent Guidelines Board sets ETPA increases, and <strong>Westchester Residential Opportunities (WRO)</strong> offers fair-housing and tenant counseling.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="new-rochelle" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_new_rochelle_before_faq" />
                 <div>
@@ -243,7 +259,10 @@ export default function NewRochellePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

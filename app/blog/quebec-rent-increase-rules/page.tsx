@@ -162,6 +162,7 @@ export default function QuebecRentIncreaseRulesPage() {
                 </div>
 
                 <div>
+                  <p data-striking-links className="text-slate-700 leading-relaxed mb-6">For the broader rules, see the <Link href="/tenant-rights/quebec" className="text-blue-600 hover:underline">Quebec tenant rights guide</Link>, including the Civil Code framework and the TAL.</p>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                   <FAQAccordion items={faqItems} />
                 </div>

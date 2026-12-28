@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -25,7 +26,7 @@ export default function CondoLeaseGuidePage() {
         description="Renting a condo is different from renting in a purpose-built building. Learn about condo rules, investor landlords, your rights if the unit is sold, and what to watch for in a condo lease."
         url="https://leaseplain.com/resources/condo-lease-guide"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["condo lease guide", "renting a condo", "condo tenant rights", "investor landlord lease", "condo corporation rules"]}
       />
       <BreadcrumbSchema items={[
@@ -182,6 +183,9 @@ export default function CondoLeaseGuidePage() {
                   { q: "What happens if a condo is converted to a different use during my tenancy?", a: "Landlords who want to convert or demolish a condo must follow provincial tenancy law, including providing proper notice and, in some provinces, compensation. Tenants cannot be forced out without following the legal process." }
                 ]} />
               </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

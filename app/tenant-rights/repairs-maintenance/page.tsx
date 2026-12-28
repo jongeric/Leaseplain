@@ -11,6 +11,7 @@ import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
 
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -130,7 +131,7 @@ export default function RepairsMaintenancePage() {
         description="Ontario tenants have strong repair rights under the RTA. Learn how to request repairs, what to do if your landlord ignores you, and how to get a rent abatement for maintenance issues."
         url="https://leaseplain.com/tenant-rights/repairs-maintenance"
         datePublished="2026-05-06"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["tenant repair rights Ontario", "landlord repair obligations", "rent abatement Ontario", "T6 application LTB", "maintenance rights renter Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -562,6 +563,9 @@ export default function RepairsMaintenancePage() {
           </div>
         </section>
         <ReviewedBy path="/tenant-rights/repairs-maintenance" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

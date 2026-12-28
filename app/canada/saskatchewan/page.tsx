@@ -10,6 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
@@ -60,7 +61,7 @@ export default function SaskatchewanPage() {
         description="Understand your rights as a Saskatchewan renter under the Residential Tenancies Act, 2006. Learn about the ORT, security and pet deposit rules, rent increases, and lease protections in Saskatoon, Regina, and across Saskatchewan."
         url="https://leaseplain.com/canada/saskatchewan"
         datePublished="2026-05-06"
-        dateModified="2026-05-28"
+        dateModified="2026-12-26"
         keywords={["Saskatchewan tenant rights", "Residential Tenancies Act Saskatchewan", "ORT Saskatchewan", "Saskatchewan lease", "Saskatchewan security deposit"]}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema).replace(/</g, "\u003c") }} />
@@ -205,7 +206,14 @@ export default function SaskatchewanPage() {
 
 
               <div>
-                <ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Saskatchewan Deposits and Rent Increases</h2>
+                <p className="text-slate-700 leading-relaxed">
+                  Read <Link href="/blog/saskatchewan-security-deposit-rules" className="text-blue-600 hover:underline">Saskatchewan security deposit rules</Link> and <Link href="/blog/saskatchewan-rent-increase-rules" className="text-blue-600 hover:underline">Saskatchewan rent increase rules</Link> before you agree to a deposit or an increase.
+                </p>
+              </div>
+
+<ContextCta variant="lawyer" ctaId="canada_saskatchewan_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
                   { q: "Does Saskatchewan have rent control?", a: "No. Saskatchewan removed rent control in the 1990s. Landlords can raise rent by any amount, but must give written notice well in advance: for periodic tenancies, 12 months (6 months if the landlord is a member of an approved landlord association), and a fixed-term increase must be set out in the lease or agreed in writing." },
@@ -257,6 +265,9 @@ export default function SaskatchewanPage() {
           </div>
         </section>
         <TenantHelpCities province="SK" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian provincial and territorial residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -68,7 +69,7 @@ export default function RentIncreasePage() {
         description="Learn how rent increase clauses work in Ontario. Understand the annual guideline, how much notice is required, and when a rent increase is illegal."
         url="https://leaseplain.com/lease-clause/rent-increase"
         datePublished="2026-05-06"
-        dateModified="2026-06-16"
+        dateModified="2026-12-26"
         keywords={["rent increase clause Ontario", "rent increase guideline Canada", "how much notice rent increase", "above guideline increase LTB", "illegal rent increase Ontario"]}
       />
       <script
@@ -246,6 +247,9 @@ export default function RentIncreasePage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

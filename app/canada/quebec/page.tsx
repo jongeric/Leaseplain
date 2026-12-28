@@ -9,11 +9,12 @@ import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quebec Tenant Rights 2026: Rent, Leases & Eviction | LeasePlain",
-  description: "Understand your rights as a Quebec renter under the Civil Code of Québec and the Tribunal administratif du logement (TAL). Learn about the mandatory standard bail, Bill 31 lease assignment rules, and rent increases.",
+  title: "Renting in Quebec: Bail, TAL Key Numbers & City Guides",
+  description: "Quebec renting hub: mandatory TAL bail, zero-deposit rule, rent increase calculator, and local guides for Montreal, Laval, and Quebec City.",
   path: "/canada/quebec",
   image: "/canada/quebec/opengraph-image.png",
 });
@@ -87,16 +88,17 @@ export default function QuebecPage() {
             </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
-              Quebec Tenant Rights
+              Renting in Quebec
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              Quebec Tenant Rights: Lease Help Under the Civil Code &amp; Housing Tribunal
+              Renting in Quebec: Key Numbers, Calculators &amp; City Guides
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Quebec's tenancy framework is unique in Canada. Governed by the Civil Code of Québec
-              and the Act respecting the Administrative Housing Tribunal, Quebec renters deal with a mandatory standard
-              lease form, strong renewal rights, and a specialized housing tribunal — the Tribunal
-              administratif du logement.
+              Renting in Quebec at a glance: the mandatory TAL lease form (<em>bail</em>), banned
+              security deposits, rent-increase tools, and city guides for Montreal, Laval, and Quebec
+              City. For a full legal walk-through of your rights under the Civil Code of Québec and
+              the TAL, read our{" "}
+              <Link href="/tenant-rights/quebec" className="text-blue-600 hover:underline">Quebec tenant rights guide</Link>.
             </p>
           </div>
         </section>
@@ -272,6 +274,20 @@ export default function QuebecPage() {
           </div>
         </section>
         <TenantHelpCities province="QC" />
+              <section className="max-w-4xl mx-auto px-4 pb-8">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+            <h2 className="text-base font-bold text-slate-900 mb-3">Related Quebec Quick Answers</h2>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+              <li><Link href="/answers/can-a-landlord-ask-for-a-deposit-in-quebec" className="text-blue-600 hover:underline">Can a Landlord Ask for a Deposit in Quebec?</Link></li>
+              <li><Link href="/answers/can-i-refuse-a-rent-increase-in-quebec" className="text-blue-600 hover:underline">Can I Refuse a Rent Increase in Quebec?</Link></li>
+              <li><Link href="/answers/can-my-landlord-take-back-my-apartment-in-quebec" className="text-blue-600 hover:underline">Can a Landlord Repossess My Apartment in Quebec?</Link></li>
+              <li><Link href="/answers/can-i-sublet-or-assign-my-lease-in-quebec" className="text-blue-600 hover:underline">Subletting or Assigning a Lease in Quebec</Link></li>
+            </ul>
+          </div>
+        </section>
+        <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian provincial and territorial residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

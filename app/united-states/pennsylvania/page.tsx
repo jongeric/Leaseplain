@@ -31,9 +31,9 @@ const protections = [
 ];
 
 const cities = [
-  { name: "Philadelphia", desc: "Adds local protections — licensing, a Good Cause ordinance, and a Tenant Union program" },
-  { name: "Pittsburgh", desc: "State law applies with some local tenant programs" },
-  { name: "Allentown", desc: "Lehigh Valley market under Pennsylvania state law" },
+  { name: "Philadelphia", href: "/united-states/pennsylvania/philadelphia", desc: "Adds local protections — licensing, a Good Cause ordinance, and a Tenant Union program." },
+  { name: "Pittsburgh", href: "/united-states/pennsylvania/pittsburgh", desc: "State law applies with some local tenant programs." },
+  { name: "Allentown", desc: "Lehigh Valley market under Pennsylvania state law." },
 ];
 
 const faqItems = [
@@ -132,12 +132,23 @@ export default function PennsylvaniaPage() {
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-5">Pennsylvania Cities</h2>
+                  <p data-city-guides-intro className="text-slate-700 leading-relaxed mb-5">Pennsylvania state law applies statewide, and Philadelphia adds its own local rules. Compare the city guides:</p>
                   <div className="grid sm:grid-cols-2 gap-4">
                     {cities.map((c) => (
-                      <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
-                        <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
-                        <p className="text-sm text-slate-600">{c.desc}</p>
-                      </div>
+                      c.href ? (
+                        <Link key={c.name} href={c.href} className="block bg-white border border-slate-200 rounded-2xl p-5 hover:border-blue-300 hover:shadow-md transition-all group">
+                          <div className="flex items-start justify-between mb-2">
+                            <h3 className="font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{c.name} tenant rights</h3>
+                            <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition-colors mt-0.5" aria-hidden="true" />
+                          </div>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </Link>
+                      ) : (
+                        <div key={c.name} className="block bg-white border border-slate-200 rounded-2xl p-5">
+                          <h3 className="font-bold text-slate-900 mb-2">{c.name}</h3>
+                          <p className="text-sm text-slate-600">{c.desc}</p>
+                        </div>
+                      )
                     ))}
                   </div>
                 </div>

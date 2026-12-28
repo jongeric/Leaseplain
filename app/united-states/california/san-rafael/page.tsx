@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in San Rafael?",
-    a: "No. San Rafael has not adopted a local rent cap, so California's statewide AB 1482 sets the limit — most covered units are capped at 5% plus regional CPI, never above 10% (about 8.8% for increases effective August 1, 2026 in Marin). The city does have just-cause eviction protections, and Marin County offers a mediation right for larger increases.",
+    a: "San Rafael has no local rent cap, so AB 1482 limits increases. The city has just-cause eviction protection.",
   },
   {
-    q: "Can I challenge a big rent increase in San Rafael?",
-    a: "Yes, through mediation. Marin County gives tenants a right to mediation for any rent increase of more than 5% in a 12-month period, and you generally must request it within 10 calendar days of receiving the notice. The mediator's recommendation is non-binding, but if the landlord acted in bad faith the increase may be deemed invalid. Legal Aid of Marin can help.",
+    q: "Can I mediate a rent increase in San Rafael?",
+    a: "Marin County gives tenants a right to mediation for any rent increase above 5% in a year. Marin County Mediation Services is the local resource.",
   },
   {
-    q: "Does my landlord need a reason to evict me?",
-    a: "After you have lived in the unit 12 months, yes — AB 1482 and San Rafael's just-cause rules require a recognized reason. At-fault reasons (non-payment, breach) and no-fault reasons (owner move-in, withdrawal, substantial remodel) are both recognized, and no-fault terminations can trigger a relocation payment under AB 1482. A termination with no stated cause is a red flag.",
+    q: "Who can help San Rafael tenants?",
+    a: "Marin County Mediation Services, Legal Aid of Marin, Fair Housing Advocates of Northern California, and Bay Area Legal Aid.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in San Rafael on top of AB 1482 and the local just-cause and mediation rules.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps most annual increases at 5% plus regional CPI, never above 10% (about 8.8% from August 1, 2026 in Marin), with one increase per 12-month period.",
-                      "San Rafael has just-cause eviction protections for most tenancies after 12 months.",
-                      "Marin County gives tenants a right to mediation for any rent increase of more than 5% in a 12-month period.",
-                      "A mediation request is generally due within 10 calendar days of receiving the rent-increase notice.",
-                      "The mediator's recommendation is non-binding, but a rent increase made in bad faith may be deemed invalid.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
+  "San Rafael has no local rent cap, so AB 1482 limits most covered increases.",
+  "The city has just-cause eviction protection.",
+  "Marin County gives tenants a right to mediation for any rent increase above 5% in a year.",
+  "Marin County Mediation Services handles that mediation.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "A claimed AB 1482 exemption generally needs the required written notice.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An AB 1482 increase above 5% plus CPI (never above 10%) where the unit is covered.",
-                      "A rent increase above 5% with no notice of your Marin County mediation right.",
-                      "A just-cause eviction notice with no stated recognized reason.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
-                      "A bad-faith increase pushed through despite a timely mediation request.",
+  "A San Rafael increase above the AB 1482 cap on a covered unit.",
+  "An increase above 5% in a year where the tenant is denied Marin County mediation.",
+  "An eviction without just cause.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function SanRafaelPage() {
                 San Rafael Tenant Rights: AB 1482, Just Cause &amp; Mediation
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                San Rafael has no local rent cap, so California's AB 1482 limits increases. But the city has just-cause eviction protection, and Marin County gives tenants a right to mediation for any rent increase above 5% in a year.
+                San Rafael has no local rent cap, so AB 1482 limits increases. The city has just-cause eviction protection, and Marin County gives tenants a right to mediation for a rent increase above 5% in a year.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/san-rafael" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function SanRafaelPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent cap</strong> — California's <strong>AB 1482</strong> limits most increases to <strong>5% + CPI, up to 10%</strong> (about 8.8% from August 2026 in Marin).",
-                  "San Rafael has <strong>just-cause eviction</strong> protections.",
-                  "Marin County gives tenants a <strong>right to mediation</strong> for any rent increase above 5% in a 12-month period.",
-                  "A mediation request is generally due within <strong>10 calendar days</strong> of the increase notice.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide (AB 12).",
+                  "San Rafael has <strong>no local rent cap</strong>; AB 1482 limits increases.",
+                  "San Rafael has <strong>just-cause eviction</strong> protection.",
+                  "Marin County gives a right to <strong>mediation</strong> for an increase above 5% in a year.",
+                  "Marin County Mediation Services is a local resource.",
+                  "Legal Aid of Marin helps tenants.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_san_rafael_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482, Just Cause &amp; Marin Mediation</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    San Rafael does not have a local rent-control cap, so the statewide <strong>AB 1482 Tenant Protection Act</strong> is the main limit on rent increases: most covered units are capped at <strong>5% plus regional CPI, never above 10%</strong> — about <strong>8.8% for increases effective August 1, 2026</strong> in Marin (based on the April 2026 Marin CPI). Just cause is required to end most tenancies after 12 months.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    On top of AB 1482, San Rafael has its own <strong>just-cause eviction</strong> rules, and Marin County gives tenants a <strong>right to mediation</strong> for any rent increase of more than 5% in a 12-month period. A tenant generally must request mediation within <strong>10 calendar days</strong> of receiving the increase notice. The mediator's recommendation is non-binding, but if a landlord acts in bad faith the rent increase may be deemed invalid. Tenant groups have pushed for a local rent cap, but none has been adopted.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">San Rafael Just Cause and Marin Mediation</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">San Rafael has no local rent cap, so California's AB 1482 limits increases. The city does have just-cause eviction protection.</p>
+                  <p className="text-slate-700 leading-relaxed">Marin County gives tenants a right to mediation for any rent increase above 5% in a year. Marin County Mediation Services, Legal Aid of Marin, and Fair Housing Advocates of Northern California can help.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function SanRafaelPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">San Rafael-Specific Notes: Just Cause and Mediation</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    San Rafael has no local rent cap, so AB 1482 limits increases. The city has just-cause eviction protection, and Marin County gives tenants a right to mediation for any rent increase above 5% in a year.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Marin County Mediation Services</strong> and <strong>Legal Aid of Marin</strong> help tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Fair Housing Advocates of Northern California</strong> and <strong>Bay Area Legal Aid</strong> also assist renters.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="san-rafael" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_san_rafael_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function SanRafaelPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

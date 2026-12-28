@@ -8,12 +8,13 @@ import { CheckCircle, XCircle, AlertTriangle } from "lucide-react";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Standard Form of Lease: Standard Lease Sections Explained | LeasePlain",
-  description: "Ontario's standard lease is required for most tenancies signed since April 30, 2018. All 17 sections explained from ontario.ca's official guide, and which additional terms are void.",
+  title: "Ontario Standard Lease Guide: All 17 Sections Explained",
+  description: "Ontario's Standard Form of Lease is mandatory for most tenancies since April 2018. All 17 sections explained plus which extra landlord terms are void.",
   path: "/resources/ontario-standard-lease-guide",
 });
 
@@ -182,7 +183,7 @@ export default function OntarioStandardLeaseGuidePage() {
         description="Ontario's standard lease is required for most tenancies signed since April 30, 2018. All 17 sections explained from ontario.ca's official guide, and which additional terms are void."
         url="https://leaseplain.com/resources/ontario-standard-lease-guide"
         datePublished="2026-05-19"
-        dateModified="2026-12-14"
+        dateModified="2026-12-26"
         keywords={["Ontario standard lease", "standard form of lease Ontario", "Ontario RTA lease", "standard lease additional terms", "Ontario lease section 15"]}
       />
       <script
@@ -312,7 +313,7 @@ export default function OntarioStandardLeaseGuidePage() {
                 This guide is for educational purposes and does not constitute legal advice. For specific
                 questions about your lease or a dispute with your landlord, consult a licensed lawyer,
                 paralegal, or your local community legal clinic. See our{" "}
-                <Link href="/legal-disclaimer" className="underline">Legal Disclaimer</Link>.
+                <Link href="/disclaimer" className="underline">Legal Disclaimer</Link>.
               </p>
             </div>
 
@@ -345,7 +346,10 @@ export default function OntarioStandardLeaseGuidePage() {
             </div>
           </div>
           <ReviewedBy path="/resources/ontario-standard-lease-guide" />
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
+      </main>
 
         <Footer />
       </div>

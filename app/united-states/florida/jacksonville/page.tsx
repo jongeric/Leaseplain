@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in Jacksonville?",
-    a: "No. Florida law preempts local rent control, so no Jacksonville or Duval County ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and the eviction process.",
+    q: "Does Jacksonville have rent control?",
+    a: "No. Florida law bars local rent control. Chapter 83 governs deposits, notices, and eviction.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim, the deposit must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send written notice of the claim within 30 days — and missing that 30-day deadline forfeits the right to impose any claim (Florida Statutes 83.49). You then have 15 days to object in writing before deductions are made.",
+    q: "When is a Jacksonville deposit due back?",
+    a: "Within 15 days if the landlord makes no claim. A landlord who intends to keep part of the deposit must send written notice within 30 days.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "Florida requires a three-day written notice for nonpayment before the landlord can file eviction, and the three days exclude weekends and legal holidays (Florida Statutes 83.56(3)). For other material lease violations, a seven-day notice to cure generally applies. Only a court can carry out an eviction — the landlord cannot remove you or your belongings themselves.",
+    q: "Where are Jacksonville eviction cases filed?",
+    a: "With the Duval County Clerk of Courts. Jacksonville Area Legal Aid and Three Rivers Legal Services help low-income renters.",
   },
   {
-    q: "Can my landlord lock me out in Jacksonville?",
-    a: "No. Self-help eviction is prohibited by Florida Statutes 83.67 — a landlord cannot change the locks, shut off utilities, or remove your belongings to force you out, even if you owe rent. The landlord must go through the courts. If a landlord locks you out, you may be entitled to damages, and legal aid organizations in Duval County can help.",
+    q: "Is Jacksonville a separate county?",
+    a: "Jacksonville is a consolidated city-county with Duval County, so eviction cases are filed with the Duval County Clerk of Courts.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord making no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "The tenant has 15 days after a proper claim to object in writing before deductions are taken.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must comply with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
-                      "Self-help eviction is prohibited — no lock changes, utility shutoffs, or removal of belongings to force a move-out (83.67).",
-                      "The landlord must give reasonable notice (at least 12 hours) and enter only at reasonable times for repairs (83.53).",
+  "Jacksonville is a consolidated city-county with Duval County.",
+  "Florida Statutes Chapter 83 sets deposit deadlines, notice periods, and eviction steps.",
+  "Florida law bars local rent control.",
+  "If no claim is made, the deposit must be returned within 15 days.",
+  "A landlord who intends to claim part of the deposit must send written notice within 30 days.",
+  "Missing that 30-day notice forfeits the right to impose a claim.",
+  "Nonpayment generally requires a three-day written notice excluding weekends and legal holidays.",
+  "Jacksonville eviction cases are filed with the Duval County Clerk of Courts. Jacksonville Area Legal Aid helps low-income renters.",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's 83.51 maintenance duties — unenforceable.",
-                      "An eviction threat for unpaid rent with no proper three-day notice.",
-                      "Lock changes or utility shutoffs to force you out — illegal self-help eviction under 83.67.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
-                      "A demand to leave immediately with no statutory notice period.",
+  "A Jacksonville deposit not returned within 15 days when the landlord makes no claim.",
+  "A deposit claim made after 30 days.",
+  "A nonpayment notice that does not exclude weekends and legal holidays.",
+  "A claim that Jacksonville can impose local rent control.",
+  "An eviction started without the required written notice.",
+  "A failure to maintain the premises as Chapter 83 requires.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function JacksonvillePage() {
                 Jacksonville Tenant Rights: Deposits, Notice &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but Chapter 83 gives Jacksonville renters clear rules on security deposits, notice periods, and the eviction process. The deposit deadlines are the part most worth knowing.
+                Jacksonville renters in Duval County are covered by Florida Statutes Chapter 83, which sets deposit deadlines, notice periods, and eviction steps, while Florida law bars local rent control. Deposit timing is the rule most worth knowing: 15 days to return a deposit with no claim, and 30 days for written notice of a claim.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/jacksonville" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function JacksonvillePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction.",
+                  "Jacksonville has <strong>no rent control</strong>; Florida preempts it, and Chapter 83 governs deposits, notices, and eviction.",
                   "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
-                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong>, or <strong>forfeit</strong> the right to deduct.",
-                  "Nonpayment of rent requires a <strong>3-day notice</strong> (excluding weekends and holidays) before eviction.",
-                  "Self-help eviction — lockouts, utility shutoffs — is <strong>illegal</strong> under § 83.67.",
+                  "Keeping any deposit requires written notice within <strong>30 days</strong>, or the landlord <strong>forfeits</strong> the right to deduct.",
+                  "Nonpayment eviction requires a <strong>3-day notice</strong>, excluding weekends and holidays.",
+                  "Jacksonville eviction cases are filed with the <strong>Duval County Clerk of Courts</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_jacksonville_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Jacksonville renters are covered by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the size of a rent increase — but Chapter 83 is firm on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send written notice of the claim within <strong>30 days</strong> — and a landlord who misses that window <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> (not counting weekends or legal holidays) is required under <strong>§ 83.56(3)</strong>; other material violations generally require a seven-day notice to cure. Self-help eviction is barred by § 83.67.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Jacksonville Tenant Rights Under Chapter 83</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Jacksonville renters cannot look to a local rent cap, because Florida preempts local rent control. <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act, is the main protection, especially on deposits and notices. Under <strong>§ 83.49</strong>, if the landlord intends to make no claim on your deposit, it must be returned within <strong>15 days</strong> after the tenancy ends.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord intends to keep part of the deposit, it must send written notice of the claim within <strong>30 days</strong>, and missing that window means it <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For unpaid rent, a <strong>three-day notice</strong> excluding weekends and legal holidays is required under <strong>§ 83.56(3)</strong>; other material violations generally require a seven-day notice to cure. Self-help eviction is barred by § 83.67. Jacksonville eviction cases are filed with the <strong>Duval County Clerk of Courts</strong>.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function JacksonvillePage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But Watch the Deposit Clock</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Jacksonville: The Deposit Clock Works for Tenants</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Florida preempts local rent control, so nothing caps a Jacksonville rent increase, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. The provision that most often helps tenants is the deposit timeline: to keep any of your deposit, the landlord must send written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct anything. Leave a written forwarding address and keep proof of the date you sent it.
+                    Nothing caps a Jacksonville rent increase, because Florida preempts local rent control, and at the end of a lease the landlord can raise the rent or decline to renew with proper notice. The deposit timeline is the provision that most often helps tenants: to keep any of your deposit, the landlord must send written notice of the claim within 30 days of move-out, and missing that window forfeits the right to deduct anything. Leave a written forwarding address and keep proof of the date you sent it.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function JacksonvillePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Jacksonville-Specific Notes: Duval County Courts and Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Jacksonville is a consolidated city-county with <strong>Duval County</strong>, and eviction cases are filed with the <strong>Duval County Clerk of Courts</strong>, which provides information and forms for responding to an eviction.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Jacksonville Area Legal Aid (JALA)</strong> offers free legal representation and advice for low-income Northeast Florida renters on housing and eviction matters, and <strong>Three Rivers Legal Services</strong> provides free civil legal help for low-income tenants in Jacksonville/Duval County and surrounding areas, including eviction and deposit cases.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Florida Legal Services</strong> is a statewide nonprofit offering free civil legal help on housing and eviction matters. Before moving out, give your forwarding address in writing so the 15-day and 30-day deposit deadlines are easy to track.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="jacksonville" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_jacksonville_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function JacksonvillePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

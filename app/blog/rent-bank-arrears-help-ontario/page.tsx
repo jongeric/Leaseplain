@@ -177,7 +177,7 @@ export default function RentBankArrearsHelpOntarioPage() {
                     {[
                       { label: "Got an N4? Non-Payment Explained", href: "/blog/n4-non-payment-rent-ontario" },
                       { label: "LTB Fees & Wait Times", href: "/ltb-fees-timeline" },
-                      { label: "How to Fight an Illegal Eviction", href: "/blog/how-to-fight-an-illegal-eviction-ontario" },
+                      { label: "Can't Pay Rent This Winter? Your Options", href: "/blog/cant-pay-rent-this-winter-canada" },
                       { label: "Tenant Rights in Ontario", href: "/tenant-rights/ontario" },
                     ].map((l) => (
                       <li key={l.href}>

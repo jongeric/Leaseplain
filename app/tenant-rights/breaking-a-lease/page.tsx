@@ -10,11 +10,12 @@ import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
 
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How to Get Out of a Lease Early in Ontario: N9, N11 & Assignment | LeasePlain",
-  description: "To leave an Ontario lease early, assign it, sign an N11 with your landlord, or give an N15 for violence. N9 notice rules, subletting and what you may owe.",
+  title: "Breaking a Lease Early in Ontario: N9, N11 & Assignment",
+  description: "Leave an Ontario lease early by assigning it, signing Form N11, or giving Form N15 for safety. Learn N9 notice rules, subletting, and what you may owe.",
   path: "/tenant-rights/breaking-a-lease",
   ogDescription: "The legal ways to get out of a fixed-term lease early in Ontario — assignment, N11, N15, LTB order — and the landlord's duty to re-rent.",
   type: "article",
@@ -188,6 +189,11 @@ const faqs = [
       "There is no centralized 'rental history database' in Ontario — landlords rely on credit reports, references, and their own judgment. Breaking a lease without notice or leaving rent unpaid can result in a collection account on your credit report if the landlord obtains a judgment against you. The safest path is always to give formal written notice, document everything, and try to find a replacement tenant so the landlord's losses are minimal.",
   },
   {
+    question: "Can a landlord back out of a signed lease in Ontario?",
+    answer:
+      "Generally no. A fixed-term lease binds both the tenant and the landlord for the full term. A landlord cannot simply cancel a signed lease because they changed their mind. Ending the tenancy early requires a legal route, such as a written agreement to end it (Form N11) or an order from the Landlord and Tenant Board. This is general information, not legal advice.",
+  },
+  {
     question: "Can I back out of a signed lease in Ontario before moving in?",
     answer:
       "No — Ontario's Residential Tenancies Act has no automatic cooling-off period once both parties sign a lease. You cannot unilaterally cancel just because you haven't moved in yet. Your legal options are the same as breaking a fixed-term lease: ask the landlord to mutually cancel in writing (Form N11), request permission to assign the lease (if they refuse or ignore you for 7 days, you can give 30 days' notice on Form N9), or rely on the landlord's statutory duty to mitigate losses under RTA s. 16 by re-renting the unit.",
@@ -238,7 +244,7 @@ export default function BreakingALeasePage() {
         description="You can't end an Ontario fixed-term lease early just by giving notice. The legal exits — assignment, an N11 agreement, an N15 for violence, an LTB order — and what a landlord can recover if you leave."
         url="https://leaseplain.com/tenant-rights/breaking-a-lease"
         datePublished="2026-05-06"
-        dateModified="2026-12-24"
+        dateModified="2026-12-26"
         keywords={["how to break a lease ontario", "breaking a lease early ontario", "assign lease ontario", "N11 agreement to end tenancy", "N15 ontario"]}
       />
       <BreadcrumbSchema items={[
@@ -644,7 +650,10 @@ export default function BreakingALeasePage() {
             </div>
           </section>
           <ReviewedBy path="/tenant-rights/breaking-a-lease" />
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
+      </main>
 
         <Footer />
       </div>

@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Does Good Cause Eviction protect me in Albany?",
-    a: "Albany was the first city outside New York City to opt into Good Cause Eviction, so many tenants are covered. For a covered unit, the landlord generally needs a recognized good cause to refuse renewal or evict, and a rent increase above the local standard (the lesser of 10% or local CPI plus 5%) is presumptively unreasonable. But there are exemptions — including landlords who own no more than one unit statewide and units renting above 345% of fair market rent — so check whether your unit qualifies with New York HCR.",
+    a: "Albany was the first city outside New York City to opt into Good Cause Eviction. If your unit is covered, the landlord generally needs a recognized good cause to refuse renewal or to evict. Albany also treats an increase above the lesser of 10% or local CPI plus 5% as presumptively unreasonable on a covered unit.",
   },
   {
     q: "How much can my rent go up in Albany?",
-    a: "There is no hard cap, but under Good Cause a rent increase above the local reasonableness standard — the lesser of 10% or local CPI plus 5% — is presumptively unreasonable, and a landlord who wants to charge more has to justify it if challenged. This applies only to units covered by Good Cause; confirm the current CPI-based threshold with New York HCR.",
+    a: "Albany has no flat rent cap. On a covered Good Cause unit, an increase above the lesser of 10% or local CPI plus 5% is presumptively unreasonable. Units that fall into an exemption are not limited by that standard.",
   },
   {
     q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108. The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and missing that deadline can forfeit the right to keep any of it.",
+    a: "One month's rent is the statewide maximum, and that includes advance rent, under General Obligations Law 7-108. Return is due within 14 days after move-out, with an itemized statement.",
   },
   {
-    q: "How much notice before an eviction in Albany?",
-    a: "For nonpayment of rent, the landlord must serve a 14-day written rent demand before filing an eviction case. Only a court can order an eviction, and self-help lockouts or utility shutoffs are illegal. If you're covered by Good Cause, the landlord also needs a recognized reason to refuse to renew your lease. Contact the Legal Aid Society of Northeastern New York or United Tenants of Albany if you're served.",
+    q: "Where are Albany eviction cases heard?",
+    a: "Albany City Court hears eviction cases for Albany renters. For nonpayment, the landlord must first serve a 14-day written rent demand. LASNNY can help income-eligible tenants respond.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "As an opted-in city, Albany's Good Cause Eviction law gives covered tenants the right to lease renewal absent a recognized good cause.",
-                      "A rent increase above the local Good Cause standard (the lesser of 10% or local CPI plus 5%) is presumptively unreasonable and can be challenged.",
-                      "Good Cause exempts units renting above 345% of fair market rent and landlords who own no more than one unit statewide, among other carve-outs.",
-                      "Security deposits are capped at one month's rent statewide (GOL 7-108), returnable within 14 days with an itemized statement.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand before a case can be filed.",
-                      "Only a court can evict a tenant; self-help lockouts and utility shutoffs are illegal (RPAPL 768).",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
+  "Albany was the first municipality outside New York City to adopt Good Cause Eviction, so a covered landlord generally needs a recognized reason to refuse a renewal.",
+  "For a covered Albany unit, a proposed increase above the lesser of 10% or local CPI plus 5% is presumed unreasonable and can be disputed.",
+  "Albany's local version leaves out a landlord who owns no more than one unit anywhere in New York State, and units priced above 345% of fair market rent.",
+  "A security deposit in Albany cannot exceed one month's rent under General Obligations Law 7-108.",
+  "After move-out, the landlord has 14 days to return the deposit together with an itemized list of deductions.",
+  "A late fee is allowed only after five days and cannot be more than $50 or 5% of the monthly rent, whichever is less (RPL 238-a).",
+  "Before a nonpayment case, Albany landlords must serve a written 14-day rent demand.",
+  "Albany City Court is the venue for city eviction cases. A lockout or utility shutoff without a court order is illegal self-help (RPAPL 768).",
 ];
 
 const redFlags = [
-                      "A non-renewal or eviction with no recognized good cause on a covered unit.",
-                      "A rent increase above the local Good Cause standard (the lesser of 10% or CPI + 5%) with no justification.",
-                      "A security deposit above one month's rent (including extra advance rent).",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand, or a self-help lockout.",
+  "An Albany renewal refused without a recognized good cause, even though the city opted into the law.",
+  "A proposed Albany increase above the lesser of 10% or CPI plus 5% on a covered unit, with no explanation.",
+  "A deposit demand larger than one month's rent, including extra prepaid rent.",
+  "Deposit money still unreturned more than 14 days after you moved out, and no itemized statement.",
+  "A late charge larger than $50 or 5% of rent, or assessed before the five-day grace period.",
+  "An eviction threat that skips the 14-day written rent demand, or a lock change without a court order.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function AlbanyPage() {
                 Albany Tenant Rights: Good Cause Eviction, Deposits &amp; Notice
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Albany was the first city outside New York City to opt into the state's Good Cause Eviction law, so covered tenants get renewal rights and a check on unreasonable rent increases — on top of New York's statewide HSTPA protections.
+                Albany was the first city outside New York City to opt into Good Cause Eviction. Covered tenants get renewal rights, and Albany's version exempts a landlord who owns no more than one unit anywhere in New York State.
               </p>
               <UsCityQuickLinks state="New York" stateHref="/united-states/new-york" currentHref="/united-states/new-york/albany" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function AlbanyPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Albany was the <strong>first city outside NYC</strong> to opt into <strong>Good Cause Eviction</strong>, giving covered tenants renewal rights.",
-                  "A rent increase above the local Good Cause standard (the lesser of <strong>10% or CPI + 5%</strong>) is presumptively unreasonable.",
-                  "Good Cause exempts units renting above <strong>345% of fair market rent</strong> and landlords who own <strong>no more than one unit</strong> statewide.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide, returnable within <strong>14 days</strong> with an itemized statement.",
-                  "Late fees are capped at the <strong>lesser of $50 or 5%</strong> of rent, and nonpayment eviction needs a <strong>14-day demand</strong>.",
+                  "Albany was the <strong>first city outside New York City</strong> to opt into Good Cause Eviction, giving covered tenants renewal rights.",
+                  "An increase above the local standard, the lesser of <strong>10% or CPI + 5%</strong>, is presumed unreasonable.",
+                  "Albany's version exempts landlords owning <strong>no more than one unit anywhere in New York State</strong>.",
+                  "Statewide deposits are capped at <strong>one month's rent</strong> and due back within <strong>14 days</strong> with an itemized statement.",
+                  "Late fees are limited to the <strong>lesser of $50 or 5%</strong> of rent, and nonpayment eviction requires a <strong>14-day demand</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_albany_after_takeaways" />
 
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Good Cause Eviction &amp; New York's HSTPA</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Albany was the <strong>first city outside New York City to opt into the state's Good Cause Eviction law</strong>. For covered units, a landlord generally must have a recognized good cause to refuse to renew a lease or evict, and a rent increase above the local standard — the <strong>lesser of 10% or local CPI plus 5%</strong> — is presumptively unreasonable and can be challenged. Albany's version exempts landlords who own <strong>no more than one unit anywhere in New York State</strong> and units renting above <strong>345% of fair market rent</strong>, among other carve-outs.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Good Cause sits on top of New York's statewide <strong>Housing Stability and Tenant Protection Act (HSTPA)</strong>: security deposits are capped at <strong>one month's rent</strong> and must be returned within <strong>14 days</strong> with an itemized statement; late fees are capped at the <strong>lesser of $50 or 5%</strong> of the monthly rent after a 5-day grace period; and nonpayment eviction requires a <strong>14-day written rent demand</strong>. Only a court can evict — self-help lockouts are illegal.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">Albany was the first city outside New York City to opt into Good Cause Eviction. On a covered unit, a landlord generally needs a recognized good cause to refuse renewal or to evict, and an increase above the lesser of 10% or local CPI plus 5% is presumptively unreasonable. Albany's version exempts landlords who own no more than one unit anywhere in New York State and units renting above 345% of fair market rent.</p>
+                  <p className="text-slate-700 leading-relaxed">If you rent in Albany, start by asking whether the apartment is a covered Good Cause unit. The city's opt-in is the local layer; the deposit, late-fee, and rent-demand rules below come from state law and apply whether or not Good Cause covers the unit.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function AlbanyPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">Am I Covered by Good Cause in Albany?</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Is an Albany apartment covered by Good Cause?</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Albany opted into Good Cause Eviction, but the law has exemptions. It generally does not cover tenants of a landlord who owns no more than one rental unit statewide, units renting above 345% of the local fair market rent, owner-occupied small buildings, or newly built units for a set period. If you're covered, your landlord generally needs a recognized good cause to decline renewal, and a rent increase above the local standard (the lesser of 10% or local CPI plus 5%) is presumptively unreasonable. New York's HCR publishes the opt-in details and current thresholds.
+                    Albany's early opt-in still has exemptions. It generally does not cover a landlord who owns no more than one unit anywhere in New York State, units above 345% of fair market rent, owner-occupied small buildings, or newly built units for a set period. Covered tenants can challenge a refusal to renew that lacks a recognized good cause. United Tenants of Albany and New York HCR can help check coverage.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function AlbanyPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Albany-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Albany's Good Cause opt-in came first among cities outside New York City. Ask the City of Albany housing office, or check New York HCR's opt-in list, if you are unsure whether your building is covered.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Housing cases that start in the city are heard in <strong>Albany City Court</strong>. Income-eligible renters can ask the <strong>Legal Aid Society of Northeastern New York (LASNNY)</strong> about eviction defense.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>United Tenants of Albany</strong> offers counseling and know-your-rights support, including questions about whether Good Cause applies to a particular lease.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="albany" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_albany_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function AlbanyPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

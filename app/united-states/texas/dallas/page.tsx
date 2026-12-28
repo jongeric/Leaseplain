@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "No rent control: Texas Local Government Code bars Dallas from capping rent, so an increase is limited only by the lease term and the notice required for a new term.",
-                      "Security deposits have no statutory cap, but must be refunded within 30 days after you surrender the unit and give a written forwarding address.",
-                      "A landlord who keeps a deposit in bad faith owes $100 plus three times the wrongfully withheld amount plus reasonable attorney's fees (§92.109).",
-                      "The repair-and-remedy statute (§92.056) lets a tenant who gives proper written notice of a health-or-safety defect pursue repairs, a rent reduction, or termination if the landlord doesn't act.",
-                      "Landlords must provide and maintain security devices such as keyed deadbolts, window latches, and door viewers (§92.153).",
-                      "Self-help eviction is illegal — no lock changes, utility shutoffs, or property seizure to force payment; §92.0081 gives tenants remedies for unlawful lockouts.",
-                      "A written notice to vacate (three days by default, unless the lease sets a different period) is required before the landlord can file an eviction suit.",
-                      "SB 38 (2026) streamlined eviction procedures, so tenants served with notice or a court citation should respond and seek help immediately.",
+  "Dallas has no rent control because the Texas Local Government Code bars cities from capping rent; only the lease term and the notice required for a new term limit an increase.",
+  "There is no statutory maximum on a Dallas security deposit, but it must be refunded within 30 days after you surrender the unit and give a written forwarding address.",
+  "If a Dallas landlord keeps deposit money in bad faith, the tenant is owed $100 plus three times the wrongfully withheld amount plus reasonable attorney's fees (§92.109).",
+  "Under the repair-and-remedy statute (§92.056), a tenant who gives proper written notice of a health-or-safety defect can pursue repairs, a rent reduction, or termination if the landlord doesn't act.",
+  "Landlords must install and maintain security devices such as keyed deadbolts, window latches, and door viewers (§92.153).",
+  "Lock changes, utility shutoffs, or seizing property to force payment are illegal self-help eviction; §92.0081 gives tenants remedies for unlawful lockouts.",
+  "Before filing an eviction suit, the landlord must give a written notice to vacate, three days by default unless the lease sets a different period.",
+  "Because SB 38 (2026) streamlined eviction procedures, Dallas tenants served with notice or a court citation should respond and seek help immediately.",
 ];
 
 const redFlags = [
-                      "A clause letting the landlord raise rent mid-term during a fixed lease — generally not allowed unless the lease spells it out.",
-                      "A waiver of repair-and-remedy rights (§92.056) or of the landlord's security-device duties — these can't be signed away.",
-                      "Lockout, utility-shutoff, or property-seizure language — illegal self-help under Texas law.",
-                      "Vague deposit-deduction terms or no itemization requirement — you're owed an itemized list within 30 days.",
-                      "A large \"non-refundable\" fee that functions as a deposit to dodge the 30-day refund rule.",
-                      "Very short cure periods and fast-stacking fees — riskier now that SB 38 has sped up evictions.",
+  "Language letting the landlord raise rent mid-term on a fixed lease, which generally isn't allowed unless the lease spells it out.",
+  "A waiver of repair-and-remedy rights (§92.056) or of the landlord's security-device duties, which tenants can't sign away.",
+  "Lockout, utility-shutoff, or property-seizure clauses, which are illegal self-help under Texas law.",
+  "Vague deposit-deduction terms or no itemization requirement, even though you're owed an itemized list within 30 days.",
+  "A large \"non-refundable\" fee that works like a deposit to dodge the 30-day refund rule.",
+  "Very short cure periods and quickly stacking fees, which are riskier now that SB 38 has sped up evictions.",
 ];
 
 const resources = [
@@ -186,6 +188,22 @@ export default function DallasPage() {
                   </ul>
                 </div>
 
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Dallas-Specific Notes: Code Complaints and Eviction Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Dallas renters can report habitability and code violations in rental housing through <strong>Dallas 311 / Code Compliance</strong>, which routes complaints for city inspection and enforcement. Pair any city complaint with written repair notices to the landlord, because the Property Code repair-and-remedy process depends on proper written notice.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The City of Dallas also connects residents with <strong>eviction intervention</strong> and rental-assistance resources. For legal help, income-eligible tenants can contact <strong>Legal Aid of NorthWest Texas</strong>, and the <strong>Dallas Volunteer Attorney Program</strong> offers pro bono representation and legal clinics for qualifying tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Dallas has no rent cap and no municipal tenant board, so renewal offers are negotiable only through the lease. Get any promised repairs, fee waivers, or concessions in writing before you sign a renewal.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="dallas" />
+
+
                 <ContextCta variant="lease-check" ctaId="united_states_texas_dallas_before_faq" />
                 <div>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -243,7 +261,10 @@ export default function DallasPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

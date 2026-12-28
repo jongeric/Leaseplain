@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -33,7 +34,7 @@ export default function LeaseVsRentalAgreementPage() {
         description="Learn the key differences between a fixed-term lease and a month-to-month rental agreement in Ontario — and which is better for tenants."
         url="https://leaseplain.com/resources/lease-vs-rental-agreement"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["lease vs rental agreement", "fixed-term lease", "month-to-month tenancy", "lease difference Ontario", "rental agreement types Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -255,6 +256,9 @@ export default function LeaseVsRentalAgreementPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

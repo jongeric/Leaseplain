@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -210,6 +212,9 @@ export default function LosAngelesPage() {
                 </ul>
               </div>
 
+              <UsCityNearbyLinks stateSlug="california" citySlug="los-angeles" />
+
+
               <ContextCta variant="lease-check" ctaId="united_states_california_los_angeles_before_faq" />
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
@@ -275,6 +280,9 @@ export default function LosAngelesPage() {
             </Link>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
       </main>
       <Footer />
     </div>

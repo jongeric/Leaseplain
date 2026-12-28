@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Everett rent go up in 2026?",
-    a: "Washington's HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026. Rent cannot be raised during the first 12 months of a tenancy, and any increase requires 90 days' written notice and cannot take effect during a fixed term. If an increase exceeds the cap, you can end the tenancy with 20 days' notice. Local rent control is preempted, so Everett cannot set a different cap.",
+    q: "Does Everett have its own rent control?",
+    a: "No. Everett has no separate local rent ordinance. Washington's statewide HB 1217 cap, about 9.683% for 2026, and the just-cause law apply.",
   },
   {
-    q: "Does my landlord need a reason to end my tenancy?",
-    a: "Generally yes. Washington's just-cause law (RCW 59.18.650) requires a landlord to have a recognized reason to end most tenancies or decline to renew, including month-to-month tenancies — though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. A termination with no stated reason is a red flag.",
+    q: "How much notice is required for a rent increase in Everett?",
+    a: "Any rent increase requires 90 days' written notice, and no increase is allowed during the first 12 months of a tenancy.",
   },
   {
-    q: "Can my landlord refuse my housing voucher in Everett?",
-    a: "No. Washington bars source-of-income discrimination, which includes housing-choice (Section 8) vouchers and other subsidies. A landlord cannot refuse to rent to you, or treat you differently, solely because you would pay part of the rent with a voucher. The Northwest Justice Project or the Tenants Union can help if this happens.",
+    q: "Where are Everett eviction cases filed?",
+    a: "Eviction cases for Everett renters are filed in Snohomish County District Court. Snohomish County Legal Services and the Northwest Justice Project CLEAR hotline can help.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Washington requires the landlord to return the deposit within the statutory period after you move out (RCW 59.18.280), with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. Keep dated photos of the unit at move-in and move-out to support a deposit dispute.",
+    q: "Can an Everett landlord refuse a housing voucher?",
+    a: "No. A landlord cannot refuse a housing voucher.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026.",
-                      "Rent cannot be increased during the first 12 months of a tenancy.",
-                      "Any rent increase requires 90 days' written notice and cannot take effect during a fixed term.",
-                      "If an increase exceeds the cap, the tenant may end the tenancy with 20 days' written notice.",
-                      "Washington requires just cause to end most tenancies (RCW 59.18.650), including month-to-month tenancies.",
-                      "Washington bars source-of-income discrimination, so a landlord cannot refuse a housing voucher.",
-                      "Security deposits must be returned within the statutory period (RCW 59.18.280) with an itemized statement of deductions.",
-                      "Only a court can evict a tenant through an unlawful detainer action; self-help lockouts are illegal.",
+  "Everett has no separate local rent ordinance, so Washington's HB 1217 is the rent cap that applies.",
+  "For 2026, HB 1217 limits most annual increases to the lesser of 7% plus CPI or 10%, about 9.683%.",
+  "A landlord cannot raise Everett rent during the first 12 months of a tenancy.",
+  "Any rent increase requires 90 days' written notice.",
+  "If an increase exceeds the cap, the tenant may end the tenancy with 20 days' written notice.",
+  "Just cause is required to end most tenancies under RCW 59.18.650.",
+  "A landlord cannot refuse a housing voucher.",
+  "Everett eviction cases are filed in Snohomish County District Court. Self-help lockouts are illegal.",
 ];
 
 const redFlags = [
-                      "A rent increase above the HB 1217 cap (about 9.683% for 2026) where the cap applies.",
-                      "A rent increase in the first 12 months of the tenancy, with less than 90 days' notice, or taking effect mid-term.",
-                      "A termination or non-renewal with no stated reason, where just cause is required.",
-                      "A refusal to accept a housing voucher — prohibited source-of-income discrimination.",
-                      "A deposit kept past the statutory deadline with no itemized statement.",
-                      "A lockout or utility shutoff to force you out — illegal self-help eviction.",
+  "An Everett increase above the HB 1217 cap of about 9.683% for 2026.",
+  "A rent increase during the first 12 months of the tenancy.",
+  "An increase notice with less than 90 days' warning.",
+  "A termination with no stated reason where just cause is required.",
+  "A refusal to accept a housing voucher.",
+  "A lockout, or an eviction filed somewhere other than through the court process in Snohomish County District Court.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function EverettPage() {
                 Everett Tenant Rights: Rent Cap, Just Cause &amp; Notice
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Everett renters are protected by Washington's statewide rent cap and just-cause law. There's no separate Everett rent ordinance — the state preempts local rent control — but the statewide protections are strong.
+                Everett is the Snohomish County seat. The city has no separate rent ordinance, so statewide HB 1217 and just cause apply, and unlawful detainer cases are filed in Snohomish County District Court.
               </p>
               <UsCityQuickLinks state="Washington" stateHref="/united-states/washington" currentHref="/united-states/washington/everett" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function EverettPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Washington's <strong>HB 1217</strong> caps most annual rent increases at <strong>7% + CPI, up to 10%</strong> (about <strong>9.683% for 2026</strong>).",
-                  "Rent cannot be raised in the <strong>first 12 months</strong> of a tenancy, and increases require <strong>90 days'</strong> written notice.",
-                  "Washington requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650).",
-                  "If an increase exceeds the cap, a tenant may end the tenancy with <strong>20 days'</strong> notice.",
-                  "Local rent control is <strong>preempted statewide</strong>, so Everett has no separate cap of its own.",
+                  "Everett has <strong>no separate local rent ordinance</strong>.",
+                  "HB 1217 caps most 2026 increases at about <strong>9.683%</strong>.",
+                  "Everett is the <strong>Snohomish County</strong> seat.",
+                  "Eviction cases are filed in <strong>Snohomish County District Court</strong>.",
+                  "Snohomish County Legal Services helps low-income tenants.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_washington_everett_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Washington's HB 1217 &amp; Just-Cause Law</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Everett renters are covered by Washington's statewide <strong>HB 1217</strong> rent cap, which limits most annual rent increases to the lesser of <strong>7% plus CPI or 10%</strong> — about <strong>9.683% for 2026</strong>. Rent cannot be increased during the first 12 months of a tenancy, and any increase requires <strong>90 days' written notice</strong> and cannot take effect during a fixed term. If an increase exceeds the cap, the tenant may end the tenancy with 20 days' notice. Local rent control is preempted statewide, so Everett itself cannot set a different cap.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Washington also requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650) — a landlord generally cannot terminate or decline to renew without a recognized reason, though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. Washington also bars <strong>source-of-income discrimination</strong>, so a landlord cannot refuse a housing voucher. Security deposits must be returned within the statutory period with an itemized statement (RCW 59.18.280).
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Everett Renters and Washington's HB 1217 Cap</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Everett renters look to Washington's statewide HB 1217 because the city has no separate local rent ordinance. For 2026, that cap is about 9.683%. Snohomish County Legal Services is a local source of eviction help.</p>
+                  <p className="text-slate-700 leading-relaxed">Everett is the county seat of Snohomish County. Eviction cases are filed in Snohomish County District Court. No increase is allowed in the first 12 months, and any increase needs 90 days' written notice.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function EverettPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Everett-Specific Notes: Snohomish County Courts and Legal Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Everett is the county seat of <strong>Snohomish County</strong>, and eviction (unlawful detainer) cases are filed in <strong>Snohomish County District Court</strong>, which provides information on responding.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Snohomish County Legal Services</strong> offers free legal help for low-income Everett and Snohomish County tenants facing eviction. The <strong>Northwest Justice Project CLEAR hotline</strong> screens low-income Washington tenants for eviction and housing help, and the Tenants Union of Washington State offers counseling.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Everett has no separate local rent ordinance, so check any increase against the statewide cap and the 90-day notice rule, and keep a copy of the written notice.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="washington" citySlug="everett" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_washington_everett_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function EverettPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

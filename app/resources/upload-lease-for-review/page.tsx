@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -33,7 +34,7 @@ export default function UploadLeaseForReviewPage() {
         description="Step-by-step guide to uploading your lease on LeasePlain. Learn what formats are supported, how your data is kept secure, and what the AI report shows."
         url="https://leaseplain.com/resources/upload-lease-for-review"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["upload lease for review", "AI lease review how it works", "lease PDF upload", "lease analysis tool", "LeasePlain how to use"]}
       />
       <BreadcrumbSchema items={[
@@ -277,6 +278,9 @@ export default function UploadLeaseForReviewPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

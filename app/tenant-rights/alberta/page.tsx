@@ -7,12 +7,13 @@ import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Alberta Tenant Rights & Landlord Tenant Act: Deposits & Rent",
-  description: "Complete guide to Alberta tenant rights — the Residential Tenancies Act (SA 2004), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained.",
+  title: "Alberta Tenant Rights: Residential Tenancies Act & RTDRS",
+  description: "Plain-English guide to Alberta tenant rights under the Residential Tenancies Act (SA 2004): 12-month rent rules, deposits, evictions, and RTDRS disputes.",
   path: "/tenant-rights/alberta",
   keywords: ["Alberta tenant rights", "Residential Tenancies Act Alberta", "RTDRS Alberta", "Alberta rent increase rules", "Alberta security deposit", "Alberta eviction notice", "rent control Alberta"],
 });
@@ -80,7 +81,7 @@ export default function AlbertaTenantRightsPage() {
         description="Complete guide to Alberta tenant rights — the Residential Tenancies Act (SA 2004), 2023 amendments, RTDRS dispute resolution, security deposit rules, eviction notices, and no-rent-control explained."
         url="https://leaseplain.com/tenant-rights/alberta"
         datePublished="2026-05-06"
-        dateModified="2026-05-29"
+        dateModified="2026-12-26"
         keywords={["Alberta tenant rights", "Residential Tenancies Act Alberta", "RTDRS Alberta", "Alberta rent increase rules", "Alberta security deposit"]}
       />
       <BreadcrumbSchema items={[
@@ -125,14 +126,16 @@ export default function AlbertaTenantRightsPage() {
               Alberta Tenant Rights
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              Alberta Tenant Rights: Residential Tenancies Act, RTDRS, Deposits, and Rent
+              Alberta Tenant Rights: Guide to the Residential Tenancies Act
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
               Alberta tenants are governed by the{" "}
               <em>Residential Tenancies Act</em> (SA 2004, c. R-17.1), amended in 2023 to limit
               rent increases to once per year. Alberta is notable among Canadian provinces for
               having <strong>no rent control</strong> — but it has clear rules on deposits, notices,
-              eviction, and dispute resolution through the RTDRS.
+              eviction, and dispute resolution through the RTDRS. Looking for Alberta key numbers,
+              calculators, and Calgary or Edmonton guides? Visit our{" "}
+              <Link href="/canada/alberta" className="text-blue-600 hover:underline">Renting in Alberta hub</Link>.
             </p>
           </div>
         </section>
@@ -510,6 +513,9 @@ export default function AlbertaTenantRightsPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

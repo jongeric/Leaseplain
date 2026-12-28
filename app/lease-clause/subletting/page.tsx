@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -67,7 +68,7 @@ export default function SublettingPage() {
         description="Understand subletting and assignment clauses in your lease. Learn when your landlord can and cannot refuse a sublet request in Ontario."
         url="https://leaseplain.com/lease-clause/subletting"
         datePublished="2026-05-06"
-        dateModified="2026-10-16"
+        dateModified="2026-12-26"
         keywords={["subletting clause Ontario", "tenant right to sublet Canada", "lease assignment Ontario", "landlord refuse sublet RTA", "sublease agreement Ontario"]}
       />
       <script
@@ -256,6 +257,9 @@ export default function SublettingPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

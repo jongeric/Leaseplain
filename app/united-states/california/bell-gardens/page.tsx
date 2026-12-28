@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Bell Gardens rent go up in 2026?",
-    a: "If your unit is covered by Bell Gardens' Rent Stabilization Ordinance, the landlord may raise the rent only by the lower of 50% of the CPI change or 4% — which is 1.5% for November 1, 2025 through October 31, 2026. The unit must also be registered and fees paid before an increase can take effect. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in Bell Gardens?",
+    a: "Under the 2022 Rent Stabilization Ordinance, covered increases are capped at the lower of 50% of CPI or 4%.",
   },
   {
-    q: "Does my landlord have to register my unit?",
-    a: "Yes, for covered units. A Bell Gardens landlord may impose a rent increase only after registering the unit with the city and paying the required fees. A rent increase on an unregistered unit is a red flag you can raise with the city's housing office.",
+    q: "Does Bell Gardens require registration?",
+    a: "Yes. The local ordinance includes registration for covered rentals, along with just-cause eviction protection.",
   },
   {
-    q: "Is my unit rent-stabilized in Bell Gardens?",
-    a: "The ordinance generally covers units with a certificate of occupancy issued before February 1, 1995. Single-family homes, condos, and newer buildings are usually outside the local cap, but AB 1482 and the city's just-cause rules still apply to most of them. The city's housing office can confirm your unit's status.",
+    q: "Where can Bell Gardens tenants get help?",
+    a: "City of Bell Gardens Housing / Rent Stabilization, Housing Rights Center, LAFLA, and Neighborhood Legal Services of LA County can help.",
   },
   {
-    q: "Can I be evicted without a reason in Bell Gardens?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict, and a notice without a valid ground does not hold up. No-fault evictions require proper notice and, where applicable, relocation assistance. Self-help evictions — lockouts or utility shutoffs — are illegal, and only a court can carry out an eviction.",
+    q: "How much is the deposit limit?",
+    a: "Most deposits are capped at one month's rent statewide and must be returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only by the lower of 50% of CPI or 4% — 1.5% for November 1, 2025 through October 31, 2026.",
-                      "A landlord may raise the rent only after registering the unit with the city and paying the required fees.",
-                      "Just cause is required to end a covered tenancy, and a notice without a valid ground does not hold up.",
-                      "No-fault evictions require proper notice and, where applicable, relocation assistance.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Units the local ordinance does not cover are still limited by AB 1482 (5% plus local CPI, capped at 10%).",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Bell Gardens' 2022 Rent Stabilization Ordinance caps covered increases at the lower of 50% of CPI or 4%.",
+  "That formula is one of the tighter local caps in Los Angeles County.",
+  "Covered rentals are subject to registration under the ordinance.",
+  "Just-cause eviction protection applies to covered units.",
+  "The City of Bell Gardens Housing / Rent Stabilization office is the local contact.",
+  "Most security deposits cannot exceed one month's rent and are due back within 21 days.",
+  "Entry for repairs or showings generally requires at least 24 hours' written notice.",
+  "Self-help lockouts and utility shutoffs are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the current cap (1.5% for November 2025–October 2026) on a covered unit.",
-                      "A rent increase on a unit the landlord has not registered with the city.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A no-fault eviction missing required notice or, where applicable, relocation assistance.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A claimed AB 1482 exemption on a newer unit with no written exemption notice.",
+  "A Bell Gardens increase above the lower of 50% of CPI or 4% on a covered unit.",
+  "A covered rental that is not registered as the ordinance requires.",
+  "An eviction without just cause on a covered unit.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A lockout or utility shutoff used to force a move-out.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function BellGardensPage() {
                 Bell Gardens Tenant Rights: Rent Stabilization &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Bell Gardens adopted a Rent Stabilization Ordinance in 2022 that caps increases on covered units at the lower of 50% of CPI or 4% — one of the tightest caps in LA County — with registration and just-cause eviction.
+                Bell Gardens adopted a Rent Stabilization Ordinance in 2022. Covered increases are capped at the lower of 50% of CPI or 4%, with registration and just-cause eviction.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/bell-gardens" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function BellGardensPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Bell Gardens' <strong>Rent Stabilization Ordinance</strong> (Ordinance 925, 2022) caps increases on covered units at the <strong>lower of 50% of CPI or 4%</strong>.",
-                  "The cap for <strong>November 1, 2025 through October 31, 2026 is 1.5%</strong>.",
-                  "A landlord may raise rent only after <strong>registering</strong> the unit and paying the required fees.",
-                  "<strong>Just cause</strong> is required to end a covered tenancy.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Bell Gardens adopted rent stabilization in <strong>2022</strong>.",
+                  "Covered increases are capped at the <strong>lower of 50% of CPI or 4%</strong>.",
+                  "The ordinance includes <strong>registration</strong> and just-cause eviction.",
+                  "City of Bell Gardens Housing / Rent Stabilization is the local office.",
+                  "Most deposits are capped at one month's rent statewide.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_bell_gardens_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Rent Stabilization Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Bell Gardens adopted its <strong>Rent Stabilization Ordinance (Ordinance No. 925)</strong> in 2022, effective October 12, 2022. It caps annual rent increases on covered units at the <strong>lower of 50% of the CPI change or 4%</strong> — one of the tightest caps in Los Angeles County. For <strong>November 1, 2025 through October 31, 2026 the cap is 1.5%</strong>, the CPI-based result for the current year.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    A landlord may impose an increase <strong>only after registering the unit</strong> with the city and paying the required fees. The ordinance also requires <strong>just cause</strong> to end a covered tenancy. Coverage generally runs to units with a certificate of occupancy issued before February 1, 1995; newer buildings and those exempt under the state Costa-Hawkins Act fall under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Bell Gardens' just-cause rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bell Gardens Rent Stabilization Since 2022</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Bell Gardens adopted its Rent Stabilization Ordinance in 2022. Covered units are limited to the lower of 50% of CPI or 4%, one of the tighter caps in Los Angeles County. The ordinance also includes registration and just-cause eviction.</p>
+                  <p className="text-slate-700 leading-relaxed">The City of Bell Gardens Housing / Rent Stabilization office handles local ordinance questions. Housing Rights Center, LAFLA, and Neighborhood Legal Services of LA County can help tenants. Statewide deposit rules still apply.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function BellGardensPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bell Gardens-Specific Notes: 2022 Ordinance and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Bell Gardens adopted a Rent Stabilization Ordinance in 2022 that caps covered increases at the lower of 50% of CPI or 4%, with registration and just-cause eviction.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Bell Gardens Housing / Rent Stabilization</strong> office handles local questions.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Housing Rights Center</strong>, <strong>LAFLA</strong>, and <strong>Neighborhood Legal Services of LA County</strong> also help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="bell-gardens" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_bell_gardens_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function BellGardensPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

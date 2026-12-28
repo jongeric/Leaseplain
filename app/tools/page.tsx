@@ -122,12 +122,10 @@ const toolsPageSchema = {
   "description": "Free calculators and checkers for Canadian renters.",
   "url": "https://leaseplain.com/tools",
   "hasPart": tools.map((tool) => ({
-    "@type": "SoftwareApplication",
+    "@type": "WebPage",
     "name": tool.title,
     "description": tool.description,
     "url": `https://leaseplain.com${tool.href}`,
-    "applicationCategory": "UtilityApplication",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CAD" },
   })),
 };
 

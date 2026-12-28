@@ -26,8 +26,8 @@ import { AREA_SERVED, FOUNDER, FOUNDING_DATE, brandSameAs } from "@/lib/brand";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About LeasePlain – AI Lease Analysis for Every Renter | LeasePlain",
-  description: "LeasePlain was built on a simple belief: every renter deserves to understand what they're signing. Learn our mission, who we help, what we analyze, and our AI limitations.",
+  title: "About LeasePlain: Free AI Lease Analysis for Renters",
+  description: "LeasePlain helps renters in Canada and the U.S. understand residential leases in plain English with free AI lease analysis and tenant rights guides.",
   path: "/about",
 });
 
@@ -239,6 +239,21 @@ export default function AboutPage() {
         </div>
 
         <div className="max-w-4xl mx-auto px-4 py-12 space-y-10">
+          {/* What is LeasePlain? */}
+          <section className="bg-indigo-50/60 rounded-2xl border border-indigo-100 p-8" aria-labelledby="what-is-leaseplain-about">
+            <h2 id="what-is-leaseplain-about" className="text-2xl font-bold text-slate-900 mb-3">
+              What is LeasePlain?
+            </h2>
+            <p className="text-slate-700 leading-relaxed speakable-summary">
+              <strong>LeasePlain</strong> is a free AI lease analysis tool and plain-English tenant-rights
+              resource for residential renters across Canada and the United States. Upload a PDF or paste
+              your rental agreement to get a structured breakdown of financial terms, red-flag clauses,
+              unclear language, and questions to ask your landlord — paired with province- and state-specific
+              guides, calculators, and letter generators. LeasePlain is an educational tool and does not
+              provide legal advice.
+            </p>
+          </section>
+
           {/* Mission */}
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Our Mission</h2>

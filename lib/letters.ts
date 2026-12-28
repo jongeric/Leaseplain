@@ -161,7 +161,7 @@ export const LETTERS: LetterDef[] = [
     metaDescription:
       "Free 60-day move-out notice letter template for Ontario tenants. Fill in your dates, download a clean letter for your landlord, and see how to pair it with LTB Form N9.",
     intro:
-      "Moving out of an Ontario rental means giving proper written notice — generally 60 days, ending on the last day of a rental period. This generates a clear notice letter for your records.",
+      "To end a tenancy agreement in Ontario, a tenant generally gives at least 60 days' written notice to the landlord, ending on the last day of a rental period. This notice of leaving a rental property is a free template you can fill in and keep for your records.",
     note:
       "For a month-to-month or expiring fixed-term tenancy, you should also submit the official LTB Form N9 (Tenant's Notice to End the Tenancy). This letter accompanies or restates that notice — it does not replace the official form.",
     fields: [

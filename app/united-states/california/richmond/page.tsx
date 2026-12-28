@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Richmond rent go up in 2026?",
-    a: "If your unit is covered by the Richmond Fair Rent ordinance, the landlord may raise the rent only by the 2026–27 Annual General Adjustment of 1.5% — calculated as 60% of the regional CPI change and capped at 3% — once per year, for tenancies that began before September 1, 2025. Even using banked increases, the most a landlord can take this cycle is about 6.5%. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in Richmond?",
+    a: "On covered units, Richmond limits increases to a yearly Annual General Adjustment set under the Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance.",
   },
   {
-    q: "Does my landlord have to file the rent increase?",
-    a: "Yes, for covered units. A Richmond landlord must file the rent-increase notice with the Rent Program within 10 business days of serving it on the tenant, along with a proof of service. A rent increase that was never properly filed can be challenged at the Rent Board.",
+    q: "Who runs Richmond rent control?",
+    a: "An elected Rent Board runs Richmond's program. Rent Program Housing Counselors can help tenants.",
   },
   {
-    q: "Is my unit rent-controlled in Richmond?",
-    a: "Richmond's rent cap generally applies to multi-unit properties built before February 1, 1995. Single-family homes, condos, newer buildings, and subsidized units are usually outside the cap, but AB 1482 and Richmond's just-cause eviction rules still apply to most of them. The Richmond Rent Program can confirm your unit's status.",
+    q: "Does Richmond require just cause?",
+    a: "Yes. Every eviction needs just cause under the local ordinance.",
   },
   {
-    q: "Can I be evicted without a reason in Richmond?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict and lists the allowed grounds. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and relocation assistance. An eviction notice stating no just cause on a covered unit is defective.",
+    q: "Where can Richmond tenants get help?",
+    a: "The Richmond Rent Program, Bay Area Legal Aid, the Eviction Defense Center, and ACCE.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only once a year by the Annual General Adjustment — 1.5% for 2026–27 — with proper written notice.",
-                      "Even using banked increases, the most a landlord can take in this cycle is about 6.5%.",
-                      "Landlords must file the rent-increase notice with the Rent Program within 10 business days of serving it on the tenant.",
-                      "Just cause is required to evict a tenant from a covered unit, and the ordinance lists the allowed grounds.",
-                      "No-fault evictions (owner move-in, withdrawal, substantial repairs) require proper notice and relocation assistance.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the Rent Board over unlawful increases, failure to file, and decreased housing services.",
+  "Richmond's Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance covers rent control for covered units.",
+  "An elected Rent Board administers the ordinance.",
+  "Covered increases are limited to a yearly Annual General Adjustment.",
+  "Every eviction needs just cause.",
+  "Richmond Rent Program housing counselors can explain a notice or an increase.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Self-help lockouts and utility shutoffs are illegal.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AGA (1.5% for 2026–27) on a covered unit, with no Rent Board authorization.",
-                      "A total increase above about 6.5% in this cycle, even counting banked increases.",
-                      "A rent increase the landlord never filed with the Rent Program within 10 business days.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A no-fault eviction missing required notice or relocation assistance.",
+  "A Richmond increase above the Annual General Adjustment on a covered unit.",
+  "An eviction notice with no just cause.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A claimed exemption that does not match the ordinance.",
+  "A lockout or utility shutoff without a court order.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function RichmondPage() {
                 Richmond Tenant Rights: Rent Control &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Richmond's Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance gives covered units rent control, run by an elected Rent Board. Increases are limited to a yearly Annual General Adjustment, and every eviction needs just cause.
+                Richmond's Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance is run by an elected Rent Board. Covered increases follow a yearly Annual General Adjustment, and every eviction needs just cause.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/richmond" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function RichmondPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Richmond's <strong>Rent Board</strong> caps increases on covered units through a yearly <strong>Annual General Adjustment (AGA)</strong>.",
-                  "The <strong>2026 AGA is 1.5%</strong> (60% of CPI, capped at 3%), effective September 1, 2026 through August 31, 2027.",
-                  "With banked increases, the most a landlord can take in this cycle is about <strong>6.5%</strong>.",
-                  "Landlords must <strong>file the increase notice</strong> with the Rent Program within 10 business days of serving it.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Richmond's ordinance is run by an <strong>elected Rent Board</strong>.",
+                  "Covered increases follow a yearly <strong>Annual General Adjustment</strong>.",
+                  "Every eviction needs <strong>just cause</strong>.",
+                  "Rent Program Housing Counselors help Richmond tenants.",
+                  "ACCE offers organizing support.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_richmond_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Richmond Fair Rent Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Richmond's <strong>Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance</strong>, enforced by an elected Rent Board, covers most multi-unit rental properties <strong>built before February 1, 1995</strong>. Covered units can be raised only once a year by the <strong>Annual General Adjustment (AGA)</strong>, calculated as 60% of the regional CPI change and capped at 3%. For <strong>September 1, 2026 through August 31, 2027 the AGA is 1.5%</strong>, and it applies to tenancies that began before September 1, 2025.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Unused increases can be banked, but even with banking the most a landlord can take in this cycle is about <strong>6.5%</strong>. A landlord must <strong>file the increase notice</strong> with the Rent Program within 10 business days of serving it on the tenant. Single-family homes, condos, and newer buildings fall instead under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Richmond's just-cause eviction rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Richmond's Elected Rent Board</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Richmond's Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance gives covered units rent control. An elected Rent Board runs the program, and increases are limited to a yearly Annual General Adjustment.</p>
+                  <p className="text-slate-700 leading-relaxed">Every eviction needs just cause. The Richmond Rent Program and its housing counselors, Bay Area Legal Aid, the Eviction Defense Center, and ACCE are local sources of help.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function RichmondPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Richmond-Specific Notes: Rent Board and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Richmond's Fair Rent, Just Cause for Eviction and Homeowner Protection Ordinance is run by an elected Rent Board. Covered increases follow a yearly Annual General Adjustment, and every eviction needs just cause.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Rent Program Housing Counselors</strong> help Richmond renters.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Bay Area Legal Aid</strong>, the <strong>Eviction Defense Center</strong>, and <strong>ACCE</strong> also assist tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="richmond" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_richmond_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function RichmondPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

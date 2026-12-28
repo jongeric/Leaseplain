@@ -8,6 +8,7 @@ import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, DollarSign, AlertTriangle, Scale } from "lucide-react";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -97,7 +98,7 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
         description="Is it worth paying a lawyer to review your lease? Decision framework covering when AI suffices, when a lawyer is worth it, typical costs, and how to decide for your situation."
         url="https://leaseplain.com/resources/should-you-pay-lawyer-review-lease"
         datePublished="2026-05-07"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["should I pay a lawyer to review my lease", "lawyer lease review cost", "is it worth getting a lawyer to review a lease", "residential lease legal review", "tenant lawyer cost canada"]}
       />
       <script
@@ -362,7 +363,7 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
                 Lease Red Flags
               </Link>
               <span className="text-slate-300">·</span>
-              <Link href="/legal-disclaimer" className="text-indigo-600 hover:underline">
+              <Link href="/disclaimer" className="text-indigo-600 hover:underline">
                 Legal Disclaimer
               </Link>
               <span className="text-slate-300">·</span>
@@ -371,6 +372,9 @@ export default function ShouldYouPayLawyerReviewLeasePage() {
               </Link>
             </div>
           </div>
+        </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
         </div>
       </main>
 

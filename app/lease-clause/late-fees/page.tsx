@@ -8,6 +8,7 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import ArticleSchema from "@/components/ArticleSchema";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -82,7 +83,7 @@ export default function LateFeesPage() {
         description="Understand late fee clauses in your lease. Learn whether your landlord can legally charge late fees in Ontario and what the law actually allows."
         url="https://leaseplain.com/lease-clause/late-fees"
         datePublished="2026-05-06"
-        dateModified="2026-12-06"
+        dateModified="2026-12-26"
         keywords={["late fee clause lease", "are late fees legal Ontario", "late rent fee Canada", "RTA late payment rules", "landlord late fee enforceable"]}
       />
       <script
@@ -258,6 +259,9 @@ export default function LateFeesPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

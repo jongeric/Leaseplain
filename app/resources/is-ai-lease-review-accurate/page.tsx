@@ -8,12 +8,13 @@ import ArticleSchema from "@/components/ArticleSchema";
 import { CheckCircle, XCircle, AlertTriangle, TrendingUp } from "lucide-react";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "AI Lease Review: Is It Accurate? What AI Can and Can't Catch | LeasePlain",
-  description: "How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment.",
+  title: "Is AI Lease Review Accurate? What AI Can & Can't Catch",
+  description: "How accurate is AI lease review? See what AI reliably catches in a rental agreement, where it falls short, and when to consult a tenant lawyer.",
   keywords: [
     "is ai lease review accurate",
     "ai lease analysis accuracy",
@@ -121,7 +122,7 @@ export default function IsAILeaseReviewAccuratePage() {
         description="How accurate is AI lease review? What can AI reliably identify in a lease, where does it fall short, and when does a human lawyer add irreplaceable value? An honest assessment."
         url="https://leaseplain.com/resources/is-ai-lease-review-accurate"
         datePublished="2026-05-07"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["is ai lease review accurate", "ai lease analysis accuracy", "ai vs lawyer lease review", "how accurate is leaseplain", "ai lease review limitations"]}
       />
       <script
@@ -319,7 +320,7 @@ export default function IsAILeaseReviewAccuratePage() {
                 legal advice and does not create a lawyer-client relationship. For legal disputes,
                 enforcement questions, or situations where the stakes are high, consult a licensed
                 lawyer or paralegal in your jurisdiction. See our{" "}
-                <Link href="/legal-disclaimer" className="underline">
+                <Link href="/disclaimer" className="underline">
                   Legal Disclaimer
                 </Link>
                 .
@@ -360,6 +361,9 @@ export default function IsAILeaseReviewAccuratePage() {
               </Link>
             </div>
           </div>
+        </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
         </div>
       </main>
 

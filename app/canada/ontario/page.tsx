@@ -10,11 +10,12 @@ import ContextCta from "@/components/ContextCta";
 
 import TenantHelpCities from "@/components/TenantHelpCities";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Ontario Tenant Rights (2026–2027): 1.9% Rent Cap, LTB & Eviction | LeasePlain",
-  description: "Understand your rights as an Ontario renter under the Residential Tenancies Act (RTA). Learn about LTB hearings, rent increase guidelines, Form N12, and lease protections.",
+  title: "Renting in Ontario (2026–2027): Key Numbers & City Guides",
+  description: "Ontario renting hub: 2026–2027 rent guidelines, LTB filing fees, calculators, and city guides for Toronto, Ottawa, Hamilton, and more.",
   path: "/canada/ontario",
   image: "/canada/ontario/opengraph-image.png",
 });
@@ -95,15 +96,14 @@ export default function OntarioPage() {
             </nav>
             <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-5 border border-blue-100">
               <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
-              Ontario Tenant Rights
+              Renting in Ontario
             </div>
             <h1 className="text-4xl font-bold text-slate-900 mb-5 leading-tight">
-              Ontario Tenant Rights: Lease Help Under the Residential Tenancies Act
+              Renting in Ontario: Key Numbers, Calculators &amp; City Guides
             </h1>
             <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-              Ontario's <em>Residential Tenancies Act</em> (RTA) provides some of the strongest tenant
-              protections in North America. From rent increase caps to accessible LTB hearings (most tenant applications cost $53 (or $48 through the Tribunals Ontario Portal); fee waivers available for low-income applicants), Ontario
-              renters have significant rights — but only if they know them.
+              Renting in Ontario at a glance: the annual rent increase guideline, LTB filing fees ($48 online / $53 paper, with fee waivers available), calculators, and city guides across the province. For a full walk-through of your statutory protections under the <em>Residential Tenancies Act</em>, read our{" "}
+              <Link href="/tenant-rights/ontario" className="text-blue-600 hover:underline">Ontario tenant rights guide</Link>.
             </p>
           </div>
         </section>
@@ -234,7 +234,20 @@ export default function OntarioPage() {
 
 
               <div>
-                <ContextCta variant="lawyer" ctaId="canada_ontario_lawyer_before_faq" className="mb-8" />
+                              <div data-striking-links className="mb-8">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">Ontario Questions Renters Search For</h2>
+                <p className="text-slate-700 leading-relaxed mb-3">
+                  If you need to leave early, start with <Link href="/tenant-rights/breaking-a-lease" className="text-blue-600 hover:underline">breaking a lease in Ontario</Link>, including whether you can back out of a lease after signing. If the owner is selling, see <Link href="/blog/landlord-selling-property-tenant-rights" className="text-blue-600 hover:underline">tenant rights when a landlord sells the property</Link>.
+                </p>
+                <p className="text-slate-700 leading-relaxed mb-3">
+                  For a move-out letter, use the <Link href="/letters/notice-to-end-tenancy-letter" className="text-blue-600 hover:underline">60 day notice to landlord template</Link>. For deposit interest, use the <Link href="/tools/deposit-interest-calculator" className="text-blue-600 hover:underline">rent deposit interest calculator Ontario</Link>.
+                </p>
+                <p className="text-slate-700 leading-relaxed">
+                  Also see <Link href="/blog/tenant-maintenance-duties-ontario" className="text-blue-600 hover:underline">tenant maintenance and cleaning responsibilities in Ontario</Link>, <Link href="/blog/illegal-basement-apartment-ontario" className="text-blue-600 hover:underline">illegal basement apartment rules in Ontario</Link>, <Link href="/blog/quiet-enjoyment-noise-complaints-canada" className="text-blue-600 hover:underline">quiet enjoyment and noise complaints</Link>, and <Link href="/blog/cosigner-guarantor-lease-rights-canada" className="text-blue-600 hover:underline">the difference between a co-signer and a guarantor</Link>.
+                </p>
+              </div>
+
+<ContextCta variant="lawyer" ctaId="canada_ontario_lawyer_before_faq" className="mb-8" />
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={faqItems} />
               </div>
@@ -282,6 +295,20 @@ export default function OntarioPage() {
         </section>
         <TenantHelpCities province="ON" />
         <ReviewedBy path="/canada/ontario" />
+              <section className="max-w-4xl mx-auto px-4 pb-8">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+            <h2 className="text-base font-bold text-slate-900 mb-3">Related Ontario Guides & Quick Answers</h2>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+              <li><Link href="/blog/rooming-house-tenant-rights-ontario" className="text-blue-600 hover:underline">Rooming House Tenant Rights in Ontario</Link></li>
+              <li><Link href="/blog/no-written-lease-tenant-rights-ontario" className="text-blue-600 hover:underline">Tenant Rights Without a Written Lease in Ontario</Link></li>
+              <li><Link href="/answers/what-is-the-rent-increase-guideline-for-2027-ontario" className="text-blue-600 hover:underline">2027 Ontario Rent Increase Guideline</Link></li>
+              <li><Link href="/answers/can-my-landlord-increase-rent-on-a-new-building-ontario" className="text-blue-600 hover:underline">Rent Increases on Post-2018 Buildings in Ontario</Link></li>
+            </ul>
+          </div>
+        </section>
+        <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian provincial and territorial residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

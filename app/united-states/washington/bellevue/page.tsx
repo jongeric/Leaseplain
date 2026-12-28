@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Bellevue rent go up in 2026?",
-    a: "Washington's HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026. Rent cannot be raised during the first 12 months of a tenancy, and any increase requires 90 days' written notice and cannot take effect during a fixed term. If an increase exceeds the cap, you can end the tenancy with 20 days' notice. Local rent control is preempted, so Bellevue cannot set a different cap.",
+    q: "Does Bellevue have rent control?",
+    a: "Bellevue has no separate rent-control ordinance. Washington's HB 1217 cap and just-cause law apply.",
   },
   {
-    q: "Does Bellevue have its own rent-control ordinance?",
-    a: "No. Washington preempts local rent control, so Bellevue — like Kirkland, Redmond, and Issaquah — relies on the statewide HB 1217 rent cap and the state just-cause law rather than a local ordinance. Be skeptical of any claim that a local Bellevue rule overrides the statewide cap or just-cause protections.",
+    q: "Where are Bellevue eviction cases filed?",
+    a: "King County District Court. The King County Bar Association Housing Justice Project offers free eviction-defense help for King County tenants, including Bellevue.",
   },
   {
-    q: "Does my landlord need a reason to end my tenancy?",
-    a: "Generally yes. Washington's just-cause law (RCW 59.18.650) requires a landlord to have a recognized reason to end most tenancies or decline to renew, including month-to-month tenancies — though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. A termination with no stated reason is a red flag.",
+    q: "How much notice is required for a Bellevue rent increase?",
+    a: "90 days' written notice, and no increase is allowed during the first 12 months.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Washington requires the landlord to return the deposit within the statutory period after you move out (RCW 59.18.280), with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. Keep dated photos of the unit at move-in and move-out to support a deposit dispute.",
+    q: "What is the 2026 Washington rent cap?",
+    a: "HB 1217 limits most annual increases to the lesser of 7% plus CPI or 10%, about 9.683% for 2026.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "HB 1217 caps most annual rent increases at the lesser of 7% plus CPI or 10% — about 9.683% for 2026.",
-                      "Rent cannot be increased during the first 12 months of a tenancy.",
-                      "Any rent increase requires 90 days' written notice and cannot take effect during a fixed term.",
-                      "If an increase exceeds the cap, the tenant may end the tenancy with 20 days' written notice.",
-                      "Washington requires just cause to end most tenancies (RCW 59.18.650), including month-to-month tenancies.",
-                      "Security deposits must be returned within the statutory period (RCW 59.18.280) with an itemized statement of deductions.",
-                      "Only a court can evict a tenant through an unlawful detainer action; self-help lockouts are illegal.",
-                      "The landlord must maintain the unit in compliance with health and safety codes (RCW 59.18.060).",
+  "Bellevue has no separate rent-control ordinance, so Eastside renters rely on statewide HB 1217.",
+  "The 2026 HB 1217 cap is the lesser of 7% plus CPI or 10%, about 9.683%.",
+  "No increase is allowed in the first 12 months of a Bellevue tenancy.",
+  "A rent increase requires 90 days' written notice.",
+  "Just cause is required to end most tenancies (RCW 59.18.650).",
+  "A landlord cannot refuse a housing voucher.",
+  "Deposits must be returned within the statutory period with an itemized statement.",
+  "Bellevue eviction cases are filed in King County District Court. The Housing Justice Project helps King County tenants.",
 ];
 
 const redFlags = [
-                      "A rent increase above the HB 1217 cap (about 9.683% for 2026) where the cap applies.",
-                      "A rent increase in the first 12 months of the tenancy, with less than 90 days' notice, or taking effect mid-term.",
-                      "A termination or non-renewal with no stated reason, where just cause is required.",
-                      "A deposit kept past the statutory deadline with no itemized statement.",
-                      "A lockout or utility shutoff to force you out — illegal self-help eviction.",
-                      "A claim that a local Bellevue ordinance overrides the statewide cap or just-cause rules.",
+  "A Bellevue increase above the HB 1217 cap.",
+  "An increase during the first 12 months.",
+  "An increase with less than 90 days' written notice.",
+  "A non-renewal with no stated reason where just cause is required.",
+  "A refusal to accept a housing voucher.",
+  "A lockout instead of an unlawful detainer case in King County District Court.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function BellevuePage() {
                 Bellevue Tenant Rights: Rent Cap, Just Cause &amp; Notice
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Bellevue renters are protected by Washington's statewide rent cap and just-cause law. There's no separate Bellevue rent ordinance — the state preempts local rent control — but the statewide protections are strong.
+                Bellevue has no separate rent-control ordinance. Eastside renters rely on HB 1217 and just cause, and eviction cases are filed in King County District Court.
               </p>
               <UsCityQuickLinks state="Washington" stateHref="/united-states/washington" currentHref="/united-states/washington/bellevue" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function BellevuePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Washington's <strong>HB 1217</strong> caps most annual rent increases at <strong>7% + CPI, up to 10%</strong> (about <strong>9.683% for 2026</strong>).",
-                  "Rent cannot be raised in the <strong>first 12 months</strong> of a tenancy, and increases require <strong>90 days'</strong> written notice.",
-                  "Washington requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650).",
-                  "If an increase exceeds the cap, a tenant may end the tenancy with <strong>20 days'</strong> notice.",
-                  "Local rent control is <strong>preempted statewide</strong>, so Bellevue has no separate cap of its own.",
+                  "Bellevue has <strong>no separate rent-control ordinance</strong>.",
+                  "Eastside renters rely on statewide <strong>HB 1217</strong>.",
+                  "The 2026 cap is about <strong>9.683%</strong>.",
+                  "Cases are filed in <strong>King County District Court</strong>.",
+                  "The Housing Justice Project helps King County tenants.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_washington_bellevue_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Washington's HB 1217 &amp; Just-Cause Law</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Bellevue renters are covered by Washington's statewide <strong>HB 1217</strong> rent cap, which limits most annual rent increases to the lesser of <strong>7% plus CPI or 10%</strong> — about <strong>9.683% for 2026</strong>. Rent cannot be increased during the first 12 months of a tenancy, and any increase requires <strong>90 days' written notice</strong> and cannot take effect during a fixed term. If an increase exceeds the cap, the tenant may end the tenancy with 20 days' notice. Local rent control is preempted statewide, so Bellevue itself cannot set a different cap.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Washington also requires <strong>just cause</strong> to end most tenancies (RCW 59.18.650) — a landlord generally cannot terminate or decline to renew without a recognized reason, though an initial fixed term of 6–12 months can be allowed to expire on 60 days' notice. Bellevue and its Eastside neighbors (Kirkland, Redmond, Issaquah) rely on the state statute rather than a local just-cause ordinance. Security deposits must be returned within the statutory period with an itemized statement (RCW 59.18.280).
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bellevue and the Statewide Rent Cap</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Bellevue, on the Eastside, has no separate rent-control ordinance. Washington's HB 1217 cap, about 9.683% for 2026, and the just-cause law are the main protections.</p>
+                  <p className="text-slate-700 leading-relaxed">Bellevue eviction cases are filed in King County District Court. The King County Bar Association Housing Justice Project offers free eviction-defense help for King County tenants, including Bellevue.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function BellevuePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Bellevue-Specific Notes: Eastside Rules and King County Courts</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Bellevue is in <strong>King County</strong>, and eviction (unlawful detainer) cases are filed in <strong>King County District Court</strong>. The <strong>King County Bar Association Housing Justice Project</strong> offers free eviction-defense help for King County tenants, including Bellevue.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Bellevue has no separate rent ordinance, and neither do nearby Eastside cities such as Kirkland, Redmond, and Issaquah, so the statewide HB 1217 cap and just-cause law are the rules to check. Be skeptical of any claim that a local rule overrides them.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    The Northwest Justice Project CLEAR hotline screens low-income tenants for help, and the Tenants Union of Washington State offers counseling and know-your-rights resources.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="washington" citySlug="bellevue" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_washington_bellevue_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function BellevuePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

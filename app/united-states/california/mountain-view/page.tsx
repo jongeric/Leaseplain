@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Mountain View rent go up in 2026?",
-    a: "If your apartment is covered by the CSFRA, the landlord may raise the rent only by the Annual General Adjustment of 2.5% for September 1, 2026 through August 31, 2027, once per year, and only if 12 months have passed since the last increase and the owner is compliant and current on fees. Even with banked increases, the total cannot exceed 10% in a year. Units under AB 1482 instead can rise up to 5% plus local CPI, capped at 10%.",
+    q: "What is Mountain View's CSFRA?",
+    a: "The CSFRA is Mountain View's voter-approved rent-control law for covered apartments, run by a Rental Housing Committee.",
   },
   {
-    q: "Is my apartment covered by the CSFRA?",
-    a: "The CSFRA generally covers apartments in buildings with three or more units built before February 1, 1995. Single-family homes, condos, and newer buildings are usually outside the rent cap, but AB 1482 and the CSFRA's just-cause protections still apply to most of them. The city's Rent Stabilization program can confirm your unit's status.",
+    q: "How much can rent go up in Mountain View?",
+    a: "On covered units, increases are limited to a yearly Annual General Adjustment. Every eviction needs just cause, and landlords must register.",
   },
   {
-    q: "What are banked rent increases?",
-    a: "If a landlord does not take the full Annual General Adjustment in a year, the unused portion can be banked and added to a later increase. In Mountain View, however, any general increase including banked amounts cannot push the total above 10% in a single year. So banking cannot be used to impose a very large one-time jump.",
+    q: "Who can help Mountain View tenants?",
+    a: "The Rental Housing Committee, Project Sentinel, the Law Foundation of Silicon Valley, Bay Area Legal Aid, and CLSEPA.",
   },
   {
-    q: "Can I be evicted without a reason in Mountain View?",
-    a: "Not from a covered unit. The CSFRA requires just cause to evict and lists the allowed grounds. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and relocation assistance. An eviction notice stating no just cause on a covered unit is defective, and you can raise it with the Rental Housing Committee.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered apartments may be raised only once a year by the Annual General Adjustment — 2.5% for 2026–27 — with proper written notice.",
-                      "Any general increase, including banked increases, cannot exceed 10% in a single year.",
-                      "A landlord may apply the AGA only after 12 months since the last increase, with Rental Housing Fees paid and full CSFRA compliance.",
-                      "Just cause is required to evict a tenant from a covered unit, and the CSFRA lists the allowed grounds.",
-                      "No-fault evictions (owner move-in, withdrawal, demolition) require proper notice and relocation assistance under the CSFRA.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the Rental Housing Committee over unlawful increases, non-compliance, and decreased housing services.",
+  "Mountain View's voter-approved CSFRA provides rent control for covered apartments.",
+  "A Rental Housing Committee administers the program.",
+  "Covered increases are limited to a yearly Annual General Adjustment.",
+  "Every eviction needs just cause.",
+  "Landlords must register and stay in compliance.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AGA (2.5% for 2026–27) on a covered unit, with no Rental Housing Committee authorization.",
-                      "A total increase above 10% in one year, even counting banked increases.",
-                      "An increase applied before 12 months have passed since the last one, or while the landlord is out of compliance or behind on fees.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A no-fault eviction (owner move-in, withdrawal) missing required notice or relocation assistance.",
+  "A Mountain View increase above the Annual General Adjustment on a covered CSFRA unit.",
+  "An eviction without just cause.",
+  "A landlord who has not registered a covered unit or stayed in compliance.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function MountainViewPage() {
                 Mountain View Tenant Rights: CSFRA Rent Control &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Mountain View's voter-approved CSFRA gives covered apartments real rent control, run by a Rental Housing Committee. Increases are limited to a yearly Annual General Adjustment, every eviction needs just cause, and landlords must register and stay in compliance.
+                Mountain View's voter-approved CSFRA gives covered apartments rent control, run by a Rental Housing Committee. Increases follow a yearly Annual General Adjustment, and landlords must register.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/mountain-view" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function MountainViewPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "The <strong>Community Stabilization and Fair Rent Act (CSFRA)</strong> caps increases on covered apartments through a yearly <strong>Annual General Adjustment (AGA)</strong>.",
-                  "The <strong>2026 AGA is 2.5%</strong>, effective September 1, 2026 through August 31, 2027.",
-                  "An increase (including any banked increases) <strong>cannot exceed 10%</strong> in a single year.",
-                  "Landlords may apply the AGA only if <strong>12 months</strong> have passed since the last increase and fees are paid and they are in compliance.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Mountain View's <strong>CSFRA</strong> was approved by voters.",
+                  "A <strong>Rental Housing Committee</strong> runs the program.",
+                  "Covered increases follow a yearly Annual General Adjustment.",
+                  "Every eviction needs just cause.",
+                  "Landlords must register and stay in compliance.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_mountain_view_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The CSFRA &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Mountain View's <strong>Community Stabilization and Fair Rent Act (CSFRA)</strong>, enforced by an elected Rental Housing Committee, provides rent stabilization for most apartment buildings with <strong>three or more units built before February 1, 1995</strong>. Covered units can be raised only once a year by the <strong>Annual General Adjustment (AGA)</strong> — <strong>2.5% for September 1, 2026 through August 31, 2027</strong>. A landlord may apply the AGA only if at least 12 months have passed since the last increase, the annual Rental Housing Fees are paid, and the owner is otherwise in compliance with the CSFRA.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Unused increases can be banked and carried forward, but any general increase — banked amounts included — <strong>cannot exceed 10% in any single year</strong>. Newer construction and units exempt under the state Costa-Hawkins Act fall instead under California's <strong>AB 1482</strong>, which caps increases at 5% plus local CPI (never above 10%) and requires just cause after 12 months. Either way, the CSFRA's <strong>just-cause eviction</strong> rules protect most covered tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Mountain View CSFRA and the Rental Housing Committee</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Mountain View voters approved the CSFRA, which gives covered apartments rent control. A Rental Housing Committee runs the program.</p>
+                  <p className="text-slate-700 leading-relaxed">Increases are limited to a yearly Annual General Adjustment, every eviction needs just cause, and landlords must register and stay in compliance. Project Sentinel, the Law Foundation of Silicon Valley, and CLSEPA can help.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function MountainViewPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Mountain View-Specific Notes: CSFRA and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Mountain View's voter-approved CSFRA gives covered apartments rent control, run by a Rental Housing Committee. Increases follow a yearly Annual General Adjustment, every eviction needs just cause, and landlords must register.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Project Sentinel</strong> and the <strong>Law Foundation of Silicon Valley</strong> help tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Bay Area Legal Aid</strong> and <strong>CLSEPA</strong> also assist renters.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="mountain-view" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_mountain_view_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function MountainViewPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

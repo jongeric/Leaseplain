@@ -10,6 +10,7 @@ import { ChevronRight, Scale, MapPin, Phone, Info } from "lucide-react";
 import { DIRECTORY_CITIES, HELP_OPTIONS_BY_PROVINCE, PROVINCE_META, type Province } from "@/lib/legalHelp";
 import { buildMetadata } from "@/lib/seo";
 import { provinceHelpPath } from "@/lib/provinceHelp";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -452,7 +453,10 @@ export default function TenantLawyerHubPage() {
               <GetListedForm />
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. tenant legal-aid and referral resources" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -52,7 +53,7 @@ export default function BeforeYouSignPage() {
         description="Know what to look for before committing to a rental. Guides covering what to check, red flags to watch for, questions to ask, and hidden fees."
         url="https://leaseplain.com/resources/before-you-sign"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["before signing a lease", "lease checklist renters", "lease red flags", "questions to ask landlord", "hidden lease fees"]}
       />
       <BreadcrumbSchema items={[
@@ -158,6 +159,9 @@ export default function BeforeYouSignPage() {
                   { q: "What is a move-in inspection and is it required?", a: "A move-in inspection (or condition report) documents the unit's state when you arrive. Alberta and BC both require a move-in condition inspection report. A written inspection report signed by both parties protects you from unfair damage deductions at move-out." }
                 ]} />
               </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

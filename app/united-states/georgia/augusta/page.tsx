@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Augusta?",
-    a: "No. Georgia law preempts local rent control, so no Augusta ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease, Georgia's Title 44, and the 2024 Safe at Home Act, which govern deposits, habitability, and the dispossessory eviction process.",
+    a: "No. Georgia has no rent control. Augusta renters are covered by Title 44 and the 2024 Safe at Home Act.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "As of July 1, 2024, the Safe at Home Act (HB 404) caps Georgia security deposits at two months' rent — the state's first deposit limit. The landlord must return the deposit within one month of the end of the tenancy with an itemized statement of any deductions (O.C.G.A. 44-7-34). Deductions for ordinary wear and tear are not allowed, and a landlord who wrongfully withholds a deposit can be liable for up to three times the amount withheld.",
+    q: "What is the security deposit limit in Augusta?",
+    a: "The Safe at Home Act caps security deposits at two months' rent. The deposit must be returned within one month after the tenancy ends, with an itemized statement.",
   },
   {
-    q: "What is the habitability duty in Georgia?",
-    a: "The Safe at Home Act created a statutory duty for Georgia landlords to provide a dwelling that is fit for human habitation. This gives Augusta tenants a clearer basis to demand repairs of conditions that make a unit unlivable. Put repair requests in writing, keep copies, and contact the Georgia Legal Services Program if the landlord fails to act.",
+    q: "Where are Augusta eviction cases heard?",
+    a: "Richmond County Civil & Magistrate Court. Once served, you generally have 7 days to answer.",
   },
   {
-    q: "How does eviction work in Augusta?",
-    a: "Eviction in Georgia is a court dispossessory process. The landlord must first demand that you give up possession, then file a dispossessory in the Richmond County court. Once you're served, you generally have 7 days to file an answer. Only a court can order an eviction — a landlord cannot lock you out or shut off utilities. Contact the Georgia Legal Services Program if you're served.",
+    q: "Who can help Augusta tenants?",
+    a: "Georgia Legal Services Program and Augusta-Richmond County housing resources. CSRA area tenant mediation services are also listed as a local resource.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "The Safe at Home Act (HB 404, effective July 1, 2024) caps security deposits at two months' rent — Georgia's first deposit limit.",
-                      "Deposits must be returned within one month of the end of the tenancy, with an itemized statement of deductions (O.C.G.A. 44-7-34).",
-                      "Deductions for ordinary wear and tear are not allowed, and a landlord who wrongfully withholds a deposit can face liability for up to three times the amount.",
-                      "The Safe at Home Act created a statutory duty for landlords to provide a dwelling fit for human habitation.",
-                      "Landlords with more than ten units, or who use an agent, must hold deposits in escrow or post a surety bond and provide move-in/move-out inspection lists (O.C.G.A. 44-7-31, 44-7-33).",
-                      "Eviction is a court dispossessory process; the landlord must demand possession first, and only a court can order removal.",
-                      "Once served with a dispossessory, a tenant generally has 7 days to file an answer.",
-                      "Retaliation against a tenant for exercising legal rights, such as reporting code violations, is restricted under Georgia law.",
+  "Augusta is a consolidated government with Richmond County, and Georgia Title 44 plus the 2024 Safe at Home Act apply.",
+  "Georgia has no rent control.",
+  "The Safe at Home Act caps security deposits at two months' rent.",
+  "A deposit must be returned within one month after the tenancy ends, with an itemized statement (O.C.G.A. 44-7-34).",
+  "Landlords must provide a dwelling fit for human habitation.",
+  "Landlords who own more than ten rental units, or who use a management agent, must hold deposits in escrow or post a surety bond.",
+  "Move-in and move-out inspection lists are required before and after a deposit is taken (O.C.G.A. 44-7-31 and 44-7-33).",
+  "Dispossessory cases are heard in Richmond County Civil & Magistrate Court. Once served, you generally have 7 days to answer.",
 ];
 
 const redFlags = [
-                      "A security deposit above two months' rent, which the Safe at Home Act does not allow.",
-                      "A deposit kept past one month after move-out with no itemized statement of deductions.",
-                      "Deductions for ordinary wear and tear, which Georgia law does not allow.",
-                      "A demand to leave immediately with no court dispossessory — only a court can order an eviction.",
-                      "A lockout or utility shutoff to force you out instead of going through the courts.",
-                      "Ignoring a dispossessory summons — you generally have only 7 days to answer.",
+  "An Augusta deposit larger than two months' rent.",
+  "A deposit not returned within one month after the tenancy ends.",
+  "No itemized statement of deductions.",
+  "No move-in inspection list before a deposit is taken.",
+  "A habitability problem the landlord will not fix.",
+  "Missing the 7-day answer deadline after being served in Richmond County Civil & Magistrate Court.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function AugustaPage() {
                 Augusta Tenant Rights: Deposits, Repairs &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Georgia has no rent control, but Title 44 and the 2024 Safe at Home Act give Augusta renters clear rules on security deposits, habitability, and the dispossessory eviction process.
+                Augusta renters in Richmond County are covered by Georgia Title 44 and the 2024 Safe at Home Act, which caps security deposits at two months' rent and requires landlords to provide a dwelling fit for human habitation. Dispossessory eviction cases are heard in the Richmond County courts.
               </p>
               <UsCityQuickLinks state="Georgia" stateHref="/united-states/georgia" currentHref="/united-states/georgia/augusta" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function AugustaPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Georgia — Title 44 and the Safe at Home Act govern deposits, repairs, and eviction.",
-                  "The <strong>Safe at Home Act (HB 404, effective July 1, 2024)</strong> caps security deposits at <strong>two months' rent</strong>.",
-                  "Deposits must be returned within <strong>one month</strong> of move-out with an itemized list of any deductions.",
-                  "The Safe at Home Act created a statutory duty to provide a dwelling <strong>fit for human habitation</strong>.",
-                  "Eviction is a court <strong>dispossessory</strong> process — you generally have <strong>7 days</strong> to answer once served.",
+                  "Augusta is consolidated with <strong>Richmond County</strong>.",
+                  "Georgia has <strong>no rent control</strong>.",
+                  "The Safe at Home Act caps deposits at <strong>two months' rent</strong>.",
+                  "Cases are heard in <strong>Richmond County Civil & Magistrate Court</strong>.",
+                  "You generally have <strong>7 days</strong> to answer.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_georgia_augusta_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Georgia's Landlord-Tenant Law &amp; the Safe at Home Act</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Augusta renters are governed by <strong>Georgia's landlord-tenant law (Title 44)</strong> and the <strong>Safe at Home Act (HB 404), effective July 1, 2024</strong>. There is no rent control in Georgia, so nothing caps the amount of an increase — but the Safe at Home Act added Georgia's <strong>first security-deposit cap, two months' rent</strong>, and a statutory duty for landlords to provide a dwelling <strong>fit for human habitation</strong>. A landlord must return the deposit within <strong>one month</strong> of the end of the tenancy, with an itemized statement of any deductions (O.C.G.A. 44-7-34); deductions for ordinary wear and tear are not allowed.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Landlords who own <strong>more than ten rental units</strong>, or who use a management agent, must hold deposits in an <strong>escrow account</strong> or post a surety bond, and must give the tenant a <strong>move-in inspection list</strong> before taking a deposit and a move-out list afterward (O.C.G.A. 44-7-31, 44-7-33). Eviction in Georgia is a court <strong>dispossessory</strong> process: the landlord must first demand possession, then file in court, and once served you generally have <strong>7 days to answer</strong>. Augusta cases are heard in the Richmond County (Augusta-Richmond) courts.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Augusta Renters Under Georgia Law and the Safe at Home Act</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Augusta is a consolidated government with Richmond County. Georgia has no rent control. Title 44 and the 2024 Safe at Home Act cap deposits at two months' rent and require a dwelling fit for human habitation.</p>
+                  <p className="text-slate-700 leading-relaxed">Dispossessory cases are heard in Richmond County Civil & Magistrate Court. Once served, calendar the 7-day answer deadline immediately. Georgia Legal Services Program helps income-eligible tenants.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function AugustaPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Augusta-Specific Notes: Richmond County Courts and Code Enforcement</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Augusta is a consolidated government with Richmond County, and dispossessory (eviction) cases are filed and answered in the <strong>Richmond County Civil & Magistrate Court</strong>. If you are served, calendar the 7-day answer deadline immediately.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Augusta-Richmond County</strong> lists local rental-assistance and housing information for Augusta tenants. If a landlord ignores habitability problems, keep written repair requests and photos; Georgia law restricts retaliation against tenants who exercise legal rights, such as reporting code violations.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Georgia Legal Services Program</strong> provides free civil legal help for low-income Augusta-area tenants; intake is at 1-833-457-7529 or online. Augusta-Richmond County housing resources list rental assistance, and CSRA-area mediation services can help resolve disputes short of court.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="georgia" citySlug="augusta" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_georgia_augusta_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function AugustaPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -16,9 +16,9 @@ import {
 export const dynamic = "force-static";
 
 const homeMetadata = buildMetadata({
-  title: "Free Lease Review & Tenant Rights Help in Canada & the U.S. | LeasePlain",
+  title: "Free AI Lease Review & Tenant Rights Guide | LeasePlain",
   description:
-    "Upload your lease and discover hidden risks, questionable clauses, landlord red flags, and tenant rights issues in minutes — before you sign. Covering every Canadian province and major U.S. states.",
+    "Upload your lease for a free AI plain-English breakdown of hidden fees, red flags, and tenant rights across every Canadian province and major U.S. states.",
   path: "/",
   keywords: [
     "lease risk score", "hidden lease fees", "illegal lease clause Canada", "tenant protection tool",
@@ -31,11 +31,15 @@ export const metadata: Metadata = {
   ...homeMetadata,
   twitter: {
     ...homeMetadata.twitter,
-    description: "Upload your lease and discover hidden risks, questionable clauses, landlord red flags, and tenant rights issues in minutes — before you sign. Covering Canada and major U.S. states.",
+    description: "Upload your lease for a free AI plain-English breakdown of hidden fees, red flags, and tenant rights across Canada and major U.S. states.",
   },
 };
 
 const faqs = [
+  {
+    q: "What is LeasePlain?",
+    a: "LeasePlain is a free AI lease analysis tool and plain-English tenant-rights resource for residential renters across Canada and the United States. Upload or paste a lease to get a structured breakdown of financial terms, red-flag clauses, unclear terms, and questions to ask your landlord. LeasePlain provides general information, not legal advice.",
+  },
   {
     q: "What is a lease agreement?",
     a: "A lease agreement is a legally binding contract between a landlord and tenant that outlines the terms of renting a property. It covers rent, duration, rules, and both parties' rights and responsibilities.",
@@ -206,6 +210,8 @@ const softwareSchema = {
   operatingSystem: "Web",
   description: "AI-powered lease analysis tool that explains residential lease agreements in plain English.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "CAD" },
+  image: "https://leaseplain.com/opengraph-image.png",
+  isAccessibleForFree: true,
   url: "https://leaseplain.com",
 };
 
@@ -308,6 +314,23 @@ export default function HomePage() {
                 <span>{item.label}</span>
               </div>
             ))}
+          </div>
+        </section>
+
+        {/* ── WHAT IS LEASEPLAIN (AEO definition block) ───────────────────── */}
+        <section className="py-10 px-4 bg-surface-2 border-b border-line" aria-labelledby="what-is-leaseplain">
+          <div className="max-w-4xl mx-auto rounded-2xl bg-white border border-line p-6 sm:p-8 shadow-sm">
+            <h2 id="what-is-leaseplain" className="text-xl sm:text-2xl font-bold text-ink mb-3">
+              What is LeasePlain?
+            </h2>
+            <p className="text-slate-700 leading-relaxed text-base speakable-summary">
+              <strong>LeasePlain</strong> is a free AI-powered lease review tool and plain-English tenant-rights
+              library built for residential renters across every Canadian province and major U.S. states.
+              Renters can upload a PDF or paste lease text to receive a structured breakdown of rent and
+              deposit obligations, red-flag clauses, unclear terms, and questions to ask before signing,
+              alongside jurisdiction-specific calculators and letter templates. LeasePlain provides general
+              educational information and is not a law firm or legal advice.
+            </p>
           </div>
         </section>
 

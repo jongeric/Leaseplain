@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in Orlando?",
-    a: "No. Florida law preempts local rent control, so no Orlando ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Florida Statutes Chapter 83, which governs deposits, notices, maintenance, and the eviction process.",
+    q: "Does Orlando have rent control?",
+    a: "No. Florida preempts local rent control. Orlando renters are governed by Florida Statutes Chapter 83.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "If the landlord makes no claim on your deposit, it must be returned within 15 days after the tenancy ends. If the landlord intends to keep part of it, they must send you written notice of the claim within 30 days — and a landlord who misses that 30-day deadline forfeits the right to impose any claim on the deposit (Florida Statutes 83.49). After a proper claim, you have 15 days to object.",
+    q: "When must an Orlando landlord return a deposit?",
+    a: "If the landlord makes no claim, the deposit must be returned within 15 days. To keep part of it, the landlord must send written notice of the claim within 30 days.",
   },
   {
-    q: "How much notice before eviction for unpaid rent?",
-    a: "For nonpayment of rent, Florida requires a three-day written notice before the landlord can file for eviction — and the three days do not count weekends or legal holidays (Florida Statutes 83.56(3)). For other material lease violations, the landlord generally must give a seven-day notice to cure the problem. Only a court can order an actual eviction.",
+    q: "Where are Orlando eviction cases filed?",
+    a: "With the Orange County Clerk of Courts. Community Legal Services of Mid-Florida can help low-income renters.",
   },
   {
-    q: "Is there a limit on how big my deposit can be?",
-    a: "No. Florida sets no statutory cap on the amount of a security deposit, so the amount is whatever the lease provides. What the law does control is how the deposit is handled and returned: the landlord must follow Chapter 83's 15-day and 30-day deadlines, and self-help seizures or deductions for ordinary wear and tear are not allowed.",
+    q: "Is there a deposit cap in Orlando?",
+    a: "Florida sets no cap on the deposit amount. The important rules are the 15-day return and 30-day claim deadlines.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "A landlord who makes no claim on the deposit must return it within 15 days after the tenancy ends (Florida Statutes 83.49).",
-                      "To keep any part of the deposit, the landlord must give written notice of the claim within 30 days; failing to do so forfeits the right to impose a claim.",
-                      "After a proper claim, the tenant has 15 days to object in writing before the landlord may deduct.",
-                      "Nonpayment of rent requires a three-day written notice (excluding weekends and legal holidays) before an eviction can be filed (83.56(3)).",
-                      "A material lease violation other than nonpayment generally requires a seven-day notice to cure (83.56(2)).",
-                      "The landlord must keep the dwelling in compliance with health and safety codes and maintain the structure, plumbing, and common areas (83.51).",
-                      "Self-help evictions are prohibited — a landlord cannot shut off utilities, change the locks, or remove a tenant's belongings to force a move-out (83.67).",
-                      "A landlord must generally give reasonable notice (at least 12 hours) before entering for repairs, and may enter only at reasonable times (83.53).",
+  "Orlando renters in Orange County are governed by Florida Statutes Chapter 83.",
+  "Florida preempts local rent control, so Orlando cannot set a local rent cap.",
+  "Florida sets no cap on the deposit amount.",
+  "If the landlord makes no claim, the deposit must be returned within 15 days.",
+  "If the landlord intends to keep part of the deposit, written notice of the claim must be sent within 30 days.",
+  "Missing the 30-day claim notice forfeits the right to impose a claim.",
+  "Nonpayment generally requires a three-day written notice, excluding weekends and legal holidays.",
+  "Orlando eviction cases are filed with the Orange County Clerk of Courts.",
 ];
 
 const redFlags = [
-                      "A deposit kept with no written notice of claim within 30 days of move-out — the landlord forfeits the right to deduct.",
-                      "A lease waiving your Chapter 83 rights or the landlord's maintenance duties under 83.51 — unenforceable.",
-                      "An eviction threat for nonpayment without the required three-day notice (excluding weekends and holidays).",
-                      "Lease language allowing the landlord to change the locks or cut off utilities — illegal self-help eviction under 83.67.",
-                      "A demand to vacate immediately with no notice period at all.",
-                      "Deductions for ordinary wear and tear, which are not proper deposit charges.",
+  "A claim that Orlando has local rent control, which Florida preempts.",
+  "A deposit not returned within 15 days when the landlord makes no claim.",
+  "A deposit claim sent after 30 days.",
+  "A three-day nonpayment notice that counts weekends and legal holidays.",
+  "A failure to maintain the structure, plumbing, or common areas.",
+  "An eviction filed without the required written notice.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function OrlandoPage() {
                 Orlando Tenant Rights: Deposits, Notice &amp; the Eviction Process
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Florida has no rent control, but the Residential Landlord and Tenant Act (Chapter 83) sets clear rules on security deposits, notices, and eviction. The deposit deadlines in particular can work strongly in a tenant's favor.
+                Orlando renters in Orange County are governed by Florida Statutes Chapter 83, the Residential Landlord and Tenant Act, which sets deposit, notice, and eviction rules. Florida sets no cap on the deposit amount and preempts local rent control, so the 15-day and 30-day deposit deadlines are the protections to watch.
               </p>
               <UsCityQuickLinks state="Florida" stateHref="/united-states/florida" currentHref="/united-states/florida/orlando" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function OrlandoPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Florida — Chapter 83 governs deposits, notice, and eviction instead.",
-                  "If the landlord makes <strong>no claim</strong> on the deposit, it must be returned within <strong>15 days</strong>.",
-                  "To keep any deposit, the landlord must send written notice within <strong>30 days</strong> — miss it and the right to deduct is <strong>forfeited</strong>.",
-                  "Nonpayment of rent triggers a <strong>3-day notice</strong> (excluding weekends and legal holidays) before eviction.",
-                  "There is <strong>no statutory cap</strong> on the deposit amount, but it must be returned on Chapter 83's clock.",
+                  "Orlando has <strong>no rent control</strong>, because Florida preempts it; Chapter 83 governs deposits, notices, and eviction.",
+                  "Florida sets <strong>no statutory cap</strong> on the size of a security deposit.",
+                  "If the landlord makes <strong>no claim</strong>, the deposit must be returned within <strong>15 days</strong>.",
+                  "A landlord keeping any deposit must send written notice within <strong>30 days</strong> or <strong>forfeit</strong> the right to deduct.",
+                  "Orlando eviction cases are filed with the <strong>Orange County Clerk of Courts</strong>.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_florida_orlando_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Florida's Residential Landlord and Tenant Act (Chapter 83)</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Orlando renters are governed by <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act. Florida preempts local rent control, so nothing caps the amount of an increase — but Chapter 83 sets firm rules on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    If the landlord does intend to keep part of the deposit, they must send you written notice of the claim within <strong>30 days</strong> — and a landlord who fails to give that notice within the 30-day window <strong>forfeits the right to impose a claim</strong> on the deposit. You then have 15 days to object to the claim. For nonpayment of rent, the landlord must serve a <strong>three-day notice</strong> (not counting weekends or legal holidays) before filing eviction under <strong>§ 83.56</strong>.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Orlando Renters and the Residential Landlord and Tenant Act</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Orlando has no rent-control ordinance, because Florida preempts local rent control, so the size of an increase depends on the lease. <strong>Florida Statutes Chapter 83</strong>, the Residential Landlord and Tenant Act, sets firm rules on deposits and notices. Under <strong>§ 83.49</strong>, a landlord who intends to make no claim on your deposit must return it within <strong>15 days</strong> of the end of the tenancy.</p>
+                  <p className="text-slate-700 leading-relaxed">If the landlord intends to keep part of the deposit, it must send written notice of the claim within <strong>30 days</strong>, and failing to do so within that window means the landlord <strong>forfeits the right to impose a claim</strong>. You then have 15 days to object. For nonpayment of rent, the landlord must serve a <strong>three-day notice</strong>, not counting weekends or legal holidays, before filing eviction under <strong>§ 83.56</strong>. Orlando eviction cases are filed with the <strong>Orange County Clerk of Courts</strong>.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function OrlandoPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — But Watch the Deposit Clock</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Orlando: Deposits Have No Cap, but Deadlines Are Strict</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Florida law preempts local rent control, so there is no cap on the size of an Orlando rent increase, and at the end of a lease the landlord may raise the rent or decline to renew with proper notice. The strongest tool Chapter 83 hands tenants is the deposit timeline: if the landlord wants to keep any of your deposit, they must send written notice of the claim within 30 days of move-out — and missing that deadline forfeits their right to deduct anything. Give a forwarding address in writing and keep proof of the date.
+                    Florida law preempts local rent control, so there is no cap on the size of an Orlando rent increase, and Florida sets no statutory cap on the deposit amount either. The strongest tool Chapter 83 hands tenants is the deposit timeline: if the landlord wants to keep any of your deposit, it must send written notice of the claim within 30 days of move-out, and missing that deadline forfeits the right to deduct anything. Give a forwarding address in writing and keep proof of the date.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function OrlandoPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Orlando-Specific Notes: Orange County Courts and Legal Aid</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Orlando is in <strong>Orange County</strong>, and eviction cases are filed with the <strong>Orange County Clerk of Courts</strong>, which provides information and forms for responding to an eviction.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Community Legal Services of Mid-Florida</strong> offers free legal help for low-income renters across Central Florida, including Orlando and surrounding counties, on eviction and deposit disputes. The <strong>Florida A&M University College of Law Clinic (Orlando)</strong> assists with landlord-tenant and other civil matters in the Orlando area.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Because Orlando is a high-growth rental market, compare deposit amounts carefully before signing, since Florida sets no cap, and get the move-in condition documented with dated photos.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="florida" citySlug="orlando" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_florida_orlando_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function OrlandoPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -33,7 +34,7 @@ export default function AILeaseReviewVsLawyerPage() {
         description="Compare AI lease review and hiring a lawyer — speed, cost, and when each is appropriate. Make the right choice before signing your lease."
         url="https://leaseplain.com/resources/ai-lease-review-vs-lawyer"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["AI lease review vs lawyer", "lease review cost", "tenant legal advice", "AI vs lawyer lease"]}
       />
       <BreadcrumbSchema items={[
@@ -252,6 +253,9 @@ export default function AILeaseReviewVsLawyerPage() {
             </aside>
           </div>
         </section>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

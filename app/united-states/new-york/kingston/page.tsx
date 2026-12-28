@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Kingston rent go up in 2026?",
-    a: "If your apartment is ETPA rent-stabilized, the increase is set each year by the Kingston Rent Guidelines Board. The board authorized a 0% freeze for one- and two-year leases beginning October 1, 2025 through September 30, 2026, and it sets the guideline for leases starting October 1, 2026 separately — so check its latest order. If your unit is not stabilized, there is no hard cap, but statewide HSTPA notice and deposit rules still apply.",
+    q: "Does Kingston have rent stabilization?",
+    a: "Yes. Kingston adopted ETPA in 2022, the first upstate city to do so, and the courts upheld that adoption. The Kingston Rent Guidelines Board sets the yearly increase and has authorized a 0% increase for one- and two-year renewals in recent years.",
   },
   {
-    q: "Is my Kingston apartment rent-stabilized?",
-    a: "ETPA rent stabilization in Kingston generally covers buildings with six or more units built before 1974 — roughly 1,000 units citywide. Newer or smaller buildings are usually not stabilized. If your unit is stabilized, your increase is set by the Kingston Rent Guidelines Board and you have lease-renewal rights. New York HCR can confirm your unit's status.",
+    q: "Is my Kingston apartment rent stabilized?",
+    a: "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974. HCR's Office of Rent Administration can confirm a unit's status.",
   },
   {
-    q: "Why have Kingston rents been frozen?",
-    a: "Kingston's Rent Guidelines Board, which was created when the city adopted the ETPA in 2022, has repeatedly set the allowable increase at 0% — a rent freeze — for stabilized units, including for leases beginning October 1, 2025. The board reconsiders the guideline each year, so a future year could differ. The freeze applies only to ETPA-stabilized apartments.",
+    q: "How much can a Kingston landlord charge for a security deposit?",
+    a: "No more than one month's rent under General Obligations Law 7-108, returned within 14 days of move-out with an itemized statement.",
   },
   {
-    q: "How much can my landlord charge for a security deposit?",
-    a: "No more than one month's rent, including any advance rent, under New York's General Obligations Law 7-108. The landlord must return the deposit within 14 days of move-out with an itemized statement of any deductions, and missing that deadline can forfeit the right to keep any of it. This applies to Kingston tenants whether or not the unit is stabilized.",
+    q: "Where are Kingston eviction cases heard?",
+    a: "Kingston City Court hears Kingston eviction cases. Legal Services of the Hudson Valley can help income-eligible tenants.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "ETPA rent-stabilized units in Kingston may be raised only by the increase the Kingston Rent Guidelines Board sets each year.",
-                      "The board authorized a 0% freeze for one- and two-year leases beginning October 1, 2025 through September 30, 2026.",
-                      "Stabilized tenants have the right to lease renewals; a landlord generally cannot refuse to renew without legal cause.",
-                      "ETPA covers roughly 1,000 units in buildings with six or more units built before 1974.",
-                      "Security deposits are capped at one month's rent statewide (GOL 7-108), returnable within 14 days with an itemized statement.",
-                      "Late fees are capped at the lesser of $50 or 5% of the monthly rent, only after a 5-day grace period (RPL 238-a).",
-                      "Nonpayment eviction requires a 14-day written rent demand; only a court can evict, and self-help lockouts are illegal.",
-                      "Tenants have a statutory right to a habitable home under the warranty of habitability (RPL 235-b).",
+  "Kingston adopted ETPA rent stabilization in 2022, the first upstate city to do so.",
+  "On a stabilized Kingston unit, the annual increase is set by the Kingston Rent Guidelines Board.",
+  "ETPA generally covers buildings with six or more units built between February 1, 1947 and 1974.",
+  "HCR's Office of Rent Administration can confirm whether a Kingston unit is stabilized.",
+  "Stabilized tenants generally have a right to a renewal lease.",
+  "The deposit cap is one month's rent statewide, and the deposit is due back within 14 days with an itemized statement.",
+  "Late fees cannot exceed the lesser of $50 or 5% of monthly rent after a 5-day grace period.",
+  "Kingston City Court hears Kingston eviction cases. A nonpayment case requires a 14-day written rent demand.",
 ];
 
 const redFlags = [
-                      "A rent increase on a stabilized unit above the Kingston Rent Guidelines Board's current guideline.",
-                      "A refusal to renew a rent-stabilized lease with no legal cause.",
-                      "A security deposit above one month's rent (including extra advance rent).",
-                      "A deposit kept past 14 days after move-out with no itemized statement.",
-                      "A late fee above the lesser of $50 or 5% of rent, or before the 5-day grace period ends.",
-                      "A nonpayment eviction threat without a proper 14-day rent demand, or a self-help lockout.",
+  "A stabilized Kingston renewal offered above the guideline set by the Kingston Rent Guidelines Board, including years when that board froze rents at 0%.",
+  "A refusal to offer a renewal lease on a stabilized Kingston apartment without a legal cause.",
+  "A deposit larger than one month's rent.",
+  "Deposit money still held more than 14 days after move-out, with no itemized statement.",
+  "A late charge above $50 or 5% of rent, or billed before five days.",
+  "A nonpayment case started without a 14-day written demand, or a lockout without a court order.",
 ];
 
 const resources = [
@@ -138,9 +140,7 @@ export default function KingstonPage() {
                   <p className="text-slate-700 leading-relaxed mb-4">
                     Kingston became the <strong>first upstate New York city to adopt the Emergency Tenant Protection Act (ETPA)</strong>, in 2022, and the courts have upheld the city's adoption and its Rent Guidelines Board. The <strong>Kingston Rent Guidelines Board</strong> sets the yearly increase for stabilized apartments — and it has repeatedly chosen to <strong>freeze rents</strong>, authorizing a <strong>0% increase</strong> for one- and two-year renewal and vacancy leases beginning October 1, 2025 through September 30, 2026. ETPA in Kingston covers roughly <strong>1,000 units</strong> in buildings with <strong>six or more units built before 1974</strong>.
                   </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    Stabilized tenants have the right to <strong>lease renewals</strong> and to the limited increases the board sets each year; the guideline for leases starting October 1, 2026 is set by the Kingston Rent Guidelines Board, so check its latest order. These protections sit on top of New York's statewide <strong>Housing Stability and Tenant Protection Act (HSTPA)</strong>: deposits are capped at <strong>one month's rent</strong> and returned within <strong>14 days</strong> with an itemized statement; late fees are capped at the <strong>lesser of $50 or 5%</strong> after a 5-day grace period; and nonpayment eviction requires a <strong>14-day rent demand</strong>.
-                  </p>
+                  <p className="text-slate-700 leading-relaxed">Kingston became the first upstate city to adopt ETPA rent stabilization, in 2022. For a stabilized Kingston apartment, the Kingston Rent Guidelines Board sets the annual guideline, which is a different process from the Good Cause standard used in cities that opted into that law instead.</p>
                 </div>
 
                 <div>
@@ -185,6 +185,22 @@ export default function KingstonPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Kingston-Specific Notes: Local Rules, Courts, and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Kingston became the first upstate city to adopt ETPA rent stabilization, in 2022. The Kingston Rent Guidelines Board sets the annual guideline for stabilized apartments.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Eviction cases for Kingston renters are heard in <strong>Kingston City Court</strong>. HCR's Office of Rent Administration can confirm whether a unit is stabilized.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Legal Services of the Hudson Valley</strong> provides free civil legal help to income-eligible tenants facing eviction and housing problems.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="new-york" citySlug="kingston" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_new-york_kingston_before_faq" />
                 <div>
@@ -243,7 +259,10 @@ export default function KingstonPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

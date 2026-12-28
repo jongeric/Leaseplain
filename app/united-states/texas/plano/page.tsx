@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in Plano?",
-    a: "No. Texas law preempts local rent control, so no Plano ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Texas Property Code Chapter 92, which governs deposits, repairs, lockouts, retaliation, and eviction.",
+    q: "Does Plano limit how much my rent can go up?",
+    a: "No. Texas law preempts local rent control, so Plano cannot cap rent increases. When a lease term ends, the landlord may raise the rent or decline to renew with proper notice. The lease itself and Texas Property Code Chapter 92, which covers deposits, repairs, lockouts, retaliation, and eviction, are the renter's protections.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Within 30 days after you surrender the unit and give a forwarding address, under Texas Property Code 92.103. If the landlord keeps any part of the deposit, they must provide an itemized list of deductions. A landlord who retains the deposit in bad faith is liable for $100 plus three times the wrongfully withheld amount, plus your attorney's fees (92.109).",
+    q: "When does a Plano landlord have to refund my security deposit?",
+    a: "Within 30 days after you surrender the unit and provide a forwarding address, under Texas Property Code 92.103. Any withheld portion must be itemized. If the landlord keeps the deposit in bad faith, the tenant is owed $100 plus three times the wrongfully withheld amount, plus attorney's fees (92.109).",
   },
   {
-    q: "What did SB 38 change about evictions?",
-    a: "Senate Bill 38, effective January 1, 2026, changed the Texas eviction process, including the timeline for a tenant to respond after being served — the window is short. If you receive a notice to vacate or eviction papers in Plano, don't wait: contact Legal Aid of NorthWest Texas and check the current deadline on TexasLawHelp.org, then appear in the Collin County Justice of the Peace court for your case.",
+    q: "How did SB 38 change evictions for Plano tenants?",
+    a: "Senate Bill 38 took effect January 1, 2026 and changed Texas eviction procedure, including how long a tenant has to respond after being served; that window is short. If you get a notice to vacate or eviction papers for a Plano rental, contact Legal Aid of NorthWest Texas, confirm the current deadline on TexasLawHelp.org, and appear for your case in the Collin County Justice of the Peace court.",
   },
   {
-    q: "My landlord won't make repairs — what are my options?",
-    a: "Give written notice and a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). If the landlord fails to act after you follow the steps, you may be able to terminate the lease, have the repair made and deduct the cost, or sue for damages and a rent reduction. Keep copies of all notices, and contact Legal Aid of NorthWest Texas if you need help.",
+    q: "What can I do if my Plano landlord ignores repair requests?",
+    a: "Send written notice and allow a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). If the landlord still does not act after you follow the required steps, you may be able to terminate the lease, have the repair made and deduct the cost, or sue for damages and a rent reduction. Keep copies of every notice, and ask Legal Aid of NorthWest Texas for help if needed.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Security deposits must be refunded within 30 days of move-out, with an itemized list of deductions if any rent was owed (Property Code 92.103–92.104).",
-                      "Bad-faith retention of a deposit makes a landlord liable for $100 plus three times the wrongfully withheld portion, plus attorney's fees (Property Code 92.109).",
-                      "Landlords must make a diligent effort to repair conditions that materially affect health or safety after proper written notice (Property Code 92.056).",
-                      "A tenant who follows the repair-and-remedy steps may be able to terminate, repair and deduct, or sue, depending on the circumstances.",
-                      "Before an eviction suit, the landlord must deliver a written notice to vacate — at least three days unless the lease provides otherwise (Property Code 24.005).",
-                      "SB 38 (effective January 1, 2026) changed the eviction process and shortened the tenant's response window — act fast after being served.",
-                      "Lockouts and utility interruptions as self-help eviction are restricted (Property Code 92.008 and 92.0081).",
-                      "Retaliation against a tenant for requesting repairs or exercising a legal right is prohibited (Property Code 92.331).",
+  "Within 30 days of move-out, a Plano landlord must refund the security deposit and itemize any deductions for money the tenant actually owes (Property Code 92.103–92.104).",
+  "A bad-faith decision to keep deposit funds makes the landlord liable for $100, three times the wrongfully withheld portion, and attorney's fees (Property Code 92.109).",
+  "Once a tenant gives proper written notice, the landlord owes a diligent effort to repair conditions that materially affect health or safety (Property Code 92.056).",
+  "Depending on the circumstances, a tenant who completes the repair-and-remedy steps may terminate the lease, repair and deduct, or sue.",
+  "Before filing an eviction suit, the landlord has to deliver a written notice to vacate, at least three days unless the lease sets a different period (Property Code 24.005).",
+  "Since January 1, 2026, SB 38 has changed eviction procedure and shortened the tenant's response window, so a served tenant should act fast.",
+  "Property Code 92.008 and 92.0081 restrict lockouts and utility interruptions used as self-help eviction.",
+  "A landlord may not retaliate because a tenant asked for repairs or exercised a legal right (Property Code 92.331).",
 ];
 
 const redFlags = [
-                      "A lease that waives the landlord's duty to repair or your Property Code 92.056 remedies — generally unenforceable.",
-                      "A deposit kept past 30 days with no itemized statement of deductions.",
-                      "A \"non-refundable deposit\" — a security deposit is refundable in Texas; a fee labeled to dodge that can still be a deposit.",
-                      "Lease language letting the landlord change the locks or cut off utilities — restricted by Property Code 92.008/92.0081.",
-                      "Deductions for ordinary wear and tear, which the Property Code does not allow.",
-                      "Ignoring an eviction notice — under SB 38 the response window is short, so delay can cost you the case.",
+  "Lease terms that waive the landlord's repair duty or your Property Code 92.056 remedies, which are generally unenforceable.",
+  "More than 30 days passing after move-out with the deposit still held and no itemized deduction statement.",
+  "A deposit labeled \"non-refundable\": in Texas a security deposit is refundable, and renaming it as a fee does not change that.",
+  "Clauses allowing the landlord to change locks or cut utilities, which Property Code 92.008 and 92.0081 restrict.",
+  "Charges against the deposit for ordinary wear and tear, which the Property Code does not permit.",
+  "Setting aside eviction papers: under SB 38 the response window is short, and waiting can cost you the case.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function PlanoPage() {
                 Plano Tenant Rights: Deposits, Repairs &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Texas has no rent control, but the Property Code gives Plano renters firm protections on deposits, repairs, and eviction. A 2026 state law, SB 38, changed the eviction timeline — so knowing the rules matters.
+                Plano renters in Collin County rely on Texas Property Code Chapter 92 for deposit, repair, and eviction rights, because Texas does not allow cities to cap rent. Watch the 30-day deposit refund, put repair requests in writing, and respond quickly if you are served with eviction papers under the 2026 SB 38 timeline.
               </p>
               <UsCityQuickLinks state="Texas" stateHref="/united-states/texas" currentHref="/united-states/texas/plano" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function PlanoPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Texas — Property Code Ch. 92 governs deposits, repairs, and eviction.",
-                  "Deposits must be refunded within <strong>30 days</strong> of move-out, with an itemized list of deductions.",
-                  "Bad-faith withholding exposes a landlord to <strong>$100 + 3× the wrongfully withheld amount + attorney's fees</strong>.",
-                  "Landlords must make a <strong>diligent effort to repair</strong> health-and-safety conditions after written notice.",
-                  "A 2026 state law, <strong>SB 38</strong>, changed the eviction process — respond quickly if you're served.",
+                  "Plano has <strong>no rent cap</strong>: Texas bars cities from adopting rent control, so Chapter 92 of the Property Code is the main source of renter protections.",
+                  "Your security deposit is due back within <strong>30 days</strong> after move-out, together with an itemized list if anything is withheld.",
+                  "If a Plano landlord keeps deposit money in bad faith, the tenant can recover <strong>$100 plus three times</strong> the amount wrongfully withheld, plus attorney's fees.",
+                  "After proper written notice, the landlord must make a <strong>diligent effort to repair</strong> problems that affect health or safety.",
+                  "Eviction cases for Plano addresses are heard by the <strong>Collin County Justice of the Peace</strong> courts, and SB 38 (2026) shortened the response window.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_texas_plano_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Texas Property Code Chapter 92 in Plano</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Plano renters are governed by <strong>Texas Property Code Chapter 92</strong>, the statewide landlord-tenant law. There is no rent control in Texas, so nothing caps the size of an increase — but Chapter 92 is firm elsewhere. A landlord must refund your security deposit within <strong>30 days</strong> of move-out, and may keep part only with an itemized list of deductions for amounts you actually owe.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    A landlord who retains a deposit in <strong>bad faith</strong> is liable for <strong>$100 plus three times the amount wrongfully withheld, plus your attorney's fees</strong> (Property Code 92.109). Chapter 92 also requires a diligent effort to repair conditions affecting health or safety after proper written notice (92.056), restricts lockouts and utility shutoffs, and bars retaliation. A 2026 state law, <strong>Senate Bill 38</strong> (effective January 1, 2026), changed the eviction process and shortened the window to respond, so act quickly if you're served. Plano eviction cases are heard in the Collin County Justice of the Peace courts.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">What Texas Law Guarantees Plano Renters</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Because Texas does not permit local rent control, a Plano landlord can set the rent at whatever the market bears when a lease starts or renews. What the landlord cannot do is ignore <strong>Texas Property Code Chapter 92</strong>. That statute sets the deposit deadline, the repair duty, limits on lockouts and utility shutoffs, and a ban on retaliation against tenants who assert their rights.</p>
+                  <p className="text-slate-700 leading-relaxed">On deposits, the clock runs <strong>30 days</strong> from move-out, and any amount kept must be explained in an itemized list. Keeping money in <strong>bad faith</strong> exposes the landlord to <strong>$100 plus three times the wrongfully withheld amount, plus your attorney's fees</strong> (Property Code 92.109). Repair requests should be in writing; once the landlord receives proper notice of a health or safety condition, it must make a diligent effort to fix it (92.056). For Plano renters, an eviction (forcible detainer) suit is filed in the <strong>Collin County Justice of the Peace courts</strong>, and <strong>Senate Bill 38</strong>, effective January 1, 2026, shortened the time a tenant has to respond after being served.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function PlanoPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — Know Your Deadlines</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Cap in Plano: Protect Yourself With Paperwork</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Texas preempts local rent control, so nothing limits the size of a Plano rent increase, and a landlord can raise the rent or decline to renew at the end of a term with proper notice. Your protection is the lease and Property Code Chapter 92. Document everything — put repair requests and notices in writing, keep dated copies, and photograph the unit at move-in and move-out. And because SB 38 (effective January 1, 2026) shortened the eviction response window, contact Legal Aid of NorthWest Texas immediately if you're served.
+                    No Plano ordinance can limit how much the rent goes up, because Texas preempts local rent control. At the end of a term, the landlord may raise the rent or choose not to renew, provided proper notice is given. Your leverage is documentation: written repair requests, dated copies of every notice, and photos of the unit at move-in and move-out. If you are served with eviction papers, contact Legal Aid of NorthWest Texas right away, because SB 38 shortened the response window.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function PlanoPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Plano-Specific Notes: Courts, City Offices, and Lease Checks</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Plano sits in <strong>Collin County</strong>, so an eviction (forcible detainer) filed against a Plano tenant is heard in the <strong>Collin County Justice of the Peace Courts</strong>, not in Dallas or Tarrant County. If you are served, check the precinct and hearing date on the citation and calendar the response deadline right away, because SB 38 shortened that window.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    For problems with the physical condition of a rental, the city's <strong>Property Standards</strong> division inspects residential properties for compliance with Plano's codes and takes complaints online through Fix It Plano, by phone at 972-208-8150, or in person at the Neighborhood Services office. A city inspection record can be useful evidence alongside your written repair requests to the landlord. The city's housing and community services office also points renters to rental-assistance referrals.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Free legal help for income-eligible Collin County tenants is available from <strong>Legal Aid of NorthWest Texas</strong>, and the Collin County Bar Association runs a lawyer referral service. Before signing, check the lease for repair waivers, "non-refundable" deposit language, and lockout clauses, all of which conflict with Chapter 92 protections.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="plano" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_plano_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function PlanoPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

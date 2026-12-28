@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -21,19 +23,19 @@ export const metadata: Metadata = buildMetadata({
 const faqItems = [
   {
     q: "Is there rent control in Riverside?",
-    a: "There is no local rent-control ordinance in Riverside, but California's statewide AB 1482 applies to most units. It caps annual increases at 5% plus regional CPI, never above 10%, allows only one increase per 12-month period, and requires just cause to end a tenancy after 12 months. Many newer buildings and individually owned single-family homes are exempt if the landlord gave the required exemption notice.",
+    a: "Riverside has no local rent-control ordinance. Statewide AB 1482 caps most covered increases at 5% plus regional CPI, never above 10%, and generally requires just cause after 12 months.",
   },
   {
-    q: "Does my landlord need a reason to evict me?",
-    a: "After you have lived in the unit 12 months, yes — AB 1482 requires just cause. At-fault reasons (non-payment, breach) and no-fault reasons (owner move-in, substantial remodel, withdrawal from the market) are recognized, and no-fault terminations require a relocation payment of one month's rent. A termination with no stated cause on a covered unit is a red flag.",
+    q: "Who helps Riverside tenants facing eviction?",
+    a: "Inland Counties Legal Services (ICLS) and California Rural Legal Assistance help income-eligible tenants. The Fair Housing Council of Riverside County offers counseling, and Riverside Superior Court Self-Help has response forms.",
   },
   {
-    q: "How much can my deposit be and when is it returned?",
-    a: "California caps the security deposit at one month's rent (AB 12, effective July 2024), and the landlord must return it within 21 days of move-out with an itemized statement of any deductions. Deductions for ordinary wear and tear are not allowed. These statewide rules apply in Riverside.",
+    q: "How much can a Riverside landlord charge for a deposit?",
+    a: "Most deposits are capped at one month's rent under Civil Code 1950.5 and must be returned within 21 days with an itemized statement.",
   },
   {
-    q: "Can I get free legal help in Riverside?",
-    a: "Yes. Inland Counties Legal Services (ICLS) and California Rural Legal Assistance provide free civil legal aid for income-eligible Riverside County tenants, including eviction defense and AB 1482 disputes. The Fair Housing Council of Riverside County offers counseling and mediation, and the Riverside Superior Court Self-Help center has forms for responding to an eviction.",
+    q: "When does just cause apply in Riverside?",
+    a: "Under AB 1482, just cause is generally required to end a covered tenancy after the tenant has lived in the unit 12 months.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "AB 1482 caps most annual increases at 5% plus regional CPI, never above 10%, with one increase per 12-month period.",
-                      "Just cause is required to end a tenancy after the tenant has lived in the unit 12 months.",
-                      "No-fault terminations (owner move-in, substantial remodel, withdrawal) require proper notice and relocation assistance of one month's rent.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "AB 1482-exempt units require a written notice of exemption; without it, the protections generally still apply.",
-                      "The landlord must maintain the unit under the implied warranty of habitability.",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Riverside renters do not have a city rent board. On covered units, AB 1482 limits the annual increase to 5% plus regional CPI, never above 10%.",
+  "Only one increase is permitted in a 12-month period when AB 1482 applies.",
+  "Just cause is generally required to end a covered tenancy after 12 months.",
+  "A no-fault termination for owner move-in, substantial remodel, or withdrawal from the market requires notice and one month's rent as relocation assistance.",
+  "Security deposits are generally capped at one month's rent and returned within 21 days with an itemized statement.",
+  "Written notice of at least 24 hours is generally required before the landlord enters.",
+  "Without the written exemption notice, a claimed AB 1482 exemption generally does not remove the cap or just-cause rules.",
+  "Retaliation and self-help evictions, including lockouts and utility shutoffs, are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AB 1482 cap (5% + CPI, max 10%) where the unit is covered.",
-                      "A termination with no stated cause after 12 months, where just cause is required.",
-                      "A no-fault termination missing the required relocation payment of one month's rent.",
-                      "A claimed AB 1482 exemption with no written exemption notice ever provided.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "A Riverside increase above the AB 1482 cap where the unit is covered.",
+  "An end-of-tenancy notice after 12 months that gives no just cause.",
+  "A no-fault termination that omits relocation assistance of one month's rent.",
+  "An exemption claim with no written exemption notice.",
+  "A deposit above one month's rent, or deductions for ordinary wear.",
+  "Threats to lock a tenant out or shut off utilities.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function RiversidePage() {
                 Riverside Tenant Rights: AB 1482, Just Cause &amp; Deposits
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Riverside has no local rent ordinance, so California's statewide AB 1482 caps most rent increases and requires just cause after 12 months. The statewide deposit and entry rules give Inland Empire renters firm protections.
+                Riverside has no local rent ordinance. Inland Empire renters rely on California AB 1482, and Inland Counties Legal Services is a local source of eviction help.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/riverside" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function RiversidePage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No local rent ordinance</strong> — California's <strong>AB 1482</strong> caps most increases at <strong>5% + CPI, up to 10%</strong>.",
-                  "<strong>Just cause</strong> is required to end most tenancies after 12 months.",
-                  "AB 1482 covers most rentals at least <strong>15 years old</strong>; many newer units and single-family homes are exempt.",
-                  "Security deposits are capped at <strong>one month's rent</strong> statewide (AB 12), returnable in 21 days.",
-                  "No-fault terminations require <strong>relocation assistance</strong> of one month's rent.",
+                  "Riverside has <strong>no local rent ordinance</strong>.",
+                  "AB 1482 caps most covered increases at <strong>5% + CPI, up to 10%</strong>.",
+                  "<strong>Inland Counties Legal Services</strong> helps income-eligible Riverside County tenants.",
+                  "The Fair Housing Council of Riverside County offers counseling.",
+                  "Riverside Superior Court Self-Help has unlawful-detainer forms.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_riverside_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">AB 1482 in Riverside</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Riverside has no local rent-control ordinance, so the statewide <strong>AB 1482 Tenant Protection Act</strong> is the main limit on rent increases: most covered units are capped at <strong>5% plus regional CPI, never above 10%</strong> (confirm the current figure, which runs roughly 8–9% depending on the CPI release), with only one increase per 12-month period. AB 1482 covers most rentals at least 15 years old; many newer buildings and individually owned single-family homes are exempt, provided the landlord gives the required written exemption notice.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    AB 1482 also requires <strong>just cause</strong> to end a tenancy after 12 months. No-fault terminations (owner move-in, substantial remodel, withdrawal from the market) require proper notice and a <strong>relocation payment of one month's rent</strong>. California's statewide deposit and entry rules apply on top: deposits are capped at one month's rent and must be returned within 21 days with an itemized statement.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Riverside Renters Under Statewide Law</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Riverside has not adopted a local rent-control ordinance. California's AB 1482 is therefore the main cap: most covered units are limited to 5% plus regional CPI, never above 10%, with one increase per 12-month period.</p>
+                  <p className="text-slate-700 leading-relaxed">After a tenant has lived in a covered Riverside unit for 12 months, just cause is generally required to end the tenancy. No-fault terminations require proper notice and relocation assistance of one month's rent. Riverside Superior Court Self-Help has forms for responding to an unlawful detainer.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function RiversidePage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Riverside-Specific Notes: Courts and Local Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Riverside has no local rent ordinance, so statewide AB 1482 is the main limit on rent increases and no-cause terminations.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Inland Counties Legal Services (ICLS)</strong> and <strong>California Rural Legal Assistance</strong> provide free civil legal aid for income-eligible tenants. The <strong>Fair Housing Council of Riverside County</strong> offers counseling and discrimination complaint help.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Riverside Superior Court Self-Help</strong> provides guidance and forms for responding to an unlawful detainer.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="riverside" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_riverside_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function RiversidePage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

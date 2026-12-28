@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my East Palo Alto rent go up in 2026?",
-    a: "If your unit is covered, the landlord may raise the rent only by the Annual General Adjustment of 2.0% for July 1, 2026 through June 30, 2027, once per 12-month period. No increase in any 12-month period may exceed the 10% ceiling, even if the landlord is applying banked adjustments. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in East Palo Alto?",
+    a: "Covered units have a low yearly Annual General Adjustment and a hard 10% ceiling, administered by the elected Rent Stabilization Board.",
   },
   {
-    q: "What are banked rent increases in East Palo Alto?",
-    a: "If a landlord does not take the full Annual General Adjustment in a year, the unused amount can be banked. East Palo Alto lets landlords carry forward up to three unused AGAs and apply them later — but any increase in a 12-month period, banked amounts included, still cannot exceed the 10% ceiling.",
+    q: "Does East Palo Alto require just cause?",
+    a: "Yes. Covered units have just-cause eviction protection.",
   },
   {
-    q: "Is my unit rent-controlled in East Palo Alto?",
-    a: "The ordinance generally covers units that received a certificate of occupancy before January 1, 1988. Newer buildings and single-family homes or condos exempt under Costa-Hawkins are usually outside the local cap, but AB 1482 and the city's just-cause rules still apply to most of them. The Rent Stabilization Board can confirm your unit's status.",
+    q: "Who can help East Palo Alto tenants?",
+    a: "The Rent Stabilization Board, Community Legal Services in East Palo Alto, Bay Area Legal Aid, and Project Sentinel.",
   },
   {
-    q: "Can I be evicted without a reason in East Palo Alto?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict and lists the allowed grounds. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and relocation assistance. An eviction notice stating no just cause on a covered unit is defective, and you can raise it with the Rent Stabilization Board.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only by the Annual General Adjustment — 2.0% for July 1, 2026 through June 30, 2027 — once per 12-month period.",
-                      "No increase in any 12-month period may exceed the 10% ceiling, even using banked adjustments.",
-                      "Landlords can bank up to three unused AGAs and apply them later, subject to the 10% ceiling.",
-                      "Just cause is required to evict a tenant from a covered unit, and the ordinance lists the allowed grounds.",
-                      "No-fault evictions (owner move-in, withdrawal, demolition) require proper notice and relocation assistance.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the Rent Stabilization Board over unlawful increases and decreased housing services.",
+  "East Palo Alto's elected Rent Stabilization Board administers local rent control.",
+  "Covered units are limited to a low yearly Annual General Adjustment.",
+  "A hard 10% ceiling applies.",
+  "Just-cause eviction protection applies to covered units.",
+  "Rent Stabilization Program counselors can help tenants.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Landlords generally must give at least 24 hours' written notice before entering.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AGA (2.0% for 2026–27) on a covered unit, with no Board authorization.",
-                      "A total increase above the 10% ceiling in any 12-month period, even counting banked adjustments.",
-                      "More than one rent increase in a 12-month period.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A no-fault eviction missing required notice or relocation assistance.",
+  "An East Palo Alto increase above the Annual General Adjustment on a covered unit.",
+  "An increase above the hard 10% ceiling.",
+  "An eviction without just cause.",
+  "A deposit above one month's rent.",
+  "A deposit withheld past 21 days without an itemized statement.",
+  "A lockout or utility shutoff instead of court.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function EastPaloAltoPage() {
                 East Palo Alto Tenant Rights: Rent Stabilization &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                East Palo Alto has one of the Peninsula's strongest rent-control systems, run by an elected Rent Stabilization Board. Covered units have a low yearly Annual General Adjustment, a hard 10% ceiling, and just-cause eviction protection.
+                East Palo Alto's elected Rent Stabilization Board runs one of the Peninsula's stronger rent-control systems. Covered units have a low yearly Annual General Adjustment, a hard 10% ceiling, and just-cause eviction protection.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/east-palo-alto" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function EastPaloAltoPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "East Palo Alto's <strong>Rent Stabilization Board</strong> caps increases on covered units through a yearly <strong>Annual General Adjustment (AGA)</strong>.",
-                  "The <strong>2026–27 AGA is 2.0%</strong>, effective July 1, 2026 through June 30, 2027.",
-                  "No increase in any 12-month period may exceed a <strong>10% ceiling</strong>.",
-                  "Landlords can bank up to <strong>three</strong> unused AGAs and apply them later, subject to the 10% ceiling.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "An elected <strong>Rent Stabilization Board</strong> runs East Palo Alto's program.",
+                  "Covered units have a low yearly <strong>Annual General Adjustment</strong>.",
+                  "There is a hard <strong>10% ceiling</strong>.",
+                  "Just-cause eviction protection applies.",
+                  "CLSEPA is a local legal-aid source.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_east_palo_alto_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Rent Stabilization &amp; Just Cause Ordinance</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    East Palo Alto's <strong>Rent Stabilization and Just Cause for Eviction Ordinance</strong>, enforced by an elected Rent Stabilization Board, caps rent increases on covered units. The Board sets a yearly <strong>Annual General Adjustment (AGA)</strong>: for <strong>July 1, 2026 through June 30, 2027 it is 2.0%</strong> (following 2.2% the prior year). The ordinance generally covers units that received a certificate of occupancy before January 1, 1988.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    No rent increase in any 12-month period may exceed a hard <strong>10% ceiling</strong>, and landlords can bank up to <strong>three</strong> unused AGAs to apply later, still subject to that ceiling. Newer units and those exempt under the state Costa-Hawkins Act fall instead under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while East Palo Alto's just-cause eviction rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">East Palo Alto Rent Stabilization Board</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">East Palo Alto has a local rent-control system run by an elected Rent Stabilization Board. Covered units have a low yearly Annual General Adjustment and a hard 10% ceiling.</p>
+                  <p className="text-slate-700 leading-relaxed">Just-cause eviction protection applies to covered units. Community Legal Services in East Palo Alto, Bay Area Legal Aid, Project Sentinel, and Rent Stabilization Program counselors can help.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function EastPaloAltoPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">East Palo Alto-Specific Notes: Rent Board and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    East Palo Alto's elected Rent Stabilization Board runs the local program. Covered units have a low yearly Annual General Adjustment, a hard 10% ceiling, and just-cause eviction protection.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Community Legal Services in East Palo Alto (CLSEPA)</strong> provides legal help to tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Project Sentinel</strong> and <strong>Bay Area Legal Aid</strong> also assist renters.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="east-palo-alto" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_east_palo_alto_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function EastPaloAltoPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

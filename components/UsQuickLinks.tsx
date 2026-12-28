@@ -136,7 +136,7 @@ export function UsCityQuickLinks({ state, stateHref, currentHref }: { state: str
           { label: "All U.S. states", href: "/united-states" },
         ]}
       />
-      <Row title="Other cities" links={US_CITY_GUIDES.filter((c) => c.href !== currentHref)} />
+      <Row title={`Other ${state} cities`} links={US_CITY_GUIDES.filter((c) => c.href !== currentHref && c.href.startsWith(stateHref + "/"))} />
     </nav>
   );
 }

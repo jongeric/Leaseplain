@@ -7,6 +7,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import ArticleSchema from "@/components/ArticleSchema";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { buildMetadata } from "@/lib/seo";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
@@ -25,7 +26,7 @@ export default function ApartmentLeaseGuidePage() {
         description="Types of apartment rentals, standard lease clauses explained, and how to vet a landlord before signing. A complete guide for apartment renters in Canada and the US."
         url="https://leaseplain.com/resources/apartment-lease-guide"
         datePublished="2026-05-06"
-        dateModified="2026-05-15"
+        dateModified="2026-12-26"
         keywords={["apartment lease guide", "renting an apartment", "apartment lease clauses", "tenant guide Canada"]}
       />
       <BreadcrumbSchema items={[
@@ -206,6 +207,9 @@ export default function ApartmentLeaseGuidePage() {
                   { q: "How do I know if an apartment is a legal rental unit?", a: "Ask the landlord for a certificate of occupancy or check with local municipal zoning. Illegal units (e.g., unpermitted basement apartments) may lack fire safety features. You still have tenant rights in illegal units, but the safety risk is real." }
                 ]} />
               </div>
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
       <Footer />
     </div>

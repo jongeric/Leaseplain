@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Alameda rent go up in 2026?",
-    a: "If your unit is covered by Alameda's rent ordinance, the landlord may raise the rent only by the Annual General Adjustment of 2.7% for September 1, 2026 through August 31, 2027 (70% of regional CPI), once per 12-month period. Even using banked increases, the most that can be charged this cycle is 5.7%. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in Alameda?",
+    a: "On covered units, Alameda's Rent Program sets a yearly Annual General Adjustment tied to CPI within a 1% to 5% band.",
   },
   {
-    q: "Is my unit rent-controlled in Alameda?",
-    a: "Alameda's cap generally covers units at multi-unit properties (two or more units on a legal lot) built before February 1995. Single-family homes, condos, and newer construction are usually outside the local cap, but AB 1482 and the city's just-cause rules still apply to most of them. The Alameda Rent Program can confirm your unit's status.",
+    q: "Does Alameda require just cause to evict?",
+    a: "Yes. Under Alameda's ordinance, every eviction needs just cause.",
   },
   {
-    q: "What is the banking limit in Alameda?",
-    a: "If a landlord does not take the full Annual General Adjustment in a year, the unused amount can be banked. But even using banked increases, the total charged in a 12-month period cannot exceed the AGA plus 3% — which works out to 5.7% for the 2026–27 cycle.",
+    q: "Who can help Alameda tenants?",
+    a: "The Alameda Rent Program, ECHO Housing, Centro Legal de la Raza, Bay Area Legal Aid, and the Eviction Defense Center.",
   },
   {
-    q: "Can I be evicted without a reason in Alameda?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict and lists the allowed grounds. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and relocation assistance. An eviction notice stating no just cause on a covered unit is defective, and you can raise it with the Rent Program.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only by the Annual General Adjustment — 2.7% for 2026–27 (70% of CPI) — once per 12-month period.",
-                      "The AGA is never more than 5% nor less than 1%, and with banked increases the most that can be charged this cycle is 5.7%.",
-                      "Just cause is required to evict a tenant from a covered unit, and the ordinance lists the allowed grounds.",
-                      "No-fault evictions (owner move-in, withdrawal, substantial repairs) require proper notice and relocation assistance.",
-                      "For new tenancies starting on or after August 6, 2026, landlords may not charge fees for utilities that are not separately metered.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Tenants can petition the Rent Program over unlawful increases and decreased housing services.",
+  "Alameda's Rent Program runs the yearly Annual General Adjustment for covered units.",
+  "That adjustment is tied to CPI, with a floor of 1% and a ceiling of 5%.",
+  "Every eviction needs just cause under Alameda's ordinance.",
+  "The Alameda Rent Program is the local office for rent and eviction questions.",
+  "Units outside local coverage may still be covered by statewide AB 1482.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Landlords generally must give at least 24 hours' written notice before entering.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the AGA (2.7% for 2026–27) on a covered unit, with no Rent Program authorization.",
-                      "A total increase above 5.7% this cycle, even counting banked increases.",
-                      "More than one rent increase in a 12-month period.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A fee for non-separately-metered utilities on a new tenancy starting on or after August 6, 2026.",
+  "An Alameda increase above the Annual General Adjustment on a covered unit.",
+  "An increase outside the 1% to 5% band the ordinance uses.",
+  "An eviction notice that states no just cause.",
+  "A deposit above one month's rent.",
+  "A deposit withheld past 21 days without an itemized statement.",
+  "A lockout or utility shutoff instead of a court case.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function AlamedaPage() {
                 Alameda Tenant Rights: Rent Control &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Alameda's rent ordinance caps increases on covered units through a yearly Annual General Adjustment, run by the city's Rent Program. The cap is tied to CPI with a 1%-to-5% band, and every eviction needs just cause.
+                Alameda's Rent Program runs a yearly Annual General Adjustment for covered units. The cap is tied to CPI within a 1% to 5% band, and every eviction needs just cause.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/alameda" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function AlamedaPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Alameda's <strong>Rent Program</strong> caps increases on covered units through a yearly <strong>Annual General Adjustment (AGA)</strong>.",
-                  "The <strong>2026–27 AGA is 2.7%</strong> (70% of CPI), effective September 1, 2026 through August 31, 2027.",
-                  "The AGA is never more than <strong>5%</strong> nor less than <strong>1%</strong>, and with banking the most this cycle is <strong>5.7%</strong>.",
-                  "Landlords may raise rent only <strong>once per 12 months</strong>, and <strong>just cause</strong> is required to evict.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Alameda's <strong>Rent Program</strong> administers the local rent ordinance.",
+                  "Covered increases follow a yearly <strong>Annual General Adjustment</strong>.",
+                  "The cap is tied to CPI within a <strong>1% to 5%</strong> band.",
+                  "Every eviction needs <strong>just cause</strong>.",
+                  "ECHO Housing and Centro Legal de la Raza are local help sources.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_alameda_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Alameda Rent Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Alameda's rent ordinance, administered by the city's <strong>Rent Program</strong>, caps annual increases on covered units through an <strong>Annual General Adjustment (AGA)</strong> set under Alameda Municipal Code 6-58.60. The AGA equals <strong>70% of the change in regional CPI</strong>, within a band that is never more than 5% nor less than 1%; for <strong>September 1, 2026 through August 31, 2027 it is 2.7%</strong>. The cap applies to units at multi-unit properties (two or more units on a legal lot) built before February 1995.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    A landlord may raise the rent only <strong>once in any 12-month period</strong>, and even using banked increases the most that can be charged this cycle is <strong>5.7%</strong> (the AGA plus 3%). <strong>Just cause</strong> is required to evict a covered tenant. Units the local ordinance does not cover fall under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Alameda's just-cause rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Alameda Rent Program and the Annual General Adjustment</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Alameda's rent ordinance caps increases on covered units through a yearly Annual General Adjustment, administered by the city's Rent Program. The adjustment is tied to CPI within a band of 1% to 5%.</p>
+                  <p className="text-slate-700 leading-relaxed">Every eviction in Alameda needs just cause under the local ordinance. ECHO Housing, Centro Legal de la Raza, Bay Area Legal Aid, and the Eviction Defense Center can help East Bay tenants.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function AlamedaPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Alameda-Specific Notes: Rent Program and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Alameda's Rent Program administers the yearly Annual General Adjustment. The cap is tied to CPI within a 1% to 5% band, and every eviction needs just cause.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>ECHO Housing</strong> and <strong>Centro Legal de la Raza</strong> help East Bay tenants.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Bay Area Legal Aid</strong> and the <strong>Eviction Defense Center</strong> also assist with eviction defense.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="alameda" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_alameda_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function AlamedaPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Antioch rent go up in 2026?",
-    a: "If your unit is covered by Antioch's Rent Stabilization Ordinance, the landlord may raise the rent only by the lower of 3% or 60% of the regional CPI change, once per 12-month period. Recent CPI-based caps have landed around 2%, but the city republishes the figure periodically, so confirm the current number with the Rent Program. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in Antioch?",
+    a: "Under Antioch's 2022 Rent Stabilization Ordinance, covered increases are capped at the lower of 3% or 60% of CPI.",
   },
   {
-    q: "Is my unit rent-stabilized in Antioch?",
-    a: "Antioch's ordinance generally covers units built before February 1, 1995, and excludes single-family homes, condos, government-owned and below-market units, dorms, and care facilities. Units outside the local cap are still limited by California's AB 1482. The City of Antioch Rent Program can confirm your unit's status.",
+    q: "Does Antioch require just cause?",
+    a: "Yes. The ordinance includes just-cause eviction protection.",
   },
   {
-    q: "How often can my landlord raise the rent?",
-    a: "Once per 12-month period for covered units. Antioch's ordinance requires at least 12 months between increases, and each increase is capped at the lower of 3% or 60% of CPI. A second increase within the same 12 months, or an increase above the cap, is a red flag you can raise with the Rent Program.",
+    q: "Who can help Antioch tenants?",
+    a: "The City of Antioch Rent Program, Bay Area Legal Aid, ECHO Housing, and the Eviction Defense Center.",
   },
   {
-    q: "Can I be evicted without a reason in Antioch?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict. No-fault evictions, such as an owner move-in or withdrawal of the unit, require proper notice and relocation assistance. Self-help evictions — lockouts or utility shutoffs — are illegal, and only a court can carry out an eviction.",
+    q: "What is the deposit limit?",
+    a: "Most deposits are capped at one month's rent and returned within 21 days with an itemized statement.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only by the lower of 3% or 60% of CPI — recently around 2% — once per 12-month period.",
-                      "The ordinance requires at least 12 months between rent increases.",
-                      "Just cause is required to evict a tenant from a covered unit.",
-                      "No-fault evictions (owner move-in, withdrawal, substantial repairs) require proper notice and relocation assistance.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Units the local ordinance does not cover are still limited by AB 1482 (5% plus local CPI, capped at 10%).",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Antioch's 2022 Rent Stabilization Ordinance caps covered increases at the lower of 3% or 60% of CPI.",
+  "That formula is one of the tighter caps in the Bay Area.",
+  "Just-cause eviction protection applies to covered units.",
+  "The City of Antioch Rent Program administers the local rules.",
+  "Most security deposits are capped at one month's rent and returned within 21 days.",
+  "Entry generally requires at least 24 hours' written notice.",
+  "Units outside local coverage may still fall under AB 1482.",
+  "Self-help lockouts are prohibited.",
 ];
 
 const redFlags = [
-                      "An annual increase above the current cap (the lower of 3% or 60% of CPI — recently around 2%) on a covered unit.",
-                      "More than one rent increase in a 12-month period.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A no-fault eviction missing required notice or relocation assistance.",
-                      "Threats of lockout or utility shutoff — illegal self-help eviction.",
+  "An Antioch increase above the lower of 3% or 60% of CPI on a covered unit.",
+  "An eviction without just cause.",
+  "A deposit above one month's rent.",
+  "A deposit not returned within 21 days with an itemized statement.",
+  "A termination notice that ignores the local just-cause rule.",
+  "A lockout or utility shutoff.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function AntiochPage() {
                 Antioch Tenant Rights: Rent Stabilization &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Antioch adopted a Rent Stabilization Ordinance in 2022 that caps increases on covered units at the lower of 3% or 60% of CPI — one of the tighter caps in the Bay Area — with just-cause eviction protection.
+                Antioch adopted a Rent Stabilization Ordinance in 2022. Covered increases are capped at the lower of 3% or 60% of CPI, with just-cause eviction protection.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/antioch" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function AntiochPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Antioch's <strong>Rent Stabilization Ordinance</strong> (effective November 2022) caps increases on covered units at the <strong>lower of 3% or 60% of CPI</strong>.",
-                  "Recent CPI-based caps have landed around <strong>2%</strong> — the city republishes the figure periodically.",
-                  "Landlords may raise rent only once per <strong>12 months</strong>.",
-                  "<strong>Just cause</strong> is required to evict from covered units.",
-                  "Newer or exempt units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%).",
+                  "Antioch adopted rent stabilization in <strong>2022</strong>.",
+                  "Covered increases are capped at the <strong>lower of 3% or 60% of CPI</strong>.",
+                  "Just-cause eviction protection applies.",
+                  "The City of Antioch Rent Program is the local office.",
+                  "ECHO Housing helps East Bay tenants.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_antioch_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Rent Stabilization Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Antioch adopted a <strong>Rent Stabilization Ordinance</strong>, effective November 2022, that caps annual rent increases on covered units at the <strong>lower of 3% or 60% of the change in the San Francisco–Oakland–Hayward CPI</strong>. Because the CPI-based figure has been low, recent caps have landed around <strong>2%</strong> — the city republishes the exact figure periodically, so confirm the current number with the Rent Program. The ordinance requires at least 12 months between increases.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    The ordinance generally covers units built before February 1, 1995, and excludes single-family homes, condominiums, government-owned and below-market units, dorms, and care facilities. It also provides <strong>just cause</strong> for eviction on covered units. Units the local ordinance does not cover fall under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Antioch's just-cause rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Antioch's 2022 Rent Stabilization Ordinance</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Antioch adopted a Rent Stabilization Ordinance in 2022. On covered units, increases are capped at the lower of 3% or 60% of CPI, one of the tighter caps in the Bay Area.</p>
+                  <p className="text-slate-700 leading-relaxed">The ordinance also requires just cause to evict. The City of Antioch Rent Program, Bay Area Legal Aid, ECHO Housing, and the Eviction Defense Center can help.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function AntiochPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Antioch-Specific Notes: Rent Program and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Antioch adopted a Rent Stabilization Ordinance in 2022 that caps covered increases at the lower of 3% or 60% of CPI, with just-cause eviction protection.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Antioch Rent Program</strong> is the local office.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Bay Area Legal Aid</strong>, <strong>ECHO Housing</strong>, and the <strong>Eviction Defense Center</strong> help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="antioch" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_antioch_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function AntiochPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

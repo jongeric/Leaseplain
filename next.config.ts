@@ -22,6 +22,9 @@ const nextConfig: NextConfig = {
     });
     return [
       { source: "/how-to-read-a-lease", destination: "/resources/how-to-read-a-lease", permanent: true },
+      // G07: duplicate URLs indexed over canonicals
+      { source: "/how-leaseplain-works", destination: "/how-it-works", statusCode: 301 },
+      { source: "/legal-disclaimer", destination: "/disclaimer", statusCode: 301 },
       // tenant-rights/<province> pages were never built; content lives at /canada/<province>
       toProvinceHub("manitoba"),
       toProvinceHub("nova-scotia"),
@@ -89,6 +92,13 @@ const nextConfig: NextConfig = {
       { source: "/dashboard", headers: noStorePrivate },
       { source: "/dashboard/:path*", headers: noStorePrivate },
       { source: "/analysis/:path*", headers: noStorePrivate },
+      // G08: keep /login out of search indexes
+      {
+        source: "/login",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex, follow" },
+        ],
+      },
     ];
   },
 };

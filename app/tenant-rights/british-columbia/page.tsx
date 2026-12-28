@@ -9,12 +9,13 @@ import FAQAccordion from "@/components/FAQAccordion";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = buildMetadata({
-  title: "BC Tenant Rights: Residential Tenancy Act Guide (2026) | LeasePlain",
-  description: "Your rights as a BC tenant under the Residential Tenancy Act: deposits, rent increases (2.2% for 2027), notice to end a tenancy, evictions and RTB disputes.",
+  title: "BC Tenant Rights: Residential Tenancy Act Guide (2026)",
+  description: "Your rights as a BC tenant under the Residential Tenancy Act: deposit caps, 2.2% rent cap, eviction notice rules, repairs, and RTB disputes.",
   path: "/tenant-rights/british-columbia",
   keywords: ["BC tenant rights", "Residential Tenancy Act BC", "landlord and tenant act BC", "renter rights BC", "RTB British Columbia"],
 });
@@ -70,7 +71,7 @@ export default function BritishColumbiaTenantRightsPage() {
         description="Your rights as a BC tenant under the Residential Tenancy Act: deposits, rent increases (2.2% for 2027), notice to end a tenancy, evictions and RTB disputes."
         url="https://leaseplain.com/tenant-rights/british-columbia"
         datePublished="2026-05-06"
-        dateModified="2026-12-14"
+        dateModified="2026-12-26"
         keywords={["BC tenant rights", "Residential Tenancy Act BC", "landlord and tenant act BC", "renter rights BC", "RTB British Columbia"]}
       />
       <BreadcrumbSchema items={[
@@ -113,6 +114,8 @@ export default function BritishColumbiaTenantRightsPage() {
               Act) sets your rights as a tenant. Your landlord can take a deposit of up to half a
               month&apos;s rent, raise rent once a year (by up to 2.2% in 2027), and end your tenancy only
               for a reason the Act allows. The Residential Tenancy Branch (RTB) decides disputes.
+              For key BC numbers, calculators, and city guides, visit our{" "}
+              <Link href="/canada/british-columbia" className="text-blue-600 hover:underline">Renting in BC hub</Link>.
             </p>
           </div>
         </section>
@@ -293,6 +296,9 @@ export default function BritishColumbiaTenantRightsPage() {
           </div>
         </section>
         <ReviewedBy path="/tenant-rights/british-columbia" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="residential tenancy statutes and tribunal rules" />
+        </div>
       </main>
 
       <Footer />

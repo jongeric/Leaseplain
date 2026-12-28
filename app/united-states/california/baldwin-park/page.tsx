@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "How much can my Baldwin Park rent go up in 2026?",
-    a: "If your unit is covered by Baldwin Park's Rent Stabilization Ordinance, the landlord may raise the rent only by the lower of 5% or the April-to-April CPI change — which is 3.7% for increases effective August 1, 2026 — with a 1% floor. Units under AB 1482 can instead rise up to 5% plus local CPI, capped at 10%.",
+    q: "How much can rent go up in Baldwin Park?",
+    a: "On units covered by Baldwin Park's Rent Stabilization Ordinance, the cap is the lower of 5% or CPI, and it resets each August.",
   },
   {
-    q: "When does the cap change?",
-    a: "Baldwin Park's cap resets each August, based on the April-to-April change in the Los Angeles–Long Beach–Anaheim CPI. For August 1, 2026 the cap is 3.7%. Landlords may take only one increase per 12-month period, and may always raise at least 1% even when CPI is lower.",
+    q: "Who decides Baldwin Park relocation disputes?",
+    a: "Just-cause eviction and relocation protections under the ordinance are decided by a hearing officer. The City of Baldwin Park Rent Stabilization Program can explain the process.",
   },
   {
-    q: "Is my unit rent-stabilized in Baldwin Park?",
-    a: "The ordinance generally covers units built before January 1, 1995. Single-family homes, condos, and newer buildings are usually outside the local cap, but AB 1482 and the city's just-cause rules still apply to most of them. The City of Baldwin Park's Rent Stabilization program can confirm your unit's status.",
+    q: "Where can Baldwin Park tenants get help?",
+    a: "Housing Rights Center, the Legal Aid Foundation of Los Angeles, and Neighborhood Legal Services of LA County help tenants. California Courts Self-Help has eviction response forms.",
   },
   {
-    q: "Can I be evicted without a reason in Baldwin Park?",
-    a: "Not from a covered unit. The ordinance requires just cause to evict and lists the allowed grounds, and a hearing officer decides just-cause petitions. No-fault evictions require proper notice and relocation assistance. Self-help evictions — lockouts or utility shutoffs — are illegal, and only a court can carry out an eviction.",
+    q: "Does statewide law still matter in Baldwin Park?",
+    a: "Yes. Units not covered by the local ordinance may still be covered by AB 1482, and statewide deposit and entry rules apply.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Covered units may be raised only by the lower of 5% or CPI — 3.7% for increases effective August 1, 2026 — with a 1% floor.",
-                      "The cap resets each August based on the April-to-April CPI change.",
-                      "Just cause is required to evict a tenant from a covered unit, and the ordinance lists the allowed grounds.",
-                      "No-fault evictions require proper notice and relocation assistance; a hearing officer decides just-cause petitions.",
-                      "Security deposits are capped at one month's rent under California Civil Code 1950.5 (AB 12, effective July 2024), returnable within 21 days with an itemized statement.",
-                      "Landlords must give at least 24 hours' written notice before entering for repairs, inspections, or showings (Civil Code 1954).",
-                      "Units the local ordinance does not cover are still limited by AB 1482 (5% plus local CPI, capped at 10%).",
-                      "Retaliation and self-help evictions (lockouts, utility shutoffs) are prohibited.",
+  "Baldwin Park's Rent Stabilization Ordinance limits covered increases to the lower of 5% or CPI.",
+  "The allowable increase resets each August.",
+  "Just-cause eviction protections apply to covered units.",
+  "Relocation protections under the ordinance are decided by a hearing officer.",
+  "The City of Baldwin Park Rent Stabilization Program is the local contact for ordinance questions.",
+  "Most security deposits are capped at one month's rent statewide and returned within 21 days.",
+  "Landlords generally must give at least 24 hours' written notice before entering.",
+  "Lockouts and utility shutoffs are illegal self-help.",
 ];
 
 const redFlags = [
-                      "An annual increase above the current cap (3.7% for August 2026) on a covered unit.",
-                      "More than one rent increase in a 12-month period.",
-                      "An eviction notice that states no just cause on a covered unit.",
-                      "A no-fault eviction missing required notice or relocation assistance.",
-                      "A deposit above one month's rent, or deductions for ordinary wear and tear.",
-                      "A claimed AB 1482 exemption on a newer unit with no written exemption notice.",
+  "A Baldwin Park increase above the lower of 5% or CPI on a covered unit.",
+  "An increase imposed on the wrong side of the August reset.",
+  "A termination without just cause on a covered unit.",
+  "A relocation dispute the landlord refuses to take to the hearing officer.",
+  "A deposit above one month's rent.",
+  "A lockout or utility shutoff instead of a court process.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function BaldwinParkPage() {
                 Baldwin Park Tenant Rights: Rent Stabilization &amp; Just Cause
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Baldwin Park's Rent Stabilization Ordinance caps increases on covered units at the lower of 5% or CPI, with just-cause eviction and relocation protections decided by a hearing officer. The cap resets each August.
+                Baldwin Park's Rent Stabilization Ordinance caps increases on covered units at the lower of 5% or CPI. A hearing officer decides just-cause and relocation disputes, and the cap resets each August.
               </p>
               <UsCityQuickLinks state="California" stateHref="/united-states/california" currentHref="/united-states/california/baldwin-park" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function BaldwinParkPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "Baldwin Park's <strong>Rent Stabilization Ordinance</strong> (Municipal Code Chapter 117) caps increases on covered units at the <strong>lower of 5% or CPI</strong>.",
-                  "The <strong>2026 cap is 3.7%</strong>, effective August 1, 2026; landlords may always raise at least 1%.",
-                  "The cap resets each <strong>August</strong>, based on the April-to-April CPI change.",
-                  "<strong>Just cause</strong> is required to evict, with relocation for no-fault moves and a hearing officer deciding petitions.",
-                  "Newer units follow California's <strong>AB 1482</strong> (5% + CPI, max 10%) while keeping just-cause protection.",
+                  "Baldwin Park caps covered increases at the <strong>lower of 5% or CPI</strong>.",
+                  "The local cap <strong>resets each August</strong>.",
+                  "Just-cause and relocation disputes are decided by a <strong>hearing officer</strong>.",
+                  "The City of Baldwin Park Rent Stabilization Program administers the ordinance.",
+                  "Statewide deposit rules still cap most deposits at one month's rent.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_california_baldwin_park_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">The Rent Stabilization Ordinance &amp; AB 1482</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Baldwin Park's <strong>Rent Stabilization Ordinance</strong> (Baldwin Park Municipal Code Chapter 117) caps annual rent increases on covered units at the <strong>lesser of 5% or the April-to-April change in the Los Angeles–Long Beach–Anaheim CPI</strong>. For increases effective <strong>August 1, 2026 the cap is 3.7%</strong>, and the cap resets each August. Landlords may always raise the rent by at least 1%, even when CPI is lower.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    The ordinance requires <strong>just cause</strong> to end a tenancy, pays <strong>relocation assistance</strong> for no-fault moves, and routes just-cause petitions to a third-party hearing officer. Coverage generally runs to units built before January 1, 1995; newer buildings and those exempt under the state Costa-Hawkins Act fall under California's <strong>AB 1482</strong> (5% plus local CPI, capped at 10%), while Baldwin Park's just-cause rules still protect most tenants.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Baldwin Park's Rent Stabilization Ordinance</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Baldwin Park adopted a local Rent Stabilization Ordinance. On covered units, the allowable increase is the lower of 5% or CPI, and that cap resets each August. Just-cause eviction and relocation protections are decided by a hearing officer.</p>
+                  <p className="text-slate-700 leading-relaxed">The City of Baldwin Park Rent Stabilization Program is the local office for questions about the ordinance. Housing Rights Center, LAFLA, and Neighborhood Legal Services of LA County also help tenants. Units not covered by the local ordinance may still fall under statewide AB 1482.</p>
                 </div>
 
                 <div>
@@ -185,6 +183,22 @@ export default function BaldwinParkPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Baldwin Park-Specific Notes: Rent Program and Help</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Baldwin Park's Rent Stabilization Ordinance caps covered increases at the lower of 5% or CPI, with the cap resetting each August. A hearing officer decides just-cause and relocation protections.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    The <strong>City of Baldwin Park Rent Stabilization Program</strong> is the local office for the ordinance.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    <strong>Housing Rights Center</strong>, the <strong>Legal Aid Foundation of Los Angeles</strong>, and <strong>Neighborhood Legal Services of LA County</strong> help tenants.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="california" citySlug="baldwin-park" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_california_baldwin_park_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function BaldwinParkPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

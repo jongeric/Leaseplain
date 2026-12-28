@@ -9,6 +9,8 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import ReviewedByline from "@/components/ReviewedByline";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -20,20 +22,20 @@ export const metadata: Metadata = buildMetadata({
 
 const faqItems = [
   {
-    q: "Is there rent control in Arlington?",
-    a: "No. Texas law preempts local rent control, so no Arlington ordinance can cap rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Texas Property Code Chapter 92, which governs deposits, repairs, lockouts, retaliation, and eviction.",
+    q: "Can Arlington cap my rent increase?",
+    a: "No. Texas law preempts local rent control, so Arlington has no ordinance capping rent increases. At the end of a lease term the landlord can raise the rent or decline to renew with proper notice. Your protections come from the lease and Texas Property Code Chapter 92, which governs deposits, repairs, lockouts, retaliation, and eviction.",
   },
   {
-    q: "How long does my landlord have to return my deposit?",
-    a: "Within 30 days after you surrender the unit and give a forwarding address, under Texas Property Code 92.103. If the landlord keeps any part of the deposit, they must provide an itemized list of deductions. A landlord who retains the deposit in bad faith is liable for $100 plus three times the wrongfully withheld amount, plus your attorney's fees (92.109).",
+    q: "How long does an Arlington landlord have to return a security deposit?",
+    a: "The landlord has 30 days after you surrender the unit and give a forwarding address, under Texas Property Code 92.103. If any part of the deposit is kept, the landlord must provide an itemized list of deductions. Bad-faith retention makes the landlord liable for $100 plus three times the wrongfully withheld amount, plus attorney's fees (92.109).",
   },
   {
-    q: "What did SB 38 change about evictions?",
-    a: "Senate Bill 38, effective January 1, 2026, changed the Texas eviction process, including the timeline for a tenant to respond after being served — the window is short. If you receive a notice to vacate or eviction papers in Arlington, don't wait: contact Legal Aid of NorthWest Texas and check the current deadline on TexasLawHelp.org, then appear in the Tarrant County Justice of the Peace court for your case.",
+    q: "What does SB 38 mean for an eviction in Arlington?",
+    a: "Senate Bill 38, effective January 1, 2026, changed the Texas eviction process, including the timeline for a tenant to respond after being served, and that window is short. If you receive a notice to vacate or eviction papers in Arlington, contact Legal Aid of NorthWest Texas, check the current deadline on TexasLawHelp.org, and appear in the Tarrant County Justice of the Peace court handling your case.",
   },
   {
-    q: "My landlord won't make repairs — what are my options?",
-    a: "Give written notice and a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). If the landlord fails to act after you follow the steps, you may be able to terminate the lease, have the repair made and deduct the cost, or sue for damages and a rent reduction. Keep copies of all notices, and contact Legal Aid of NorthWest Texas if you need help.",
+    q: "My Arlington landlord won't fix a health or safety problem. What are my options?",
+    a: "Give written notice and a reasonable time to fix conditions that materially affect health or safety (Texas Property Code 92.056). You can also report housing-code problems to Arlington Code Compliance. If the landlord fails to act after you follow the required steps, you may be able to terminate the lease, repair and deduct, or sue for damages and a rent reduction. Keep copies of all notices.",
   },
 ];
 
@@ -49,23 +51,23 @@ const speakableSchema = {
 };
 
 const protections = [
-                      "Security deposits must be refunded within 30 days of move-out, with an itemized list of deductions if any rent was owed (Property Code 92.103–92.104).",
-                      "Bad-faith retention of a deposit makes a landlord liable for $100 plus three times the wrongfully withheld portion, plus attorney's fees (Property Code 92.109).",
-                      "Landlords must make a diligent effort to repair conditions that materially affect health or safety after proper written notice (Property Code 92.056).",
-                      "A tenant who follows the repair-and-remedy steps may be able to terminate, repair and deduct, or sue, depending on the circumstances.",
-                      "Before an eviction suit, the landlord must deliver a written notice to vacate — at least three days unless the lease provides otherwise (Property Code 24.005).",
-                      "SB 38 (effective January 1, 2026) changed the eviction process and shortened the tenant's response window — act fast after being served.",
-                      "Lockouts and utility interruptions as self-help eviction are restricted (Property Code 92.008 and 92.0081).",
-                      "Retaliation against a tenant for requesting repairs or exercising a legal right is prohibited (Property Code 92.331).",
+  "Arlington landlords must refund security deposits within 30 days after move-out and include an itemized list if deductions are made for rent owed (Property Code 92.103–92.104).",
+  "If a landlord keeps deposit money in bad faith, the tenant may recover $100 plus three times the wrongfully withheld portion and attorney's fees (Property Code 92.109).",
+  "Health or safety conditions must be addressed with a diligent repair effort once the landlord receives proper written notice (Property Code 92.056).",
+  "After following the repair-and-remedy steps, a tenant may, depending on the circumstances, end the lease, repair and deduct, or sue.",
+  "An eviction suit must be preceded by a written notice to vacate of at least three days, unless the lease provides a different period (Property Code 24.005).",
+  "SB 38, in effect since January 1, 2026, revised the eviction process and shortened how long tenants have to respond, so act quickly if served.",
+  "Using lockouts or utility interruptions to force a tenant out is restricted by Property Code 92.008 and 92.0081.",
+  "Retaliation for requesting repairs or exercising a legal right is prohibited (Property Code 92.331).",
 ];
 
 const redFlags = [
-                      "A lease that waives the landlord's duty to repair or your Property Code 92.056 remedies — generally unenforceable.",
-                      "A deposit kept past 30 days with no itemized statement of deductions.",
-                      "A \"non-refundable deposit\" — a security deposit is refundable in Texas; a fee labeled to dodge that can still be a deposit.",
-                      "Lease language letting the landlord change the locks or cut off utilities — restricted by Property Code 92.008/92.0081.",
-                      "Deductions for ordinary wear and tear, which the Property Code does not allow.",
-                      "Ignoring an eviction notice — under SB 38 the response window is short, so delay can cost you the case.",
+  "A clause waiving the landlord's duty to repair or your remedies under Property Code 92.056, which is generally unenforceable.",
+  "The deposit still not returned more than 30 days after move-out, with no itemized statement of deductions.",
+  "A so-called \"non-refundable deposit\": Texas security deposits are refundable, even if the fee is labeled otherwise.",
+  "Lease terms that let the landlord change the locks or shut off utilities, which Property Code 92.008 and 92.0081 restrict.",
+  "Deposit deductions for ordinary wear and tear, which the Property Code does not allow.",
+  "Delaying after an eviction notice, because the SB 38 response window is short and delay can cost you the case.",
 ];
 
 const resources = [
@@ -108,7 +110,7 @@ export default function ArlingtonPage() {
                 Arlington Tenant Rights: Deposits, Repairs &amp; Eviction
               </h1>
               <p className="text-lg text-slate-600 max-w-2xl leading-relaxed speakable-summary">
-                Texas has no rent control, but the Property Code gives Arlington renters firm protections on deposits, repairs, and eviction. A 2026 state law, SB 38, changed the eviction timeline — so knowing the rules matters.
+                Arlington renters are covered by Texas Property Code Chapter 92, which sets deposit, repair, and eviction rules, while Texas law stops cities from capping rent. Arlington Code Compliance handles housing-code complaints, and evictions are heard in the Tarrant County Justice of the Peace courts.
               </p>
               <UsCityQuickLinks state="Texas" stateHref="/united-states/texas" currentHref="/united-states/texas/arlington" />
               <div className="mt-8">
@@ -125,22 +127,18 @@ export default function ArlingtonPage() {
               <div className="lg:col-span-2 space-y-12">
 
                 <KeyTakeaways items={[
-                  "<strong>No rent control</strong> in Texas — Property Code Ch. 92 governs deposits, repairs, and eviction.",
-                  "Deposits must be refunded within <strong>30 days</strong> of move-out, with an itemized list of deductions.",
-                  "Bad-faith withholding exposes a landlord to <strong>$100 + 3× the wrongfully withheld amount + attorney's fees</strong>.",
-                  "Landlords must make a <strong>diligent effort to repair</strong> health-and-safety conditions after written notice.",
-                  "A 2026 state law, <strong>SB 38</strong>, changed the eviction process — respond quickly if you're served.",
+                  "Arlington cannot cap rent because <strong>Texas preempts local rent control</strong>; Property Code Chapter 92 covers deposits, repairs, and eviction instead.",
+                  "A landlord has <strong>30 days</strong> after move-out to return the security deposit, with an itemized list of any deductions.",
+                  "Keeping deposit money in bad faith can cost a landlord <strong>$100, triple damages</strong> on the wrongfully withheld amount, and attorney's fees.",
+                  "Written notice triggers the landlord's duty to make a <strong>diligent effort to repair</strong> health-and-safety conditions.",
+                  "<strong>Arlington Code Compliance</strong> handles housing-code complaints, and Tarrant County Justice of the Peace courts hear eviction cases.",
                 ]} />
                 <ContextCta variant="lease-check" ctaId="united_states_texas_arlington_after_takeaways" />
 
                 <div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Texas Property Code Chapter 92 in Arlington</h2>
-                  <p className="text-slate-700 leading-relaxed mb-4">
-                    Arlington renters are governed by <strong>Texas Property Code Chapter 92</strong>, the statewide landlord-tenant law. There is no rent control in Texas, so nothing caps the size of an increase — but Chapter 92 is firm elsewhere. A landlord must refund your security deposit within <strong>30 days</strong> of move-out, and may keep part only with an itemized list of deductions for amounts you actually owe.
-                  </p>
-                  <p className="text-slate-700 leading-relaxed">
-                    A landlord who retains a deposit in <strong>bad faith</strong> is liable for <strong>$100 plus three times the amount wrongfully withheld, plus your attorney's fees</strong> (Property Code 92.109). Chapter 92 also requires a diligent effort to repair conditions affecting health or safety after proper written notice (92.056), restricts lockouts and utility shutoffs, and bars retaliation. A 2026 state law, <strong>Senate Bill 38</strong> (effective January 1, 2026), changed the eviction process and shortened the window to respond, so act quickly if you're served. Arlington eviction cases are heard in the Tarrant County Justice of the Peace courts.
-                  </p>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Arlington Renters and Texas Property Code Chapter 92</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">Rent in Arlington is set by the lease and the market: Texas law prevents cities from adopting rent control, so there is no local percentage limit on increases. The statewide rules in <strong>Texas Property Code Chapter 92</strong> still give Arlington tenants firm rights on security deposits, repairs, lockouts, utility shutoffs, and retaliation.</p>
+                  <p className="text-slate-700 leading-relaxed">The deposit must come back within <strong>30 days</strong> of move-out, and a landlord who keeps any part of it must provide an itemized list of deductions. If the withholding is in <strong>bad faith</strong>, the landlord owes <strong>$100 plus three times the amount wrongfully withheld, plus your attorney's fees</strong> (Property Code 92.109). For repairs, the landlord must make a diligent effort to fix health or safety conditions after proper written notice (92.056). Eviction suits involving Arlington rentals go to the <strong>Tarrant County Justice of the Peace courts</strong>, and <strong>Senate Bill 38</strong> (effective January 1, 2026) shortened the tenant's response window.</p>
                 </div>
 
                 <div>
@@ -156,9 +154,9 @@ export default function ArlingtonPage() {
                 </div>
 
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-6">
-                  <h3 className="font-semibold text-blue-900 mb-3">No Rent Control — Know Your Deadlines</h3>
+                  <h3 className="font-semibold text-blue-900 mb-3">Rent Increases in Arlington: What You Can Control</h3>
                   <p className="text-sm text-blue-800 leading-relaxed">
-                    Texas preempts local rent control, so nothing limits the size of an Arlington rent increase, and a landlord can raise the rent or decline to renew at the end of a term with proper notice. Your protection is the lease and Property Code Chapter 92. Document everything — put repair requests and notices in writing, keep dated copies, and photograph the unit at move-in and move-out. And because SB 38 (effective January 1, 2026) shortened the eviction response window, contact Legal Aid of NorthWest Texas immediately if you're served.
+                    Because Texas preempts local rent control, Arlington cannot limit the size of a rent increase, and at the end of a lease term a landlord may raise the rent or decline to renew with proper notice. Protect yourself by keeping records: put repair requests and notices in writing, save dated copies, and photograph the unit when you move in and move out. If eviction papers arrive, reach out to Legal Aid of NorthWest Texas immediately, since SB 38 shortened the response window.
                   </p>
                 </div>
 
@@ -185,6 +183,22 @@ export default function ArlingtonPage() {
                     ))}
                   </ul>
                 </div>
+
+                <div data-local-notes>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-4">Arlington-Specific Notes: Code Compliance and Tarrant County Courts</h2>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    Arlington is in <strong>Tarrant County</strong>, and eviction (forcible detainer) cases for Arlington rentals are filed and heard in the <strong>Tarrant County Justice of the Peace Courts</strong>. Fort Worth renters use the same county courts, but Arlington has its own city code office.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed mb-4">
+                    <strong>Arlington Code Compliance</strong> handles housing-code complaints and enforcement against substandard conditions in the city. If a landlord ignores written repair requests about conditions such as leaks, broken heating, or pests, a code complaint creates an independent record of the problem. Keep copies of your written notices to the landlord as well, because the Property Code repair remedies depend on proper written notice.
+                  </p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Income-eligible Tarrant County tenants can seek free help from <strong>Legal Aid of NorthWest Texas</strong>, and the Tarrant County Bar Association offers lawyer referrals. Arlington has no local rent cap, so compare renewal offers carefully and get any promised repairs or concessions written into the lease.
+                  </p>
+                </div>
+
+                <UsCityNearbyLinks stateSlug="texas" citySlug="arlington" />
+
 
                 <ContextCta variant="lease-check" ctaId="united_states_texas_arlington_before_faq" />
                 <div>
@@ -243,7 +257,10 @@ export default function ArlingtonPage() {
               </Link>
             </div>
           </section>
-        </main>
+                <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="U.S. state and local landlord-tenant law" />
+        </div>
+      </main>
         <Footer />
       </div>
     </>

@@ -11,6 +11,7 @@ import ContextCta from "@/components/ContextCta";
 import ClusterRelated from "@/components/ClusterRelated";
 
 import ReviewedBy from "@/components/ReviewedBy";
+import ReviewedByline from "@/components/ReviewedByline";
 export const dynamic = "force-static";
 
 const speakableSchema = {
@@ -71,7 +72,7 @@ export default function EarlyTerminationPage() {
         description="Understand early termination clauses in your lease. Learn when you can legally break a lease in Ontario, what notice is required, and what penalties are enforceable."
         url="https://leaseplain.com/lease-clause/early-termination"
         datePublished="2026-05-06"
-        dateModified="2026-06-16"
+        dateModified="2026-12-26"
         keywords={["early termination clause", "break a lease Ontario", "lease break fee Canada", "tenant rights early exit", "ending tenancy early Ontario"]}
       />
       <script
@@ -235,6 +236,9 @@ export default function EarlyTerminationPage() {
           </div>
         </section>
         <ReviewedBy path="/lease-clause/early-termination" />
+              <div className="max-w-4xl mx-auto px-4 pb-10">
+          <ReviewedByline updated="December 2026" jurisdiction="Canadian and U.S. residential tenancy law" />
+        </div>
       </main>
 
       <Footer />

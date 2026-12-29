@@ -181,6 +181,27 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/smoke-carbon-monoxide-alarms-ontario-rentals": [
+    { label: "Ontario.ca: Rental home fire safety (Fire safety guidebook)", href: "https://www.ontario.ca/document/fire-safety-guidebook/rental-home-fire-safety" },
+    { label: "Ontario.ca: Carbon monoxide safety (Fire Code changes effective January 1, 2026)", href: "https://www.ontario.ca/page/carbon-monoxide-safety" },
+    S.ON_RTA,
+  ],
+  "/blog/bc-rental-locks-keys-rules": [
+    { label: "Gov. of BC: Rental unit locks and keys (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/locks-and-keys" },
+    S.BC_RTA,
+    { label: "Gov. of BC: Tenant rights – illegal lockouts (RTB)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/during-a-tenancy/tenant-rights" },
+  ],
+  "/blog/washington-rent-increase-cap-2027": [
+    { label: "Washington Dept. of Commerce: HB 1217 Landlord Resource Center (2026 and 2027 maximum rent increase)", href: "https://www.commerce.wa.gov/housing-policy/hb1217-landlord-resource-center/" },
+    { label: "RCW 59.18.700: Prohibition on certain rent increases—Notice—Enforcement—Penalties", href: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.700" },
+    { label: "RCW 59.18.710: Rent increase exemptions", href: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.710" },
+    { label: "RCW 59.18.720: Notice of rent increases—Form", href: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.720" },
+    { label: "RCW 59.18.140: Notice of rent increase (90 days)", href: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.140" },
+  ],
+  "/blog/california-security-deposit-rules": [
+    { label: "California Civil Code § 1950.5: Security deposits (California Legislative Information)", href: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5." },
+    { label: "California Courts Self-Help Guide: Guide to security deposits in California", href: "https://selfhelp.courts.ca.gov/guide-security-deposits-california" },
+  ],
   "/blog/frozen-pipes-rental-who-pays-canada": [
     S.ON_RTA,
     { label: "Gov. of BC: Repairs and maintenance (emergency repairs, water damage)", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/during-a-tenancy/repairs-maintenance" },

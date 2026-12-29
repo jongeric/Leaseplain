@@ -7,6 +7,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["smoke-carbon-monoxide-alarms-ontario-rentals", "Smoke & CO Alarms in Ontario Rentals: Who's Responsible?"],
+  ["bc-rental-locks-keys-rules", "Locks & Keys in a BC Rental: Rekeying, Fees & Lockouts"],
+  ["washington-rent-increase-cap-2027", "Washington Rent Increase Cap 2027: The 10% Limit", "United States"],
+  ["california-security-deposit-rules", "California Security Deposit Rules: One-Month Cap", "United States"],
   ["frozen-pipes-rental-who-pays-canada", "Frozen or Burst Pipes in a Rental: Who Pays?"],
   ["move-in-inspection-report-canada", "Move-In Inspection Reports: Protect Your Deposit"],
   ["massachusetts-security-deposit-move-in-costs", "Massachusetts Security Deposit & Move-In Costs", "United States"],

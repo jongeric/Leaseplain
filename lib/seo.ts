@@ -151,10 +151,11 @@ export function metaTitle(raw: string, max = 60): string {
 export function metaDescription(text: string, max = 160): string {
   const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
-  const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? [];
-  // If the first matched "sentence" doesn't begin at the start of the text,
-  // an early in-word period (e.g. "9.5%") defeated the splitter and the prefix
-  // would be silently dropped. Fall back to front truncation in that case.
+  const sentences = t.match(/(?:[^.!?]|\.(?=\d))+[.!?]+(?=\s|$)/g) ?? [];
+  // Defense in depth: if the first matched "sentence" still doesn't begin at
+  // the start of the text (e.g. an early abbreviation period like "U.S."
+  // defeated the splitter), the prefix would be silently dropped — fall back
+  // to front truncation in that case.
   const firstSentence = sentences[0];
   const startsClean = firstSentence !== undefined && t.startsWith(firstSentence);
   let out = "";

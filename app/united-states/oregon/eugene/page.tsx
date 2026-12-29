@@ -9,6 +9,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -185,6 +186,8 @@ export default function EugenePage() {
                     ))}
                   </ul>
                 </div>
+
+                <UsCityNearbyLinks stateSlug="oregon" citySlug="eugene" />
 
                 <ContextCta variant="lease-check" ctaId="united_states_oregon_eugene_before_faq" />
                 <div>

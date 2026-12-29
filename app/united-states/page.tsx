@@ -84,6 +84,12 @@ const usStates: {
     law: "ORS Chapter 90 + SB 608 rent cap",
     summary: "First-in-the-nation statewide rent cap (9.5% for 2026), just-cause eviction, and 31-day deposit return; Portland adds relocation assistance.",
   },
+  {
+    name: "New Jersey",
+    href: "/united-states/new-jersey",
+    law: "Anti-Eviction Act + Security Deposit Act",
+    summary: "Statewide just-cause eviction, a 1.5-month deposit cap, and local rent control in 100+ towns like Newark, Jersey City, and Hoboken.",
+  },
 ];
 
 const usCities = [

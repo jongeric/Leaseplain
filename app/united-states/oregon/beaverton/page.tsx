@@ -9,6 +9,7 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { buildMetadata } from "@/lib/seo";
 import ContextCta from "@/components/ContextCta";
 import { UsCityQuickLinks } from "@/components/UsQuickLinks";
+import UsCityNearbyLinks from "@/components/UsCityNearbyLinks";
 
 export const dynamic = "force-static";
 
@@ -185,6 +186,8 @@ export default function BeavertonPage() {
                     ))}
                   </ul>
                 </div>
+
+                <UsCityNearbyLinks stateSlug="oregon" citySlug="beaverton" />
 
                 <ContextCta variant="lease-check" ctaId="united_states_oregon_beaverton_before_faq" />
                 <div>

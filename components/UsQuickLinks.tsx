@@ -91,6 +91,15 @@ export const US_CITY_GUIDES = [
   { label: "Bend", href: "/united-states/oregon/bend" },
   { label: "Medford", href: "/united-states/oregon/medford" },
   { label: "Corvallis", href: "/united-states/oregon/corvallis" },
+  { label: "Newark", href: "/united-states/new-jersey/newark" },
+  { label: "Jersey City", href: "/united-states/new-jersey/jersey-city" },
+  { label: "Hoboken", href: "/united-states/new-jersey/hoboken" },
+  { label: "Paterson", href: "/united-states/new-jersey/paterson" },
+  { label: "Elizabeth", href: "/united-states/new-jersey/elizabeth" },
+  { label: "Passaic", href: "/united-states/new-jersey/passaic" },
+  { label: "Union City", href: "/united-states/new-jersey/union-city" },
+  { label: "East Orange", href: "/united-states/new-jersey/east-orange" },
+  { label: "Trenton", href: "/united-states/new-jersey/trenton" },
 ];
 
 interface LinkItem {

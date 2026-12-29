@@ -97,6 +97,26 @@ const N = {
   "everett": { name: "Everett", note: "statewide HB 1217 rent cap and just cause" },
   "vancouver": { name: "Vancouver", note: "statewide cap plus local notice and fee rules" },
   "bellingham": { name: "Bellingham", note: "120-day increase notice and relocation help at 8%" },
+  // Oregon
+  "portland": { name: "Portland", note: "Mandatory Renter Relocation Assistance on top of the SB 608 cap" },
+  "eugene": { name: "Eugene", note: "statewide SB 608 cap and just cause in a university market" },
+  "salem": { name: "Salem", note: "statewide SB 608 cap and just cause in the state capital" },
+  "gresham": { name: "Gresham", note: "statewide SB 608 cap; Portland's relocation rule stops at the city line" },
+  "hillsboro": { name: "Hillsboro", note: "statewide SB 608 cap and the 15-year new-construction exemption" },
+  "beaverton": { name: "Beaverton", note: "statewide SB 608 cap and just-cause law" },
+  "bend": { name: "Bend", note: "statewide SB 608 cap in a high-cost Central Oregon market" },
+  "medford": { name: "Medford", note: "statewide SB 608 cap and just cause in southern Oregon" },
+  "corvallis": { name: "Corvallis", note: "statewide SB 608 cap and just cause in a college-town market" },
+  // New Jersey
+  "newark": { name: "Newark", note: "rent control at the lower of 4% or CPI plus the Anti-Eviction Act" },
+  "jersey-city": { name: "Jersey City", note: "rent control at the lower of 4% or CPI plus the Anti-Eviction Act" },
+  "hoboken": { name: "Hoboken", note: "CPI-based rent control with a one-time vacancy increase" },
+  "paterson": { name: "Paterson", note: "Rent Leveling Board cap plus the Anti-Eviction Act" },
+  "elizabeth": { name: "Elizabeth", note: "Rent Control Board cap plus the Anti-Eviction Act" },
+  "passaic": { name: "Passaic", note: "Rent Leveling Board cap plus the Anti-Eviction Act" },
+  "union-city": { name: "Union City", note: "Rent Leveling Board cap in a renter-majority city" },
+  "east-orange": { name: "East Orange", note: "CPI-based rent control plus the Anti-Eviction Act" },
+  "trenton": { name: "Trenton", note: "Rent Control Board cap in the state capital" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -110,6 +130,8 @@ const STATE_NAMES: Record<string, string> = {
   pennsylvania: "Pennsylvania",
   texas: "Texas",
   washington: "Washington",
+  oregon: "Oregon",
+  "new-jersey": "New Jersey",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -185,6 +207,24 @@ const NEARBY: Record<string, Slug[]> = {
   "washington/bellingham": ["everett", "seattle", "vancouver"],
   "washington/vancouver": ["seattle", "tacoma", "bellingham"],
   "washington/spokane": ["seattle", "vancouver", "tacoma"],
+  "oregon/portland": ["gresham", "beaverton", "hillsboro"],
+  "oregon/eugene": ["corvallis", "salem", "medford"],
+  "oregon/salem": ["portland", "eugene", "corvallis"],
+  "oregon/gresham": ["portland", "beaverton", "hillsboro"],
+  "oregon/hillsboro": ["beaverton", "portland", "gresham"],
+  "oregon/beaverton": ["hillsboro", "portland", "gresham"],
+  "oregon/bend": ["portland", "eugene", "salem"],
+  "oregon/medford": ["eugene", "bend", "corvallis"],
+  "oregon/corvallis": ["eugene", "salem", "portland"],
+  "new-jersey/newark": ["jersey-city", "east-orange", "elizabeth"],
+  "new-jersey/jersey-city": ["hoboken", "union-city", "newark"],
+  "new-jersey/hoboken": ["jersey-city", "union-city", "newark"],
+  "new-jersey/paterson": ["passaic", "newark", "elizabeth"],
+  "new-jersey/elizabeth": ["newark", "union-city", "jersey-city"],
+  "new-jersey/passaic": ["paterson", "newark", "union-city"],
+  "new-jersey/union-city": ["hoboken", "jersey-city", "newark"],
+  "new-jersey/east-orange": ["newark", "elizabeth", "paterson"],
+  "new-jersey/trenton": ["newark", "elizabeth", "jersey-city"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

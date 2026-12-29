@@ -152,11 +152,18 @@ export function metaDescription(text: string, max = 160): string {
   const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
   const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? [];
+  // If the first matched "sentence" doesn't begin at the start of the text,
+  // an early in-word period (e.g. "9.5%") defeated the splitter and the prefix
+  // would be silently dropped. Fall back to front truncation in that case.
+  const firstSentence = sentences[0];
+  const startsClean = firstSentence !== undefined && t.startsWith(firstSentence);
   let out = "";
-  for (const s of sentences) {
-    const next = (out + s).trim();
-    if (next.length > max) break;
-    out = next + " ";
+  if (startsClean) {
+    for (const s of sentences) {
+      const next = (out + s).trim();
+      if (next.length > max) break;
+      out = next + " ";
+    }
   }
   out = out.trim();
   if (out.length >= 70) return out;

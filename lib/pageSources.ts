@@ -181,6 +181,31 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/quebec-tenant-death-lease-rules": [
+    { label: "Tribunal administratif du logement: Death of a lessee", href: "https://www.tal.gouv.qc.ca/en/being-a-lessee/death-of-a-lessee" },
+    { label: "Légis Québec: Civil Code of Québec, article 1938", href: "https://www.legisquebec.gouv.qc.ca/en/version/cs/ccq-1991?code=se:1938" },
+    { label: "Légis Québec: Civil Code of Québec, article 1939", href: "https://www.legisquebec.gouv.qc.ca/en/version/cs/ccq-1991?code=se:1939" },
+    { label: "Légis Québec: Civil Code of Québec, article 1940", href: "https://www.legisquebec.gouv.qc.ca/en/version/cs/ccq-1991?code=se:1940" },
+    { label: "Tribunal administratif du logement: Joint tenancy", href: "https://www.tal.gouv.qc.ca/en/signing-a-lease/joint-tenancy" },
+  ],
+  "/blog/alberta-safer-spaces-certificate-end-tenancy": [
+    { label: "Alberta.ca: Safer Spaces certificate to end tenancy", href: "https://www.alberta.ca/safer-spaces-certificate" },
+    { label: "Alberta.ca: Safer Spaces – Get a certificate", href: "https://www.alberta.ca/safer-spaces-certificate-apply" },
+    { label: "Alberta.ca: Safer Spaces – Information for landlords", href: "https://www.alberta.ca/safer-spaces-certificate-landlords" },
+    { label: "Open Government: Alberta Residential Tenancies Act", href: "https://open.alberta.ca/publications/r17p1" },
+  ],
+  "/blog/colorado-rental-application-disclosures-2027": [
+    { label: "Colorado General Assembly: HB26-1196 Tenant Data Information", href: "https://leg.colorado.gov/bills/hb26-1196" },
+    { label: "Colorado General Assembly: HB26-1196 final act", href: "https://leg.colorado.gov/bill_files/116533/download" },
+    { label: "Colorado Division of Real Estate: HB25-1236 residential tenant screening", href: "https://dre.colorado.gov/hb25-1236-summary" },
+    { label: "Consumer Financial Protection Bureau: Review your rental background check", href: "https://www.consumerfinance.gov/rules-policy/tenant-background-checks/review-your-rental-background-check/" },
+  ],
+  "/blog/washington-smart-lock-tenant-rights-2027": [
+    { label: "Washington Legislature: ESSB 5937 (2026), chapter 55, smart access systems", href: "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5937-S.SL.pdf" },
+    { label: "Washington Legislature: ESSB 5937 final bill report", href: "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bill%20Reports/Senate/5937-S.E%20SBR%20FBR%2026.htm" },
+    { label: "RCW 59.18.060: Landlord duties", href: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.060" },
+    { label: "RCW 59.18.290: Removal or exclusion of tenant from premises", href: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.290" },
+  ],
   "/blog/smoke-carbon-monoxide-alarms-ontario-rentals": [
     { label: "Ontario.ca: Rental home fire safety (Fire safety guidebook)", href: "https://www.ontario.ca/document/fire-safety-guidebook/rental-home-fire-safety" },
     { label: "Ontario.ca: Carbon monoxide safety (Fire Code changes effective January 1, 2026)", href: "https://www.ontario.ca/page/carbon-monoxide-safety" },

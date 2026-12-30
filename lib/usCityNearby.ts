@@ -137,6 +137,16 @@ const N = {
   "new-britain": { name: "New Britain", note: "Fair Rent Commission; cases heard in the Hartford district" },
   "west-haven": { name: "West Haven", note: "Fair Rent Commission next to New Haven" },
   "danbury": { name: "Danbury", note: "Fair Rent Commission in western Connecticut" },
+  // Colorado
+  "denver": { name: "Denver", note: "for-cause eviction plus city housing-stability programs" },
+  "colorado-springs": { name: "Colorado Springs", note: "for-cause eviction law in a fast-growing market" },
+  "colorado/aurora": { name: "Aurora", note: "for-cause eviction law across the Denver metro" },
+  "fort-collins": { name: "Fort Collins", note: "for-cause eviction plus city mediation services" },
+  "boulder": { name: "Boulder", note: "for-cause eviction plus strong local tenant programs" },
+  "lakewood": { name: "Lakewood", note: "for-cause eviction law in Jefferson County" },
+  "arvada": { name: "Arvada", note: "for-cause eviction law in the northwest metro" },
+  "pueblo": { name: "Pueblo", note: "for-cause eviction law in southern Colorado" },
+  "greeley": { name: "Greeley", note: "for-cause eviction law in a Weld County college town" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -154,6 +164,7 @@ const STATE_NAMES: Record<string, string> = {
   "new-jersey": "New Jersey",
   maryland: "Maryland",
   connecticut: "Connecticut",
+  colorado: "Colorado",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -265,21 +276,34 @@ const NEARBY: Record<string, Slug[]> = {
   "connecticut/new-britain": ["hartford", "waterbury", "new-haven"],
   "connecticut/west-haven": ["new-haven", "bridgeport", "waterbury"],
   "connecticut/danbury": ["norwalk", "stamford", "waterbury"],
+  "colorado/denver": ["aurora", "lakewood", "arvada"],
+  "colorado/colorado-springs": ["pueblo", "denver", "aurora"],
+  "colorado/aurora": ["denver", "lakewood", "arvada"],
+  "colorado/fort-collins": ["greeley", "boulder", "denver"],
+  "colorado/boulder": ["fort-collins", "arvada", "denver"],
+  "colorado/lakewood": ["denver", "arvada", "aurora"],
+  "colorado/arvada": ["lakewood", "denver", "boulder"],
+  "colorado/pueblo": ["colorado-springs", "denver", "greeley"],
+  "colorado/greeley": ["fort-collins", "boulder", "denver"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {
   const key = stateSlug + "/" + citySlug;
   const near = NEARBY[key];
-  const self = N[citySlug as Slug];
+  // Prefer a state-scoped entry (e.g. "colorado/aurora") over a bare-slug one,
+  // so cities that share a name across states (Aurora IL vs Aurora CO) resolve
+  // to the right note. Falls back to the bare slug for the common case.
+  const info = (slug: string) => N[(stateSlug + "/" + slug) as Slug] ?? N[slug as Slug];
+  const self = info(citySlug);
   if (!near || !self || !STATE_NAMES[stateSlug]) return null;
   return {
     state: STATE_NAMES[stateSlug],
     stateHref: "/united-states/" + stateSlug,
     city: self.name,
     nearby: near.map((slug) => ({
-      name: N[slug].name,
+      name: info(slug).name,
       href: "/united-states/" + stateSlug + "/" + slug,
-      note: N[slug].note,
+      note: info(slug).note,
     })),
   };
 }

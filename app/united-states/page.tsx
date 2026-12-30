@@ -102,6 +102,12 @@ const usStates: {
     law: "General Statutes, Chapter 831",
     summary: "Fair Rent Commissions (required in every city of 25,000+) can cut an excessive rent; a two-month deposit cap (one month for 62+), and just-cause protection for older and disabled tenants.",
   },
+  {
+    name: "Colorado",
+    href: "/united-states/colorado",
+    law: "C.R.S. Title 38 + HB 24-1098",
+    summary: "A 2024 for-cause eviction law, a two-month deposit cap with treble damages, capped late fees, and once-a-year rent increases — though no rent control (state-preempted).",
+  },
 ];
 
 const usCities = [

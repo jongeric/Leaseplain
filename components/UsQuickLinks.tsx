@@ -118,6 +118,15 @@ export const US_CITY_GUIDES = [
   { label: "New Britain", href: "/united-states/connecticut/new-britain" },
   { label: "West Haven", href: "/united-states/connecticut/west-haven" },
   { label: "Danbury", href: "/united-states/connecticut/danbury" },
+  { label: "Denver", href: "/united-states/colorado/denver" },
+  { label: "Colorado Springs", href: "/united-states/colorado/colorado-springs" },
+  { label: "Aurora", href: "/united-states/colorado/aurora" },
+  { label: "Fort Collins", href: "/united-states/colorado/fort-collins" },
+  { label: "Boulder", href: "/united-states/colorado/boulder" },
+  { label: "Lakewood", href: "/united-states/colorado/lakewood" },
+  { label: "Arvada", href: "/united-states/colorado/arvada" },
+  { label: "Pueblo", href: "/united-states/colorado/pueblo" },
+  { label: "Greeley", href: "/united-states/colorado/greeley" },
 ];
 
 interface LinkItem {

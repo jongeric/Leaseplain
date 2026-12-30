@@ -157,6 +157,16 @@ const N = {
   "plymouth": { name: "Plymouth", note: "statewide protections west of Minneapolis" },
   "st-cloud": { name: "St. Cloud", note: "statewide protections in central Minnesota" },
   "woodbury": { name: "Woodbury", note: "statewide protections east of St. Paul" },
+  // Maine (maine/portland and maine/augusta are state-scoped to avoid Oregon/Georgia collisions)
+  "maine/portland": { name: "Portland", note: "voter-enacted rent control; 2.2% cap for 2026" },
+  "south-portland": { name: "South Portland", note: "has its own local rent control ordinance" },
+  "lewiston": { name: "Lewiston", note: "statewide protections in Maine's second-largest city" },
+  "bangor": { name: "Bangor", note: "statewide protections in the Penobscot Valley; no cap" },
+  "auburn": { name: "Auburn", note: "statewide protections across from Lewiston; no cap" },
+  "biddeford": { name: "Biddeford", note: "statewide protections in York County; no cap" },
+  "maine/augusta": { name: "Augusta", note: "statewide protections in Maine's capital; no cap" },
+  "sanford": { name: "Sanford", note: "statewide protections in York County; no cap" },
+  "brunswick": { name: "Brunswick", note: "statewide protections in a midcoast college town" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -176,6 +186,7 @@ const STATE_NAMES: Record<string, string> = {
   connecticut: "Connecticut",
   colorado: "Colorado",
   minnesota: "Minnesota",
+  maine: "Maine",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -305,6 +316,15 @@ const NEARBY: Record<string, Slug[]> = {
   "minnesota/plymouth": ["minneapolis", "brooklyn-park", "bloomington"],
   "minnesota/st-cloud": ["minneapolis", "duluth", "st-paul"],
   "minnesota/woodbury": ["st-paul", "minneapolis", "bloomington"],
+  "maine/portland": ["south-portland", "biddeford", "brunswick"],
+  "maine/south-portland": ["portland", "biddeford", "brunswick"],
+  "maine/lewiston": ["auburn", "augusta", "brunswick"],
+  "maine/bangor": ["augusta", "brunswick", "lewiston"],
+  "maine/auburn": ["lewiston", "augusta", "brunswick"],
+  "maine/biddeford": ["sanford", "south-portland", "portland"],
+  "maine/augusta": ["lewiston", "auburn", "brunswick"],
+  "maine/sanford": ["biddeford", "south-portland", "portland"],
+  "maine/brunswick": ["portland", "lewiston", "augusta"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

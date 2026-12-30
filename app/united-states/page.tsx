@@ -114,6 +114,12 @@ const usStates: {
     law: "Minn. Stat. Chapter 504B",
     summary: "St. Paul's voter-enacted 3% rent cap (the state's only one), a 14-day pre-eviction notice, a 21-day deposit return with interest, and an 8% late-fee cap.",
   },
+  {
+    name: "Maine",
+    href: "/united-states/maine",
+    law: "Maine Rev. Stat. Title 14",
+    summary: "Portland's rent control (2.2% cap for 2026) and South Portland's ordinance, a two-month deposit cap, a 45-day rent-increase notice, and a 4% late-fee cap.",
+  },
 ];
 
 const usCities = [

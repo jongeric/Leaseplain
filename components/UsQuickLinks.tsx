@@ -136,6 +136,15 @@ export const US_CITY_GUIDES = [
   { label: "Plymouth, MN", href: "/united-states/minnesota/plymouth" },
   { label: "St. Cloud", href: "/united-states/minnesota/st-cloud" },
   { label: "Woodbury", href: "/united-states/minnesota/woodbury" },
+  { label: "Portland, ME", href: "/united-states/maine/portland" },
+  { label: "South Portland", href: "/united-states/maine/south-portland" },
+  { label: "Lewiston", href: "/united-states/maine/lewiston" },
+  { label: "Bangor", href: "/united-states/maine/bangor" },
+  { label: "Auburn, ME", href: "/united-states/maine/auburn" },
+  { label: "Biddeford", href: "/united-states/maine/biddeford" },
+  { label: "Augusta, ME", href: "/united-states/maine/augusta" },
+  { label: "Sanford", href: "/united-states/maine/sanford" },
+  { label: "Brunswick", href: "/united-states/maine/brunswick" },
 ];
 
 interface LinkItem {

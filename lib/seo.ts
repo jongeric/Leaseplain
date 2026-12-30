@@ -151,23 +151,30 @@ export function metaTitle(raw: string, max = 60): string {
 export function metaDescription(text: string, max = 160): string {
   const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
-  const sentences = t.match(/(?:[^.!?]|\.(?=\d))+[.!?]+(?=\s|$)/g) ?? [];
-  // Defense in depth: if the first matched "sentence" still doesn't begin at
-  // the start of the text (e.g. an early abbreviation period like "U.S."
-  // defeated the splitter), the prefix would be silently dropped — fall back
-  // to front truncation in that case.
-  const firstSentence = sentences[0];
-  const startsClean = firstSentence !== undefined && t.startsWith(firstSentence);
-  let out = "";
-  if (startsClean) {
-    for (const s of sentences) {
-      const next = (out + s).trim();
-      if (next.length > max) break;
-      out = next + " ";
-    }
+  // Find the last *real* sentence boundary at or before `max`, and return the
+  // contiguous prefix up to there. A boundary is a .!? followed by whitespace,
+  // excluding decimals (a digit follows the period) and abbreviations (the
+  // dotted token is a lone letter, an initialism, or a known short form like
+  // "Fla.", "Stat.", "a.m.", "No."). Scanning for a prefix — rather than
+  // stitching regex-matched sentences — guarantees we never drop the middle of
+  // the text or emit abbreviation fragments like "m. m.".
+  const ABBR = new Set([
+    "no", "inc", "ltd", "co", "corp", "st", "ave", "rd", "blvd", "mr", "mrs",
+    "ms", "dr", "vs", "etc", "fla", "stat", "prop", "civ", "gen", "rev", "ann",
+    "art", "sec", "cal", "tex", "va", "ont", "ala", "u.s", "e.g", "i.e",
+    "a.m", "p.m", "approx", "dept", "gov", "no.",
+  ]);
+  let best = -1;
+  for (let i = 1; i <= max && i < t.length; i++) {
+    const ch = t[i - 1];
+    if (ch !== "." && ch !== "!" && ch !== "?") continue;
+    if (!/\s/.test(t[i] ?? " ")) continue; // must be followed by whitespace
+    const token = (t.slice(0, i - 1).match(/(\S+)$/)?.[1] ?? "").toLowerCase();
+    if (/^[a-z]$/.test(token)) continue; // lone letter: "a.", "m.", initials
+    if (ABBR.has(token) || ABBR.has(token.replace(/^[^a-z]+/, ""))) continue;
+    best = i; // index just after the punctuation
   }
-  out = out.trim();
-  if (out.length >= 70) return out;
+  if (best >= 70) return t.slice(0, best).trim();
   const cut = t.slice(0, max - 1);
   return cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,;:—–-]+$/, "") + "…";
 }

@@ -7,6 +7,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["alberta-winter-utility-disconnection-renters", "Alberta Winter Utility Disconnection Rules for Renters"],
+  ["new-brunswick-emergency-repairs-tenant-rights", "New Brunswick Emergency Repairs: Tenant Rights"],
+  ["illinois-rental-fee-law-2027", "Illinois Rental Fee Law 2027: New Tenant Protections", "United States"],
+  ["texas-landlord-repairs-repair-and-deduct", "Texas Landlord Repairs & Repair-and-Deduct Rules", "United States"],
   ["quebec-tenant-death-lease-rules","What Happens to a Quebec Lease When a Tenant Dies?"],
   ["alberta-safer-spaces-certificate-end-tenancy","Alberta Safer Spaces Certificate: Ending a Lease"],
   ["colorado-rental-application-disclosures-2027","Colorado Rental Application Rules for 2027","United States"],

@@ -181,6 +181,31 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/alberta-winter-utility-disconnection-renters": [
+    { label: "Utilities Consumer Advocate: Winter Rules", href: "https://ucahelps.alberta.ca/residential/utilities-disconnection/winter-rules/" },
+    { label: "Government of Alberta: No chill, no cut-offs: winter utility rules taking effect (October 14, 2026)", href: "https://www.alberta.ca/release.cfm?xID=979494F1465F7-A80D-CD2C-DAA3FEBE499BD883" },
+    { label: "Utilities Consumer Advocate: Tips for tenants", href: "https://ucahelps.alberta.ca/learning-hub/articles-and-guides/property-utility-services/tips-for-tenants/" },
+    { label: "Utilities Consumer Advocate: Tips for landlords", href: "https://ucahelps.alberta.ca/learning-hub/articles-and-guides/property-utility-services/tips-for-landlords/" },
+    { label: "Utilities Consumer Advocate: Load limiters", href: "https://ucahelps.alberta.ca/residential/utilities-disconnection/load-limiters/" },
+    { label: "Utilities Consumer Advocate: AUC Winter Utilities Reconnection Program", href: "https://ucahelps.alberta.ca/residential/utilities-disconnection/auc-winter-utilities-reconnection-program/" },
+    { label: "Utilities Consumer Advocate: Financial assistance", href: "https://ucahelps.alberta.ca/residential/financial-assistance/" },
+    { label: "Alberta.ca: Common problems for landlords and tenants", href: "https://www.alberta.ca/common-problems-landlords-and-tenants" },
+    { label: "Alberta.ca: RTDRS overview", href: "https://www.alberta.ca/rtdrs-overview" },
+  ],
+  "/blog/new-brunswick-emergency-repairs-tenant-rights": [
+    { label: "Government of New Brunswick: Emergencies and repairs", href: "https://www.gnb.ca/en/topic/family-home-community/renting/emergencies.html" },
+    { label: "Government of New Brunswick: Rights and responsibilities of renters", href: "https://www.gnb.ca/en/topic/family-home-community/renting/renters.html" },
+    { label: "Government of New Brunswick: Solve a problem", href: "https://www.gnb.ca/en/topic/family-home-community/renting/solve-problem.html" },
+  ],
+  "/blog/illinois-rental-fee-law-2027": [
+    { label: "Illinois General Assembly: Public Act 104-0479, rental fee transparency and limitations", href: "https://www.ilga.gov/ftp/Public%20Acts/104/104-0479.htm" },
+    { label: "Illinois General Assembly: Public Act 104-0514, changing the effective date", href: "https://www.ilga.gov/ftp/Public%20Acts/104/104-0514.htm" },
+  ],
+  "/blog/texas-landlord-repairs-repair-and-deduct": [
+    { label: "Texas Legislature: Texas Property Code, chapter 92 (Residential Tenancies)", href: "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm" },
+    { label: "Texas State Law Library: Requesting Repairs", href: "https://guides.sll.texas.gov/landlord-tenant-law/requesting-repairs" },
+    { label: "Texas State Law Library: Remedies for Failure to Repair", href: "https://guides.sll.texas.gov/landlord-tenant-law/failure-to-repair" },
+  ],
   "/blog/quebec-tenant-death-lease-rules": [
     { label: "Tribunal administratif du logement: Death of a lessee", href: "https://www.tal.gouv.qc.ca/en/being-a-lessee/death-of-a-lessee" },
     { label: "Légis Québec: Civil Code of Québec, article 1938", href: "https://www.legisquebec.gouv.qc.ca/en/version/cs/ccq-1991?code=se:1938" },

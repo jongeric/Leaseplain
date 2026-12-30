@@ -11,6 +11,38 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    href: "/blog/alberta-winter-utility-disconnection-renters",
+    title: "Alberta Winter Utility Disconnection Rules for Renters",
+    excerpt:
+      "How Alberta's winter rules protect renters from full electricity and natural gas disconnections, what a load limiter does, who pays shared utility bills, and where to get help.",
+    date: "December 30, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/new-brunswick-emergency-repairs-tenant-rights",
+    title: "New Brunswick Emergency Repairs: What Tenants Can Do",
+    excerpt:
+      "What counts as an emergency repair in a New Brunswick rental, how quickly landlords must act, when they can enter to make repairs, and how to contact the Tenant and Landlord Relations Office.",
+    date: "December 30, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/illinois-rental-fee-law-2027",
+    title: "Illinois Rental Fee Law 2027: Application Fee Cap & Banned Fees",
+    excerpt:
+      "Starting January 1, 2027, covered Illinois landlords must disclose mandatory fees on the first page of the lease, generally limit application fees to $50, and stop charging certain junk fees.",
+    date: "December 30, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/texas-landlord-repairs-repair-and-deduct",
+    title: "Texas Landlord Repairs: Notice Rules & Repair-and-Deduct Limits",
+    excerpt:
+      "When a Texas landlord must make repairs, how to send notice, what to do if repairs are delayed, and the strict conditions for repairing a problem and deducting the cost from rent.",
+    date: "December 30, 2026",
+    category: "United States",
+  },
+  {
     href: "/blog/quebec-tenant-death-lease-rules",
     title: "What Happens to a Quebec Lease When a Tenant Dies?",
     excerpt:

@@ -127,6 +127,15 @@ export const US_CITY_GUIDES = [
   { label: "Arvada", href: "/united-states/colorado/arvada" },
   { label: "Pueblo", href: "/united-states/colorado/pueblo" },
   { label: "Greeley", href: "/united-states/colorado/greeley" },
+  { label: "Minneapolis", href: "/united-states/minnesota/minneapolis" },
+  { label: "St. Paul", href: "/united-states/minnesota/st-paul" },
+  { label: "Rochester, MN", href: "/united-states/minnesota/rochester" },
+  { label: "Duluth", href: "/united-states/minnesota/duluth" },
+  { label: "Bloomington, MN", href: "/united-states/minnesota/bloomington" },
+  { label: "Brooklyn Park", href: "/united-states/minnesota/brooklyn-park" },
+  { label: "Plymouth, MN", href: "/united-states/minnesota/plymouth" },
+  { label: "St. Cloud", href: "/united-states/minnesota/st-cloud" },
+  { label: "Woodbury", href: "/united-states/minnesota/woodbury" },
 ];
 
 interface LinkItem {

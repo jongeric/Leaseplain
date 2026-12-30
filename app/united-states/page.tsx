@@ -108,6 +108,12 @@ const usStates: {
     law: "C.R.S. Title 38 + HB 24-1098",
     summary: "A 2024 for-cause eviction law, a two-month deposit cap with treble damages, capped late fees, and once-a-year rent increases — though no rent control (state-preempted).",
   },
+  {
+    name: "Minnesota",
+    href: "/united-states/minnesota",
+    law: "Minn. Stat. Chapter 504B",
+    summary: "St. Paul's voter-enacted 3% rent cap (the state's only one), a 14-day pre-eviction notice, a 21-day deposit return with interest, and an 8% late-fee cap.",
+  },
 ];
 
 const usCities = [

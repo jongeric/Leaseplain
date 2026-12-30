@@ -147,6 +147,16 @@ const N = {
   "arvada": { name: "Arvada", note: "for-cause eviction law in the northwest metro" },
   "pueblo": { name: "Pueblo", note: "for-cause eviction law in southern Colorado" },
   "greeley": { name: "Greeley", note: "for-cause eviction law in a Weld County college town" },
+  // Minnesota (minnesota/rochester is state-scoped to avoid the New York Rochester collision)
+  "minneapolis": { name: "Minneapolis", note: "city tenant ordinances; no rent cap" },
+  "st-paul": { name: "St. Paul", note: "voter-enacted 3% rent stabilization cap" },
+  "minnesota/rochester": { name: "Rochester", note: "statewide 14-day notice and deposit rules; no cap" },
+  "duluth": { name: "Duluth", note: "statewide protections on Lake Superior; no cap" },
+  "bloomington": { name: "Bloomington", note: "statewide protections in a Hennepin County suburb" },
+  "brooklyn-park": { name: "Brooklyn Park", note: "statewide protections northwest of Minneapolis" },
+  "plymouth": { name: "Plymouth", note: "statewide protections west of Minneapolis" },
+  "st-cloud": { name: "St. Cloud", note: "statewide protections in central Minnesota" },
+  "woodbury": { name: "Woodbury", note: "statewide protections east of St. Paul" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -165,6 +175,7 @@ const STATE_NAMES: Record<string, string> = {
   maryland: "Maryland",
   connecticut: "Connecticut",
   colorado: "Colorado",
+  minnesota: "Minnesota",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -285,6 +296,15 @@ const NEARBY: Record<string, Slug[]> = {
   "colorado/arvada": ["lakewood", "denver", "boulder"],
   "colorado/pueblo": ["colorado-springs", "denver", "greeley"],
   "colorado/greeley": ["fort-collins", "boulder", "denver"],
+  "minnesota/minneapolis": ["st-paul", "bloomington", "brooklyn-park"],
+  "minnesota/st-paul": ["minneapolis", "woodbury", "bloomington"],
+  "minnesota/rochester": ["minneapolis", "st-paul", "duluth"],
+  "minnesota/duluth": ["minneapolis", "st-cloud", "st-paul"],
+  "minnesota/bloomington": ["minneapolis", "st-paul", "plymouth"],
+  "minnesota/brooklyn-park": ["minneapolis", "plymouth", "st-paul"],
+  "minnesota/plymouth": ["minneapolis", "brooklyn-park", "bloomington"],
+  "minnesota/st-cloud": ["minneapolis", "duluth", "st-paul"],
+  "minnesota/woodbury": ["st-paul", "minneapolis", "bloomington"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

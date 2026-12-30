@@ -100,6 +100,15 @@ export const US_CITY_GUIDES = [
   { label: "Union City", href: "/united-states/new-jersey/union-city" },
   { label: "East Orange", href: "/united-states/new-jersey/east-orange" },
   { label: "Trenton", href: "/united-states/new-jersey/trenton" },
+  { label: "Montgomery County", href: "/united-states/maryland/montgomery-county" },
+  { label: "Prince George's County", href: "/united-states/maryland/prince-georges-county" },
+  { label: "Takoma Park", href: "/united-states/maryland/takoma-park" },
+  { label: "Silver Spring", href: "/united-states/maryland/silver-spring" },
+  { label: "Bethesda", href: "/united-states/maryland/bethesda" },
+  { label: "Rockville", href: "/united-states/maryland/rockville" },
+  { label: "Hyattsville", href: "/united-states/maryland/hyattsville" },
+  { label: "Baltimore", href: "/united-states/maryland/baltimore" },
+  { label: "Annapolis", href: "/united-states/maryland/annapolis" },
 ];
 
 interface LinkItem {

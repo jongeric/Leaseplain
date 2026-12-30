@@ -90,6 +90,12 @@ const usStates: {
     law: "Anti-Eviction Act + Security Deposit Act",
     summary: "Statewide just-cause eviction, a 1.5-month deposit cap, and local rent control in 100+ towns like Newark, Jersey City, and Hoboken.",
   },
+  {
+    name: "Maryland",
+    href: "/united-states/maryland",
+    law: "Real Property Article, Title 8",
+    summary: "A new one-month deposit cap and 45-day return, plus local rent stabilization in Montgomery County (5.2%), Prince George's County (5.7%), and Takoma Park (3%).",
+  },
 ];
 
 const usCities = [

@@ -117,6 +117,16 @@ const N = {
   "union-city": { name: "Union City", note: "Rent Leveling Board cap in a renter-majority city" },
   "east-orange": { name: "East Orange", note: "CPI-based rent control plus the Anti-Eviction Act" },
   "trenton": { name: "Trenton", note: "Rent Control Board cap in the state capital" },
+  // Maryland
+  "montgomery-county": { name: "Montgomery County", note: "rent stabilization capping increases at 5.2% for 2026-27" },
+  "prince-georges-county": { name: "Prince George's County", note: "Permanent Rent Stabilization Act capping increases at 5.7%" },
+  "takoma-park": { name: "Takoma Park", note: "its own rent stabilization program, 3.0% for 2026-27" },
+  "silver-spring": { name: "Silver Spring", note: "Montgomery County rent stabilization applies (5.2%)" },
+  "bethesda": { name: "Bethesda", note: "Montgomery County rent stabilization applies (5.2%)" },
+  "rockville": { name: "Rockville", note: "outside the county rent cap; statewide deposit and eviction rules" },
+  "hyattsville": { name: "Hyattsville", note: "Prince George's County rent stabilization applies (5.7%)" },
+  "baltimore": { name: "Baltimore", note: "no rent control; strong lead-paint and rent-escrow protections" },
+  "annapolis": { name: "Annapolis", note: "no rent control; statewide one-month deposit cap and 45-day return" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -132,6 +142,7 @@ const STATE_NAMES: Record<string, string> = {
   washington: "Washington",
   oregon: "Oregon",
   "new-jersey": "New Jersey",
+  maryland: "Maryland",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -225,6 +236,15 @@ const NEARBY: Record<string, Slug[]> = {
   "new-jersey/union-city": ["hoboken", "jersey-city", "newark"],
   "new-jersey/east-orange": ["newark", "elizabeth", "paterson"],
   "new-jersey/trenton": ["newark", "elizabeth", "jersey-city"],
+  "maryland/montgomery-county": ["silver-spring", "bethesda", "rockville"],
+  "maryland/prince-georges-county": ["hyattsville", "montgomery-county", "baltimore"],
+  "maryland/takoma-park": ["silver-spring", "montgomery-county", "hyattsville"],
+  "maryland/silver-spring": ["bethesda", "takoma-park", "montgomery-county"],
+  "maryland/bethesda": ["silver-spring", "rockville", "montgomery-county"],
+  "maryland/rockville": ["bethesda", "silver-spring", "montgomery-county"],
+  "maryland/hyattsville": ["prince-georges-county", "silver-spring", "baltimore"],
+  "maryland/baltimore": ["annapolis", "montgomery-county", "hyattsville"],
+  "maryland/annapolis": ["baltimore", "montgomery-county", "prince-georges-county"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

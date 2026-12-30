@@ -28,6 +28,8 @@ const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t
 // early dataLayer pushes are never lost. gtm.js itself loads from DeferredGtm.
 const gtmInit = `window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});`;
 
+const smbBannerInit = "(function(){try{if(localStorage.getItem('leaseplain-smb-banner-dismissed')==='1')document.documentElement.classList.add('smb-banner-dismissed');}catch(e){}})();";
+
 export const viewport: Viewport = {
   themeColor: "#3e4f63",
 };
@@ -66,6 +68,7 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: smbBannerInit }} />
         {/* GTM: dataLayer + start event are set up here; gtm.js itself is loaded later by <DeferredGtm /> */}
         <script dangerouslySetInnerHTML={{ __html: gtmInit }} />
       </head>

@@ -19,6 +19,7 @@ typed by the user or form field values. Params are enums, slugs, provinces and c
 | `lawyer_application_submitted` | The "get listed" form submits successfully (on /for-lawyers, /tenant-lawyer and /tenant-lawyer/[city]). | `components/GetListedForm.tsx` | `page_path` |
 | `lawyer_contact_click` | Click on a listed professional's contact link on `/tenant-lawyer/[city]`. | `components/LawyerCard.tsx` → `components/TrackedLawyerContactLink.tsx` | `city` (slug), `contact_method`: `phone` \| `email` \| `website` |
 | `cta_click` | Click on an in-content CTA card (`components/ContextCta.tsx`), a hero/bottom "start a lease check" button on `/lease-analyzer`, `/example-report`, `/how-it-works`, or the Analyze button on `/upload` (fires on every click, even if validation then blocks submission). | `components/TrackedCtaLink.tsx` → `trackCtaClick()` in `lib/analytics.ts`; `app/upload/UploadClient.tsx` | `cta_id`, `page_type` (first path segment, e.g. `blog`, `tenant-rights`), `page_path` (`location.pathname`) |
+| `smb_banner_dismiss` | Visitor closes the Canadian commercial lease banner (`components/SmbBanner.tsx`). Needs to be added to the GTM trigger before it is forwarded to GA4. | `components/SmbBanner.tsx` | `page_type`, `page_path` |
 
 `tool_name` values: `agi_checker`, `clause_checker`, `deposit_calculator`,
 `deposit_interest_calculator`, `eviction_notice_checker`, `landlord_quiz`,
@@ -26,7 +27,7 @@ typed by the user or form field values. Params are enums, slugs, provinces and c
 `notice_period_calculator`, `rent_increase_calculator`,
 `rent_increase_date_calculator`, `tenant_rights_lookup`.
 
-`cta_id` convention: `<route_with_underscores>_after_takeaways` / `_after_intro` (first card, after the Key Takeaways or intro) and `_before_faq` (second card). Templates use a fixed id plus `page_path`: `answers_after_answer`, `answers_before_read_more`, `ltb_forms_<code>_after_key_points`, `ltb_forms_<code>_before_faq`. Buttons: `lease_analyzer_hero`, `lease_analyzer_bottom`, `example_report_hero`, `example_report_bottom`, `how_it_works_hero`, `how_it_works_bottom`, `upload_analyze_submit`.
+`cta_id` convention: `<route_with_underscores>_after_takeaways` / `_after_intro` (first card, after the Key Takeaways or intro) and `_before_faq` (second card). Templates use a fixed id plus `page_path`: `answers_after_answer`, `answers_before_read_more`, `ltb_forms_<code>_after_key_points`, `ltb_forms_<code>_before_faq`. Buttons: `lease_analyzer_hero`, `lease_analyzer_bottom`, `example_report_hero`, `example_report_bottom`, `how_it_works_hero`, `how_it_works_bottom`, `upload_analyze_submit`. The Canadian commercial lease banner uses `smb_banner_review_commercial_lease`.
 
 ## Firing once per action
 

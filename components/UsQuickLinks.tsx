@@ -109,6 +109,15 @@ export const US_CITY_GUIDES = [
   { label: "Hyattsville", href: "/united-states/maryland/hyattsville" },
   { label: "Baltimore", href: "/united-states/maryland/baltimore" },
   { label: "Annapolis", href: "/united-states/maryland/annapolis" },
+  { label: "Hartford", href: "/united-states/connecticut/hartford" },
+  { label: "New Haven", href: "/united-states/connecticut/new-haven" },
+  { label: "Bridgeport", href: "/united-states/connecticut/bridgeport" },
+  { label: "Stamford", href: "/united-states/connecticut/stamford" },
+  { label: "Waterbury", href: "/united-states/connecticut/waterbury" },
+  { label: "Norwalk", href: "/united-states/connecticut/norwalk" },
+  { label: "New Britain", href: "/united-states/connecticut/new-britain" },
+  { label: "West Haven", href: "/united-states/connecticut/west-haven" },
+  { label: "Danbury", href: "/united-states/connecticut/danbury" },
 ];
 
 interface LinkItem {

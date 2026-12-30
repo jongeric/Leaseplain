@@ -96,6 +96,12 @@ const usStates: {
     law: "Real Property Article, Title 8",
     summary: "A new one-month deposit cap and 45-day return, plus local rent stabilization in Montgomery County (5.2%), Prince George's County (5.7%), and Takoma Park (3%).",
   },
+  {
+    name: "Connecticut",
+    href: "/united-states/connecticut",
+    law: "General Statutes, Chapter 831",
+    summary: "Fair Rent Commissions (required in every city of 25,000+) can cut an excessive rent; a two-month deposit cap (one month for 62+), and just-cause protection for older and disabled tenants.",
+  },
 ];
 
 const usCities = [

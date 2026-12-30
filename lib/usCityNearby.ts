@@ -127,6 +127,16 @@ const N = {
   "hyattsville": { name: "Hyattsville", note: "Prince George's County rent stabilization applies (5.7%)" },
   "baltimore": { name: "Baltimore", note: "no rent control; strong lead-paint and rent-escrow protections" },
   "annapolis": { name: "Annapolis", note: "no rent control; statewide one-month deposit cap and 45-day return" },
+  // Connecticut
+  "hartford": { name: "Hartford", note: "Fair Rent Commission can review an excessive increase" },
+  "new-haven": { name: "New Haven", note: "active Fair Rent Commission and a Superior Court housing session" },
+  "bridgeport": { name: "Bridgeport", note: "Connecticut's largest city, with its own Fair Rent Commission" },
+  "stamford": { name: "Stamford", note: "Fair Rent Commission in a high-cost Fairfield County market" },
+  "waterbury": { name: "Waterbury", note: "Fair Rent Commission and a Superior Court housing session" },
+  "norwalk": { name: "Norwalk", note: "Fair Rent Commission and the lower-Fairfield housing session" },
+  "new-britain": { name: "New Britain", note: "Fair Rent Commission; cases heard in the Hartford district" },
+  "west-haven": { name: "West Haven", note: "Fair Rent Commission next to New Haven" },
+  "danbury": { name: "Danbury", note: "Fair Rent Commission in western Connecticut" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -143,6 +153,7 @@ const STATE_NAMES: Record<string, string> = {
   oregon: "Oregon",
   "new-jersey": "New Jersey",
   maryland: "Maryland",
+  connecticut: "Connecticut",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -245,6 +256,15 @@ const NEARBY: Record<string, Slug[]> = {
   "maryland/hyattsville": ["prince-georges-county", "silver-spring", "baltimore"],
   "maryland/baltimore": ["annapolis", "montgomery-county", "hyattsville"],
   "maryland/annapolis": ["baltimore", "montgomery-county", "prince-georges-county"],
+  "connecticut/hartford": ["new-britain", "new-haven", "waterbury"],
+  "connecticut/new-haven": ["west-haven", "bridgeport", "waterbury"],
+  "connecticut/bridgeport": ["stamford", "norwalk", "new-haven"],
+  "connecticut/stamford": ["norwalk", "bridgeport", "danbury"],
+  "connecticut/waterbury": ["new-britain", "danbury", "hartford"],
+  "connecticut/norwalk": ["stamford", "bridgeport", "danbury"],
+  "connecticut/new-britain": ["hartford", "waterbury", "new-haven"],
+  "connecticut/west-haven": ["new-haven", "bridgeport", "waterbury"],
+  "connecticut/danbury": ["norwalk", "stamford", "waterbury"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

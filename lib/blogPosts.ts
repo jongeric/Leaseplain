@@ -11,6 +11,70 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    href: "/blog/alberta-winter-utility-disconnection-renters",
+    title: "Alberta Winter Utility Disconnection Rules for Renters",
+    excerpt:
+      "How Alberta's winter rules protect renters from full electricity and natural gas disconnections, what a load limiter does, who pays shared utility bills, and where to get help.",
+    date: "December 30, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/new-brunswick-emergency-repairs-tenant-rights",
+    title: "New Brunswick Emergency Repairs: What Tenants Can Do",
+    excerpt:
+      "What counts as an emergency repair in a New Brunswick rental, how quickly landlords must act, when they can enter to make repairs, and how to contact the Tenant and Landlord Relations Office.",
+    date: "December 30, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/illinois-rental-fee-law-2027",
+    title: "Illinois Rental Fee Law 2027: Application Fee Cap & Banned Fees",
+    excerpt:
+      "Starting January 1, 2027, covered Illinois landlords must disclose mandatory fees on the first page of the lease, generally limit application fees to $50, and stop charging certain junk fees.",
+    date: "December 30, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/texas-landlord-repairs-repair-and-deduct",
+    title: "Texas Landlord Repairs: Notice Rules & Repair-and-Deduct Limits",
+    excerpt:
+      "When a Texas landlord must make repairs, how to send notice, what to do if repairs are delayed, and the strict conditions for repairing a problem and deducting the cost from rent.",
+    date: "December 30, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/quebec-tenant-death-lease-rules",
+    title: "What Happens to a Quebec Lease When a Tenant Dies?",
+    excerpt:
+      "When a Quebec tenant dies, the lease doesn't end automatically. Who can stay in the home, who pays the rent, and the deadlines for ending the lease or objecting to a landlord's non-renewal.",
+    date: "December 29, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/alberta-safer-spaces-certificate-end-tenancy",
+    title: "Alberta Safer Spaces Certificate: Ending a Lease Due to Domestic Violence",
+    excerpt:
+      "How Alberta tenants facing domestic violence can get a Safer Spaces certificate, serve a 28-day notice, use their security deposit for rent, and keep their information confidential.",
+    date: "December 29, 2026",
+    category: "Canada",
+  },
+  {
+    href: "/blog/colorado-rental-application-disclosures-2027",
+    title: "Colorado Rental Application Rules 2027: Tenant Screening Disclosures",
+    excerpt:
+      "Starting January 1, 2027, Colorado landlords must tell applicants what information they will check, which factors they consider, and which screening service they use. What to look for and how to dispute report errors.",
+    date: "December 29, 2026",
+    category: "United States",
+  },
+  {
+    href: "/blog/washington-smart-lock-tenant-rights-2027",
+    title: "Washington Smart Lock Law 2027: Alternative Keys & Tenant Privacy",
+    excerpt:
+      "Starting January 1, 2027, Washington renters can ask for a key that doesn't rely on a phone app or biometrics. Learn what landlords must disclose and what access data smart locks can collect.",
+    date: "December 29, 2026",
+    category: "United States",
+  },
+  {
     href: "/blog/smoke-carbon-monoxide-alarms-ontario-rentals",
     title: "Smoke and Carbon Monoxide Alarms in Ontario Rentals: Who's Responsible?",
     excerpt:

@@ -158,11 +158,28 @@ export default function Footer() {
         </nav>
 
         {/* Bottom bar */}
-        <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
-          <p>&copy; {new Date().getFullYear()} LeasePlain. All rights reserved.</p>
-          <p className="text-center sm:text-right">
+        <div className="border-t border-white/10 pt-8 flex flex-col sm:grid sm:grid-cols-[1fr_auto] lg:flex lg:flex-row items-center justify-between gap-x-6 gap-y-4 text-xs text-slate-300">
+          <p className="text-center sm:text-left lg:shrink-0">&copy; {new Date().getFullYear()} LeasePlain. All rights reserved.</p>
+          <p className="text-center leading-relaxed sm:col-span-2 sm:row-start-2 sm:text-left">
             LeasePlain provides general information only and is not a substitute for professional legal advice.
           </p>
+          <a
+            href="https://directroutedesign.com/?utm_source=client-badge&utm_medium=referral&utm_campaign=site-badge"
+            target="_blank"
+            rel="noopener"
+            aria-label="Crafted by Direct Route Design (opens in a new tab)"
+            className="inline-flex shrink-0 max-w-full rounded-xl sm:col-start-2 sm:row-start-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white!"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element -- Serve the unmodified badge SVG as a static file. */}
+            <img
+              src="/badges/drd-badge-dark.svg"
+              alt="Crafted by Direct Route Design"
+              width={248}
+              height={48}
+              loading="lazy"
+              className="block h-auto max-w-full"
+            />
+          </a>
         </div>
       </div>
     </footer>

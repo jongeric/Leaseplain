@@ -1,6 +1,6 @@
 # LeasePlain — Complete Index
 
-> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 518 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
+> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 536 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
 
 ## Lease Analysis & Product (14)
 - [Free AI Lease Review & Tenant Rights Guide](https://leaseplain.com/)
@@ -53,7 +53,7 @@
 - [Lease Help by Location: Canada & United States](https://leaseplain.com/locations)
 - [Renting in Canada: Complete Guide for New Renters](https://leaseplain.com/renting-in-canada)
 
-## Tenant Rights — United States (States & Cities) (95)
+## Tenant Rights — United States (States & Cities) (105)
 - [U.S. Tenant Rights by State (2026): Deposits, Rent, Eviction](https://leaseplain.com/united-states)
 - [California Tenant Rights 2026: Rent Caps, Deposits](https://leaseplain.com/united-states/california)
 - [Alameda CA Tenant Rights & Lease Review](https://leaseplain.com/united-states/california/alameda)
@@ -104,6 +104,16 @@
 - [Aurora IL Tenant Rights & Lease Review](https://leaseplain.com/united-states/illinois/aurora)
 - [Chicago Tenant Rights & Lease Review](https://leaseplain.com/united-states/illinois/chicago)
 - [Landlord Entry Rules by State (US)](https://leaseplain.com/united-states/landlord-entry-rules-by-state)
+- [New Jersey Tenant Rights (2026): Anti-Eviction Act & Rent](https://leaseplain.com/united-states/new-jersey)
+- [East Orange NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/east-orange)
+- [Elizabeth NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/elizabeth)
+- [Hoboken NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/hoboken)
+- [Jersey City Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/jersey-city)
+- [Newark NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/newark)
+- [Passaic NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/passaic)
+- [Paterson NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/paterson)
+- [Trenton NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/trenton)
+- [Union City NJ Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-jersey/union-city)
 - [New York Tenant Rights 2026: Rent Stabilization, Deposits](https://leaseplain.com/united-states/new-york)
 - [Albany NY Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-york/albany)
 - [Beacon NY Tenant Rights & Lease Review](https://leaseplain.com/united-states/new-york/beacon)
@@ -427,7 +437,11 @@
 - [Upload Your Lease for AI Review: How It Works](https://leaseplain.com/resources/upload-lease-for-review)
 - [What Is a Lease Agreement? Definition, Key Terms & Rules](https://leaseplain.com/resources/what-is-a-lease-agreement)
 
-## Blog Guides (111)
+## Blog Guides (119)
+- [Alberta Winter Utility Disconnection Rules for Renters](https://leaseplain.com/blog/alberta-winter-utility-disconnection-renters)
+- [New Brunswick Emergency Repairs: Tenant Rights](https://leaseplain.com/blog/new-brunswick-emergency-repairs-tenant-rights)
+- [Illinois Rental Fee Law 2027: New Tenant Protections](https://leaseplain.com/blog/illinois-rental-fee-law-2027)
+- [Texas Landlord Repairs & Repair-and-Deduct Rules](https://leaseplain.com/blog/texas-landlord-repairs-repair-and-deduct)
 - [Tenant Rights Blog | Canadian Rental Law Updates](https://leaseplain.com/blog)
 - [Above-Guideline Rent Increases (AGI) in Ontario](https://leaseplain.com/blog/above-guideline-rent-increase-ontario)
 - [Breaking a Lease in Alberta: Penalties, Costs & Legal](https://leaseplain.com/blog/alberta-breaking-a-lease)
@@ -435,6 +449,7 @@
 - [Landlord Repairs & Maintenance in Alberta: Your Rights](https://leaseplain.com/blog/alberta-landlord-repairs-maintenance)
 - [Alberta Notice to End Tenancy: Move-Out Rules (2026)](https://leaseplain.com/blog/alberta-notice-to-end-tenancy)
 - [Alberta Rent Increase Rules: No Cap, But Real Limits](https://leaseplain.com/blog/alberta-rent-increase-rules)
+- [Alberta Safer Spaces Certificate: Ending a Lease](https://leaseplain.com/blog/alberta-safer-spaces-certificate-end-tenancy)
 - [Alberta Security Deposit Rules (2026): 10-Day Refund](https://leaseplain.com/blog/alberta-security-deposit-rules)
 - [Bad-Faith N12: What If Your Landlord Didn't Actually Move](https://leaseplain.com/blog/bad-faith-n12-t5-compensation-ontario)
 - [Breaking a Lease in BC: How to End a Fixed Term Early](https://leaseplain.com/blog/bc-breaking-a-lease)
@@ -451,6 +466,7 @@
 - [Can You Be Evicted in Winter in Canada? (2026 Rules](https://leaseplain.com/blog/can-you-be-evicted-in-winter-canada)
 - [Can't Pay Rent This Winter? Your Options Before Eviction](https://leaseplain.com/blog/cant-pay-rent-this-winter-canada)
 - [Cash for Keys in Ontario: Should You Take the Deal?](https://leaseplain.com/blog/cash-for-keys-ontario)
+- [Colorado Rental Application Rules for 2027](https://leaseplain.com/blog/colorado-rental-application-disclosures-2027)
 - [Rental Guarantor vs Co-signer on a Lease: Difference](https://leaseplain.com/blog/cosigner-guarantor-lease-rights-canada)
 - [First Apartment Checklist: 25 Things to Do Before and After](https://leaseplain.com/blog/first-apartment-checklist-canada)
 - [Frozen Pipes in a Rental: Who Pays in Canada?](https://leaseplain.com/blog/frozen-pipes-rental-who-pays-canada)
@@ -513,6 +529,7 @@
 - [Quebec Rent Increase Rules: How to Refuse and Stay](https://leaseplain.com/blog/quebec-rent-increase-rules)
 - [Repossession & Eviction in Quebec: Your Rights](https://leaseplain.com/blog/quebec-repossession-eviction)
 - [Can a Landlord Ask for a Deposit in Quebec? (No)](https://leaseplain.com/blog/quebec-security-deposit-rules)
+- [What Happens to a Quebec Lease When a Tenant Dies?](https://leaseplain.com/blog/quebec-tenant-death-lease-rules)
 - [What Does Quiet Enjoyment Mean in a Lease? Noise Complaints](https://leaseplain.com/blog/quiet-enjoyment-noise-complaints-canada)
 - [Renoviction in Canada: How to Fight Back When Your Landlord](https://leaseplain.com/blog/renoviction-canada-tenant-rights)
 - [Behind on Rent in Ontario? Rent Banks & Arrears Help](https://leaseplain.com/blog/rent-bank-arrears-help-ontario)
@@ -536,6 +553,7 @@
 - [Tenant Cleaning Responsibilities in Ontario: Maintenance](https://leaseplain.com/blog/tenant-maintenance-duties-ontario)
 - [What Repairs Are Tenants Responsible For in Canada?](https://leaseplain.com/blog/tenant-repair-responsibilities-canada)
 - [Washington Rent Increase Cap 2027: The 10% Limit & Notice](https://leaseplain.com/blog/washington-rent-increase-cap-2027)
+- [Washington Smart Lock Tenant Rights 2027](https://leaseplain.com/blog/washington-smart-lock-tenant-rights-2027)
 - [When Do You Need a Tenant Lawyer or Paralegal in Canada?](https://leaseplain.com/blog/when-to-hire-a-tenant-lawyer-canada)
 - [When to Hire a Tenant Rights Attorney in the U.S.](https://leaseplain.com/blog/when-to-hire-a-tenant-rights-attorney-us)
 - [Can I Withhold Rent if My Landlord Won't Make Repairs](https://leaseplain.com/blog/withholding-rent-repairs-ontario)

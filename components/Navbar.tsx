@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ChevronRight } from "lucide-react";
 import dynamic from "next/dynamic";
 import ThemeToggle from "@/components/ThemeToggle";
+import SmbBanner from "@/components/SmbBanner";
 import SiteSearch from "@/components/SiteSearch";
 
 // ─── Navigation data ────────────────────────────────────────────────────────
@@ -693,6 +694,7 @@ export default function Navbar() {
   const panelId = (k: MenuKey) => `${idBase}-nav-${k}`;
 
   return (
+    <>
     <header className="sticky top-0 z-50 bg-surface/85 backdrop-blur-md border-b border-line">
       {/* `relative`: dropdown panels are positioned against this centered container */}
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 flex items-center h-16 gap-4 xl:gap-6">
@@ -884,5 +886,7 @@ export default function Navbar() {
         </div>
       )}
     </header>
+    <SmbBanner />
+    </>
   );
 }

@@ -7,6 +7,14 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["alberta-winter-utility-disconnection-renters", "Alberta Winter Utility Disconnection Rules for Renters"],
+  ["new-brunswick-emergency-repairs-tenant-rights", "New Brunswick Emergency Repairs: Tenant Rights"],
+  ["illinois-rental-fee-law-2027", "Illinois Rental Fee Law 2027: New Tenant Protections", "United States"],
+  ["texas-landlord-repairs-repair-and-deduct", "Texas Landlord Repairs & Repair-and-Deduct Rules", "United States"],
+  ["quebec-tenant-death-lease-rules","What Happens to a Quebec Lease When a Tenant Dies?"],
+  ["alberta-safer-spaces-certificate-end-tenancy","Alberta Safer Spaces Certificate: Ending a Lease"],
+  ["colorado-rental-application-disclosures-2027","Colorado Rental Application Rules for 2027","United States"],
+  ["washington-smart-lock-tenant-rights-2027","Washington Smart Lock Tenant Rights 2027","United States"],
   ["smoke-carbon-monoxide-alarms-ontario-rentals", "Smoke & CO Alarms in Ontario Rentals: Who's Responsible?"],
   ["bc-rental-locks-keys-rules", "Locks & Keys in a BC Rental: Rekeying, Fees & Lockouts"],
   ["washington-rent-increase-cap-2027", "Washington Rent Increase Cap 2027: The 10% Limit", "United States"],

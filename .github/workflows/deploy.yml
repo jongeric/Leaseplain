@@ -21,7 +21,22 @@ jobs:
         run: npm ci
 
       - name: Build
-        run: npm run build:cloudflare
+        # Retry to absorb the intermittent next/font/google Turbopack fetch
+        # flake ("Can't resolve @vercel/turbopack-next/internal/font/google/font"),
+        # which fails the build nondeterministically when Google Fonts is slow.
+        run: |
+          for attempt in 1 2 3 4; do
+            echo "::group::Build attempt $attempt"
+            if npm run build:cloudflare; then
+              echo "::endgroup::"
+              exit 0
+            fi
+            echo "::endgroup::"
+            echo "Build attempt $attempt failed; retrying after 15s..."
+            sleep 15
+          done
+          echo "Build failed after 4 attempts"
+          exit 1
 
       - name: Deploy
         run: npm run deploy:cloudflare

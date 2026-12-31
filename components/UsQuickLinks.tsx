@@ -145,6 +145,15 @@ export const US_CITY_GUIDES = [
   { label: "Augusta, ME", href: "/united-states/maine/augusta" },
   { label: "Sanford", href: "/united-states/maine/sanford" },
   { label: "Brunswick", href: "/united-states/maine/brunswick" },
+  { label: "Boston", href: "/united-states/massachusetts/boston" },
+  { label: "Worcester", href: "/united-states/massachusetts/worcester" },
+  { label: "Springfield, MA", href: "/united-states/massachusetts/springfield" },
+  { label: "Cambridge", href: "/united-states/massachusetts/cambridge" },
+  { label: "Lowell", href: "/united-states/massachusetts/lowell" },
+  { label: "Brockton", href: "/united-states/massachusetts/brockton" },
+  { label: "Quincy", href: "/united-states/massachusetts/quincy" },
+  { label: "New Bedford", href: "/united-states/massachusetts/new-bedford" },
+  { label: "Somerville", href: "/united-states/massachusetts/somerville" },
 ];
 
 interface LinkItem {

@@ -167,6 +167,16 @@ const N = {
   "maine/augusta": { name: "Augusta", note: "statewide protections in Maine's capital; no cap" },
   "sanford": { name: "Sanford", note: "statewide protections in York County; no cap" },
   "brunswick": { name: "Brunswick", note: "statewide protections in a midcoast college town" },
+  // Massachusetts
+  "boston": { name: "Boston", note: "one-month deposit cap with treble damages; no rent control" },
+  "worcester": { name: "Worcester", note: "statewide deposit and habitability protections" },
+  "springfield": { name: "Springfield", note: "statewide protections in Western Massachusetts" },
+  "cambridge": { name: "Cambridge", note: "had rent control until the 1994 statewide ban" },
+  "lowell": { name: "Lowell", note: "statewide protections in the Merrimack Valley" },
+  "brockton": { name: "Brockton", note: "statewide protections south of Boston" },
+  "quincy": { name: "Quincy", note: "statewide protections on the South Shore" },
+  "new-bedford": { name: "New Bedford", note: "statewide protections on the South Coast" },
+  "somerville": { name: "Somerville", note: "backed restoring rent control; none is in effect" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -187,6 +197,7 @@ const STATE_NAMES: Record<string, string> = {
   colorado: "Colorado",
   minnesota: "Minnesota",
   maine: "Maine",
+  massachusetts: "Massachusetts",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -325,6 +336,15 @@ const NEARBY: Record<string, Slug[]> = {
   "maine/augusta": ["lewiston", "auburn", "brunswick"],
   "maine/sanford": ["biddeford", "south-portland", "portland"],
   "maine/brunswick": ["portland", "lewiston", "augusta"],
+  "massachusetts/boston": ["cambridge", "somerville", "quincy"],
+  "massachusetts/worcester": ["springfield", "boston", "lowell"],
+  "massachusetts/springfield": ["worcester", "boston", "lowell"],
+  "massachusetts/cambridge": ["boston", "somerville", "lowell"],
+  "massachusetts/lowell": ["boston", "cambridge", "worcester"],
+  "massachusetts/brockton": ["quincy", "boston", "new-bedford"],
+  "massachusetts/quincy": ["boston", "brockton", "cambridge"],
+  "massachusetts/new-bedford": ["brockton", "boston", "worcester"],
+  "massachusetts/somerville": ["cambridge", "boston", "lowell"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

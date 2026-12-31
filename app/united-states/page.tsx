@@ -120,6 +120,12 @@ const usStates: {
     law: "Maine Rev. Stat. Title 14",
     summary: "Portland's rent control (2.2% cap for 2026) and South Portland's ordinance, a two-month deposit cap, a 45-day rent-increase notice, and a 4% late-fee cap.",
   },
+  {
+    name: "Massachusetts",
+    href: "/united-states/massachusetts",
+    law: "Mass. General Laws, Chapter 186",
+    summary: "A one-month deposit cap with an interest-bearing account and treble damages, a late fee barred until rent is 30 days late, and no rent control.",
+  },
 ];
 
 const usCities = [

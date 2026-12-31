@@ -126,6 +126,12 @@ const usStates: {
     law: "Mass. General Laws, Chapter 186",
     summary: "A one-month deposit cap with an interest-bearing account and treble damages, a late fee barred until rent is 30 days late, and no rent control.",
   },
+  {
+    name: "Virginia",
+    href: "/united-states/virginia",
+    law: "Virginia Residential Landlord and Tenant Act",
+    summary: "A two-month deposit cap with a 45-day return, a 10% late-fee cap, the new 14-day pay-or-quit notice (since July 2026), and no rent control.",
+  },
 ];
 
 const usCities = [

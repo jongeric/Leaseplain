@@ -154,6 +154,15 @@ export const US_CITY_GUIDES = [
   { label: "Quincy", href: "/united-states/massachusetts/quincy" },
   { label: "New Bedford", href: "/united-states/massachusetts/new-bedford" },
   { label: "Somerville", href: "/united-states/massachusetts/somerville" },
+  { label: "Virginia Beach", href: "/united-states/virginia/virginia-beach" },
+  { label: "Norfolk", href: "/united-states/virginia/norfolk" },
+  { label: "Chesapeake", href: "/united-states/virginia/chesapeake" },
+  { label: "Richmond, VA", href: "/united-states/virginia/richmond" },
+  { label: "Newport News", href: "/united-states/virginia/newport-news" },
+  { label: "Alexandria", href: "/united-states/virginia/alexandria" },
+  { label: "Hampton", href: "/united-states/virginia/hampton" },
+  { label: "Roanoke", href: "/united-states/virginia/roanoke" },
+  { label: "Arlington, VA", href: "/united-states/virginia/arlington" },
 ];
 
 interface LinkItem {

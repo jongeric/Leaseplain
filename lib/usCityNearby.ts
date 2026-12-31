@@ -177,6 +177,16 @@ const N = {
   "quincy": { name: "Quincy", note: "statewide protections on the South Shore" },
   "new-bedford": { name: "New Bedford", note: "statewide protections on the South Coast" },
   "somerville": { name: "Somerville", note: "backed restoring rent control; none is in effect" },
+  // Virginia (virginia/richmond and virginia/arlington are state-scoped to avoid CA/TX collisions)
+  "virginia-beach": { name: "Virginia Beach", note: "VRLTA protections in the state's largest city" },
+  "norfolk": { name: "Norfolk", note: "VRLTA protections in a Hampton Roads port city" },
+  "chesapeake": { name: "Chesapeake", note: "VRLTA protections in Hampton Roads" },
+  "virginia/richmond": { name: "Richmond", note: "VRLTA protections in Virginia's capital" },
+  "newport-news": { name: "Newport News", note: "VRLTA protections on the Virginia Peninsula" },
+  "alexandria": { name: "Alexandria", note: "high-rent NoVA city; VRLTA protections, no cap" },
+  "hampton": { name: "Hampton", note: "VRLTA protections on the Virginia Peninsula" },
+  "roanoke": { name: "Roanoke", note: "VRLTA protections in Southwest Virginia" },
+  "virginia/arlington": { name: "Arlington", note: "high-rent NoVA county; VRLTA protections, no cap" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -198,6 +208,7 @@ const STATE_NAMES: Record<string, string> = {
   minnesota: "Minnesota",
   maine: "Maine",
   massachusetts: "Massachusetts",
+  virginia: "Virginia",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -345,6 +356,15 @@ const NEARBY: Record<string, Slug[]> = {
   "massachusetts/quincy": ["boston", "brockton", "cambridge"],
   "massachusetts/new-bedford": ["brockton", "boston", "worcester"],
   "massachusetts/somerville": ["cambridge", "boston", "lowell"],
+  "virginia/virginia-beach": ["norfolk", "chesapeake", "hampton"],
+  "virginia/norfolk": ["virginia-beach", "chesapeake", "newport-news"],
+  "virginia/chesapeake": ["norfolk", "virginia-beach", "hampton"],
+  "virginia/richmond": ["norfolk", "virginia-beach", "roanoke"],
+  "virginia/newport-news": ["hampton", "norfolk", "virginia-beach"],
+  "virginia/alexandria": ["arlington", "richmond", "virginia-beach"],
+  "virginia/hampton": ["newport-news", "norfolk", "virginia-beach"],
+  "virginia/roanoke": ["richmond", "norfolk", "virginia-beach"],
+  "virginia/arlington": ["alexandria", "richmond", "virginia-beach"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

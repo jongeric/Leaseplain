@@ -11,6 +11,34 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    "href": "/blog/bc-belongings-left-behind-abandoned-property",
+    "title": "BC Rental Belongings Left Behind: Abandoned Property Rules",
+    "excerpt": "When a BC landlord can treat belongings as abandoned, how long they must store them, which personal items get extra protection, and how tenants can recover their things.",
+    "date": "December 31, 2026",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/manitoba-subletting-assignment-rules",
+    "title": "Manitoba Subletting and Assignment Rules: Consent, Fees & Forms",
+    "excerpt": "How to sublet or assign a Manitoba tenancy, when a landlord can refuse, the maximum consent fee, what happens to your security deposit, and how to respond to a refusal.",
+    "date": "December 31, 2026",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/california-digitally-altered-rental-listing-photos-2027",
+    "title": "California Rental Listing Photos 2027: AI and Edited Image Rules",
+    "excerpt": "Starting January 1, 2027, California rental advertisements must disclose digitally altered and AI-generated images and, in most cases, provide access to the original photo.",
+    "date": "December 31, 2026",
+    "category": "United States"
+  },
+  {
+    "href": "/blog/minnesota-renters-credit-certificate-of-rent-paid",
+    "title": "Minnesota Renter's Credit 2026: Certificate of Rent Paid & Deadlines",
+    "excerpt": "Who qualifies for Minnesota's refundable Renter's Credit, how to check your Certificate of Rent Paid, and what to do if your landlord doesn't provide one by January 31.",
+    "date": "December 31, 2026",
+    "category": "United States"
+  },
+  {
     href: "/blog/alberta-winter-utility-disconnection-renters",
     title: "Alberta Winter Utility Disconnection Rules for Renters",
     excerpt:

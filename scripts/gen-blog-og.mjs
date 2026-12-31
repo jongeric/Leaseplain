@@ -7,6 +7,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["bc-belongings-left-behind-abandoned-property","BC Rental Belongings Left Behind: Abandoned Property Rules"],
+  ["manitoba-subletting-assignment-rules","Manitoba Subletting and Assignment Rules: Consent, Fees & Forms"],
+  ["california-digitally-altered-rental-listing-photos-2027","California Rental Listing Photos 2027: AI and Edited Image Rules","United States"],
+  ["minnesota-renters-credit-certificate-of-rent-paid","Minnesota Renter's Credit 2026: Certificate of Rent Paid & Deadlines","United States"],
   ["alberta-winter-utility-disconnection-renters", "Alberta Winter Utility Disconnection Rules for Renters"],
   ["new-brunswick-emergency-repairs-tenant-rights", "New Brunswick Emergency Repairs: Tenant Rights"],
   ["illinois-rental-fee-law-2027", "Illinois Rental Fee Law 2027: New Tenant Protections", "United States"],

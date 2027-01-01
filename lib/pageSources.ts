@@ -181,6 +181,31 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/bc-landlord-foreclosure-tenant-rights": [
+    { label: "Province of British Columbia: Special circumstances to end a tenancy", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/special-circumstances" },
+    { label: "BC Laws: Residential Tenancy Act, SBC 2002, c. 78", href: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01" },
+    { label: "BC Laws: Supreme Court Civil Rules, Rule 21-7 (Foreclosure and cancellation)", href: "https://www.bclaws.gov.bc.ca/civix/document/id/loo84/loo84/168_2009_03" },
+    { label: "BC Laws: Supreme Court Civil Rules, Rule 16-1 (Petitions)", href: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/168_2009_02" },
+    { label: "Supreme Court of British Columbia: Form 125, Informational Notice for Foreclosure Proceedings", href: "https://www2.gov.bc.ca/assets/gov/law-crime-and-justice/courthouse-services/court-files-records/court-forms/supreme-civil/125.pdf" },
+    { label: "BC Residential Tenancy Branch: Policy Guideline 17, Security Deposits and Set Off", href: "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/policy-guidelines/gl17.pdf" },
+  ],
+  "/blog/saskatchewan-landlord-entry-notice-rules": [
+    { label: "Saskatchewan Publications: The Residential Tenancies Act, 2006", href: "https://publications.saskatchewan.ca/api/v1/products/23011/formats/29464/download" },
+    { label: "Government of Saskatchewan: Landlord's Right to Enter a Rental Property", href: "https://www.saskatchewan.ca/business/housing-development-construction-and-property-management/landlords-and-rental-properties/landlords-rights-on-entering-a-property-or-unit" },
+    { label: "Saskatchewan Office of Residential Tenancies: Form 4, Notice of Entry", href: "https://pubsaskdev.blob.core.windows.net/pubsask-prod/30901/30901-Form_4_-_Notice_of_Entry_24003.pdf" },
+    { label: "Government of Saskatchewan: Settling disputes and steps to a hearing", href: "https://www.saskatchewan.ca/residents/housing-and-renting/renting-and-leasing/settling-disputes-and-steps-to-a-hearing" },
+  ],
+  "/blog/maryland-positive-rent-reporting-2027": [
+    { label: "Maryland General Assembly: Chapter 773 (SB 335), 2026", href: "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_773_sb0335e.pdf" },
+    { label: "Maryland General Assembly: SB 335 (2026) bill history", href: "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0335?ys=2026RS" },
+    { label: "Maryland Department of Housing and Community Development: Offer of Positive Rental Payment History Reporting form", href: "https://dhcd.maryland.gov/media/4489" },
+    { label: "Maryland Department of Housing and Community Development: Office of Tenant and Landlord Affairs", href: "https://dhcd.maryland.gov/housing/renter-landlord-resources/tenant-and-landlord-affairs" },
+  ],
+  "/blog/nyc-broker-fees-fare-act-tenant-rights": [
+    { label: "NYC Department of Consumer and Worker Protection: FARE Act frequently asked questions", href: "https://www.nyc.gov/site/dca/about/FAQ-Broker-Fees.page" },
+    { label: "NYC Department of Consumer and Worker Protection: FARE Act now in effect (June 11, 2025)", href: "https://www.nyc.gov/site/dca/news/018-25/dcwp-the-fare-act-now-effect" },
+    { label: "New York State Senate: Real Property Law section 238-a, limitation on fees", href: "https://www.nysenate.gov/legislation/laws/RPP/238-A" },
+  ],
   "/blog/bc-belongings-left-behind-abandoned-property": [
     { label: "BC Laws: Residential Tenancy Regulation, B.C. Reg. 477/2003, Part 5", href: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/477_2003" },
     { label: "Province of British Columbia: Items left behind", href: "https://www2.gov.bc.ca/gov/content?id=77F8FFDA663C41DEBCC61596BFD7C53B" },

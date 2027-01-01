@@ -181,6 +181,52 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "/blog/ontario-rent-increase-2027-guideline": [S.ON_RENT, { label: "Ontario Gazette, Vol. 159 Issue 30 (July 25, 2026): 2027 guideline notice", href: "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-30-july-25-2026" }, S.ON_RTA, S.ON_LTB_FORMS],
   "/blog/ontario-rent-increase-guideline-2026": [S.ON_RENT, S.ON_RTA, S.ON_LTB_FORMS],
   "/ltb-fees-timeline": [S.ON_LTB_FORMS, S.ON_LTB],
+  "/blog/bc-landlord-foreclosure-tenant-rights": [
+    { label: "Province of British Columbia: Special circumstances to end a tenancy", href: "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/ending-a-tenancy/special-circumstances" },
+    { label: "BC Laws: Residential Tenancy Act, SBC 2002, c. 78", href: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01" },
+    { label: "BC Laws: Supreme Court Civil Rules, Rule 21-7 (Foreclosure and cancellation)", href: "https://www.bclaws.gov.bc.ca/civix/document/id/loo84/loo84/168_2009_03" },
+    { label: "BC Laws: Supreme Court Civil Rules, Rule 16-1 (Petitions)", href: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/168_2009_02" },
+    { label: "Supreme Court of British Columbia: Form 125, Informational Notice for Foreclosure Proceedings", href: "https://www2.gov.bc.ca/assets/gov/law-crime-and-justice/courthouse-services/court-files-records/court-forms/supreme-civil/125.pdf" },
+    { label: "BC Residential Tenancy Branch: Policy Guideline 17, Security Deposits and Set Off", href: "https://www2.gov.bc.ca/assets/gov/housing-and-tenancy/residential-tenancies/policy-guidelines/gl17.pdf" },
+  ],
+  "/blog/saskatchewan-landlord-entry-notice-rules": [
+    { label: "Saskatchewan Publications: The Residential Tenancies Act, 2006", href: "https://publications.saskatchewan.ca/api/v1/products/23011/formats/29464/download" },
+    { label: "Government of Saskatchewan: Landlord's Right to Enter a Rental Property", href: "https://www.saskatchewan.ca/business/housing-development-construction-and-property-management/landlords-and-rental-properties/landlords-rights-on-entering-a-property-or-unit" },
+    { label: "Saskatchewan Office of Residential Tenancies: Form 4, Notice of Entry", href: "https://pubsaskdev.blob.core.windows.net/pubsask-prod/30901/30901-Form_4_-_Notice_of_Entry_24003.pdf" },
+    { label: "Government of Saskatchewan: Settling disputes and steps to a hearing", href: "https://www.saskatchewan.ca/residents/housing-and-renting/renting-and-leasing/settling-disputes-and-steps-to-a-hearing" },
+  ],
+  "/blog/maryland-positive-rent-reporting-2027": [
+    { label: "Maryland General Assembly: Chapter 773 (SB 335), 2026", href: "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_773_sb0335e.pdf" },
+    { label: "Maryland General Assembly: SB 335 (2026) bill history", href: "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0335?ys=2026RS" },
+    { label: "Maryland Department of Housing and Community Development: Offer of Positive Rental Payment History Reporting form", href: "https://dhcd.maryland.gov/media/4489" },
+    { label: "Maryland Department of Housing and Community Development: Office of Tenant and Landlord Affairs", href: "https://dhcd.maryland.gov/housing/renter-landlord-resources/tenant-and-landlord-affairs" },
+  ],
+  "/blog/nyc-broker-fees-fare-act-tenant-rights": [
+    { label: "NYC Department of Consumer and Worker Protection: FARE Act frequently asked questions", href: "https://www.nyc.gov/site/dca/about/FAQ-Broker-Fees.page" },
+    { label: "NYC Department of Consumer and Worker Protection: FARE Act now in effect (June 11, 2025)", href: "https://www.nyc.gov/site/dca/news/018-25/dcwp-the-fare-act-now-effect" },
+    { label: "New York State Senate: Real Property Law section 238-a, limitation on fees", href: "https://www.nysenate.gov/legislation/laws/RPP/238-A" },
+  ],
+  "/blog/bc-belongings-left-behind-abandoned-property": [
+    { label: "BC Laws: Residential Tenancy Regulation, B.C. Reg. 477/2003, Part 5", href: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/477_2003" },
+    { label: "Province of British Columbia: Items left behind", href: "https://www2.gov.bc.ca/gov/content?id=77F8FFDA663C41DEBCC61596BFD7C53B" },
+  ],
+  "/blog/manitoba-subletting-assignment-rules": [
+    { label: "Manitoba Laws: The Residential Tenancies Act, C.C.S.M. c. R119", href: "https://web2.gov.mb.ca/laws/statutes/ccsm/r119.php" },
+    { label: "Manitoba Laws: Residential Tenancies Regulation, M.R. 71/2010", href: "https://web2.gov.mb.ca/laws/regs/current/_reg.php?reg=71/2010" },
+    { label: "Manitoba Residential Tenancies Branch: Subletting and Assignment fact sheet", href: "https://www.gov.mb.ca/cca/rtb/resource_list/subletting.pdf" },
+    { label: "Manitoba Residential Tenancies Branch: Assignment and Subletting policy", href: "https://www.gov.mb.ca/cca/rtb/ot/gbook/s2tenagree_assign-sublet1.html" },
+  ],
+  "/blog/california-digitally-altered-rental-listing-photos-2027": [
+    { label: "California Legislature: AB 2025 (2025–2026), digitally altered images in rental advertising", href: "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025" },
+    { label: "California Legislature: Government Code section 9600", href: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=9600." },
+    { label: "California Department of Real Estate: Complaint Resolution Program", href: "https://dre.ca.gov/Consumers/ComplaintResolutionProgram.html" },
+  ],
+  "/blog/minnesota-renters-credit-certificate-of-rent-paid": [
+    { label: "Minnesota Department of Revenue: Renter's Credit", href: "https://www.revenue.state.mn.us/renters-credit" },
+    { label: "Minnesota Department of Revenue: Renter's Credit FAQs", href: "https://www.revenue.state.mn.us/renters-credit-faqs" },
+    { label: "Minnesota Department of Revenue: Certificate of Rent Paid (CRP) Instructions", href: "https://www.revenue.state.mn.us/crp-instructions" },
+    { label: "Minnesota Revisor of Statutes: section 290.0693", href: "https://www.revisor.mn.gov/statutes/cite/290.0693" },
+  ],
   "/blog/alberta-winter-utility-disconnection-renters": [
     { label: "Utilities Consumer Advocate: Winter Rules", href: "https://ucahelps.alberta.ca/residential/utilities-disconnection/winter-rules/" },
     { label: "Government of Alberta: No chill, no cut-offs: winter utility rules taking effect (October 14, 2026)", href: "https://www.alberta.ca/release.cfm?xID=979494F1465F7-A80D-CD2C-DAA3FEBE499BD883" },

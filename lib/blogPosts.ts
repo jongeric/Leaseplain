@@ -11,6 +11,62 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    "href": "/blog/bc-landlord-foreclosure-tenant-rights",
+    "title": "BC Landlord Foreclosure: What Happens to Tenants?",
+    "excerpt": "What BC renters should do if the landlord can't pay the mortgage: court petitions, response deadlines, rent payments, deposits, and moving out.",
+    "date": "January 1, 2027",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/saskatchewan-landlord-entry-notice-rules",
+    "title": "Saskatchewan Landlord Entry Rules: Notice, Hours & Privacy",
+    "excerpt": "When a Saskatchewan landlord can enter your rental, what an entry notice must include, the different rules for showings, and what to do about unauthorized entry.",
+    "date": "January 1, 2027",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/maryland-positive-rent-reporting-2027",
+    "title": "Maryland Rent Reporting 2027: Opt-In Rules, Fees & Deadlines",
+    "excerpt": "Maryland renters can choose to have on-time rent payments reported to credit bureaus. Here's who must offer it, what it can cost, and how to enroll or stop.",
+    "date": "January 1, 2027",
+    "category": "United States"
+  },
+  {
+    "href": "/blog/nyc-broker-fees-fare-act-tenant-rights",
+    "title": "NYC Broker Fees: What the FARE Act Means for Renters",
+    "excerpt": "Who pays broker fees in New York City under the FARE Act, what landlords must disclose before you sign, and how to recover a fee you shouldn't have paid.",
+    "date": "January 1, 2027",
+    "category": "United States"
+  },
+  {
+    "href": "/blog/bc-belongings-left-behind-abandoned-property",
+    "title": "BC Rental Belongings Left Behind: Abandoned Property Rules",
+    "excerpt": "When a BC landlord can treat belongings as abandoned, how long they must store them, which personal items get extra protection, and how tenants can recover their things.",
+    "date": "December 31, 2026",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/manitoba-subletting-assignment-rules",
+    "title": "Manitoba Subletting and Assignment Rules: Consent, Fees & Forms",
+    "excerpt": "How to sublet or assign a Manitoba tenancy, when a landlord can refuse, the maximum consent fee, what happens to your security deposit, and how to respond to a refusal.",
+    "date": "December 31, 2026",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/california-digitally-altered-rental-listing-photos-2027",
+    "title": "California Rental Listing Photos 2027: AI and Edited Image Rules",
+    "excerpt": "Starting January 1, 2027, California rental advertisements must disclose digitally altered and AI-generated images and, in most cases, provide access to the original photo.",
+    "date": "December 31, 2026",
+    "category": "United States"
+  },
+  {
+    "href": "/blog/minnesota-renters-credit-certificate-of-rent-paid",
+    "title": "Minnesota Renter's Credit 2026: Certificate of Rent Paid & Deadlines",
+    "excerpt": "Who qualifies for Minnesota's refundable Renter's Credit, how to check your Certificate of Rent Paid, and what to do if your landlord doesn't provide one by January 31.",
+    "date": "December 31, 2026",
+    "category": "United States"
+  },
+  {
     href: "/blog/alberta-winter-utility-disconnection-renters",
     title: "Alberta Winter Utility Disconnection Rules for Renters",
     excerpt:

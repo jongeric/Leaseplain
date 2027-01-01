@@ -1,6 +1,6 @@
 # LeasePlain — Complete Index
 
-> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 536 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
+> LeasePlain is a free AI-powered lease analysis tool and plain-English tenant-rights library for residential renters in Canada and the United States. This file lists all 540 indexable pages from the LeasePlain sitemap, grouped by section, for AI agents and crawlers. For a concise curated overview, see https://leaseplain.com/llms.txt. All content is general educational information, not legal advice.
 
 ## Lease Analysis & Product (14)
 - [Free AI Lease Review & Tenant Rights Guide](https://leaseplain.com/)
@@ -437,7 +437,15 @@
 - [Upload Your Lease for AI Review: How It Works](https://leaseplain.com/resources/upload-lease-for-review)
 - [What Is a Lease Agreement? Definition, Key Terms & Rules](https://leaseplain.com/resources/what-is-a-lease-agreement)
 
-## Blog Guides (119)
+## Blog Guides (123)
+- [BC Landlord Foreclosure: What Happens to Tenants?](https://leaseplain.com/blog/bc-landlord-foreclosure-tenant-rights)
+- [Saskatchewan Landlord Entry Rules: Notice, Hours & Privacy](https://leaseplain.com/blog/saskatchewan-landlord-entry-notice-rules)
+- [Maryland Rent Reporting 2027: Opt-In Rules, Fees & Deadlines](https://leaseplain.com/blog/maryland-positive-rent-reporting-2027)
+- [NYC Broker Fees: What the FARE Act Means for Renters](https://leaseplain.com/blog/nyc-broker-fees-fare-act-tenant-rights)
+- [BC Rental Belongings Left Behind: Abandoned Property Rules](https://leaseplain.com/blog/bc-belongings-left-behind-abandoned-property)
+- [Manitoba Subletting and Assignment Rules: Consent, Fees & Forms](https://leaseplain.com/blog/manitoba-subletting-assignment-rules)
+- [California Rental Listing Photos 2027: AI and Edited Image Rules](https://leaseplain.com/blog/california-digitally-altered-rental-listing-photos-2027)
+- [Minnesota Renter's Credit 2026: Certificate of Rent Paid & Deadlines](https://leaseplain.com/blog/minnesota-renters-credit-certificate-of-rent-paid)
 - [Alberta Winter Utility Disconnection Rules for Renters](https://leaseplain.com/blog/alberta-winter-utility-disconnection-renters)
 - [New Brunswick Emergency Repairs: Tenant Rights](https://leaseplain.com/blog/new-brunswick-emergency-repairs-tenant-rights)
 - [Illinois Rental Fee Law 2027: New Tenant Protections](https://leaseplain.com/blog/illinois-rental-fee-law-2027)

@@ -197,6 +197,16 @@ const N = {
   "mesquite": { name: "Mesquite", note: "statewide protections near the Arizona line" },
   "elko": { name: "Elko", note: "statewide protections in northeastern Nevada" },
   "boulder-city": { name: "Boulder City", note: "statewide protections near Hoover Dam" },
+  // Arizona (arizona/glendale is state-scoped to avoid the California Glendale collision)
+  "phoenix": { name: "Phoenix", note: "1.5-month deposit cap; no rent control" },
+  "tucson": { name: "Tucson", note: "ARLTA protections in Southern Arizona" },
+  "mesa": { name: "Mesa", note: "ARLTA protections in the East Valley" },
+  "chandler": { name: "Chandler", note: "ARLTA protections in the tech-heavy East Valley" },
+  "scottsdale": { name: "Scottsdale", note: "high-rent East Valley market; ARLTA protections" },
+  "gilbert": { name: "Gilbert", note: "ARLTA protections in a fast-growing East Valley town" },
+  "arizona/glendale": { name: "Glendale", note: "ARLTA protections in the West Valley" },
+  "tempe": { name: "Tempe", note: "ARLTA protections in the ASU university city" },
+  "peoria": { name: "Peoria", note: "ARLTA protections in the West Valley" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -220,6 +230,7 @@ const STATE_NAMES: Record<string, string> = {
   massachusetts: "Massachusetts",
   virginia: "Virginia",
   nevada: "Nevada",
+  arizona: "Arizona",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -385,6 +396,15 @@ const NEARBY: Record<string, Slug[]> = {
   "nevada/mesquite": ["las-vegas", "north-las-vegas", "henderson"],
   "nevada/elko": ["reno", "sparks", "carson-city"],
   "nevada/boulder-city": ["henderson", "las-vegas", "north-las-vegas"],
+  "arizona/phoenix": ["mesa", "scottsdale", "glendale"],
+  "arizona/tucson": ["phoenix", "mesa", "chandler"],
+  "arizona/mesa": ["tempe", "chandler", "gilbert"],
+  "arizona/chandler": ["gilbert", "tempe", "mesa"],
+  "arizona/scottsdale": ["tempe", "phoenix", "mesa"],
+  "arizona/gilbert": ["chandler", "mesa", "tempe"],
+  "arizona/glendale": ["peoria", "phoenix", "scottsdale"],
+  "arizona/tempe": ["mesa", "scottsdale", "chandler"],
+  "arizona/peoria": ["glendale", "phoenix", "scottsdale"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

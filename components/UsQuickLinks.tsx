@@ -172,6 +172,15 @@ export const US_CITY_GUIDES = [
   { label: "Mesquite, NV", href: "/united-states/nevada/mesquite" },
   { label: "Elko", href: "/united-states/nevada/elko" },
   { label: "Boulder City", href: "/united-states/nevada/boulder-city" },
+  { label: "Phoenix", href: "/united-states/arizona/phoenix" },
+  { label: "Tucson", href: "/united-states/arizona/tucson" },
+  { label: "Mesa", href: "/united-states/arizona/mesa" },
+  { label: "Chandler", href: "/united-states/arizona/chandler" },
+  { label: "Scottsdale", href: "/united-states/arizona/scottsdale" },
+  { label: "Gilbert", href: "/united-states/arizona/gilbert" },
+  { label: "Glendale, AZ", href: "/united-states/arizona/glendale" },
+  { label: "Tempe", href: "/united-states/arizona/tempe" },
+  { label: "Peoria, AZ", href: "/united-states/arizona/peoria" },
 ];
 
 interface LinkItem {

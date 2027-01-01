@@ -138,6 +138,12 @@ const usStates: {
     law: "Nevada Revised Statutes, Chapter 118A",
     summary: "A three-month cap on everything held as security, a 5% late-fee cap, a new 60-day rent-increase notice, and a fast summary eviction — with no rent control.",
   },
+  {
+    name: "Arizona",
+    href: "/united-states/arizona",
+    law: "Arizona Residential Landlord and Tenant Act",
+    summary: "A 1.5-month deposit cap with a 14-business-day return, a 5-day nonpayment notice, reasonable-only late fees, and a statutory ban on rent control.",
+  },
 ];
 
 const usCities = [

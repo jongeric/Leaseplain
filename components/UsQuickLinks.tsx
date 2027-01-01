@@ -181,6 +181,15 @@ export const US_CITY_GUIDES = [
   { label: "Glendale, AZ", href: "/united-states/arizona/glendale" },
   { label: "Tempe", href: "/united-states/arizona/tempe" },
   { label: "Peoria, AZ", href: "/united-states/arizona/peoria" },
+  { label: "Charlotte", href: "/united-states/north-carolina/charlotte" },
+  { label: "Raleigh", href: "/united-states/north-carolina/raleigh" },
+  { label: "Greensboro", href: "/united-states/north-carolina/greensboro" },
+  { label: "Durham", href: "/united-states/north-carolina/durham" },
+  { label: "Winston-Salem", href: "/united-states/north-carolina/winston-salem" },
+  { label: "Fayetteville, NC", href: "/united-states/north-carolina/fayetteville" },
+  { label: "Cary", href: "/united-states/north-carolina/cary" },
+  { label: "Wilmington, NC", href: "/united-states/north-carolina/wilmington" },
+  { label: "High Point", href: "/united-states/north-carolina/high-point" },
 ];
 
 interface LinkItem {

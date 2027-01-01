@@ -144,6 +144,12 @@ const usStates: {
     law: "Arizona Residential Landlord and Tenant Act",
     summary: "A 1.5-month deposit cap with a 14-business-day return, a 5-day nonpayment notice, reasonable-only late fees, and a statutory ban on rent control.",
   },
+  {
+    name: "North Carolina",
+    href: "/united-states/north-carolina",
+    law: "N.C. General Statutes, Chapter 42",
+    summary: "A term-based deposit cap (2 weeks, 1.5 months, or 2 months) held in trust, a 30-day return, a late fee capped at $15 or 5%, and a statutory ban on rent control.",
+  },
 ];
 
 const usCities = [

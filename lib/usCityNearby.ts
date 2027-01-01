@@ -207,6 +207,16 @@ const N = {
   "arizona/glendale": { name: "Glendale", note: "ARLTA protections in the West Valley" },
   "tempe": { name: "Tempe", note: "ARLTA protections in the ASU university city" },
   "peoria": { name: "Peoria", note: "ARLTA protections in the West Valley" },
+  // North Carolina
+  "charlotte": { name: "Charlotte", note: "term-based deposit cap; no rent control" },
+  "raleigh": { name: "Raleigh", note: "Chapter 42 protections in the Triangle capital" },
+  "greensboro": { name: "Greensboro", note: "Chapter 42 protections in the Triad" },
+  "durham": { name: "Durham", note: "Chapter 42 protections in the Triangle" },
+  "winston-salem": { name: "Winston-Salem", note: "Chapter 42 protections in the Triad" },
+  "fayetteville": { name: "Fayetteville", note: "Chapter 42 protections; large military-renter base" },
+  "cary": { name: "Cary", note: "Chapter 42 protections between Raleigh and Durham" },
+  "wilmington": { name: "Wilmington", note: "Chapter 42 protections on the NC coast" },
+  "high-point": { name: "High Point", note: "Chapter 42 protections in the Triad" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -231,6 +241,7 @@ const STATE_NAMES: Record<string, string> = {
   virginia: "Virginia",
   nevada: "Nevada",
   arizona: "Arizona",
+  "north-carolina": "North Carolina",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -405,6 +416,15 @@ const NEARBY: Record<string, Slug[]> = {
   "arizona/glendale": ["peoria", "phoenix", "scottsdale"],
   "arizona/tempe": ["mesa", "scottsdale", "chandler"],
   "arizona/peoria": ["glendale", "phoenix", "scottsdale"],
+  "north-carolina/charlotte": ["raleigh", "greensboro", "durham"],
+  "north-carolina/raleigh": ["durham", "cary", "greensboro"],
+  "north-carolina/greensboro": ["winston-salem", "high-point", "durham"],
+  "north-carolina/durham": ["raleigh", "cary", "greensboro"],
+  "north-carolina/winston-salem": ["greensboro", "high-point", "charlotte"],
+  "north-carolina/fayetteville": ["raleigh", "charlotte", "durham"],
+  "north-carolina/cary": ["raleigh", "durham", "charlotte"],
+  "north-carolina/wilmington": ["raleigh", "fayetteville", "charlotte"],
+  "north-carolina/high-point": ["greensboro", "winston-salem", "durham"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

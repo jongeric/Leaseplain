@@ -132,6 +132,12 @@ const usStates: {
     law: "Virginia Residential Landlord and Tenant Act",
     summary: "A two-month deposit cap with a 45-day return, a 10% late-fee cap, the new 14-day pay-or-quit notice (since July 2026), and no rent control.",
   },
+  {
+    name: "Nevada",
+    href: "/united-states/nevada",
+    law: "Nevada Revised Statutes, Chapter 118A",
+    summary: "A three-month cap on everything held as security, a 5% late-fee cap, a new 60-day rent-increase notice, and a fast summary eviction — with no rent control.",
+  },
 ];
 
 const usCities = [

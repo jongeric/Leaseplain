@@ -187,6 +187,16 @@ const N = {
   "hampton": { name: "Hampton", note: "VRLTA protections on the Virginia Peninsula" },
   "roanoke": { name: "Roanoke", note: "VRLTA protections in Southwest Virginia" },
   "virginia/arlington": { name: "Arlington", note: "high-rent NoVA county; VRLTA protections, no cap" },
+  // Nevada
+  "las-vegas": { name: "Las Vegas", note: "three-month deposit cap; no rent control" },
+  "henderson": { name: "Henderson", note: "statewide NRS 118A protections in the Las Vegas area" },
+  "reno": { name: "Reno", note: "Northern Nevada's largest rental market" },
+  "north-las-vegas": { name: "North Las Vegas", note: "statewide protections in a fast-growing city" },
+  "sparks": { name: "Sparks", note: "statewide protections next to Reno" },
+  "carson-city": { name: "Carson City", note: "statewide protections in the state capital" },
+  "mesquite": { name: "Mesquite", note: "statewide protections near the Arizona line" },
+  "elko": { name: "Elko", note: "statewide protections in northeastern Nevada" },
+  "boulder-city": { name: "Boulder City", note: "statewide protections near Hoover Dam" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -209,6 +219,7 @@ const STATE_NAMES: Record<string, string> = {
   maine: "Maine",
   massachusetts: "Massachusetts",
   virginia: "Virginia",
+  nevada: "Nevada",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -365,6 +376,15 @@ const NEARBY: Record<string, Slug[]> = {
   "virginia/hampton": ["newport-news", "norfolk", "virginia-beach"],
   "virginia/roanoke": ["richmond", "norfolk", "virginia-beach"],
   "virginia/arlington": ["alexandria", "richmond", "virginia-beach"],
+  "nevada/las-vegas": ["henderson", "north-las-vegas", "boulder-city"],
+  "nevada/henderson": ["las-vegas", "north-las-vegas", "boulder-city"],
+  "nevada/reno": ["sparks", "carson-city", "las-vegas"],
+  "nevada/north-las-vegas": ["las-vegas", "henderson", "mesquite"],
+  "nevada/sparks": ["reno", "carson-city", "elko"],
+  "nevada/carson-city": ["reno", "sparks", "las-vegas"],
+  "nevada/mesquite": ["las-vegas", "north-las-vegas", "henderson"],
+  "nevada/elko": ["reno", "sparks", "carson-city"],
+  "nevada/boulder-city": ["henderson", "las-vegas", "north-las-vegas"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

@@ -163,6 +163,15 @@ export const US_CITY_GUIDES = [
   { label: "Hampton", href: "/united-states/virginia/hampton" },
   { label: "Roanoke", href: "/united-states/virginia/roanoke" },
   { label: "Arlington, VA", href: "/united-states/virginia/arlington" },
+  { label: "Las Vegas", href: "/united-states/nevada/las-vegas" },
+  { label: "Henderson", href: "/united-states/nevada/henderson" },
+  { label: "Reno", href: "/united-states/nevada/reno" },
+  { label: "North Las Vegas", href: "/united-states/nevada/north-las-vegas" },
+  { label: "Sparks", href: "/united-states/nevada/sparks" },
+  { label: "Carson City", href: "/united-states/nevada/carson-city" },
+  { label: "Mesquite, NV", href: "/united-states/nevada/mesquite" },
+  { label: "Elko", href: "/united-states/nevada/elko" },
+  { label: "Boulder City", href: "/united-states/nevada/boulder-city" },
 ];
 
 interface LinkItem {

@@ -7,6 +7,10 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { card, SIZE } from "./og-card.mjs";
 
 const posts = [
+  ["yukon-rent-increases-no-cause-evictions-2027","Yukon Rent Increases and No-Cause Evictions in 2027"],
+  ["quebec-lease-section-g-previous-rent","Quebec Lease Section G: Previous Rent and the 10-Day Rule"],
+  ["california-rental-pet-policy-disclosure-2027","California Rental Pet Policies: New Disclosure Rules for 2027","United States"],
+  ["lead-paint-disclosure-rental-rights-us","Lead Paint Disclosure for Renters: What Landlords Must Provide","United States"],
   ["bc-landlord-foreclosure-tenant-rights", "BC Landlord Foreclosure: What Happens to Tenants?"],
   ["saskatchewan-landlord-entry-notice-rules", "Saskatchewan Landlord Entry Rules: Notice, Hours & Privacy"],
   ["maryland-positive-rent-reporting-2027", "Maryland Rent Reporting 2027: Opt-In Rules, Fees & Deadlines", "United States"],

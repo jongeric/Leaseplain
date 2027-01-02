@@ -11,6 +11,34 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    "href": "/blog/yukon-rent-increases-no-cause-evictions-2027",
+    "title": "Yukon Rent Increases and No-Cause Evictions in 2027",
+    "excerpt": "Since December 1, 2026, Yukon landlords can raise rent without a cap and end some tenancies without cause. Here's how the six-month notice rules work.",
+    "date": "January 2, 2027",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/quebec-lease-section-g-previous-rent",
+    "title": "Quebec Lease Section G: Previous Rent and the 10-Day Rule",
+    "excerpt": "How new Quebec tenants can use section G to compare their rent with the previous rent, and the deadlines for asking the TAL to fix the rent.",
+    "date": "January 2, 2027",
+    "category": "Canada"
+  },
+  {
+    "href": "/blog/california-rental-pet-policy-disclosure-2027",
+    "title": "California Rental Pet Policies: New Disclosure Rules for 2027",
+    "excerpt": "California's SB 1296 requires landlords to provide written pet policies with rental listings and applications from April 1, 2027. Here's what renters with pets should do.",
+    "date": "January 2, 2027",
+    "category": "United States"
+  },
+  {
+    "href": "/blog/lead-paint-disclosure-rental-rights-us",
+    "title": "Lead Paint Disclosure for Renters: What Landlords Must Provide",
+    "excerpt": "What U.S. landlords must disclose about lead-based paint before you sign, which rentals are exempt, and how to respond to missing disclosures or peeling paint.",
+    "date": "January 2, 2027",
+    "category": "United States"
+  },
+  {
     "href": "/blog/bc-landlord-foreclosure-tenant-rights",
     "title": "BC Landlord Foreclosure: What Happens to Tenants?",
     "excerpt": "What BC renters should do if the landlord can't pay the mortgage: court petitions, response deadlines, rent payments, deposits, and moving out.",

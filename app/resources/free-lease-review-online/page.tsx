@@ -142,7 +142,7 @@ const faqs = [
   },
   {
     q: "Does LeasePlain work for BC and Quebec leases, not just Ontario?",
-    a: "Yes. You can analyze a residential lease from any province, including BC and Quebec. LeasePlain is not a specially trained model and doesn't check your lease against a statute database: it uses Anthropic's Claude with fixed lease-review instructions to read your lease and flag clauses that look unusual or risky for a tenant. For the actual rules in your province, see our free tenant-rights guides, which link to official sources.",
+    a: "Yes. You can analyze a residential lease from any province, including BC and Quebec. LeasePlain is not a specially trained model and doesn't check your lease against a statute database: it uses Cloudflare Workers AI with fixed lease-review instructions to read your lease and flag clauses that look unusual or risky for a tenant. For the actual rules in your province, see our free tenant-rights guides, which link to official sources.",
   },
 ];
 

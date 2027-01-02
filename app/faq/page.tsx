@@ -49,7 +49,7 @@ const faqs = [
       },
       {
         q: "Is my lease kept private?",
-        a: "Your lease is sent securely to our servers and to our AI provider, Anthropic, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease. See our privacy policy for details.",
+        a: "Your lease is sent securely to our servers and to our AI provider, Cloudflare Workers AI, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease. See our privacy policy for details.",
       },
       {
         q: "How accurate is the analysis?",

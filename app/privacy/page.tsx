@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/privacy",
 });
 
-const lastUpdated = "December 6, 2026";
+const lastUpdated = "January 2, 2027";
 
 export default function PrivacyPage() {
   return (
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
               </p>
               <ul className="list-disc list-inside space-y-2 text-slate-700">
                 <li>The document is transmitted using encrypted HTTPS.</li>
-                <li>It is sent to our AI provider, Anthropic, to generate your analysis report.</li>
+                <li>Your lease text is sent to our AI provider, Cloudflare Workers AI, to generate your analysis report.</li>
                 <li>The lease text and the report are saved in our database; a PDF sent as a file may be kept in our file storage.</li>
                 <li>We do not sell your lease or share it with third parties other than the service providers listed in section 5.</li>
                 <li>We do not use your lease to train machine learning models.</li>
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
               <h2 className="text-xl font-bold text-slate-900 mb-3">5. Third-Party Services</h2>
               <p className="mb-3">We use the following third-party services:</p>
               <ul className="list-disc list-inside space-y-2 text-slate-700">
-                <li><strong>Anthropic (Claude API):</strong> Our AI analysis is powered by Anthropic&apos;s API. Lease content is sent to Anthropic&apos;s API to generate your report and is handled under Anthropic&apos;s commercial terms and data policies.</li>
+                <li><strong>Cloudflare (Cloudflare Workers AI):</strong> Our AI analysis is powered by Cloudflare Workers AI. Lease text is sent to Cloudflare Workers AI to generate your report. If this service is unavailable, we use a rule-based analysis instead.</li>
                 <li><strong>Google Tag Manager / Analytics:</strong> Aggregated, anonymized traffic and usage analytics.</li>
               </ul>
             </div>

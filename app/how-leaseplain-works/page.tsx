@@ -31,21 +31,21 @@ const steps = [
     number: "01",
     title: "You upload your lease",
     description:
-      "LeasePlain accepts pasted lease text or a PDF up to 10 MB. Your lease is sent over encrypted HTTPS to our servers and to our AI provider, Anthropic, to generate your report. The lease text and report are saved in our database, and an uploaded PDF may be kept in our file storage.",
+      "LeasePlain accepts pasted lease text or a PDF up to 10 MB. Your lease is sent over encrypted HTTPS to our servers, and the lease text is sent to our AI provider, Cloudflare Workers AI, to generate your report. The lease text and report are saved in our database, and an uploaded PDF may be kept in our file storage.",
   },
   {
     icon: ScanText,
     number: "02",
     title: "Text extraction",
     description:
-      "For a text-based PDF, your browser reads the text out of the file before it is sent. LeasePlain doesn't run its own OCR (text recognition), so scanned or photographed PDFs may not be readable: if no text can be read, the PDF is sent to the AI as a file, which may read it less reliably, or the analysis may fail. Word documents and image files aren't supported.",
+      "For a text-based PDF, your browser reads the text out of the file before it is sent. For a scanned PDF, your browser runs OCR (text recognition) on up to the first 10 pages; the AI receives only extracted text, not the PDF file. If no text can be read, you'll be asked to use a text-searchable PDF or paste your lease text. Word documents and image files aren't supported.",
   },
   {
     icon: Brain,
     number: "03",
     title: "AI clause detection & interpretation",
     description:
-      "The lease text (or the PDF itself, if no text could be read) is sent to Anthropic's Claude, a general large language model, with fixed lease-review instructions. The AI identifies specific clause types (rent, security deposit, maintenance, termination, etc.), interprets what each clause actually requires of both parties, and rewrites each in plain English — without legalese.",
+      "The lease text is sent to Cloudflare Workers AI, which runs Meta Llama large language models, with fixed lease-review instructions. The AI identifies specific clause types (rent, security deposit, maintenance, termination, etc.), interprets what each clause actually requires of both parties, and rewrites each in plain English — without legalese.",
   },
   {
     icon: AlertTriangle,
@@ -105,7 +105,7 @@ const analysisCategories = [
 const faqs = [
   {
     q: "Does LeasePlain store my lease document?",
-    a: "Yes. Your lease text and your report are saved in our database, and an uploaded PDF may be kept in our file storage. Your lease is also sent to our AI provider, Anthropic, to generate the report. We don't sell your lease. See our Privacy Policy for full details.",
+    a: "Yes. Your lease text and your report are saved in our database, and an uploaded PDF may be kept in our file storage. Your lease text is also sent to our AI provider, Cloudflare Workers AI, to generate the report. We don't sell your lease. See our Privacy Policy for full details.",
   },
   {
     q: "How accurate is the AI analysis?",
@@ -117,7 +117,7 @@ const faqs = [
   },
   {
     q: "Can LeasePlain read handwritten leases?",
-    a: "Not reliably. LeasePlain doesn't run its own OCR, and handwritten or scanned pages may not be readable. Typed or digitally generated leases work best. If your lease is handwritten, type it out and paste the text instead.",
+    a: "Not reliably. When you upload a scanned PDF, your browser runs OCR (text recognition) on up to the first 10 pages, but handwritten or scanned pages may still not be readable. Typed or digitally generated leases work best. If your lease is handwritten, type it out and paste the text instead.",
   },
   {
     q: "What does LeasePlain not analyze?",

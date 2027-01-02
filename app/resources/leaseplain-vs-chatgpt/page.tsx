@@ -52,7 +52,7 @@ const comparisonRows = [
   },
   {
     feature: "What happens to your lease",
-    leaseplain: "Sent to Anthropic's Claude API to generate the report. LeasePlain saves the lease text and the report, and uploaded PDFs are kept in file storage. See our privacy policy",
+    leaseplain: "Lease text is sent to Cloudflare Workers AI to generate the report. LeasePlain saves the lease text and the report, and uploaded PDFs are kept in file storage. See our privacy policy",
     chatgpt: "Kept in your ChatGPT history; may be used to improve models unless you turn this off in settings",
     lpWins: false,
   },
@@ -95,15 +95,15 @@ const faqs = [
   },
   {
     q: "Is LeasePlain more accurate than ChatGPT for lease review?",
-    a: "Not necessarily. LeasePlain is not a specially trained model: it runs Anthropic's Claude with fixed lease-review instructions. What it adds is consistency (the same structured report with severity-rated red flags every time), not extra legal knowledge. Both are AI tools that can make mistakes, and neither replaces a qualified lawyer or paralegal.",
+    a: "Not necessarily. LeasePlain is not a specially trained model: it runs Meta Llama models through Cloudflare Workers AI with fixed lease-review instructions. What it adds is consistency (the same structured report with severity-rated red flags every time), not extra legal knowledge. Both are AI tools that can make mistakes, and neither replaces a qualified lawyer or paralegal.",
   },
   {
     q: "What about using GPT-4 or Claude directly for lease review?",
-    a: "Capable general models can do a good job if you prompt them well. LeasePlain itself uses Anthropic's Claude. The difference is that LeasePlain gives it the same lease-review instructions every time and returns a fixed report format, so you don't have to write the prompt or remember to ask about red flags.",
+    a: "Capable general models can do a good job if you prompt them well. LeasePlain itself uses Meta Llama models through Cloudflare Workers AI. The difference is that LeasePlain gives its AI the same lease-review instructions every time and returns a fixed report format, so you don't have to write the prompt or remember to ask about red flags.",
   },
   {
     q: "Does LeasePlain use ChatGPT (OpenAI) under the hood?",
-    a: "No. LeasePlain uses Anthropic's Claude through its API, not OpenAI. It sends your lease text (or PDF) with fixed instructions to explain it in plain English for clarity only, and formats the answer into its six-part report. If the AI service is unavailable, a simpler rule-based check of common lease terms may be used instead.",
+    a: "No. LeasePlain uses Cloudflare Workers AI, not OpenAI. It sends your lease text with fixed instructions to explain it in plain English for clarity only, and formats the answer into its six-part report. If the AI service is unavailable, a simpler rule-based check of common lease terms may be used instead.",
   },
   {
     q: "When would I use ChatGPT instead of LeasePlain?",
@@ -233,7 +233,7 @@ export default function LeasePlainVsChatGPTPage() {
             </h2>
             <div className="space-y-4 text-slate-600 text-sm leading-relaxed">
               <p>
-                LeasePlain does one job. It sends your lease to Anthropic&apos;s Claude with the same
+                LeasePlain does one job. It sends your lease text to Cloudflare Workers AI with the same
                 lease-review instructions every time and turns the answer into a fixed report.
                 ChatGPT is a general assistant that can discuss leases among many other topics.
               </p>

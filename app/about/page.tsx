@@ -194,7 +194,7 @@ const faqs = [
   },
   {
     q: "Does LeasePlain store my lease document?",
-    a: "LeasePlain sends your lease to our AI provider, Anthropic, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We do not sell your lease or use it to train AI models. See our privacy policy for details.",
+    a: "LeasePlain sends your lease text to our AI provider, Cloudflare Workers AI, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We do not sell your lease or use it to train AI models. See our privacy policy for details.",
   },
   {
     q: "Which provinces and states does LeasePlain cover?",
@@ -206,7 +206,7 @@ const faqs = [
   },
   {
     q: "What file formats does LeasePlain accept?",
-    a: "LeasePlain accepts pasted lease text or a PDF up to 10 MB. Text-based PDFs work best. A scanned PDF is sent to the AI as a file and may be read less reliably. Word documents and image files aren't supported, so save them as a PDF or paste the text.",
+    a: "LeasePlain accepts pasted lease text or a PDF up to 10 MB. Text-based PDFs work best. For a scanned PDF, your browser runs text recognition (OCR) on up to the first 10 pages and sends only the extracted text for analysis. OCR may misread some terms. Word documents and image files aren't supported, so save them as a PDF or paste the text.",
   },
 ];
 
@@ -519,8 +519,8 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold text-slate-900 mb-4">How the AI Works</h2>
             <ul className="space-y-3 text-slate-600 leading-relaxed list-disc pl-5">
               <li>
-                You paste your lease text or upload a PDF. LeasePlain sends it to{" "}
-                <strong>Anthropic&apos;s Claude</strong>, a large language model, with instructions to explain the
+                You paste your lease text or upload a PDF. LeasePlain sends your lease text to{" "}
+                <strong>Cloudflare Workers AI</strong>, which runs Meta Llama large language models, with instructions to explain the
                 lease in plain English for clarity only, not to give legal advice.
               </li>
               <li>
@@ -544,7 +544,7 @@ export default function AboutPage() {
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8" id="privacy-and-contact">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">Privacy &amp; Contact</h2>
             <p className="text-slate-600 leading-relaxed mb-3">
-              Lease content you submit is processed through Anthropic&apos;s API to generate your report. Our{" "}
+              Lease content you submit is processed through Cloudflare Workers AI to generate your report. Our{" "}
               <Link href="/privacy" className="text-blue-600 hover:underline">privacy policy</Link> explains what we
               collect, how long we keep it, and how to ask us to delete your data.
             </p>

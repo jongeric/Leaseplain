@@ -102,7 +102,7 @@ const faqs = [
   },
   {
     q: "What file formats are supported?",
-    a: "We support PDF uploads and plain-text paste. For best results, use a digital PDF (not a scanned image). LeasePlain doesn't run its own OCR, so scanned or photographed PDFs may not be readable; if so, paste the lease text instead.",
+    a: "We support PDF uploads and plain-text paste. For best results, use a digital PDF (not a scanned image). For a scanned PDF, your browser runs text recognition (OCR) on up to the first 10 pages. If the text still can't be read, paste the lease text instead.",
   },
   {
     q: "Is my lease document kept private?",
@@ -256,7 +256,7 @@ export default function HowItWorksPage() {
               <div>
                 <h2 className="text-2xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
                 <FAQAccordion items={[
-                  { q: "How does LeasePlain analyze a lease?", a: "You upload a PDF or paste the lease text. LeasePlain sends the document to Claude, Anthropic's AI, which reads the entire lease and returns a structured report covering financial terms, red flags, unclear clauses, questions to ask your landlord, and negotiation suggestions." },
+                  { q: "How does LeasePlain analyze a lease?", a: "You upload a PDF or paste the lease text. LeasePlain sends the lease text to Cloudflare Workers AI, which analyzes it and returns a structured report covering financial terms, red flags, unclear clauses, questions to ask your landlord, and negotiation suggestions." },
                   { q: "Is LeasePlain's analysis based on my specific province?", a: "Yes. The AI is prompted to flag clauses relative to Canadian and US residential tenancy law standards. You can specify your province when uploading so the analysis is tailored to your local rules." },
                   { q: "How long does it take to analyze a lease?", a: "Most analyses take 30–60 seconds. LeasePlain processes the full lease document — not just a summary — to ensure thorough coverage. Longer leases may take up to a minute." },
                   { q: "What format should my lease be in?", a: "LeasePlain accepts PDF files up to 10MB and plain text pasted directly. Most landlord-provided lease PDFs work immediately. If your lease is a scanned image, convert it to text first using a PDF OCR tool." },

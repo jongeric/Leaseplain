@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "Is my lease document private?",
-    a: "Your lease is sent securely to our servers and to our AI provider, Anthropic, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease. See our privacy policy for details.",
+    a: "Your lease is sent securely to our servers and to our AI provider, Cloudflare Workers AI, to generate your report. Your lease text and the report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease. See our privacy policy for details.",
   },
   {
     q: "Can LeasePlain replace a lawyer?",
@@ -1035,7 +1035,7 @@ export default function HomePage() {
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               {[
-                { icon: ShieldCheck, title: "How we review your lease", body: "Your lease is read by Anthropic's Claude with fixed instructions to explain it for clarity only. You get a summary, financial terms, red flags, unclear clauses, questions to ask and negotiation suggestions. Results are informational, not a legal determination." },
+                { icon: ShieldCheck, title: "How we review your lease", body: "Your lease text is read by Cloudflare Workers AI with fixed instructions to explain it for clarity only. You get a summary, financial terms, red flags, unclear clauses, questions to ask and negotiation suggestions. Results are informational, not a legal determination." },
                 { icon: Lock, title: "What happens to your lease", body: "Your lease text and report are saved in our database, and an uploaded PDF may be kept in our file storage. We don't sell your lease or share it beyond the providers that run the service." },
                 { icon: ShieldCheck, title: "Not a law firm", body: "LeasePlain provides lease education and risk information for renters. It is not a law firm and does not provide legal advice. For legal decisions or disputes, consult a qualified legal professional or your provincial or state tenancy authority." },
               ].map((t) => (

@@ -194,11 +194,11 @@ export default function MethodologyPage() {
           <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
             <h2 className="text-2xl font-bold text-slate-900 mb-4">How the Analysis Works</h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              When you submit a lease, LeasePlain processes it through several stages: text extraction (in your browser for text-based PDFs; a PDF with no readable text is sent to the AI as a file), clause identification, plain-English
+              When you submit a lease, LeasePlain processes it through several stages: text extraction (in your browser, including OCR for up to the first 10 pages of a scanned PDF; only extracted text is sent to the AI), clause identification, plain-English
               interpretation, risk assessment, and structured output generation.
             </p>
             <p className="text-slate-600 leading-relaxed mb-4">
-              The AI model powering this analysis is Anthropic&apos;s Claude, a general large language model (LLM), used with fixed lease-review instructions. It is not specially trained by LeasePlain, and the report is not checked against a statute database. It identifies clause types, extracts key terms, interprets their
+              This analysis runs on Cloudflare Workers AI using Meta Llama, a family of general large language models (LLMs), with fixed lease-review instructions. These models are not specially trained by LeasePlain, and the report is not checked against a statute database. The AI identifies clause types, extracts key terms, interprets their
               meaning in context, and flags items that deviate from standard practice or that carry
               tenant risk.
             </p>
@@ -338,7 +338,7 @@ export default function MethodologyPage() {
             <div className="space-y-3">
               {[
                 "The AI cannot account for recent legislative changes after its training cutoff date.",
-                "Scanned or photographed PDFs may not be readable. LeasePlain doesn't run its own OCR (text recognition): if no text can be read, the PDF is sent to the AI as a file, which may misread key terms, or the analysis may fail.",
+                "Scanned or photographed PDFs may not be readable. Your browser runs OCR (text recognition) on up to the first 10 pages of a scanned PDF, which may misread key terms. If no text can be read, you'll be asked to use a text-searchable PDF or paste your lease text.",
                 "The AI may miss context that spans multiple sections of a long lease.",
                 "Risk scoring reflects general patterns and cannot replace jurisdiction-specific legal advice.",
                 "The AI does not know your personal circumstances, rental history, or specific housing situation.",

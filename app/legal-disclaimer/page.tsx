@@ -144,7 +144,7 @@ export default function LegalDisclaimerPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-1.5 h-1.5 bg-slate-400 rounded-full mt-1.5 flex-shrink-0" />
-                  Scanned or photographed documents may not be readable, because LeasePlain doesn&apos;t run its own OCR (text recognition); if the AI reads a scanned PDF directly, it may misread terms.
+                  Scanned or photographed documents may not be readable. For a scanned PDF uploaded through our upload form, your browser runs OCR (text recognition) on up to the first 10 pages, and OCR may misread terms.
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-1.5 h-1.5 bg-slate-400 rounded-full mt-1.5 flex-shrink-0" />

@@ -217,6 +217,16 @@ const N = {
   "cary": { name: "Cary", note: "Chapter 42 protections between Raleigh and Durham" },
   "wilmington": { name: "Wilmington", note: "Chapter 42 protections on the NC coast" },
   "high-point": { name: "High Point", note: "Chapter 42 protections in the Triad" },
+  // Michigan
+  "detroit": { name: "Detroit", note: "1.5-month deposit cap; Truth in Renting Act; no rent control" },
+  "grand-rapids": { name: "Grand Rapids", note: "statewide protections in West Michigan" },
+  "warren": { name: "Warren", note: "statewide protections in Macomb County" },
+  "sterling-heights": { name: "Sterling Heights", note: "statewide protections in Macomb County" },
+  "ann-arbor": { name: "Ann Arbor", note: "strong local tenant ordinances on top of state law" },
+  "lansing": { name: "Lansing", note: "statewide protections in the state capital" },
+  "dearborn": { name: "Dearborn", note: "statewide protections in Wayne County" },
+  "livonia": { name: "Livonia", note: "statewide protections in Wayne County" },
+  "flint": { name: "Flint", note: "statewide protections in Genesee County" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -242,6 +252,7 @@ const STATE_NAMES: Record<string, string> = {
   nevada: "Nevada",
   arizona: "Arizona",
   "north-carolina": "North Carolina",
+  michigan: "Michigan",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -425,6 +436,15 @@ const NEARBY: Record<string, Slug[]> = {
   "north-carolina/cary": ["raleigh", "durham", "charlotte"],
   "north-carolina/wilmington": ["raleigh", "fayetteville", "charlotte"],
   "north-carolina/high-point": ["greensboro", "winston-salem", "durham"],
+  "michigan/detroit": ["warren", "dearborn", "livonia"],
+  "michigan/grand-rapids": ["lansing", "detroit", "ann-arbor"],
+  "michigan/warren": ["sterling-heights", "detroit", "dearborn"],
+  "michigan/sterling-heights": ["warren", "detroit", "livonia"],
+  "michigan/ann-arbor": ["detroit", "lansing", "livonia"],
+  "michigan/lansing": ["ann-arbor", "grand-rapids", "flint"],
+  "michigan/dearborn": ["detroit", "livonia", "warren"],
+  "michigan/livonia": ["dearborn", "detroit", "warren"],
+  "michigan/flint": ["lansing", "detroit", "grand-rapids"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {

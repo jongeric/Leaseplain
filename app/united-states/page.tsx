@@ -150,6 +150,12 @@ const usStates: {
     law: "N.C. General Statutes, Chapter 42",
     summary: "A term-based deposit cap (2 weeks, 1.5 months, or 2 months) held in trust, a 30-day return, a late fee capped at $15 or 5%, and a statutory ban on rent control.",
   },
+  {
+    name: "Michigan",
+    href: "/united-states/michigan",
+    law: "Michigan Compiled Laws (MCL 554.601 et seq.)",
+    summary: "A 1.5-month deposit cap, a 30-day return with double damages, a move-in checklist, the Truth in Renting Act voiding illegal clauses, and no rent control.",
+  },
 ];
 
 const usCities = [

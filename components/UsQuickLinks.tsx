@@ -190,6 +190,15 @@ export const US_CITY_GUIDES = [
   { label: "Cary", href: "/united-states/north-carolina/cary" },
   { label: "Wilmington, NC", href: "/united-states/north-carolina/wilmington" },
   { label: "High Point", href: "/united-states/north-carolina/high-point" },
+  { label: "Detroit", href: "/united-states/michigan/detroit" },
+  { label: "Grand Rapids", href: "/united-states/michigan/grand-rapids" },
+  { label: "Warren, MI", href: "/united-states/michigan/warren" },
+  { label: "Sterling Heights", href: "/united-states/michigan/sterling-heights" },
+  { label: "Ann Arbor", href: "/united-states/michigan/ann-arbor" },
+  { label: "Lansing", href: "/united-states/michigan/lansing" },
+  { label: "Dearborn", href: "/united-states/michigan/dearborn" },
+  { label: "Livonia", href: "/united-states/michigan/livonia" },
+  { label: "Flint", href: "/united-states/michigan/flint" },
 ];
 
 interface LinkItem {

@@ -199,6 +199,15 @@ export const US_CITY_GUIDES = [
   { label: "Dearborn", href: "/united-states/michigan/dearborn" },
   { label: "Livonia", href: "/united-states/michigan/livonia" },
   { label: "Flint", href: "/united-states/michigan/flint" },
+  { label: "Columbus", href: "/united-states/ohio/columbus" },
+  { label: "Cleveland", href: "/united-states/ohio/cleveland" },
+  { label: "Cincinnati", href: "/united-states/ohio/cincinnati" },
+  { label: "Toledo", href: "/united-states/ohio/toledo" },
+  { label: "Akron", href: "/united-states/ohio/akron" },
+  { label: "Dayton", href: "/united-states/ohio/dayton" },
+  { label: "Parma", href: "/united-states/ohio/parma" },
+  { label: "Canton", href: "/united-states/ohio/canton" },
+  { label: "Youngstown", href: "/united-states/ohio/youngstown" },
 ];
 
 interface LinkItem {

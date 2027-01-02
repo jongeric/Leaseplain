@@ -156,6 +156,12 @@ const usStates: {
     law: "Michigan Compiled Laws (MCL 554.601 et seq.)",
     summary: "A 1.5-month deposit cap, a 30-day return with double damages, a move-in checklist, the Truth in Renting Act voiding illegal clauses, and no rent control.",
   },
+  {
+    name: "Ohio",
+    href: "/united-states/ohio",
+    law: "Ohio Revised Code, Chapter 5321",
+    summary: "No deposit cap but 5% interest on large deposits, a 30-day return with double damages, a rent-escrow remedy for repairs, a 3-day eviction notice, and no rent control.",
+  },
 ];
 
 const usCities = [

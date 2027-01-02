@@ -227,6 +227,16 @@ const N = {
   "dearborn": { name: "Dearborn", note: "statewide protections in Wayne County" },
   "livonia": { name: "Livonia", note: "statewide protections in Wayne County" },
   "flint": { name: "Flint", note: "statewide protections in Genesee County" },
+  // Ohio
+  "columbus": { name: "Columbus", note: "5% deposit interest; rent escrow; no rent control" },
+  "cleveland": { name: "Cleveland", note: "statewide protections with a dedicated housing court" },
+  "cincinnati": { name: "Cincinnati", note: "statewide protections in Southwest Ohio" },
+  "toledo": { name: "Toledo", note: "statewide protections in Northwest Ohio" },
+  "akron": { name: "Akron", note: "statewide protections in Northeast Ohio" },
+  "dayton": { name: "Dayton", note: "statewide protections in the Miami Valley" },
+  "parma": { name: "Parma", note: "statewide protections in Cuyahoga County" },
+  "canton": { name: "Canton", note: "statewide protections in Stark County" },
+  "youngstown": { name: "Youngstown", note: "statewide protections in the Mahoning Valley" },
 } as const;
 
 type Slug = keyof typeof N;
@@ -253,6 +263,7 @@ const STATE_NAMES: Record<string, string> = {
   arizona: "Arizona",
   "north-carolina": "North Carolina",
   michigan: "Michigan",
+  ohio: "Ohio",
 };
 
 const NEARBY: Record<string, Slug[]> = {
@@ -445,6 +456,15 @@ const NEARBY: Record<string, Slug[]> = {
   "michigan/dearborn": ["detroit", "livonia", "warren"],
   "michigan/livonia": ["dearborn", "detroit", "warren"],
   "michigan/flint": ["lansing", "detroit", "grand-rapids"],
+  "ohio/columbus": ["cleveland", "cincinnati", "dayton"],
+  "ohio/cleveland": ["akron", "parma", "youngstown"],
+  "ohio/cincinnati": ["columbus", "dayton", "cleveland"],
+  "ohio/toledo": ["columbus", "cleveland", "akron"],
+  "ohio/akron": ["cleveland", "canton", "youngstown"],
+  "ohio/dayton": ["cincinnati", "columbus", "toledo"],
+  "ohio/parma": ["cleveland", "akron", "youngstown"],
+  "ohio/canton": ["akron", "cleveland", "youngstown"],
+  "ohio/youngstown": ["akron", "cleveland", "canton"],
 };
 
 export function getCityNearby(stateSlug: string, citySlug: string): CityNearby | null {
